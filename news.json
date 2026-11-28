@@ -1,9 +1,21 @@
 {
-  "updated_at": "28 Nov 2026, 12:00 PM",
+  "updated_at": "28 Nov 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सावंतवाडीकरांना वाहतूक कोंडीतून दिलासा",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-residents-get-relief-from-traffic-jams/36443",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36443_pic_20261128.1745.webp",
+          "date": "November 28, 2026"
+        },
+        {
+          "title": "पेंडूर-सातवायंगणीत दीपावली शो टाईम स्पर्धेला उत्स्फूर्त प्रतिसाद",
+          "link": "https://kokansadlive.com/kokan/pandur-satvayanganit-deepavali-show-time-spardhela-utsphurt-pratisad/36441",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36441_pic_20261128.1739.webp",
+          "date": "November 28, 2026"
+        },
         {
           "title": "अजय पुरकर यांच्या उपस्थितीत डिचोलीत शिवसंस्कारचा भव्य सन्मान सोहळा",
           "link": "https://kokansadlive.com/kokan/ajay-purkar-presence-in-bicholmi-shivsanskar-grand-honor-ceremony/36440",
@@ -170,18 +182,6 @@
           "title": "महाराष्ट्र राज्य शिक्षक परिषदेच्या सिंधुदुर्ग जिल्हा सहकार्यवाहपदी अर्चना सावंत यांची निवड",
           "link": "https://kokansadlive.com/kokan/archana-sawant-appointed-sindhudurg-teachers-council-joint-secretary/36405",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36405_pic_20261127.2026.webp",
-          "date": "November 27, 2026"
-        },
-        {
-          "title": "सिंधुदुर्गातील शिक्षकांच्या प्रश्नांवर आमदार ज्ञानेश्वर म्हात्रे यांची जिल्हा परिषद अध्यक्षांशी चर्चा",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-education-issues-dnyaneshwar-mhatre-pramod-kamat-meeting/36403",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36403_pic_20261127.2004.webp",
-          "date": "November 27, 2026"
-        },
-        {
-          "title": "Vengurla Science Exhibition 2026 : सिंधुदुर्गातून भविष्यात नामवंत शास्त्रज्ञ घडावा",
-          "link": "https://kokansadlive.com/kokan/54th-vengurla-taluka-level-science-exhibition-parule-2026/36402",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36402_pic_20261127.1947.webp",
           "date": "November 27, 2026"
         }
       ]
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "तिरोडा येथे रविवारी भव्य रक्तदान शिबिर",
+          "link": "https://kokansadlive.com/health/tiroda-blood-donation-camp-on-sunday/36442",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36442_pic_20261128.1742.webp",
+          "date": "17:41"
+        },
+        {
           "title": "सावंतवाडी उपजिल्हा रुग्णालयात नूतन शवपेटी",
           "link": "https://kokansadlive.com/health/new-coffin-at-sawantwadi-sub-district-hospital/36280",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36280_pic_20261125.1728.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/saans-campaign-in-sindhudurg-for-the-protection-of-children-against-pneumonia/35824",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35824_pic_20261112.1557.webp",
           "date": "Nov 12"
-        },
-        {
-          "title": "Cancer Medicines Price Cut in India : कर्करोगावरील १३७ औषधे स्वस्त",
-          "link": "https://kokansadlive.com/health/cancer-medicines-price-cut-india-137-drugs-cheaper/35810",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35810_pic_20261111.1958.webp",
-          "date": "Nov 11"
         }
       ]
     }
