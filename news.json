@@ -1,9 +1,21 @@
 {
-  "updated_at": "28 Nov 2026, 02:30 PM",
+  "updated_at": "28 Nov 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "रिक्षा - दुचाकी अपघातात आई, मुलगा जखमी",
+          "link": "https://kokansadlive.com/kokan/rickshaw-two-wheeler-accident-mother-son-injured/36461",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36461_pic_20261128.2011.webp",
+          "date": "November 28, 2026"
+        },
+        {
+          "title": "राजाराम खोर्जूवेकर यांचे उपोषण मागे",
+          "link": "https://kokansadlive.com/kokan/rajaram-khorjuvekar-withdraws-fast/36460",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36460_pic_20261128.2007.webp",
+          "date": "November 28, 2026"
+        },
         {
           "title": "हळवल येथील सुरज राणे कुटुंबीयांचे वैभव नाईक यांनी केले सांत्वन",
           "link": "https://kokansadlive.com/kokan/suraj-rane-family-comforted-by-vaibhav-naik-in-halwal/36457",
@@ -170,18 +182,6 @@
           "title": "रामेश्वर प्लाझातील काही व्यावसायिकांना नगरपरिषदेची नोटीस",
           "link": "https://kokansadlive.com/kokan/rameshwar-plaza-traders-receive-nagar-parishad-notice/36416",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36416_pic_20261128.1151.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "वाडा हायस्कूलमध्ये भगवद्गीता पाठांतर स्पर्धा उत्साहात",
-          "link": "https://kokansadlive.com/kokan/vada-high-school-bhagavad-gita-recitation-competition-enthusiastically/36415",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36415_pic_20261128.1145.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "देवगड तालुक्यातील 8 महसूल मंडळांमधील स्वयंचलित हवामान केंद्रांची संयुक्त तपासणी",
-          "link": "https://kokansadlive.com/kokan/joint-inspection-automatic-weather-stations-across-8-revenue-circles-in-devgad-taluka/36414",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36414_pic_20261128.1143.webp",
           "date": "November 28, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "कोकिसरे रेल्वे फाटकाजवळ विनापरवाना सिलिका वाहतूक करणारा डंपर पकडला",
+          "link": "https://kokansadlive.com/crime/vaibhavwadi-illegal-silica-sand-transport-dumper-seized/36459",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36459_pic_20261128.2001.webp",
+          "date": "19:58"
+        },
+        {
           "title": "Sawantwadi ATM Fraud : कार्ड एटीएममध्ये अडकवत महिलेची फसवणूक",
           "link": "https://kokansadlive.com/crime/sawantwadi-atm-fraud-woman-loses-money-card-stuck/36458",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36458_pic_20261128.1956.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/illegal-cultivation-of-cannabis-in-chiplun/36360",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36360_pic_20261127.1145.webp",
           "date": "Nov 27"
-        },
-        {
-          "title": "Devgad Crime News : घरगुती वादातून नाद धनगरवाडीत तिघांना मारहाण",
-          "link": "https://kokansadlive.com/crime/devgad-crime-news-domestic-dispute-leads-to-assault-on-three-in-nad-dhangarwadi/36353",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36353_pic_20261126.2035.webp",
-          "date": "Nov 26"
         }
       ]
     },
