@@ -1,9 +1,21 @@
 {
-  "updated_at": "28 Nov 2026, 12:15 PM",
+  "updated_at": "28 Nov 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg Water Crisis : 'पर्यटनाचा आनंद घ्या, पण पाणी जपून वापरा'",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-water-crisis-collector-appeals-tourists-hotels-to-save-water/36445",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36445_pic_20261128.1756.webp",
+          "date": "November 28, 2026"
+        },
+        {
+          "title": "भोसले फार्मसी कॉलेजमध्ये जागतिक फार्मासिस्ट दिन व राष्ट्रीय फार्मसी सप्ताह उत्साहात",
+          "link": "https://kokansadlive.com/kokan/bhosale-pharmacy-college-celebrates-world-pharmacist-day-and-national-pharmacy-week-with-enthusiasm/36444",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36444_pic_20261128.1751.webp",
+          "date": "November 28, 2026"
+        },
         {
           "title": "सावंतवाडीकरांना वाहतूक कोंडीतून दिलासा",
           "link": "https://kokansadlive.com/kokan/sawantwadi-residents-get-relief-from-traffic-jams/36443",
@@ -170,18 +182,6 @@
           "title": "देवगडचे मत्स्यपरवाना अधिकारी किरण वाघमारे यांचा राज्यस्तरीय गौरव",
           "link": "https://kokansadlive.com/kokan/devgad-kiran-waghmare-state-level-honour-sagarkavach-coastal-security-exercise/36407",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36407_pic_20261127.2039.webp",
-          "date": "November 27, 2026"
-        },
-        {
-          "title": "Sawantwadi Moti Lake Pollution : मोती तलावात पावडर टाकल्याप्रकरणी दंडात्मक कारवाई",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-moti-lake-pollution-fire-safety-company-fined/36406",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36406_pic_20261127.2032.webp",
-          "date": "November 27, 2026"
-        },
-        {
-          "title": "महाराष्ट्र राज्य शिक्षक परिषदेच्या सिंधुदुर्ग जिल्हा सहकार्यवाहपदी अर्चना सावंत यांची निवड",
-          "link": "https://kokansadlive.com/kokan/archana-sawant-appointed-sindhudurg-teachers-council-joint-secretary/36405",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36405_pic_20261127.2026.webp",
           "date": "November 27, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "भंगारातील सायकलमधून विज्ञानाचा आविष्कार | मोंडमध्ये तालुकास्तरीय विज्ञान प्रदर्शनाचे उद्घाटन |",
+      "link": "https://www.youtube.com/watch?v=S61RFjY40N8",
+      "image": "https://i.ytimg.com/vi/S61RFjY40N8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "ओंकारच्या पुनर्मिलनानंतर एलिफंट पार्कचा मुद्दा तापला|वनमंत्र्यांसोबत आज महत्त्वाची बैठक ElephantPark",
       "link": "https://www.youtube.com/watch?v=EoD2KpXuPw0",
       "image": "https://i.ytimg.com/vi/EoD2KpXuPw0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "संजय राऊत सर्किट | आमदार निलेश राणेंची टीका | Nilesh Rane | Sanjay Raut",
       "link": "https://www.youtube.com/watch?v=lOaJJxP_-_U",
       "image": "https://i.ytimg.com/vi/lOaJJxP_-_U/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "लोकांनी सांगितला तरच सी वर्ल्ड प्रकल्प होणार | आमदार निलेश राणेंनी केलं स्पष्ट | Nilesh Rane",
-      "link": "https://www.youtube.com/watch?v=dvBOS1GXqSE",
-      "image": "https://i.ytimg.com/vi/dvBOS1GXqSE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
