@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Nov 2026, 12:30 PM",
+  "updated_at": "28 Nov 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "अरविंद सकपाळ यांना राज्यस्तरीय गुणवंत शिक्षक पुरस्कार जाहीर",
+          "link": "https://kokansadlive.com/kokan/arvind-sakpal-konkan-division-state-level-outstanding-teacher-award-2026/36446",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36446_pic_20261128.1812.webp",
+          "date": "November 28, 2026"
+        },
         {
           "title": "Sindhudurg Water Crisis : 'पर्यटनाचा आनंद घ्या, पण पाणी जपून वापरा'",
           "link": "https://kokansadlive.com/kokan/sindhudurg-water-crisis-collector-appeals-tourists-hotels-to-save-water/36445",
@@ -176,12 +182,6 @@
           "title": "देवगडमध्ये व्यावसायिकांसाठी एफडीए परवाना नूतनीकरण विशेष कॅम्प",
           "link": "https://kokansadlive.com/kokan/devgad-fda-license-renewal-camp-traders-november-2026/36408",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36408_pic_20261127.2042.webp",
-          "date": "November 27, 2026"
-        },
-        {
-          "title": "देवगडचे मत्स्यपरवाना अधिकारी किरण वाघमारे यांचा राज्यस्तरीय गौरव",
-          "link": "https://kokansadlive.com/kokan/devgad-kiran-waghmare-state-level-honour-sagarkavach-coastal-security-exercise/36407",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36407_pic_20261127.2039.webp",
           "date": "November 27, 2026"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "मालवणमध्ये साहित्याचा जागर | भव्य साहित्य दिंडी | सिंधुदुर्ग युवा साहित्य संमेलनाचा दिमाखदार प्रारंभ",
+      "link": "https://www.youtube.com/watch?v=Fjja0yanwUg",
+      "image": "https://i.ytimg.com/vi/Fjja0yanwUg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सिंधुदुर्गतून उड्डाण घेणाऱ्या फ्लाय-91 विमानात तांत्रिक बिघाड | प्रवाशांना मनस्ताप | FLY91",
+      "link": "https://www.youtube.com/watch?v=6A1rPunuFEw",
+      "image": "https://i.ytimg.com/vi/6A1rPunuFEw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कणकवली नगरपंचायतीच्या कामांवर भाजप नगरसेवकांचा गंभीर आरोप | Kankavali | BJP",
+      "link": "https://www.youtube.com/watch?v=jXx8vKX8B_U",
+      "image": "https://i.ytimg.com/vi/jXx8vKX8B_U/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "भंगारातील सायकलमधून विज्ञानाचा आविष्कार | मोंडमध्ये तालुकास्तरीय विज्ञान प्रदर्शनाचे उद्घाटन |",
       "link": "https://www.youtube.com/watch?v=S61RFjY40N8",
       "image": "https://i.ytimg.com/vi/S61RFjY40N8/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "युपी - गोवा विधानसभा शिवसेनासुद्धा लढणार | आमदार निलेश राणेंना विश्वास | Nilesh Rane",
       "link": "https://www.youtube.com/watch?v=CDPq3xXDKz0",
       "image": "https://i.ytimg.com/vi/CDPq3xXDKz0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सौरभ दास, दीपके क्रिमिनल माइंडेड लोकं | आमदार निलेश राणेंचा संताप | Nilesh Rane",
-      "link": "https://www.youtube.com/watch?v=hJX98qnlWqg",
-      "image": "https://i.ytimg.com/vi/hJX98qnlWqg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "...तर काँग्रेसला देशद्रोही जाहीर करा | आमदार निलेश राणे असं का म्हणाले ? | Nilesh Rane | Congress",
-      "link": "https://www.youtube.com/watch?v=bvbYYTkJfwM",
-      "image": "https://i.ytimg.com/vi/bvbYYTkJfwM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "संजय राऊत सर्किट | आमदार निलेश राणेंची टीका | Nilesh Rane | Sanjay Raut",
-      "link": "https://www.youtube.com/watch?v=lOaJJxP_-_U",
-      "image": "https://i.ytimg.com/vi/lOaJJxP_-_U/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
