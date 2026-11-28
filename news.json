@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Nov 2026, 01:15 PM",
+  "updated_at": "28 Nov 2026, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -190,6 +190,12 @@
       "name": "लक्ष्यवेधी",
       "items": [
         {
+          "title": "होय, आमच्या TRP चा आकडा बोलतो",
+          "link": "https://kokansadlive.com/lakshavedi/ho-amchya-trp-cha-akda-bolto-6/36451",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36451_pic_20261128.1847.webp",
+          "date": "18:41"
+        },
+        {
           "title": "Bhajan Tradition in Maharashtra : भजन - काळ बदलला, सूर नाही",
           "link": "https://kokansadlive.com/lakshavedi/bhajan-tradition-maharashtra-history-double-bari-20-20-bhajan/36250",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36250_pic_20261124.2026.webp",
@@ -242,12 +248,6 @@
           "link": "https://kokansadlive.com/lakshavedi/ho-amchya-trp-cha-akda-bolto-3/35473",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35473_pic_20261031.1736.webp",
           "date": "Oct 31"
-        },
-        {
-          "title": "Ramayana Movie 2026 : 'रामायण’....‘महाभारत’ घडवणार ?",
-          "link": "https://kokansadlive.com/lakshavedi/ramayana-movie-2026-will-ramayana-create-mahabharat/35428",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35428_pic_20261030.1829.webp",
-          "date": "Oct 30"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "महामार्गावर कलिंगडचे स्टॉल सजले | दरवाढीचा खवय्यांना फटका | Watermelon",
+      "link": "https://www.youtube.com/watch?v=JRkZ17YM83Y",
+      "image": "https://i.ytimg.com/vi/JRkZ17YM83Y/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मालवणमध्ये साहित्याचा जागर | भव्य साहित्य दिंडी | सिंधुदुर्ग युवा साहित्य संमेलनाचा दिमाखदार प्रारंभ",
       "link": "https://www.youtube.com/watch?v=Fjja0yanwUg",
       "image": "https://i.ytimg.com/vi/Fjja0yanwUg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "संदीप देशपांडेंना नको त्या व्हिडीओ काढायची सवय | आमदार निलेश राणेंनी सुनावलं | Nilesh Rane",
       "link": "https://www.youtube.com/watch?v=c9Pe1SScl8w",
       "image": "https://i.ytimg.com/vi/c9Pe1SScl8w/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "युपी - गोवा विधानसभा शिवसेनासुद्धा लढणार | आमदार निलेश राणेंना विश्वास | Nilesh Rane",
-      "link": "https://www.youtube.com/watch?v=CDPq3xXDKz0",
-      "image": "https://i.ytimg.com/vi/CDPq3xXDKz0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
