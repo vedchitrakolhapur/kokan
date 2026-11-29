@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Nov 2026, 08:15 AM",
+  "updated_at": "29 Nov 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "कणकवलीतील हे पर्यटन स्थळ कात टाकतय",
+      "link": "https://www.youtube.com/watch?v=POb-B7wbOD8",
+      "image": "https://i.ytimg.com/vi/POb-B7wbOD8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "ओंकारचा वनवास संपला...",
+      "link": "https://www.youtube.com/watch?v=4UbyjO3ziyo",
+      "image": "https://i.ytimg.com/vi/4UbyjO3ziyo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 29. 11. 2026 | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=5x_pG65_Xng",
       "image": "https://i.ytimg.com/vi/5x_pG65_Xng/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "शिक्षकांच्या प्रश्नांवर आमदार म्हात्रे ॲक्शन मोडमध्ये | बैठकीतच 10 ते 12 आदेशांवर निर्णय",
       "link": "https://www.youtube.com/watch?v=vaUeGDFrfZo",
       "image": "https://i.ytimg.com/vi/vaUeGDFrfZo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "तिरोडा-नाणोस पुलाच्या दुरुस्तीसाठी 5/12 ची डेडलाइन | सुधा कवठणकर संतापले",
-      "link": "https://www.youtube.com/watch?v=bsMD7PrJUQM",
-      "image": "https://i.ytimg.com/vi/bsMD7PrJUQM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "'ओंकार' दोडामार्गच्या जंगलात परतला | कुटुंबासह रमला | Onkar Elephant",
-      "link": "https://www.youtube.com/watch?v=9ynp5K6LzTk",
-      "image": "https://i.ytimg.com/vi/9ynp5K6LzTk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
