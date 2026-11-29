@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Nov 2026, 09:45 AM",
+  "updated_at": "29 Nov 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "बोगस कीटकनाशके आणि बुरशीनाशकांची विक्री",
+      "link": "https://www.youtube.com/watch?v=BK0kzjKYdE4",
+      "image": "https://i.ytimg.com/vi/BK0kzjKYdE4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कणकवलीतील हे पर्यटन स्थळ कात टाकतय",
       "link": "https://www.youtube.com/watch?v=POb-B7wbOD8",
       "image": "https://i.ytimg.com/vi/POb-B7wbOD8/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणसाद Live Prime Time Bulletin | 27-11-26 | Kokansad News",
       "link": "https://www.youtube.com/watch?v=iGwjMZ5IwKo",
       "image": "https://i.ytimg.com/vi/iGwjMZ5IwKo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "शिक्षकांच्या प्रश्नांवर आमदार म्हात्रे ॲक्शन मोडमध्ये | बैठकीतच 10 ते 12 आदेशांवर निर्णय",
-      "link": "https://www.youtube.com/watch?v=vaUeGDFrfZo",
-      "image": "https://i.ytimg.com/vi/vaUeGDFrfZo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
