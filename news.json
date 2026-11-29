@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Nov 2026, 03:15 PM",
+  "updated_at": "29 Nov 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोकणसाद Live Prime Time Bulletin | 29-11-26 | Kokansad News",
+      "link": "https://www.youtube.com/watch?v=GgdbqQBHl00",
+      "image": "https://i.ytimg.com/vi/GgdbqQBHl00/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मॉर्निंग वॉकसाठी गेले आणि काळाने गाठलं",
       "link": "https://www.youtube.com/watch?v=Q3S8FdFnr6I",
       "image": "https://i.ytimg.com/vi/Q3S8FdFnr6I/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कणकवली नगरपंचायतीच्या कामांवर भाजप नगरसेवकांचा गंभीर आरोप | Kankavali | BJP",
       "link": "https://www.youtube.com/watch?v=jXx8vKX8B_U",
       "image": "https://i.ytimg.com/vi/jXx8vKX8B_U/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भंगारातील सायकलमधून विज्ञानाचा आविष्कार | मोंडमध्ये तालुकास्तरीय विज्ञान प्रदर्शनाचे उद्घाटन |",
-      "link": "https://www.youtube.com/watch?v=S61RFjY40N8",
-      "image": "https://i.ytimg.com/vi/S61RFjY40N8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
