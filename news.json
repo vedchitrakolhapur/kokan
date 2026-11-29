@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Nov 2026, 06:15 AM",
+  "updated_at": "29 Nov 2026, 06:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "डिलिमिटेशनच्या पार्श्वभूमीवर चर्चांना उधाण",
+          "link": "https://kokansadlive.com/national-international/delimitation-discussion-gains-momentum/36466",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36466_pic_20261129.1148.webp",
+          "date": "11:47"
+        },
+        {
           "title": "मोदी सरकारचा मोठा निर्णय! मतदारसंघ पुनर्रचना विधेयकाला कॅबिनेटची मंजुरी; राज्यांतील जागा ५० टक्क्यांनी वाढणार?",
           "link": "https://kokansadlive.com/national-international/delimitation-bill-2026-modi-cabinet-50-percent-seat-increase/36375",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36375_pic_20261127.1647.webp",
@@ -306,12 +312,6 @@
           "title": "पश्चिम बंगालचे नाव बदलणार? मुख्यमंत्री सुवेंदू अधिकारींची मोठी घोषणा, प्रस्ताव ९ डिसेंबरला मांडणार विधानसभेत",
           "link": "https://kokansadlive.com/national-international/west-bengal-name-change-paschim-banga-assembly-proposal-december-9/36198",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36198_pic_20261123.1844.webp",
-          "date": "Nov 23"
-        },
-        {
-          "title": "Stock Market Holiday : गुरुनानक जयंतीनिमित्त २४ नोव्हेंबरला शेअर बाजार बंद, बाजार पुन्हा कधी उघडणार? वाचा सविस्तर",
-          "link": "https://kokansadlive.com/national-international/stock-market-holiday-november-24-2026-nse-bse-guru-nanak-jayanti/36195",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36195_pic_20261123.1828.webp",
           "date": "Nov 23"
         }
       ]
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "धारगळ येथे मोफत आरोग्य तपासणी शिबिराला नागरिकांचा प्रतिसाद",
+          "link": "https://kokansadlive.com/health/dhargal-free-health-checkup-camp-receives-citizen-response/36467",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36467_pic_20261129.1159.webp",
+          "date": "11:58"
+        },
+        {
           "title": "तिरोडा येथे रविवारी भव्य रक्तदान शिबिर",
           "link": "https://kokansadlive.com/health/tiroda-blood-donation-camp-on-sunday/36442",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36442_pic_20261128.1742.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/cracked-heels-winter-home-remedies-dermatologist-tips/35856",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35856_pic_20261113.1638.webp",
           "date": "Nov 13"
-        },
-        {
-          "title": "Sindhudurg News : न्यूमोनियापासून बालकांच्या संरक्षणासाठी सिंधुदुर्गात ‘SAANS अभियान’",
-          "link": "https://kokansadlive.com/health/saans-campaign-in-sindhudurg-for-the-protection-of-children-against-pneumonia/35824",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35824_pic_20261112.1557.webp",
-          "date": "Nov 12"
         }
       ]
     }
