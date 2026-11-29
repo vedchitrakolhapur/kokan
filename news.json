@@ -1,9 +1,21 @@
 {
-  "updated_at": "29 Nov 2026, 11:00 AM",
+  "updated_at": "29 Nov 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मॉर्निंग वॉकला जाताना काळाचा घाला",
+          "link": "https://kokansadlive.com/kokan/morning-walk-accident/36475",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36475_pic_20261129.1643.webp",
+          "date": "November 29, 2026"
+        },
+        {
+          "title": "महिला बचत गटातील सदस्यांसाठी नेत्र तपासणी शिबिराचं आयोजन",
+          "link": "https://kokansadlive.com/kokan/mahila-bachat-gatatil-sadasyansathi-netra-tapasani-shibirach-ayojan/36474",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36474_pic_20261129.1639.webp",
+          "date": "November 29, 2026"
+        },
         {
           "title": "चराठेत विविध विकासकामांचं आमदार केसरकरांच्या हस्ते भूमिपूजन",
           "link": "https://kokansadlive.com/kokan/charthat-vividh-vikaskamanch-amdar-kesarkaranchya-haste-bhumipujan/36473",
@@ -170,18 +182,6 @@
           "title": "शिक्षकांच्या प्रलंबित प्रश्नांवर आमदार ज्ञानेश्वर म्हात्रे यांच्याशी चर्चा",
           "link": "https://kokansadlive.com/kokan/sindhudurg-shivchhatrapati-teachers-association-district-executive-committee/36431",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36431_pic_20261128.1552.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "Farmers Drought Relief 2026 : दुष्काळग्रस्त ३८ हजार १५ शेतकऱ्यांच्या खात्यात १९ कोटींची मदत जमा",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-farmers-drought-relief-2026-19-crore-38015-farmers/36428",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36428_pic_20261128.1410.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "Sindhudurg Bjp : भाजपा बांदा मंडल सरचिटणीस पदी प्रवीण पंडित यांची नियुक्ती",
-          "link": "https://kokansadlive.com/kokan/pravin-pandit-appointed-bjp-banda-mandal-general-secretary-sindhudurg/36427",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36427_pic_20261128.1400.webp",
           "date": "November 28, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "डिलिमिटेशनच्या पार्श्वभूमीवर चर्चांना उधाण",
+      "link": "https://www.youtube.com/watch?v=mg1rfQThRBE",
+      "image": "https://i.ytimg.com/vi/mg1rfQThRBE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "बोगस कीटकनाशके आणि बुरशीनाशकांची विक्री",
       "link": "https://www.youtube.com/watch?v=BK0kzjKYdE4",
       "image": "https://i.ytimg.com/vi/BK0kzjKYdE4/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "थंडी गायब, ढगाळ वातावरण | आंब्याचा मोहोर धोक्यात येण्याची शक्यता | Mango",
       "link": "https://www.youtube.com/watch?v=Eyj-RDW6UYc",
       "image": "https://i.ytimg.com/vi/Eyj-RDW6UYc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणसाद Live Prime Time Bulletin | 27-11-26 | Kokansad News",
-      "link": "https://www.youtube.com/watch?v=iGwjMZ5IwKo",
-      "image": "https://i.ytimg.com/vi/iGwjMZ5IwKo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
