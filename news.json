@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Nov 2026, 12:15 PM",
+  "updated_at": "29 Nov 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मॉर्निंग वॉकसाठी गेले आणि काळाने गाठलं",
+      "link": "https://www.youtube.com/watch?v=Q3S8FdFnr6I",
+      "image": "https://i.ytimg.com/vi/Q3S8FdFnr6I/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गातील पहिला आदर्शवत बंधारा कणकवलीत",
       "link": "https://www.youtube.com/watch?v=SQmmog2wxIQ",
       "image": "https://i.ytimg.com/vi/SQmmog2wxIQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "भंगारातील सायकलमधून विज्ञानाचा आविष्कार | मोंडमध्ये तालुकास्तरीय विज्ञान प्रदर्शनाचे उद्घाटन |",
       "link": "https://www.youtube.com/watch?v=S61RFjY40N8",
       "image": "https://i.ytimg.com/vi/S61RFjY40N8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ओंकारच्या पुनर्मिलनानंतर एलिफंट पार्कचा मुद्दा तापला|वनमंत्र्यांसोबत आज महत्त्वाची बैठक ElephantPark",
-      "link": "https://www.youtube.com/watch?v=EoD2KpXuPw0",
-      "image": "https://i.ytimg.com/vi/EoD2KpXuPw0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
