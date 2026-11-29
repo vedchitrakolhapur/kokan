@@ -1,13 +1,19 @@
 {
-  "updated_at": "29 Nov 2026, 11:15 AM",
+  "updated_at": "29 Nov 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
         {
+          "title": "श्री क्षेत्र बिडवाडीत भव्य कीर्तन महोत्सवाचं आयोजन",
+          "link": "https://kokansadlive.com/kokan/shri-kshetra-bidwadi-grand-kirtan-festival-organized/36476",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36476_pic_20261129.1656.webp",
+          "date": "November 29, 2026"
+        },
+        {
           "title": "मॉर्निंग वॉकला जाताना काळाचा घाला",
           "link": "https://kokansadlive.com/kokan/morning-walk-accident/36475",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36475_pic_20261129.1643.webp",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36475_pic_20261129.1650.webp",
           "date": "November 29, 2026"
         },
         {
@@ -176,12 +182,6 @@
           "title": "भालावल येथे संविधान दिनानिमित्त जनजागृती रॅली उत्साहात संपन्न",
           "link": "https://kokansadlive.com/kokan/bhalaval-constitution-day-awareness-rally-concludes-with-enthusiasm/36433",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36433_pic_20261128.1603.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "शिक्षकांच्या प्रलंबित प्रश्नांवर आमदार ज्ञानेश्वर म्हात्रे यांच्याशी चर्चा",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-shivchhatrapati-teachers-association-district-executive-committee/36431",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36431_pic_20261128.1552.webp",
           "date": "November 28, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "ओटवणेत एका महाकाय वानराची एन्ट्री",
+      "link": "https://www.youtube.com/watch?v=g1-p2AeA2NI",
+      "image": "https://i.ytimg.com/vi/g1-p2AeA2NI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "डिलिमिटेशनच्या पार्श्वभूमीवर चर्चांना उधाण",
       "link": "https://www.youtube.com/watch?v=mg1rfQThRBE",
       "image": "https://i.ytimg.com/vi/mg1rfQThRBE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "रामेश्वर प्लाझातील काही व्यावसायिकांना नगरपरिषदेची नोटीस | मोठ्या 'हस्तीं'चा समावेश ? | Sawantwadi",
       "link": "https://www.youtube.com/watch?v=tZxjShJhuEQ",
       "image": "https://i.ytimg.com/vi/tZxjShJhuEQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "थंडी गायब, ढगाळ वातावरण | आंब्याचा मोहोर धोक्यात येण्याची शक्यता | Mango",
-      "link": "https://www.youtube.com/watch?v=Eyj-RDW6UYc",
-      "image": "https://i.ytimg.com/vi/Eyj-RDW6UYc/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
