@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Nov 2026, 11:45 AM",
+  "updated_at": "29 Nov 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "ग्रामीण महिलांचा स्वावलंबनाचा प्रवास",
+      "link": "https://www.youtube.com/watch?v=6G9u4ecOKis",
+      "image": "https://i.ytimg.com/vi/6G9u4ecOKis/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "ओटवणेत एका महाकाय वानराची एन्ट्री",
       "link": "https://www.youtube.com/watch?v=g1-p2AeA2NI",
       "image": "https://i.ytimg.com/vi/g1-p2AeA2NI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मोती तलावात अग्निशामक पावडर टाकणाऱ्या कंपनीला दंड | नगरपरिषदेची धडक कारवाई Moti Talav",
       "link": "https://www.youtube.com/watch?v=WTc_tn6INFg",
       "image": "https://i.ytimg.com/vi/WTc_tn6INFg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "रामेश्वर प्लाझातील काही व्यावसायिकांना नगरपरिषदेची नोटीस | मोठ्या 'हस्तीं'चा समावेश ? | Sawantwadi",
-      "link": "https://www.youtube.com/watch?v=tZxjShJhuEQ",
-      "image": "https://i.ytimg.com/vi/tZxjShJhuEQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
