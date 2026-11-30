@@ -1,14 +1,14 @@
 {
-  "updated_at": "30 Nov 2026, 05:15 AM",
+  "updated_at": "30 Nov 2026, 05:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
         {
-          "title": "रेल्वे प्रवासात अल्पवयीन मुलीची छेडछाड",
-          "link": "https://kokansadlive.com/kokan/molestation-of-minor-girl-during-train-journey/36486",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36486_pic_20261129.2036.webp",
-          "date": "November 29, 2026"
+          "title": "लक्ष्मी गुरव यांचे निधन",
+          "link": "https://kokansadlive.com/kokan/passing-of-lakshmi-gurav/36488",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36488_pic_20261130.1046.webp",
+          "date": "November 30, 2026"
         },
         {
           "title": "दरडोई उत्पन्नात दरवर्षी ५० हजारांची वाढ करण्याचे लक्ष्य",
@@ -385,10 +385,22 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Devgad Crime News : तुळशीविवाहाच्या कार्यक्रमात कोयत्याने हल्ला",
+          "link": "https://kokansadlive.com/crime/attack-with-a-sickle-during-the-tulsi-vivah-ceremony/36489",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36489_pic_20261130.1053.webp",
+          "date": "10:49"
+        },
+        {
           "title": "Sawantwadi News : सावंतवाडीत एअरगनने भटक्या कुत्र्याचा बळी",
           "link": "https://kokansadlive.com/crime/stray-dog-killed-by-airgun-in-sawantwadi/36487",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36487_pic_20261130.1032.webp",
           "date": "10:26"
+        },
+        {
+          "title": "रेल्वे प्रवासात अल्पवयीन मुलीची छेडछाड",
+          "link": "https://kokansadlive.com/crime/molestation-of-minor-girl-during-train-journey/36486",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36486_pic_20261129.2036.webp",
+          "date": "Nov 29"
         },
         {
           "title": "कोकिसरे रेल्वे फाटकाजवळ विनापरवाना सिलिका वाहतूक करणारा डंपर पकडला",
@@ -431,18 +443,6 @@
           "link": "https://kokansadlive.com/crime/chiplun-farmer-assault-wooden-stick-kutre-savarde-police-case/36426",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36426_pic_20261128.1352.webp",
           "date": "Nov 28"
-        },
-        {
-          "title": "Kudal car Accident : ओव्हरटेक करताना चालकाचा ताबा सुटला",
-          "link": "https://kokansadlive.com/crime/kudal-car-accident-driver-loses-control-while-overtaking/36380",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36380_pic_20261127.1743.webp",
-          "date": "Nov 27"
-        },
-        {
-          "title": "Mumbai Goa Highway Accident : भोस्ते घाटात दोन कारची समोरासमोर धडक",
-          "link": "https://kokansadlive.com/crime/bhoste-ghat-accident-mumbai-goa-highway-two-injured/36363",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36363_pic_20261127.1255.webp",
-          "date": "Nov 27"
         }
       ]
     },
