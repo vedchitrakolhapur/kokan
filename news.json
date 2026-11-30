@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 01:00 PM",
+  "updated_at": "30 Nov 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Parule Bazar Deputy Sarpanch : परुळे बाजार उपसरपंचपदी सुनाद राऊळ बिनविरोध",
+          "link": "https://kokansadlive.com/kokan/sunad-raul-elected-unopposed-as-deputy-sarpanch-of-parule-bazar/36530",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36530_pic_20261130.1841.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Vengurla News : जनतेच्या समस्या जाणून विकासकामांना प्राधान्य : संजू परब",
           "link": "https://kokansadlive.com/kokan/prioritizing-development-work-by-understanding-the-public-s-issues-sanju-parab/36528",
@@ -176,12 +182,6 @@
           "title": "डॉ. रमाकांत गावडे यांना इंडोनेशियात डॉ. बाबासाहेब आंबेडकर आंतरराष्ट्रीय पुरस्कार प्रदान",
           "link": "https://kokansadlive.com/kokan/dr-ramakant-gawade-receives-dr-babasaheb-ambedkar-international-award-in-indonesia/36483",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36483_pic_20261129.2015.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "रत्नागिरी जिल्ह्याच्या आरोग्ययंत्रणेच्या शिरपेचात मानाचा तुरा",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-district-health-system-gets-prestigious-feather-in-its-cap/36482",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36482_pic_20261129.2011.webp",
           "date": "November 29, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "National Karate Championship : राष्ट्रीय कराटे स्पर्धेत संघराज जाधवला सुवर्णपदके",
+          "link": "https://kokansadlive.com/sports/sanghraj-jadhav-wins-gold-medals-at-the-national-karate-championship/36529",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36529_pic_20261130.1832.webp",
+          "date": "18:27"
+        },
+        {
           "title": "Asia Cup Rising Stars Final : आशिया कप रायझिंग स्टार्सवर श्रीलंका 'अ'चा तिसऱ्यांदा कब्जा; पाकिस्तानचा एका विकेटने पराभव",
           "link": "https://kokansadlive.com/sports/sri-lanka-a-beat-pakistan-a-asia-cup-rising-stars-final/36499",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36499_pic_20261130.1310.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/india-vs-new-zealand-2nd-test-day-1-score/36362",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36362_pic_20261127.1244.webp",
           "date": "Nov 27"
-        },
-        {
-          "title": "Powerlifting Championship : पॉवरलिफ्टिंग अजिंक्यपद स्पर्धेत हीना सारंगचे यश",
-          "link": "https://kokansadlive.com/sports/powerlifting-championship-heena-sarang-wins/36332",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36332_pic_20261126.1718.webp",
-          "date": "Nov 26"
         }
       ]
     },
