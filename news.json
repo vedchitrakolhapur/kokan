@@ -1,9 +1,21 @@
 {
-  "updated_at": "30 Nov 2026, 12:15 PM",
+  "updated_at": "30 Nov 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News : अमली पदार्थविरोधी कारवाई अधिक प्रभावी करा",
+          "link": "https://kokansadlive.com/kokan/make-anti-narcotics-operations-more-effective/36524",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36524_pic_20261130.1759.webp",
+          "date": "November 30, 2026"
+        },
+        {
+          "title": "Sawantwadi News : आकृतीबंधाविरोधात लढा देण्याचा रेखाचित्र संघटनेचा निर्धार",
+          "link": "https://kokansadlive.com/kokan/rekhachitra-sanghatana-s-resolve-to-fight-against-the-established-structure/36522",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36522_pic_20261130.1746.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Chiplun News : भाजपचे आजपासून ‘सेवा दूत अभियान’",
           "link": "https://kokansadlive.com/kokan/bjp-s-seva-doot-abhiyan-begins-today/36521",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/mla-dnyaneshwar-mhatre-visits-prof-yogesh-chavhan-residence-for-condolence/36479",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36479_pic_20261129.1944.webp",
           "date": "November 29, 2026"
-        },
-        {
-          "title": "ओणी - अणुस्कुरा मार्गाच्या सुधारणेसाठी ३५० कोटींचा निधी मंजूर",
-          "link": "https://kokansadlive.com/kokan/oni-anuskura-margachya-sudharanesathi-350-koti-nidhi-manjur/36478",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36478_pic_20261129.1831.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "कातवणेश्वरमध्ये ५५ लाखांचा विनापरवाना कीटकनाशक साठा जप्त",
-          "link": "https://kokansadlive.com/kokan/katvaneshwar-55-lakh-unlicensed-pesticide-stock-seized/36477",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36477_pic_20261129.1809.webp",
-          "date": "November 29, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Delimitation Bill 2026 : डिलिमिटेशन विधेयकावर संसदेत विशेष अधिवेशन, १ डिसेंबरला मतदानाची शक्यता",
+          "link": "https://kokansadlive.com/national-international/delimitation-womens-reservation-bill-132nd-constitutional-amendment/36523",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36523_pic_20261130.1752.webp",
+          "date": "17:15"
+        },
+        {
           "title": "Goa NACO Assessment 2026-27 : एचआयव्ही नियंत्रणात गोव्याची देशात बाजी",
           "link": "https://kokansadlive.com/national-international/goa-ranks-first-naco-assessment-kushavati-hiv-safe-district/36510",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36510_pic_20261130.1625.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/smartphone-hacking-cyber-security-tips-protect-personal-data/36293",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36293_pic_20261125.2004.webp",
           "date": "Nov 25"
-        },
-        {
-          "title": "जिओचा धमाका! फक्त १५ रुपयांत २४ तास अनलिमिटेड 5G डेटा; २५ आणि ५० रुपयांचेही नवे प्लॅन लॉन्च",
-          "link": "https://kokansadlive.com/national-international/jio-15-rupees-data-addon-plan-unlimited-5g-data/36245",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36245_pic_20261124.1901.webp",
-          "date": "Nov 24"
         }
       ]
     },
