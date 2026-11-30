@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 08:00 AM",
+  "updated_at": "30 Nov 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devgad News : देवगडात ३ डिसेंबरला दिव्यांग महामेळावा",
+          "link": "https://kokansadlive.com/kokan/mega-gathering-for-persons-with-disabilities-in-devgad-on-december-3/36502",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36502_pic_20261130.1340.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Ratnagiri News : संस्कृतचा अभ्यास करून प्रशासनात काम करणे अभिमानास्पद",
           "link": "https://kokansadlive.com/kokan/it-is-a-matter-of-pride-to-work-in-administration-after-having-studied-sanskrit/36500",
@@ -176,12 +182,6 @@
           "title": "Karivade Maruti Temple : नदीच्या पात्रात अजस्त्र खडकावर उभं मारुती मंदिर",
           "link": "https://kokansadlive.com/kokan/karivade-maruti-temple-sawantwadi-sindhudurg/36463",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36463_pic_20261128.2031.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "रिक्षा - दुचाकी अपघातात आई, मुलगा जखमी",
-          "link": "https://kokansadlive.com/kokan/rickshaw-two-wheeler-accident-mother-son-injured/36461",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36461_pic_20261128.2011.webp",
           "date": "November 28, 2026"
         }
       ]
@@ -450,6 +450,12 @@
       "name": "मनोरंजन",
       "items": [
         {
+          "title": "रणबीर कपूरच्या 'रामायण'ची २५ व्या दिवशी १७.५० कोटींची कमाई, एकूण आकडा १,०३२ कोटींच्या पार",
+          "link": "https://kokansadlive.com/entertainment/ramayana-box-office-collection-day-25-ranbir-kapoor-yash/36501",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36501_pic_20261130.1335.webp",
+          "date": "13:22"
+        },
+        {
           "title": "December 2026 Movie Releases : सलमान, शाहरुख आणि श्रद्धा कपूरचे डिसेंबरमध्ये 'हे' चित्रपट होणार प्रदर्शित; पाहा ११ चित्रपटांची यादी",
           "link": "https://kokansadlive.com/entertainment/december-2026-movie-releases-salman-shah-rukh-shraddha-kapoor/36374",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36374_pic_20261127.1458.webp",
@@ -501,12 +507,6 @@
           "title": "२० नोव्हेंबरला बॉक्स ऑफिसवर मनोरंजनाचा धमाका! 'हे' ६ चित्रपट होणार रिलिज, पाहा यादी",
           "link": "https://kokansadlive.com/entertainment/movies-releasing-20-november-2026-dhanush-amit-sadh/35977",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35977_pic_20261117.1355.webp",
-          "date": "Nov 17"
-        },
-        {
-          "title": "देवगडमध्ये यंदा होणार दशावतार नाट्य महोत्सव",
-          "link": "https://kokansadlive.com/entertainment/dashavatar-natya-mahotsav-held-in-devgad/35976",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35976_pic_20261117.1318.webp",
           "date": "Nov 17"
         }
       ]
