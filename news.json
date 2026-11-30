@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 10:45 AM",
+  "updated_at": "30 Nov 2026, 11:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa NACO Assessment 2026-27 : एचआयव्ही नियंत्रणात गोव्याची देशात बाजी",
+          "link": "https://kokansadlive.com/national-international/goa-ranks-first-naco-assessment-kushavati-hiv-safe-district/36510",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36510_pic_20261130.1625.webp",
+          "date": "16:07"
+        },
+        {
           "title": "AAP Attack in Curtorim Goa : कुडतरीत आम आदमी पक्षाच्या महागाई मुक्ती यात्रेच्या सभेवर हल्ल्याचा आरोप",
           "link": "https://kokansadlive.com/national-international/aap-alleges-attack-inflation-free-march-curtorim-goa/36506",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36506_pic_20261130.1538.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/smartphone-hacking-cyber-security-tips-protect-personal-data/36293",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36293_pic_20261125.2004.webp",
           "date": "Nov 25"
-        },
-        {
-          "title": "जिओचा धमाका! फक्त १५ रुपयांत २४ तास अनलिमिटेड 5G डेटा; २५ आणि ५० रुपयांचेही नवे प्लॅन लॉन्च",
-          "link": "https://kokansadlive.com/national-international/jio-15-rupees-data-addon-plan-unlimited-5g-data/36245",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36245_pic_20261124.1901.webp",
-          "date": "Nov 24"
         }
       ]
     },
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Wildlife Crime : खवले मांजराच्या शिकारीचा पर्दाफाश",
+          "link": "https://kokansadlive.com/crime/wildlife-crime-pangolin-poaching-exposed/36511",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36511_pic_20261130.1625.webp",
+          "date": "16:21"
+        },
+        {
           "title": "Kumbharli Ghat Car Accident : कुंभार्ली घाटातील कार अपघातात दोघे जखमी",
           "link": "https://kokansadlive.com/crime/kumbharli-ghat-car-accident-two-injured-chiplun-karad-road/36508",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36508_pic_20261130.1553.webp",
@@ -436,12 +442,6 @@
           "title": "मानसिकदृष्ट्या विकलांग युवतीवर वारंवार लैंगिक अत्याचार",
           "link": "https://kokansadlive.com/crime/sexual-assault-on-mentally-disabled-young-woman-case-registered-kankavli-police-station/36454",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36454_pic_20261128.1917.webp",
-          "date": "Nov 28"
-        },
-        {
-          "title": "Goa Liquor Seized : सातार्डा चेकपोस्टवर गोवा बनावटीची दारू जप्त",
-          "link": "https://kokansadlive.com/crime/satarda-checkpost-goa-liquor-seized-sawantwadi-police-case/36438",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36438_pic_20261128.1654.webp",
           "date": "Nov 28"
         }
       ]
