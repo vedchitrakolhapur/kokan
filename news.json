@@ -1,9 +1,21 @@
 {
-  "updated_at": "30 Nov 2026, 01:30 PM",
+  "updated_at": "30 Nov 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "३ डिसेंबरला जिल्हास्तरीय निमंत्रित भजन स्पर्धा",
+          "link": "https://kokansadlive.com/kokan/district-level-invitational-bhajan-competition-on-december-3rd/36534",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36534_pic_20261130.1912.webp",
+          "date": "November 30, 2026"
+        },
+        {
+          "title": "Malvan News : धूपप्रतिबंधक बंधारा, रस्त्याच्या कामास सीआरझेड अंतर्गत परवानगी",
+          "link": "https://kokansadlive.com/kokan/public-representatives-and-villagers-of-tondavali-expressed-their-gratitude-to-nilesh-rane/36532",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36532_pic_20261130.1901.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "माशाचे दुर्गंधीयुक्त पाणी महामार्गाच्या बाजूला सोडले",
           "link": "https://kokansadlive.com/kokan/foul-smelling-water-from-fish-was-discharged-along-the-side-of-the-highway/36531",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/passing-of-lakshmi-gurav/36488",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36488_pic_20261130.1046.webp",
           "date": "November 30, 2026"
-        },
-        {
-          "title": "दरडोई उत्पन्नात दरवर्षी ५० हजारांची वाढ करण्याचे लक्ष्य",
-          "link": "https://kokansadlive.com/kokan/per-capita-income-target-50000-annual-increase/36485",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36485_pic_20261129.2032.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "ग्रामपंचायतीचा एक रुपयाही खर्च करू नका",
-          "link": "https://kokansadlive.com/kokan/do-not-spend-even-one-rupee-of-grampanchayat/36484",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36484_pic_20261129.2029.webp",
-          "date": "November 29, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa School Holidays 2027 : गोवा शिक्षण खात्याकडून २०२७ च्या शालेय सुट्ट्यांची यादी जाहीर",
+          "link": "https://kokansadlive.com/national-international/goa-school-holidays-list-2027-public-holidays/36533",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36533_pic_20261130.1903.webp",
+          "date": "18:47"
+        },
+        {
           "title": "गोव्यात निवडणुकीचे वारे! मंत्री बाबूश मोन्सेरात यांचे ओएसडी आग्नेलो डिकुन्हा यांचा राजीनामा",
           "link": "https://kokansadlive.com/national-international/agnelo-da-cunha-resigns-osd-santa-cruz-goa-election/36526",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36526_pic_20261130.1813.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/tirupati-balaji-temple-121-kg-gold-donation-worth-206-crore/36369",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36369_pic_20261127.1340.webp",
           "date": "Nov 27"
-        },
-        {
-          "title": "व्हॉट्सॲपचे नवे भन्नाट फिचर! आता मॅसेजही करता येणार शेड्युल, जाणून घ्या सोपी पद्धत",
-          "link": "https://kokansadlive.com/national-international/whatsapp-schedule-messages-feature-how-to-use/36308",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36308_pic_20261126.1312.webp",
-          "date": "Nov 26"
         }
       ]
     },
