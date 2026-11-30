@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 02:15 PM",
+  "updated_at": "30 Nov 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "स्वतः डॉक्टर होता आले नाही, पण हजारो विद्यार्थ्यांच्या स्वप्नांना दिले बळ",
+          "link": "https://kokansadlive.com/kokan/dayanand-kubal-honorary-doctorate-social-work-sawantwadi/36539",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36539_pic_20261130.1952.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Dodamarg News : 'दोडामार्ग आयडॉल' गायन स्पर्धेची धूम",
           "link": "https://kokansadlive.com/kokan/dodamarg-idol-singing-competition-diwali-showtime-2026/36537",
@@ -176,12 +182,6 @@
           "title": "Kankavli News : कणकवली गडनदीवर लोकसहभागातून बंधारा",
           "link": "https://kokansadlive.com/kokan/check-dam-on-gad-river-in-kankavli-built-through-public-participation/36493",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36493_pic_20261130.1125.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Sawantwadi News : आमदार सुलभा गायकवाड यांची सावंतवाडी रेल्वे प्रवासी संघटनेने घेतली भेट",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-railway-passengers-association-met-with-mla-sulabha-gaikwad/36492",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36492_pic_20261130.1117.webp",
           "date": "November 30, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "ज्येष्ठ इतिहास अभ्यासकांसह युवा इतिहास संशोधकांना पुरस्कार प्रदान | 'शिवसंस्कार' सन्मान सोहळा",
+      "link": "https://www.youtube.com/watch?v=S6c5hwORrJQ",
+      "image": "https://i.ytimg.com/vi/S6c5hwORrJQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "‘अंगाई’ ऐकून प्रेक्षकांमधून उठली चिमुकली अन् गाठला थेट रंगमंच | Dashavatar",
       "link": "https://www.youtube.com/watch?v=XSZAkk6NY9o",
       "image": "https://i.ytimg.com/vi/XSZAkk6NY9o/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "ओटवणेत एका महाकाय वानराची एन्ट्री",
       "link": "https://www.youtube.com/watch?v=g1-p2AeA2NI",
       "image": "https://i.ytimg.com/vi/g1-p2AeA2NI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "डिलिमिटेशनच्या पार्श्वभूमीवर चर्चांना उधाण",
-      "link": "https://www.youtube.com/watch?v=mg1rfQThRBE",
-      "image": "https://i.ytimg.com/vi/mg1rfQThRBE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
