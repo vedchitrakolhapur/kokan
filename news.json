@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 06:00 AM",
+  "updated_at": "30 Nov 2026, 06:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kudal News : मातीच्या किल्ले निर्मिती स्पर्धेला उत्स्फूर्त प्रतिसाद",
+          "link": "https://kokansadlive.com/kokan/kmatichya-kille-nirmiti-spardhela-utsphurt-pratisad/36494",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36494_pic_20261130.1132.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Kankavli News : कणकवली गडनदीवर लोकसहभागातून बंधारा",
           "link": "https://kokansadlive.com/kokan/check-dam-on-gad-river-in-kankavli-built-through-public-participation/36493",
@@ -176,12 +182,6 @@
           "title": "हळवल येथील सुरज राणे कुटुंबीयांचे वैभव नाईक यांनी केले सांत्वन",
           "link": "https://kokansadlive.com/kokan/suraj-rane-family-comforted-by-vaibhav-naik-in-halwal/36457",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36457_pic_20261128.1944.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "Devgad Fake Pesticide Stock : अडीच कोटींच्या औषधसाठ्याचे रहस्य उलगडणार कोण? बागायतदारांचा कृषी यंत्रणेला सवाल",
-          "link": "https://kokansadlive.com/kokan/devgad-suspicious-pesticide-stock-farmers-protest/36456",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36456_pic_20261128.1935.webp",
           "date": "November 28, 2026"
         }
       ]
