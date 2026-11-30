@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 03:15 PM",
+  "updated_at": "30 Nov 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "गोदाम परवान्याच्या प्रश्नावरून देवगडमध्ये कृषी निविष्ठा विक्रेत्यांचा बेमुदत बंद",
+          "link": "https://kokansadlive.com/kokan/devgad-agro-dealers-indefinite-strike-pesticide-warehouse-licence/36546",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36546_pic_20261130.2046.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Monkey Spotted in Dodamarg : सावंतवाडीतून दोडामार्गात आलेल्या बलदंड माकडाची दहशत",
           "link": "https://kokansadlive.com/kokan/large-monkey-spotted-dodamarg-sawantwadi-otavane/36545",
@@ -176,12 +182,6 @@
           "title": "Ratnagiri News : संस्कृतचा अभ्यास करून प्रशासनात काम करणे अभिमानास्पद",
           "link": "https://kokansadlive.com/kokan/it-is-a-matter-of-pride-to-work-in-administration-after-having-studied-sanskrit/36500",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36500_pic_20261130.1311.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Chiplun News : डॉ. कांचन आणि शिरीष मदार यांना ‘एफसीजीपी’ मानद फेलोशिप",
-          "link": "https://kokansadlive.com/kokan/chiplun-news-dr-kanchan-and-shirish-madar-receive-fcgp-honorary-fellowship/36497",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36497_pic_20261130.1253.webp",
           "date": "November 30, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sawantwadi Crime News : सावंतवाडी मटका अड्डयावर पोलिसांचा छापा",
+          "link": "https://kokansadlive.com/crime/sawantwadi-police-raid-online-matka-gambling-den/36547",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36547_pic_20261130.2055.webp",
+          "date": "20:52"
+        },
+        {
           "title": "Purva Parab Death Case : पूर्वा परब मृत्यू प्रकरणाचा तपास मुंबईपर्यंत",
           "link": "https://kokansadlive.com/crime/purva-parab-death-case-kudal-police-investigation/36542",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36542_pic_20261130.2026.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/stray-dog-killed-by-airgun-in-sawantwadi/36487",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36487_pic_20261130.1032.webp",
           "date": "10:26"
-        },
-        {
-          "title": "रेल्वे प्रवासात अल्पवयीन मुलीची छेडछाड",
-          "link": "https://kokansadlive.com/crime/molestation-of-minor-girl-during-train-journey/36486",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36486_pic_20261129.2036.webp",
-          "date": "Nov 29"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "महागाई मुक्ती यात्रेदरम्यान गोंधळ | बॅनर फाडले, कार्यकर्त्यांना धक्काबुक्की | Freedom from Inflation",
+      "link": "https://www.youtube.com/watch?v=xBbyBlIIz98",
+      "image": "https://i.ytimg.com/vi/xBbyBlIIz98/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "'त्या' बांधकामावर कारवाईची मागणी | भाग्यलक्ष्मी मोरजकर यांच उपोषण",
       "link": "https://www.youtube.com/watch?v=-hns7ZqzsOA",
       "image": "https://i.ytimg.com/vi/-hns7ZqzsOA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सिंधुदुर्गातील पहिला आदर्शवत बंधारा कणकवलीत",
       "link": "https://www.youtube.com/watch?v=SQmmog2wxIQ",
       "image": "https://i.ytimg.com/vi/SQmmog2wxIQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ग्रामीण महिलांचा स्वावलंबनाचा प्रवास",
-      "link": "https://www.youtube.com/watch?v=6G9u4ecOKis",
-      "image": "https://i.ytimg.com/vi/6G9u4ecOKis/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
