@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 10:00 AM",
+  "updated_at": "30 Nov 2026, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "AAP Attack in Curtorim Goa : कुडतरीत आम आदमी पक्षाच्या महागाई मुक्ती यात्रेच्या सभेवर हल्ल्याचा आरोप",
+          "link": "https://kokansadlive.com/national-international/aap-alleges-attack-inflation-free-march-curtorim-goa/36506",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36506_pic_20261130.1538.webp",
+          "date": "15:28"
+        },
+        {
           "title": "Goa Tribal Political Reservation : गोव्यातील आदिवासी समाजाच्या राजकीय आरक्षणाचा प्रश्न ८ दिवसांत सुटणार",
           "link": "https://kokansadlive.com/national-international/goa-tribal-political-reservation-issue-ramesh-tawadkar/36505",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36505_pic_20261130.1516.webp",
@@ -306,12 +312,6 @@
           "title": "जिओचा धमाका! फक्त १५ रुपयांत २४ तास अनलिमिटेड 5G डेटा; २५ आणि ५० रुपयांचेही नवे प्लॅन लॉन्च",
           "link": "https://kokansadlive.com/national-international/jio-15-rupees-data-addon-plan-unlimited-5g-data/36245",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36245_pic_20261124.1901.webp",
-          "date": "Nov 24"
-        },
-        {
-          "title": "IRCTC Food : रेल्वे प्रवाशांसाठी मोठी बातमी! आयआरसीटीसीचा जेवणाचा मेनू बदलला; जाणून घ्या नवे पर्याय",
-          "link": "https://kokansadlive.com/national-international/irctc-vande-bharat-sleeper-train-new-food-menu-changes/36234",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36234_pic_20261124.1641.webp",
           "date": "Nov 24"
         }
       ]
