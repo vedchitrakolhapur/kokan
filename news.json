@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 02:30 PM",
+  "updated_at": "30 Nov 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Sindhudurg Cricket Team Selection Trials : मुलांच्या खुल्या गटातील लेदरबॉल क्रिकेट संघाची २ डिसेंबरला निवड चाचणी",
+          "link": "https://kokansadlive.com/sports/sindhudurg-cricket-team-selection-trials-sawantwadi-december-2-2026/36540",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36540_pic_20261130.2003.webp",
+          "date": "19:55"
+        },
+        {
           "title": "Sawantwadi Powerlifting Championship 2026 : जिद्द, मेहनत आणि कर्तृत्वाचा गौरव",
           "link": "https://kokansadlive.com/sports/sawantwadi-girls-win-4-medals-west-zone-national-powerlifting-championship-2026/36538",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36538_pic_20261130.1942.webp",
@@ -566,12 +572,6 @@
           "title": "Sindhudurg cross country competition : सिंधुदुर्ग जिल्हास्तरीय क्रॉसकंट्री स्पर्धा १३ डिसेंबरला",
           "link": "https://kokansadlive.com/sports/sindhudurg-district-level-cross-country-competition-on-december-13/36368",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36368_pic_20261127.1325.webp",
-          "date": "Nov 27"
-        },
-        {
-          "title": "Ratnagiri HYROX Athletes : प्रसाद देवस्थळी आणि अंकिता प्रभू-पाटकर यांची ऐतिहासिक कामगिरी",
-          "link": "https://kokansadlive.com/sports/ratnagiri-athletes-hyrox-international-prasad-devstali-ankita-prabhu/36366",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36366_pic_20261127.1316.webp",
           "date": "Nov 27"
         }
       ]
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "'त्या' बांधकामावर कारवाईची मागणी | भाग्यलक्ष्मी मोरजकर यांच उपोषण",
+      "link": "https://www.youtube.com/watch?v=-hns7ZqzsOA",
+      "image": "https://i.ytimg.com/vi/-hns7ZqzsOA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "ज्येष्ठ इतिहास अभ्यासकांसह युवा इतिहास संशोधकांना पुरस्कार प्रदान | 'शिवसंस्कार' सन्मान सोहळा",
       "link": "https://www.youtube.com/watch?v=S6c5hwORrJQ",
@@ -725,12 +731,6 @@
       "title": "ग्रामीण महिलांचा स्वावलंबनाचा प्रवास",
       "link": "https://www.youtube.com/watch?v=6G9u4ecOKis",
       "image": "https://i.ytimg.com/vi/6G9u4ecOKis/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ओटवणेत एका महाकाय वानराची एन्ट्री",
-      "link": "https://www.youtube.com/watch?v=g1-p2AeA2NI",
-      "image": "https://i.ytimg.com/vi/g1-p2AeA2NI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
