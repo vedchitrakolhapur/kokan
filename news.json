@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 05:00 AM",
+  "updated_at": "30 Nov 2026, 05:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sawantwadi News : सावंतवाडीत एअरगनने भटक्या कुत्र्याचा बळी",
+          "link": "https://kokansadlive.com/crime/stray-dog-killed-by-airgun-in-sawantwadi/36487",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36487_pic_20261130.1032.webp",
+          "date": "10:26"
+        },
+        {
           "title": "कोकिसरे रेल्वे फाटकाजवळ विनापरवाना सिलिका वाहतूक करणारा डंपर पकडला",
           "link": "https://kokansadlive.com/crime/vaibhavwadi-illegal-silica-sand-transport-dumper-seized/36459",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36459_pic_20261128.2001.webp",
@@ -436,12 +442,6 @@
           "title": "Mumbai Goa Highway Accident : भोस्ते घाटात दोन कारची समोरासमोर धडक",
           "link": "https://kokansadlive.com/crime/bhoste-ghat-accident-mumbai-goa-highway-two-injured/36363",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36363_pic_20261127.1255.webp",
-          "date": "Nov 27"
-        },
-        {
-          "title": "Chiplun Ganja Cultivation : चिपळूणात गांजाची बेकायदा लागवड",
-          "link": "https://kokansadlive.com/crime/illegal-cultivation-of-cannabis-in-chiplun/36360",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36360_pic_20261127.1145.webp",
           "date": "Nov 27"
         }
       ]
