@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 03:30 PM",
+  "updated_at": "30 Nov 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Manisha Mhaiskar : मनीषा म्हैसकर राज्याच्या नव्या मुख्य सचिव",
+          "link": "https://kokansadlive.com/maharashtra/manisha-mhaiskar-maharashtra-chief-secretary/36549",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36549_pic_20261130.2109.webp",
+          "date": "21:05"
+        },
+        {
           "title": "MSRTC Employees Protest : एसटी कर्मचाऱ्यांच्या न्याय्य हक्कांसाठी संयुक्त कृती समितीचा एल्गार",
           "link": "https://kokansadlive.com/maharashtra/msrtc-employees-statewide-protest-december-10/36455",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36455_pic_20261128.1924.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/naik-maratha-mandal-centenary-dr-raghunath-mashelkar-mumbai/36202",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36202_pic_20261123.1936.webp",
           "date": "Nov 23"
-        },
-        {
-          "title": "‘पंचायत धरोहर’ उपक्रमासाठी महाराष्ट्राचे राज्य नोडल अधिकारी म्हणून शिवराज राठोड यांची नियुक्ती",
-          "link": "https://kokansadlive.com/maharashtra/shivraj-rathod-appointed-maharashtra-state-nodal-officer-panchayat-dharohar-initiative/36191",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36191_pic_20261123.1753.webp",
-          "date": "Nov 23"
         }
       ]
     },
@@ -385,7 +385,13 @@
       "name": "क्राईम",
       "items": [
         {
-          "title": "Sawantwadi Crime News : सावंतवाडी मटका अड्डयावर पोलिसांचा छापा",
+          "title": "Kudal Theft News : कुडाळमध्ये चोरट्यांचा धुमाकूळ",
+          "link": "https://kokansadlive.com/crime/kudal-theft-two-flats-sonavade-post-office-burglary/36548",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36548_pic_20261130.2101.webp",
+          "date": "20:55"
+        },
+        {
+          "title": "Sawantwadi Crime News : सावंतवाडीत मटका अड्डयावर पोलिसांचा छापा",
           "link": "https://kokansadlive.com/crime/sawantwadi-police-raid-online-matka-gambling-den/36547",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36547_pic_20261130.2055.webp",
           "date": "20:52"
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/attack-with-a-sickle-during-the-tulsi-vivah-ceremony/36489",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36489_pic_20261130.1053.webp",
           "date": "10:49"
-        },
-        {
-          "title": "Sawantwadi News : सावंतवाडीत एअरगनने भटक्या कुत्र्याचा बळी",
-          "link": "https://kokansadlive.com/crime/stray-dog-killed-by-airgun-in-sawantwadi/36487",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36487_pic_20261130.1032.webp",
-          "date": "10:26"
         }
       ]
     },
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "देवस्थान इनाम जमीन गैरव्यवहार प्रकरण | वेंगुर्ल्यात पाचव्या दिवशीही उपोषण सुरू",
+      "link": "https://www.youtube.com/watch?v=KjoYZDDmcNk",
+      "image": "https://i.ytimg.com/vi/KjoYZDDmcNk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कोकणसाद Live Prime Time Bulletin | 30-11-26 | Kokansad News",
+      "link": "https://www.youtube.com/watch?v=8N5tyKwljOc",
+      "image": "https://i.ytimg.com/vi/8N5tyKwljOc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "महागाई मुक्ती यात्रेदरम्यान गोंधळ | बॅनर फाडले, कार्यकर्त्यांना धक्काबुक्की | Freedom from Inflation",
       "link": "https://www.youtube.com/watch?v=xBbyBlIIz98",
       "image": "https://i.ytimg.com/vi/xBbyBlIIz98/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "कोकणसाद Live Prime Time Bulletin | 29-11-26 | Kokansad News",
       "link": "https://www.youtube.com/watch?v=GgdbqQBHl00",
       "image": "https://i.ytimg.com/vi/GgdbqQBHl00/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मॉर्निंग वॉकसाठी गेले आणि काळाने गाठलं",
-      "link": "https://www.youtube.com/watch?v=Q3S8FdFnr6I",
-      "image": "https://i.ytimg.com/vi/Q3S8FdFnr6I/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गातील पहिला आदर्शवत बंधारा कणकवलीत",
-      "link": "https://www.youtube.com/watch?v=SQmmog2wxIQ",
-      "image": "https://i.ytimg.com/vi/SQmmog2wxIQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
