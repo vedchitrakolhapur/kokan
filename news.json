@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 07:30 AM",
+  "updated_at": "30 Nov 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ratnagiri News : संस्कृतचा अभ्यास करून प्रशासनात काम करणे अभिमानास्पद",
+          "link": "https://kokansadlive.com/kokan/it-is-a-matter-of-pride-to-work-in-administration-after-having-studied-sanskrit/36500",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36500_pic_20261130.1311.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Chiplun News : डॉ. कांचन आणि शिरीष मदार यांना ‘एफसीजीपी’ मानद फेलोशिप",
           "link": "https://kokansadlive.com/kokan/chiplun-news-dr-kanchan-and-shirish-madar-receive-fcgp-honorary-fellowship/36497",
@@ -176,12 +182,6 @@
           "title": "रिक्षा - दुचाकी अपघातात आई, मुलगा जखमी",
           "link": "https://kokansadlive.com/kokan/rickshaw-two-wheeler-accident-mother-son-injured/36461",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36461_pic_20261128.2011.webp",
-          "date": "November 28, 2026"
-        },
-        {
-          "title": "राजाराम खोर्जूवेकर यांचे उपोषण मागे",
-          "link": "https://kokansadlive.com/kokan/rajaram-khorjuvekar-withdraws-fast/36460",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36460_pic_20261128.2007.webp",
           "date": "November 28, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "कुडाळ रेल्वे स्थानकातील दागिने चोरीचा उलगडा",
+          "link": "https://kokansadlive.com/crime/kudal-railway-station-jewelry-theft-unraveled/36498",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36498_pic_20261130.1301.webp",
+          "date": "12:56"
+        },
+        {
           "title": "Devgad Crime News : तुळशीविवाहाच्या कार्यक्रमात कोयत्याने हल्ला",
           "link": "https://kokansadlive.com/crime/attack-with-a-sickle-during-the-tulsi-vivah-ceremony/36489",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36489_pic_20261130.1053.webp",
@@ -436,12 +442,6 @@
           "title": "सावंतवाडीत गोवा बनावटीच्या दारूवर पोलिसांची कारवाई",
           "link": "https://kokansadlive.com/crime/sawantwadi-police-raid-goa-made-liquor/36436",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36436_pic_20261128.1638.webp",
-          "date": "Nov 28"
-        },
-        {
-          "title": "कुटरे नाक्यावरील पिकअप शेडमध्ये वादातून एकाला लाकडी दांडक्याने मारहाण",
-          "link": "https://kokansadlive.com/crime/chiplun-farmer-assault-wooden-stick-kutre-savarde-police-case/36426",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36426_pic_20261128.1352.webp",
           "date": "Nov 28"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Asia Cup Rising Stars Final : आशिया कप रायझिंग स्टार्सवर श्रीलंका 'अ'चा तिसऱ्यांदा कब्जा; पाकिस्तानचा एका विकेटने पराभव",
+          "link": "https://kokansadlive.com/sports/sri-lanka-a-beat-pakistan-a-asia-cup-rising-stars-final/36499",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36499_pic_20261130.1310.webp",
+          "date": "13:05"
+        },
+        {
           "title": "Vedant Pophale Modern Pentathlon : वराडकर हायस्कूलचा वेदांत पोफळे राज्यस्तरीय स्पर्धेसाठी पात्र",
           "link": "https://kokansadlive.com/sports/vedant-pophale-state-level-modern-pentathlon-selection/36462",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36462_pic_20261128.2017.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/powerlifting-championship-heena-sarang-wins/36332",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36332_pic_20261126.1718.webp",
           "date": "Nov 26"
-        },
-        {
-          "title": "Asia Cup Rising Stars 2026 Semi Final : उपांत्य फेरीत भारत 'अ' संघाची श्रीलंका 'अ' संघाशी लढत",
-          "link": "https://kokansadlive.com/sports/asia-cup-rising-stars-2026-semi-final-schedule-india-pakistan/36285",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36285_pic_20261125.1850.webp",
-          "date": "Nov 25"
         }
       ]
     },
@@ -643,6 +643,18 @@
     }
   ],
   "youtube": [
+    {
+      "title": "भटक्या कुत्र्याच्या गळ्याजवळ छर्रा मारून केलं ठार | क्रूरतेचा गाठला कळस | Stray dogs | Airgun",
+      "link": "https://www.youtube.com/watch?v=tW7YxntE5LI",
+      "image": "https://i.ytimg.com/vi/tW7YxntE5LI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "लोकसहभागातून उभा राहिला गडनदीवरील आदर्श बंधारा|पालकमंत्री नितेश राणेंनी केली पाहणी Nitesh Rane",
+      "link": "https://www.youtube.com/watch?v=R7ZECrHpGCY",
+      "image": "https://i.ytimg.com/vi/R7ZECrHpGCY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "कोकणसाद Live Prime Time Bulletin | 29-11-26 | Kokansad News",
       "link": "https://www.youtube.com/watch?v=GgdbqQBHl00",
@@ -719,18 +731,6 @@
       "title": "मालवणमध्ये साहित्याचा जागर | भव्य साहित्य दिंडी | सिंधुदुर्ग युवा साहित्य संमेलनाचा दिमाखदार प्रारंभ",
       "link": "https://www.youtube.com/watch?v=Fjja0yanwUg",
       "image": "https://i.ytimg.com/vi/Fjja0yanwUg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गतून उड्डाण घेणाऱ्या फ्लाय-91 विमानात तांत्रिक बिघाड | प्रवाशांना मनस्ताप | FLY91",
-      "link": "https://www.youtube.com/watch?v=6A1rPunuFEw",
-      "image": "https://i.ytimg.com/vi/6A1rPunuFEw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवली नगरपंचायतीच्या कामांवर भाजप नगरसेवकांचा गंभीर आरोप | Kankavali | BJP",
-      "link": "https://www.youtube.com/watch?v=jXx8vKX8B_U",
-      "image": "https://i.ytimg.com/vi/jXx8vKX8B_U/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
