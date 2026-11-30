@@ -1,9 +1,21 @@
 {
-  "updated_at": "30 Nov 2026, 12:45 PM",
+  "updated_at": "30 Nov 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Vengurla News : जनतेच्या समस्या जाणून विकासकामांना प्राधान्य : संजू परब",
+          "link": "https://kokansadlive.com/kokan/prioritizing-development-work-by-understanding-the-public-s-issues-sanju-parab/36528",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36528_pic_20261130.1823.webp",
+          "date": "November 30, 2026"
+        },
+        {
+          "title": "Chiplun Flyover : चिपळूणकरांची वाहतूक कोंडीतून सुटका! मुंबई-गोवा महामार्गावरील कोकणातील सर्वाधिक लांबीच्या उड्डाणपुलाची एक मार्गिका सुरू",
+          "link": "https://kokansadlive.com/kokan/chiplun-flyover-opens-mumbai-goa-highway-traffic/36527",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36527_pic_20261130.1822.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "५४ वे तालुकास्तरीय विज्ञान प्रदर्शन उत्साहात संपन्न",
           "link": "https://kokansadlive.com/kokan/54th-taluka-level-science-exhibition-concludes-with-enthusiasm/36525",
@@ -170,18 +182,6 @@
           "title": "रत्नागिरी जिल्ह्याच्या आरोग्ययंत्रणेच्या शिरपेचात मानाचा तुरा",
           "link": "https://kokansadlive.com/kokan/ratnagiri-district-health-system-gets-prestigious-feather-in-its-cap/36482",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36482_pic_20261129.2011.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "कर्ली नदीपात्रातील अवैध वाळू उत्खननाविरोधात महसूल विभागाची धडक कारवाई",
-          "link": "https://kokansadlive.com/kokan/curley-riverbed-illegal-sand-mining-revenue-department-raid/36481",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36481_pic_20261129.1959.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "आखवणे-भोमचे माजी सरपंच अनंत सुतार यांचे निधन",
-          "link": "https://kokansadlive.com/kokan/former-sarpanch-of-akhwane-bhom-anant-sutar-passes-away/36480",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36480_pic_20261129.1952.webp",
           "date": "November 29, 2026"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "‘अंगाई’ ऐकून प्रेक्षकांमधून उठली चिमुकली अन् गाठला थेट रंगमंच | Dashavatar",
+      "link": "https://www.youtube.com/watch?v=XSZAkk6NY9o",
+      "image": "https://i.ytimg.com/vi/XSZAkk6NY9o/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सुकलेल्या गवताला आग अन् पाहता पाहता मांगर पेटला | fire",
+      "link": "https://www.youtube.com/watch?v=QJmEhpL8pnE",
+      "image": "https://i.ytimg.com/vi/QJmEhpL8pnE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कोकणातील स्त्रीभ्रूणहत्या प्रकरणाचे कोल्हापूर कनेक्शन | बहिणीला अटक, मेव्हुणा फरार |Female foeticide",
+      "link": "https://www.youtube.com/watch?v=1iswv7HiFZ4",
+      "image": "https://i.ytimg.com/vi/1iswv7HiFZ4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "संघटन बळकटीवर भर | पुढील निर्णय आमदार केसरकर घेतील | जिल्हाप्रमुखांनी केलं स्पष्ट",
       "link": "https://www.youtube.com/watch?v=UYQ3GG7PoLw",
       "image": "https://i.ytimg.com/vi/UYQ3GG7PoLw/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "डिलिमिटेशनच्या पार्श्वभूमीवर चर्चांना उधाण",
       "link": "https://www.youtube.com/watch?v=mg1rfQThRBE",
       "image": "https://i.ytimg.com/vi/mg1rfQThRBE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "बोगस कीटकनाशके आणि बुरशीनाशकांची विक्री",
-      "link": "https://www.youtube.com/watch?v=BK0kzjKYdE4",
-      "image": "https://i.ytimg.com/vi/BK0kzjKYdE4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवलीतील हे पर्यटन स्थळ कात टाकतय",
-      "link": "https://www.youtube.com/watch?v=POb-B7wbOD8",
-      "image": "https://i.ytimg.com/vi/POb-B7wbOD8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ओंकारचा वनवास संपला...",
-      "link": "https://www.youtube.com/watch?v=4UbyjO3ziyo",
-      "image": "https://i.ytimg.com/vi/4UbyjO3ziyo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
