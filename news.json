@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 06:15 AM",
+  "updated_at": "30 Nov 2026, 06:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Delimitation Bil : डिलिमिटेशन विधेयकावरून संसदेत रणकंदन",
+          "link": "https://kokansadlive.com/national-international/delimitation-bill-sparks-parliament-uproar/36495",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36495_pic_20261130.1152.webp",
+          "date": "11:47"
+        },
+        {
           "title": "डिलिमिटेशनच्या पार्श्वभूमीवर चर्चांना उधाण",
           "link": "https://kokansadlive.com/national-international/delimitation-discussion-gains-momentum/36466",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36466_pic_20261129.1148.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/sheikh-hasina-return-to-bangladesh/36222",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36222_pic_20261124.1332.webp",
           "date": "Nov 24"
-        },
-        {
-          "title": "पश्चिम बंगालचे नाव बदलणार? मुख्यमंत्री सुवेंदू अधिकारींची मोठी घोषणा, प्रस्ताव ९ डिसेंबरला मांडणार विधानसभेत",
-          "link": "https://kokansadlive.com/national-international/west-bengal-name-change-paschim-banga-assembly-proposal-december-9/36198",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36198_pic_20261123.1844.webp",
-          "date": "Nov 23"
         }
       ]
     },
