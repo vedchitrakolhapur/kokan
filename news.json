@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 12:30 PM",
+  "updated_at": "30 Nov 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "५४ वे तालुकास्तरीय विज्ञान प्रदर्शन उत्साहात संपन्न",
+          "link": "https://kokansadlive.com/kokan/54th-taluka-level-science-exhibition-concludes-with-enthusiasm/36525",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36525_pic_20261130.1806.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Sindhudurg News : अमली पदार्थविरोधी कारवाई अधिक प्रभावी करा",
           "link": "https://kokansadlive.com/kokan/make-anti-narcotics-operations-more-effective/36524",
@@ -54,8 +60,8 @@
         },
         {
           "title": "Goa News : गोमंतक भूमीत इतिहास संशोधकांचा गौरव !",
-          "link": "https://kokansadlive.com/kokan/honoring-historians-in-the-land-of-gomantak/36513",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36513_pic_20261130.1648.webp",
+          "link": "https://kokansadlive.com/kokan/honoring-historical-researchers-in-the-land-of-gomantak/36513",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36513_pic_20261130.1811.webp",
           "date": "November 30, 2026"
         },
         {
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/former-sarpanch-of-akhwane-bhom-anant-sutar-passes-away/36480",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36480_pic_20261129.1952.webp",
           "date": "November 29, 2026"
-        },
-        {
-          "title": "आमदार ज्ञानेश्वर म्हात्रे यांची प्रा. योगेश चव्हाण यांच्या निवासस्थानी सांत्वनपर भेट",
-          "link": "https://kokansadlive.com/kokan/mla-dnyaneshwar-mhatre-visits-prof-yogesh-chavhan-residence-for-condolence/36479",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36479_pic_20261129.1944.webp",
-          "date": "November 29, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "गोव्यात निवडणुकीचे वारे! मंत्री बाबूश मोन्सेरात यांचे ओएसडी आग्नेलो डिकुन्हा यांचा राजीनामा",
+          "link": "https://kokansadlive.com/national-international/agnelo-da-cunha-resigns-osd-santa-cruz-goa-election/36526",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36526_pic_20261130.1813.webp",
+          "date": "18:03"
+        },
+        {
           "title": "Delimitation Bill 2026 : डिलिमिटेशन विधेयकावर संसदेत विशेष अधिवेशन, १ डिसेंबरला मतदानाची शक्यता",
           "link": "https://kokansadlive.com/national-international/delimitation-womens-reservation-bill-132nd-constitutional-amendment/36523",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36523_pic_20261130.1752.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/whatsapp-schedule-messages-feature-how-to-use/36308",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36308_pic_20261126.1312.webp",
           "date": "Nov 26"
-        },
-        {
-          "title": "Smartphone Security Tips : फोन हॅक कसा होतो ?",
-          "link": "https://kokansadlive.com/national-international/smartphone-hacking-cyber-security-tips-protect-personal-data/36293",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36293_pic_20261125.2004.webp",
-          "date": "Nov 25"
         }
       ]
     },
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "संघटन बळकटीवर भर | पुढील निर्णय आमदार केसरकर घेतील | जिल्हाप्रमुखांनी केलं स्पष्ट",
+      "link": "https://www.youtube.com/watch?v=UYQ3GG7PoLw",
+      "image": "https://i.ytimg.com/vi/UYQ3GG7PoLw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "पाकिस्तानवरून स्क्रिप्ट येते, राहुल गांधी वाचून दाखवतात | Minister Nitesh Rane",
+      "link": "https://www.youtube.com/watch?v=2VQ5DFtdO1g",
+      "image": "https://i.ytimg.com/vi/2VQ5DFtdO1g/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "'थियरी' पेक्षा ' प्रॅक्टिकल' आयुष्य घडवणारे गुरु",
       "link": "https://www.youtube.com/watch?v=9p1KevN4KZw",
       "image": "https://i.ytimg.com/vi/9p1KevN4KZw/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "ओंकारचा वनवास संपला...",
       "link": "https://www.youtube.com/watch?v=4UbyjO3ziyo",
       "image": "https://i.ytimg.com/vi/4UbyjO3ziyo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 29. 11. 2026 | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=5x_pG65_Xng",
-      "image": "https://i.ytimg.com/vi/5x_pG65_Xng/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणसाद Live Prime Time Bulletin | 28-11-26 | Kokansad News",
-      "link": "https://www.youtube.com/watch?v=HmrzjnjKgY8",
-      "image": "https://i.ytimg.com/vi/HmrzjnjKgY8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
