@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 12:00 PM",
+  "updated_at": "30 Nov 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Chiplun News : भाजपचे आजपासून ‘सेवा दूत अभियान’",
+          "link": "https://kokansadlive.com/kokan/bjp-s-seva-doot-abhiyan-begins-today/36521",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36521_pic_20261130.1737.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Sindhudurg Census 2027 : २०२७ जनगणनेच्या अचूक माहिती संकलनासाठी सज्ज व्हा",
           "link": "https://kokansadlive.com/kokan/census-2027-prepare-for-accurate-data-collection-of-2027-census/36520",
@@ -176,12 +182,6 @@
           "title": "कातवणेश्वरमध्ये ५५ लाखांचा विनापरवाना कीटकनाशक साठा जप्त",
           "link": "https://kokansadlive.com/kokan/katvaneshwar-55-lakh-unlicensed-pesticide-stock-seized/36477",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36477_pic_20261129.1809.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "श्री क्षेत्र बिडवाडीत भव्य कीर्तन महोत्सवाचं आयोजन",
-          "link": "https://kokansadlive.com/kokan/shri-kshetra-bidwadi-grand-kirtan-festival-organized/36476",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36476_pic_20261129.1656.webp",
           "date": "November 29, 2026"
         }
       ]
