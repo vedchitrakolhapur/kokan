@@ -1,9 +1,21 @@
 {
-  "updated_at": "30 Nov 2026, 11:15 AM",
+  "updated_at": "30 Nov 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ratnagiri MIDC : रसायन कारखान्यांच्या संयुक्त तपासणीचे निर्देश",
+          "link": "https://kokansadlive.com/kokan/directives-for-joint-inspection-of-chemical-factories/36515",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36515_pic_20261130.1655.webp",
+          "date": "November 30, 2026"
+        },
+        {
+          "title": "Goa News : गोमंतक भूमीत इतिहास संशोधकांचा गौरव !",
+          "link": "https://kokansadlive.com/kokan/honoring-historians-in-the-land-of-gomantak/36513",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36513_pic_20261130.1648.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Guhagar News : सुकाई देवीचा वार्षिक देवदिपावली उत्सव ८ डिसेंबरला",
           "link": "https://kokansadlive.com/kokan/sukai-devi-s-annual-dev-diwali-festival-to-be-held-on-december-8/36512",
@@ -170,18 +182,6 @@
           "title": "भजन स्पर्धेत पिंगुळी महापुरुष प्रासादिक भजन मंडळ प्रथम",
           "link": "https://kokansadlive.com/kokan/bhajan-spardhet-pinguli-mahabal-prasadic-bhajan-mandal-pratham/36471",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36471_pic_20261129.1322.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "कलंबिस्तमध्ये गड - किल्ले स्पर्धेला उत्स्फूर्त प्रतिसाद",
-          "link": "https://kokansadlive.com/kokan/kalambist-madhe-gad-kille-spardhela-utsphurt-pratisad/36470",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36470_pic_20261129.1318.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "चांगले शिक्षण - उत्तम सुविधांच्या जोरावर वजराट शाळा देशपातळीवर नावलौकिक मिळवेल",
-          "link": "https://kokansadlive.com/kokan/vajarat-school-to-gain-national-fame-on-strength-of-good-education-and-excellent-facilities/36469",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36469_pic_20261129.1221.webp",
           "date": "November 29, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Delhi Bomb Threat 2026 : दिल्ली विधानसभेसह महापौर कार्यालयाला बॉम्बने उडवण्याची धमकी",
+          "link": "https://kokansadlive.com/crime/delhi-bomb-threat-assembly-mayor-office-email-december-2026/36514",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36514_pic_20261130.1649.webp",
+          "date": "16:42"
+        },
+        {
           "title": "Wildlife Crime : खवले मांजराच्या शिकारीचा पर्दाफाश",
           "link": "https://kokansadlive.com/crime/wildlife-crime-pangolin-poaching-exposed/36511",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36511_pic_20261130.1625.webp",
@@ -436,12 +442,6 @@
           "title": "Sawantwadi ATM Fraud : कार्ड एटीएममध्ये अडकवत महिलेची फसवणूक",
           "link": "https://kokansadlive.com/crime/sawantwadi-atm-fraud-woman-loses-money-card-stuck/36458",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36458_pic_20261128.1956.webp",
-          "date": "Nov 28"
-        },
-        {
-          "title": "मानसिकदृष्ट्या विकलांग युवतीवर वारंवार लैंगिक अत्याचार",
-          "link": "https://kokansadlive.com/crime/sexual-assault-on-mentally-disabled-young-woman-case-registered-kankavli-police-station/36454",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36454_pic_20261128.1917.webp",
           "date": "Nov 28"
         }
       ]
