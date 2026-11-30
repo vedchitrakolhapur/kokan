@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Nov 2026, 11:45 AM",
+  "updated_at": "30 Nov 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg Census 2027 : २०२७ जनगणनेच्या अचूक माहिती संकलनासाठी सज्ज व्हा",
+          "link": "https://kokansadlive.com/kokan/census-2027-prepare-for-accurate-data-collection-of-2027-census/36520",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36520_pic_20261130.1723.webp",
+          "date": "November 30, 2026"
+        },
         {
           "title": "Khed Water Conservation News : जलसंवर्धनासाठी खेडमध्ये ‘जल है तो कल है’ अभियान",
           "link": "https://kokansadlive.com/kokan/jal-hai-toh-kal-hai-campaign-in-khed-for-water-conservation/36519",
@@ -74,6 +80,12 @@
           "title": "Chiplun News : डॉ. कांचन आणि शिरीष मदार यांना ‘एफसीजीपी’ मानद फेलोशिप",
           "link": "https://kokansadlive.com/kokan/chiplun-news-dr-kanchan-and-shirish-madar-receive-fcgp-honorary-fellowship/36497",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36497_pic_20261130.1253.webp",
+          "date": "November 30, 2026"
+        },
+        {
+          "title": "ऐतिहासिक माठ्याचा जत्रोत्सव ३ डिसेंबरला",
+          "link": "https://kokansadlive.com/kokan/historic-mathyachya-jatrotsav-december-3/36496",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36496_pic_20261130.1227.webp",
           "date": "November 30, 2026"
         },
         {
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/shri-kshetra-bidwadi-grand-kirtan-festival-organized/36476",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36476_pic_20261129.1656.webp",
           "date": "November 29, 2026"
-        },
-        {
-          "title": "मॉर्निंग वॉकला जाताना काळाचा घाला",
-          "link": "https://kokansadlive.com/kokan/morning-walk-accident/36475",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36475_pic_20261129.1650.webp",
-          "date": "November 29, 2026"
-        },
-        {
-          "title": "महिला बचत गटातील सदस्यांसाठी नेत्र तपासणी शिबिराचं आयोजन",
-          "link": "https://kokansadlive.com/kokan/mahila-bachat-gatatil-sadasyansathi-netra-tapasani-shibirach-ayojan/36474",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36474_pic_20261129.1639.webp",
-          "date": "November 29, 2026"
         }
       ]
     },
@@ -273,12 +273,6 @@
           "date": "15:10"
         },
         {
-          "title": "ऐतिहासिक माठ्याचा जत्रोत्सव ३ डिसेंबरला",
-          "link": "https://kokansadlive.com/national-international/historic-mathyachya-jatrotsav-december-3/36496",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36496_pic_20261130.1227.webp",
-          "date": "12:19"
-        },
-        {
           "title": "Delimitation Bil : डिलिमिटेशन विधेयकावरून संसदेत रणकंदन",
           "link": "https://kokansadlive.com/national-international/delimitation-bill-sparks-parliament-uproar/36495",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36495_pic_20261130.1152.webp",
@@ -313,6 +307,12 @@
           "link": "https://kokansadlive.com/national-international/smartphone-hacking-cyber-security-tips-protect-personal-data/36293",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36293_pic_20261125.2004.webp",
           "date": "Nov 25"
+        },
+        {
+          "title": "जिओचा धमाका! फक्त १५ रुपयांत २४ तास अनलिमिटेड 5G डेटा; २५ आणि ५० रुपयांचेही नवे प्लॅन लॉन्च",
+          "link": "https://kokansadlive.com/national-international/jio-15-rupees-data-addon-plan-unlimited-5g-data/36245",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36245_pic_20261124.1901.webp",
+          "date": "Nov 24"
         }
       ]
     },
