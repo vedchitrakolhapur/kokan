@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 09:45 AM",
+  "updated_at": "30 Nov 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Tribal Political Reservation : गोव्यातील आदिवासी समाजाच्या राजकीय आरक्षणाचा प्रश्न ८ दिवसांत सुटणार",
+          "link": "https://kokansadlive.com/national-international/goa-tribal-political-reservation-issue-ramesh-tawadkar/36505",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36505_pic_20261130.1516.webp",
+          "date": "15:10"
+        },
+        {
           "title": "ऐतिहासिक माठ्याचा जत्रोत्सव ३ डिसेंबरला",
           "link": "https://kokansadlive.com/national-international/historic-mathyachya-jatrotsav-december-3/36496",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36496_pic_20261130.1227.webp",
@@ -306,12 +312,6 @@
           "title": "IRCTC Food : रेल्वे प्रवाशांसाठी मोठी बातमी! आयआरसीटीसीचा जेवणाचा मेनू बदलला; जाणून घ्या नवे पर्याय",
           "link": "https://kokansadlive.com/national-international/irctc-vande-bharat-sleeper-train-new-food-menu-changes/36234",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36234_pic_20261124.1641.webp",
-          "date": "Nov 24"
-        },
-        {
-          "title": "टीव्हीएस ज्यूपिटर 110 स्पेशल एडिशन बंद; आता 'ड्यूअल टोन व्हेरिअंट' टॉप मॉडेल, जाणून घ्या किंमत अन् फीचर्स",
-          "link": "https://kokansadlive.com/national-international/tvs-jupiter-110-special-edition-discontinued-dual-tone-variant/36231",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36231_pic_20261124.1554.webp",
           "date": "Nov 24"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "'थियरी' पेक्षा ' प्रॅक्टिकल' आयुष्य घडवणारे गुरु",
+      "link": "https://www.youtube.com/watch?v=9p1KevN4KZw",
+      "image": "https://i.ytimg.com/vi/9p1KevN4KZw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "प्रशासनाचा भाड्यावर डोळा | सुविधांची मात्र कुचंबणा | Barrister Nath Pai Hall",
       "link": "https://www.youtube.com/watch?v=esElwJ8gOtg",
       "image": "https://i.ytimg.com/vi/esElwJ8gOtg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणसाद Live Prime Time Bulletin | 28-11-26 | Kokansad News",
       "link": "https://www.youtube.com/watch?v=HmrzjnjKgY8",
       "image": "https://i.ytimg.com/vi/HmrzjnjKgY8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "महामार्गावर कलिंगडचे स्टॉल सजले | दरवाढीचा खवय्यांना फटका | Watermelon",
-      "link": "https://www.youtube.com/watch?v=JRkZ17YM83Y",
-      "image": "https://i.ytimg.com/vi/JRkZ17YM83Y/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
