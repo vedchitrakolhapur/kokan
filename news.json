@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Dec 2026, 03:15 PM",
+  "updated_at": "01 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोकणसाद Live Prime Time Bulletin | 01-12-26 | Kokansad News",
+      "link": "https://www.youtube.com/watch?v=jVx2V7RyN7g",
+      "image": "https://i.ytimg.com/vi/jVx2V7RyN7g/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सावंतवाडी मटका अड्डयावर पोलिसांचा छापा| 2 लाख 10 हजारांचा मुद्देमाल जप्त | 7 जणांवर गुन्हा|Matka den",
       "link": "https://www.youtube.com/watch?v=sbDfrmZEEhM",
       "image": "https://i.ytimg.com/vi/sbDfrmZEEhM/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणसाद Live Prime Time Bulletin | 30-11-26 | Kokansad News",
       "link": "https://www.youtube.com/watch?v=8N5tyKwljOc",
       "image": "https://i.ytimg.com/vi/8N5tyKwljOc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "महागाई मुक्ती यात्रेदरम्यान गोंधळ | बॅनर फाडले, कार्यकर्त्यांना धक्काबुक्की | Freedom from Inflation",
-      "link": "https://www.youtube.com/watch?v=xBbyBlIIz98",
-      "image": "https://i.ytimg.com/vi/xBbyBlIIz98/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
