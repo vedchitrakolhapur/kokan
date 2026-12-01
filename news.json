@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 06:00 AM",
+  "updated_at": "01 Dec 2026, 06:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kudal News : कुडाळात जलसुरक्षेवर दोन दिवसीय कार्यशाळा",
+          "link": "https://kokansadlive.com/kokan/two-day-workshop-on-water-security-in-kudal/36556",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36556_pic_20261201.1137.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Devgad News : शौचालय दूरवस्था,पाणी चोरीच्या मुद्द्यावरून नगरपंचायत सभा गाजली",
           "link": "https://kokansadlive.com/kokan/nagar-panchayat-meeting-gets-heated-over-issues-of-dilapidated-toilets-and-water-theft/36554",
@@ -176,12 +182,6 @@
           "title": "Guhagar News : सुकाई देवीचा वार्षिक देवदिपावली उत्सव ८ डिसेंबरला",
           "link": "https://kokansadlive.com/kokan/sukai-devi-s-annual-dev-diwali-festival-to-be-held-on-december-8/36512",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36512_pic_20261130.1639.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Sawantwadi News : पेवर ब्लॉक बसविण्याच्या विकासकामाचे लोकार्पण",
-          "link": "https://kokansadlive.com/kokan/inauguration-of-the-development-work-involving-the-installation-of-paver-blocks/36509",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36509_pic_20261130.1606.webp",
           "date": "November 30, 2026"
         }
       ]
