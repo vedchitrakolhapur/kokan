@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 11:45 AM",
+  "updated_at": "01 Dec 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "विज्ञान प्रदर्शनात सावर्डे विद्यालयाची चमकदार कामगिरी",
+          "link": "https://kokansadlive.com/kokan/outstanding-performance-by-savarde-vidyalaya-at-the-science-exhibition/36583",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36583_pic_20261201.1719.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Devgad News :  बंधाऱ्यात पाणीसाठ्यासाठी ग्रामस्थांची धडपड",
           "link": "https://kokansadlive.com/kokan/villagers-struggle-to-store-water-in-the-dam/36582",
@@ -176,12 +182,6 @@
           "title": "Parule Bazar Deputy Sarpanch : परुळे बाजार उपसरपंचपदी सुनाद राऊळ बिनविरोध",
           "link": "https://kokansadlive.com/kokan/sunad-raul-elected-unopposed-as-deputy-sarpanch-of-parule-bazar/36530",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36530_pic_20261130.1841.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Vengurla News : जनतेच्या समस्या जाणून विकासकामांना प्राधान्य : संजू परब",
-          "link": "https://kokansadlive.com/kokan/prioritizing-development-work-by-understanding-the-public-s-issues-sanju-parab/36528",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36528_pic_20261130.1823.webp",
           "date": "November 30, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "लॅम्बोरगिनीचा 'आरकीला'त मुक्काम |  देशभरातून तब्बल 32 हून अधिक आलिशान कार्स Lamborghini",
+      "link": "https://www.youtube.com/watch?v=uU7UfEuzY1U",
+      "image": "https://i.ytimg.com/vi/uU7UfEuzY1U/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "PM मोदींच्या नेतृत्वाखाली डिलिमिटेशनचा निर्णय देशासाठी महत्त्वपूर्ण | विशाल परब यांचे प्रतिपादन",
       "link": "https://www.youtube.com/watch?v=Vh_Qd1Yo_kE",
       "image": "https://i.ytimg.com/vi/Vh_Qd1Yo_kE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणातील स्त्रीभ्रूणहत्या प्रकरणाचे कोल्हापूर कनेक्शन | बहिणीला अटक, मेव्हुणा फरार |Female foeticide",
       "link": "https://www.youtube.com/watch?v=1iswv7HiFZ4",
       "image": "https://i.ytimg.com/vi/1iswv7HiFZ4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "संघटन बळकटीवर भर | पुढील निर्णय आमदार केसरकर घेतील | जिल्हाप्रमुखांनी केलं स्पष्ट",
-      "link": "https://www.youtube.com/watch?v=UYQ3GG7PoLw",
-      "image": "https://i.ytimg.com/vi/UYQ3GG7PoLw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
