@@ -1,9 +1,39 @@
 {
-  "updated_at": "01 Dec 2026, 09:30 AM",
+  "updated_at": "01 Dec 2026, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "राष्ट्रवादी काँग्रेसच्या बळकटीसाठी नियोजन बैठक",
+          "link": "https://kokansadlive.com/kokan/planning-meeting-for-strengthening-the-nationalist-congress-party-ncp/36574",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36574_pic_20261201.1537.webp",
+          "date": "December 01, 2026"
+        },
+        {
+          "title": "Chiplun News :  सुवर्णपदक विजेते शुभम शिंदेसह लोकप्रतिनिधींचे अभिनंदनपर ठराव",
+          "link": "https://kokansadlive.com/kokan/general-body-meetings-of-the-chiplun-panchayat-samiti/36573",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36573_pic_20261201.1529.webp",
+          "date": "December 01, 2026"
+        },
+        {
+          "title": "Ratnagiri news : चिपळूणात ३ डिसेंबरला ‘जागतिक दिव्यांग दिन’",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-news-world-disability-day-in-chiplun-on-december-3/36571",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36571_pic_20261201.1517.webp",
+          "date": "December 01, 2026"
+        },
+        {
+          "title": "Chiplun gravity water scheme : चिपळूणच्या ग्रॅव्हिटी पाणी योजनेची मुख्य पाईपलाईन थेट गटारातून",
+          "link": "https://kokansadlive.com/kokan/main-pipeline-of-chiplun-s-gravity-based-water-supply-scheme-runs-directly-through-a-drain/36570",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36570_pic_20261201.1509.webp",
+          "date": "December 01, 2026"
+        },
+        {
+          "title": "Ratnagiri News : भूमीअभिलेखच्या विस्कळीत कारभाराचा शेतकऱ्यांना फटका",
+          "link": "https://kokansadlive.com/kokan/farmers-suffer-due-to-the-disorganized-functioning-of-the-land-records-department/36569",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36569_pic_20261201.1501.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Pandharpur Wari documentary | वारकरी परंपरेवर आधारित माहितीपट",
           "link": "https://kokansadlive.com/kokan/pandharpur-wari-documentary-based-on-warkari-tradition/36568",
@@ -153,36 +183,6 @@
           "link": "https://kokansadlive.com/kokan/rekhachitra-sanghatana-s-resolve-to-fight-against-the-established-structure/36522",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36522_pic_20261130.1746.webp",
           "date": "November 30, 2026"
-        },
-        {
-          "title": "Chiplun News : भाजपचे आजपासून ‘सेवा दूत अभियान’",
-          "link": "https://kokansadlive.com/kokan/bjp-s-seva-doot-abhiyan-begins-today/36521",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36521_pic_20261130.1737.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Sindhudurg Census 2027 : २०२७ जनगणनेच्या अचूक माहिती संकलनासाठी सज्ज व्हा",
-          "link": "https://kokansadlive.com/kokan/census-2027-prepare-for-accurate-data-collection-of-2027-census/36520",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36520_pic_20261130.1723.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Khed Water Conservation News : जलसंवर्धनासाठी खेडमध्ये ‘जल है तो कल है’ अभियान",
-          "link": "https://kokansadlive.com/kokan/jal-hai-toh-kal-hai-campaign-in-khed-for-water-conservation/36519",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36519_pic_20261130.1714.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Bank Of India : बँक ऑफ इंडियाच्या ९५ व्या शाखेचे उद्घाटन",
-          "link": "https://kokansadlive.com/kokan/inauguration-of-the-95th-branch-of-bank-of-india/36518",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36518_pic_20261130.1708.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Ratnagiri News : कोकणात ‘गाव तिथे उद्योग’ उभारण्याचा मानस",
-          "link": "https://kokansadlive.com/kokan/an-intention-to-establish-an-industry-in-every-village-in-the-konkan-region/36516",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36516_pic_20261130.1702.webp",
-          "date": "November 30, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Pramod Sawant Meets PM Modi : मुख्यमंत्री डॉ. प्रमोद सावंत यांची पंतप्रधान मोदींशी भेट",
+          "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-meets-pm-modi-amche-goem-viksit-goem-report/36575",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36575_pic_20261201.1542.webp",
+          "date": "15:37"
+        },
+        {
           "title": "India GDP Growth | भारतीय अर्थव्यवस्थेची दमदार झेप",
           "link": "https://kokansadlive.com/national-international/strong-growth-of-the-indian-economy/36565",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36565_pic_20261201.1326.webp",
@@ -306,12 +312,6 @@
           "title": "AAP Attack in Curtorim Goa : कुडतरीत आम आदमी पक्षाच्या महागाई मुक्ती यात्रेच्या सभेवर हल्ल्याचा आरोप",
           "link": "https://kokansadlive.com/national-international/aap-alleges-attack-inflation-free-march-curtorim-goa/36506",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36506_pic_20261130.1538.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Goa Tribal Political Reservation : गोव्यातील आदिवासी समाजाच्या राजकीय आरक्षणाचा प्रश्न ८ दिवसांत सुटणार",
-          "link": "https://kokansadlive.com/national-international/goa-tribal-political-reservation-issue-ramesh-tawadkar/36505",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36505_pic_20261130.1516.webp",
           "date": "Nov 30"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "India vs Sri Lanka Series 2026 Schedule : न्यूझीलंड दौऱ्यानंतर भारतीय संघ भिडणार श्रीलंकेशी, ३ वनडे आणि ३ टी-२० सामन्यांचे वेळापत्रक जाहीर",
+          "link": "https://kokansadlive.com/sports/india-vs-sri-lanka-series-2026-full-schedule-match-dates-venues/36572",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36572_pic_20261201.1518.webp",
+          "date": "14:59"
+        },
+        {
           "title": "Dodamarg Taluka Legends Cup : दोडामार्ग तालुका 'लिजेण्ड्स चषक’चा पुन्हा रंगणार थरार",
           "link": "https://kokansadlive.com/sports/the-excitement-of-the-legends-cup-returns-to-dodamarg-taluka/36567",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36567_pic_20261201.1338.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/annual-sports-meet-at-bhosale-international-school-held-with-great-enthusiasm/36423",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36423_pic_20261128.1334.webp",
           "date": "Nov 28"
-        },
-        {
-          "title": "वेंगुर्ल्यात रंगणार रोटरीचा जिल्हास्तरीय क्रीडा महोत्सव",
-          "link": "https://kokansadlive.com/sports/rotary-district-level-sports-festival-to-be-held-in-vengurla/36372",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36372_pic_20261127.1446.webp",
-          "date": "Nov 27"
         }
       ]
     },
@@ -643,6 +643,18 @@
     }
   ],
   "youtube": [
+    {
+      "title": "PM मोदींच्या नेतृत्वाखाली डिलिमिटेशनचा निर्णय देशासाठी महत्त्वपूर्ण | विशाल परब यांचे प्रतिपादन",
+      "link": "https://www.youtube.com/watch?v=Vh_Qd1Yo_kE",
+      "image": "https://i.ytimg.com/vi/Vh_Qd1Yo_kE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "पिण्याच्या पाण्याने गाडी धुता? | सावधान, आता थेट कारवाईचा बडगा | water",
+      "link": "https://www.youtube.com/watch?v=54WmEBgewLQ",
+      "image": "https://i.ytimg.com/vi/54WmEBgewLQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "जनगणना 2027 साठी प्रशासन सज्ज | क्षेत्रीय प्रशिक्षकांना जिल्हाधिकाऱ्यांचे मार्गदर्शन | Census",
       "link": "https://www.youtube.com/watch?v=TF-ZkBrZv5M",
@@ -719,18 +731,6 @@
       "title": "संघटन बळकटीवर भर | पुढील निर्णय आमदार केसरकर घेतील | जिल्हाप्रमुखांनी केलं स्पष्ट",
       "link": "https://www.youtube.com/watch?v=UYQ3GG7PoLw",
       "image": "https://i.ytimg.com/vi/UYQ3GG7PoLw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पाकिस्तानवरून स्क्रिप्ट येते, राहुल गांधी वाचून दाखवतात | Minister Nitesh Rane",
-      "link": "https://www.youtube.com/watch?v=2VQ5DFtdO1g",
-      "image": "https://i.ytimg.com/vi/2VQ5DFtdO1g/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "'थियरी' पेक्षा ' प्रॅक्टिकल' आयुष्य घडवणारे गुरु",
-      "link": "https://www.youtube.com/watch?v=9p1KevN4KZw",
-      "image": "https://i.ytimg.com/vi/9p1KevN4KZw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
