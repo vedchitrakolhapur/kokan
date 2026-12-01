@@ -1,9 +1,21 @@
 {
-  "updated_at": "01 Dec 2026, 12:00 PM",
+  "updated_at": "01 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "माधवी पाटील यांना सावित्रीबाई फुले राज्य आदर्श शिक्षिका पुरस्कार",
+          "link": "https://kokansadlive.com/kokan/madhavi-patil-receives-the-savitribai-phule-state-ideal-teacher-award/36586",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36586_pic_20261201.1738.webp",
+          "date": "December 01, 2026"
+        },
+        {
+          "title": "Ratanagiri News : वाशिष्ठी नदीवर तात्पुरत्या बंधाऱ्याला हिरवा कंदील",
+          "link": "https://kokansadlive.com/kokan/green-light-given-for-a-temporary-barrage-on-the-vashishti-river/36584",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36584_pic_20261201.1731.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "विज्ञान प्रदर्शनात सावर्डे विद्यालयाची चमकदार कामगिरी",
           "link": "https://kokansadlive.com/kokan/outstanding-performance-by-savarde-vidyalaya-at-the-science-exhibition/36583",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/public-representatives-and-villagers-of-tondavali-expressed-their-gratitude-to-nilesh-rane/36532",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36532_pic_20261130.1901.webp",
           "date": "November 30, 2026"
-        },
-        {
-          "title": "माशाचे दुर्गंधीयुक्त पाणी महामार्गाच्या बाजूला सोडले",
-          "link": "https://kokansadlive.com/kokan/foul-smelling-water-from-fish-was-discharged-along-the-side-of-the-highway/36531",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36531_pic_20261130.1851.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Parule Bazar Deputy Sarpanch : परुळे बाजार उपसरपंचपदी सुनाद राऊळ बिनविरोध",
-          "link": "https://kokansadlive.com/kokan/sunad-raul-elected-unopposed-as-deputy-sarpanch-of-parule-bazar/36530",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36530_pic_20261130.1841.webp",
-          "date": "November 30, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Vijai Sardesai : जागावाटप निश्चित झाल्याशिवाय विरोधी आघाडीवर शिक्कामोर्तब नाही",
+          "link": "https://kokansadlive.com/national-international/vijai-sardesai-no-seal-on-opposition-alliance-until-seat-sharing-is-finalized/36585",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36585_pic_20261201.1737.webp",
+          "date": "17:11"
+        },
+        {
           "title": "Pramod Sawant Meets PM Modi : मुख्यमंत्री डॉ. प्रमोद सावंत यांची पंतप्रधान मोदींशी भेट",
           "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-meets-pm-modi-amche-goem-viksit-goem-report/36575",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36575_pic_20261201.1542.webp",
@@ -306,12 +312,6 @@
           "title": "Goa NACO Assessment 2026-27 : एचआयव्ही नियंत्रणात गोव्याची देशात बाजी",
           "link": "https://kokansadlive.com/national-international/goa-ranks-first-naco-assessment-kushavati-hiv-safe-district/36510",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36510_pic_20261130.1625.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "AAP Attack in Curtorim Goa : कुडतरीत आम आदमी पक्षाच्या महागाई मुक्ती यात्रेच्या सभेवर हल्ल्याचा आरोप",
-          "link": "https://kokansadlive.com/national-international/aap-alleges-attack-inflation-free-march-curtorim-goa/36506",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36506_pic_20261130.1538.webp",
           "date": "Nov 30"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "गोव्याच्या मुख्यमंत्र्यांनी घेतली पंतप्रधानांची भेट | गोव्यात येण्याचे दिले निमंत्रण | Goa CM",
+      "link": "https://www.youtube.com/watch?v=v3ab3LbP7p4",
+      "image": "https://i.ytimg.com/vi/v3ab3LbP7p4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "लॅम्बोरगिनीचा 'आरकीला'त मुक्काम |  देशभरातून तब्बल 32 हून अधिक आलिशान कार्स Lamborghini",
       "link": "https://www.youtube.com/watch?v=uU7UfEuzY1U",
       "image": "https://i.ytimg.com/vi/uU7UfEuzY1U/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सुकलेल्या गवताला आग अन् पाहता पाहता मांगर पेटला | fire",
       "link": "https://www.youtube.com/watch?v=QJmEhpL8pnE",
       "image": "https://i.ytimg.com/vi/QJmEhpL8pnE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणातील स्त्रीभ्रूणहत्या प्रकरणाचे कोल्हापूर कनेक्शन | बहिणीला अटक, मेव्हुणा फरार |Female foeticide",
-      "link": "https://www.youtube.com/watch?v=1iswv7HiFZ4",
-      "image": "https://i.ytimg.com/vi/1iswv7HiFZ4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
