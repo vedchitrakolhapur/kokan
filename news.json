@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 07:15 AM",
+  "updated_at": "01 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "BJP Sevadoot Abhiyan : भाजपातर्फे १ डिसेंबरपासून राज्यभर 'सेवादूत अभियान'",
+          "link": "https://kokansadlive.com/kokan/bjp-to-launch-sevadoot-abhiyan-across-the-state-starting-december-1st/36562",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36562_pic_20261201.1247.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "CUTICON 2026 राज्यस्तरीय परिषदेच्या चेअरपर्सन पदी डॉ. यतीन जाधव",
           "link": "https://kokansadlive.com/kokan/dr-yatin-jadhav-appointed-as-chairperson-for-the-cuticon-2026-state-level-conference/36557",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/directives-for-joint-inspection-of-chemical-factories/36515",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36515_pic_20261130.1655.webp",
           "date": "November 30, 2026"
-        },
-        {
-          "title": "Goa News : गोमंतक भूमीत इतिहास संशोधकांचा गौरव !",
-          "link": "https://kokansadlive.com/kokan/honoring-historical-researchers-in-the-land-of-gomantak/36513",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36513_pic_20261130.1811.webp",
-          "date": "November 30, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Assembly Election 2027 : विधानसभा निवडणुकीच्या उमेदवारीसाठी काँग्रेसकडे १५० हून अधिक अर्ज; 'हा' मोठा नेताही लढवणार निवडणूक",
+          "link": "https://kokansadlive.com/national-international/goa-assembly-election-2027-congress-150-ticket-applications-girish-chodankar/36561",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36561_pic_20261201.1246.webp",
+          "date": "12:40"
+        },
+        {
           "title": "Thiruparankundram Deepam : १६० वर्षांनंतर थिरुपरंकुंद्रम टेकडीवर प्रज्वलित झाला कार्तिगई दीपम",
           "link": "https://kokansadlive.com/national-international/thiruparankundram-deepam-lit-after-160-years-supreme-court-order/36550",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36550_pic_20261130.2120.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/delimitation-discussion-gains-momentum/36466",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36466_pic_20261129.1148.webp",
           "date": "Nov 29"
-        },
-        {
-          "title": "मोदी सरकारचा मोठा निर्णय! मतदारसंघ पुनर्रचना विधेयकाला कॅबिनेटची मंजुरी; राज्यांतील जागा ५० टक्क्यांनी वाढणार?",
-          "link": "https://kokansadlive.com/national-international/delimitation-bill-2026-modi-cabinet-50-percent-seat-increase/36375",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36375_pic_20261127.1647.webp",
-          "date": "Nov 27"
         }
       ]
     },
