@@ -1,9 +1,21 @@
 {
-  "updated_at": "01 Dec 2026, 02:15 PM",
+  "updated_at": "01 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवगडमध्ये १२ डिसेंबरला राष्ट्रीय लोकअदालत",
+          "link": "https://kokansadlive.com/kokan/national-lok-adalat-held-in-devgad-on-december-12/36600",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36600_pic_20261201.1955.webp",
+          "date": "December 01, 2026"
+        },
+        {
+          "title": "विज्ञान प्रदर्शनात शेठ म. ग. हायस्कूलच्या विद्यार्थ्यांचे घवघवीत यश",
+          "link": "https://kokansadlive.com/kokan/outstanding-success-students-of-sheth-m-g-high-school-at-the-science-exhibition/36599",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36599_pic_20261201.1950.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Shekru Menace in Sindhudurg : शेकरूला राज्य प्राणी म्हणूनच नव्हे, तर त्रासदायक प्राणी म्हणूनही घोषित करा",
           "link": "https://kokansadlive.com/kokan/sindhudurg-farmers-demand-action-against-shekru-crop-damage/36598",
@@ -170,18 +182,6 @@
           "title": "ॲड. अस्मिता सावंत भोसले यांना सेज विद्यापीठाची डॉक्टरेट प्रदान",
           "link": "https://kokansadlive.com/kokan/adv-asmita-sawant-bhosale-awarded-doctorate-by-sage-university/36551",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36551_pic_20261130.2124.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "गोदाम परवान्याच्या प्रश्नावरून देवगडमध्ये कृषी निविष्ठा विक्रेत्यांचा बेमुदत बंद",
-          "link": "https://kokansadlive.com/kokan/devgad-agro-dealers-indefinite-strike-pesticide-warehouse-licence/36546",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36546_pic_20261130.2046.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Monkey Spotted in Dodamarg : सावंतवाडीतून दोडामार्गात आलेल्या बलदंड माकडाची दहशत",
-          "link": "https://kokansadlive.com/kokan/large-monkey-spotted-dodamarg-sawantwadi-otavane/36545",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36545_pic_20261130.2041.webp",
           "date": "November 30, 2026"
         }
       ]
