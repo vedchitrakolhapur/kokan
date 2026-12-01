@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 05:00 AM",
+  "updated_at": "01 Dec 2026, 05:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Water Shortage Restriction : पिण्याच्या पाण्याचा गैरवापर रोखण्यासाठी शासनाचा मोठा निर्णय",
+          "link": "https://kokansadlive.com/kokan/government-takes-major-decision-to-curb-misuse-of-drinking-water/36552",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36552_pic_20261201.1040.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "ॲड. अस्मिता सावंत भोसले यांना सेज विद्यापीठाची डॉक्टरेट प्रदान",
           "link": "https://kokansadlive.com/kokan/adv-asmita-sawant-bhosale-awarded-doctorate-by-sage-university/36551",
@@ -176,12 +182,6 @@
           "title": "Devgad News : तालुकास्तरीय विज्ञान प्रदर्शनात वाडा हायस्कूलचा वरचष्मा",
           "link": "https://kokansadlive.com/kokan/wada-high-school-dominates-taluka-level-science-exhibition/36503",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36503_pic_20261130.1346.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Devgad News : देवगडात ३ डिसेंबरला दिव्यांग महामेळावा",
-          "link": "https://kokansadlive.com/kokan/mega-gathering-for-persons-with-disabilities-in-devgad-on-december-3/36502",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36502_pic_20261130.1340.webp",
           "date": "November 30, 2026"
         }
       ]
