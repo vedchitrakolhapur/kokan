@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Dec 2026, 06:45 AM",
+  "updated_at": "01 Dec 2026, 07:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Kolhapur Shaktipeeth Expressway Protest : शेतकऱ्यांनी उधळली शक्तीपीठ महामार्गाची मोजणी",
+          "link": "https://kokansadlive.com/maharashtra/farmers-disrupt-the-survey-for-the-shaktipeeth-highway/36558",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36558_pic_20261201.1222.webp",
+          "date": "12:17"
+        },
+        {
           "title": "Manisha Mhaiskar : मनीषा म्हैसकर राज्याच्या नव्या मुख्य सचिव",
           "link": "https://kokansadlive.com/maharashtra/manisha-mhaiskar-maharashtra-chief-secretary/36549",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36549_pic_20261130.2109.webp",
@@ -372,18 +378,18 @@
           "link": "https://kokansadlive.com/maharashtra/tripuri-purnima-significance-tripurari-purnima-konkan-sateri-jatra/36214",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36214_pic_20261123.2115.webp",
           "date": "Nov 23"
-        },
-        {
-          "title": "‘E = F’ हे समीकरण न्यूटन आणि आइन्स्टाईन यांच्या समीकरणांपेक्षाही मोठे",
-          "link": "https://kokansadlive.com/maharashtra/naik-maratha-mandal-centenary-dr-raghunath-mashelkar-mumbai/36202",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36202_pic_20261123.1936.webp",
-          "date": "Nov 23"
         }
       ]
     },
     {
       "name": "क्राईम",
       "items": [
+        {
+          "title": "Sindhudurg Fake Godman Exposed : सिंधुदुर्गात ‘वारेसूत्रा’च्या भोंदूबाबाला अंनिस, पोलिसांचा घरातच दणका",
+          "link": "https://kokansadlive.com/crime/sindhudurg-fake-godman-anis-exposed-after-40-years/36559",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36559_pic_20261201.1229.webp",
+          "date": "12:15"
+        },
         {
           "title": "Kudal Theft News : कुडाळमध्ये चोरट्यांचा धुमाकूळ",
           "link": "https://kokansadlive.com/crime/kudal-theft-two-flats-sonavade-post-office-burglary/36548",
@@ -436,12 +442,6 @@
           "title": "कुडाळ रेल्वे स्थानकातील दागिने चोरीचा उलगडा",
           "link": "https://kokansadlive.com/crime/kudal-railway-station-jewelry-theft-unraveled/36498",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36498_pic_20261130.1301.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Devgad Crime News : तुळशीविवाहाच्या कार्यक्रमात कोयत्याने हल्ला",
-          "link": "https://kokansadlive.com/crime/attack-with-a-sickle-during-the-tulsi-vivah-ceremony/36489",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36489_pic_20261130.1053.webp",
           "date": "Nov 30"
         }
       ]
