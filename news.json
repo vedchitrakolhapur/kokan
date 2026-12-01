@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 02:30 PM",
+  "updated_at": "01 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "BJP Sevadhoot Campaign in Banda : भाजपातर्फे १ डिसेंबरपासून राज्यभर 'सेवादूत अभियान'",
+          "link": "https://kokansadlive.com/kokan/bjp-sevadhoot-campaign-banda-december-1-to-25/36601",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36601_pic_20261201.2006.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "देवगडमध्ये १२ डिसेंबरला राष्ट्रीय लोकअदालत",
           "link": "https://kokansadlive.com/kokan/national-lok-adalat-held-in-devgad-on-december-12/36600",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/government-takes-major-decision-to-curb-misuse-of-drinking-water/36552",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36552_pic_20261201.1040.webp",
           "date": "December 01, 2026"
-        },
-        {
-          "title": "ॲड. अस्मिता सावंत भोसले यांना सेज विद्यापीठाची डॉक्टरेट प्रदान",
-          "link": "https://kokansadlive.com/kokan/adv-asmita-sawant-bhosale-awarded-doctorate-by-sage-university/36551",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36551_pic_20261130.2124.webp",
-          "date": "November 30, 2026"
         }
       ]
     },
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Pesticides Seized in Devgad : देवगडमध्ये कृषी विभागाची दुसरी मोठी कारवाई",
+          "link": "https://kokansadlive.com/crime/pesticides-worth-36-lakh-seized-in-devgad-sindhudurg/36602",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36602_pic_20261201.2011.webp",
+          "date": "20:08"
+        },
+        {
           "title": "Goa Fake Call Centre Busted : अमेरिकन नागरिकांची आर्थिक फसवणूक करणाऱ्या बनावट कॉल सेंटरचा पर्दाफाश",
           "link": "https://kokansadlive.com/crime/goa-fake-call-centre-busted-mapusa-six-arrested-us-citizens-fraud/36581",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36581_pic_20261201.1703.webp",
@@ -436,12 +442,6 @@
           "title": "Delhi Bomb Threat 2026 : दिल्ली विधानसभेसह महापौर कार्यालयाला बॉम्बने उडवण्याची धमकी",
           "link": "https://kokansadlive.com/crime/delhi-bomb-threat-assembly-mayor-office-email-december-2026/36514",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36514_pic_20261130.1649.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Wildlife Crime : खवले मांजराच्या शिकारीचा पर्दाफाश",
-          "link": "https://kokansadlive.com/crime/wildlife-crime-pangolin-poaching-exposed/36511",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36511_pic_20261130.1625.webp",
           "date": "Nov 30"
         }
       ]
