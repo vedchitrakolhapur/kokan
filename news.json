@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 12:30 PM",
+  "updated_at": "01 Dec 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "त्या बंधाऱ्यांचे श्रेय वैभव नाईक यांचेच : हरी खोबरेकर",
+          "link": "https://kokansadlive.com/kokan/vaibhav-naik-credited-for-those-dams-hari-khobarekar/36588",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36588_pic_20261201.1803.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Mukhyamantri Samruddha Panchayatraj Abhiyan : अणसुर,तुळसली, भालावल ग्रामपंचायतीचा उद्या सन्मान",
           "link": "https://kokansadlive.com/kokan/ansur-tulasli-and-bhalaval-gram-panchayats-to-be-honored-tomorrow/36587",
@@ -176,12 +182,6 @@
           "title": "नेमळे येथील श्री देवी सातेरीचा वार्षिक जत्रोत्सव १ डिसेंबरला",
           "link": "https://kokansadlive.com/kokan/nemle-jatrotsav-of-shri-devi-sateri-held-on-december-1st/36535",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36535_pic_20261130.1921.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "३ डिसेंबरला जिल्हास्तरीय निमंत्रित भजन स्पर्धा",
-          "link": "https://kokansadlive.com/kokan/district-level-invitational-bhajan-competition-on-december-3rd/36534",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36534_pic_20261130.1912.webp",
           "date": "November 30, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "देवस्थान जमीन प्रकरणी तब्बल 5 दिवस चाललेले उपोषण अखेर मागे | सचिन देसाई यांची यशस्वी मध्यस्थी",
+      "link": "https://www.youtube.com/watch?v=86Vs8vGw7r0",
+      "image": "https://i.ytimg.com/vi/86Vs8vGw7r0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सेवा, संवाद आणि संघटन बांधणीची मोहीम | भाजपचं 'सेवादूत अभियान' कसं असेल ?",
       "link": "https://www.youtube.com/watch?v=4E0_oxXwX_U",
       "image": "https://i.ytimg.com/vi/4E0_oxXwX_U/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "'त्या' बांधकामावर कारवाईची मागणी | भाग्यलक्ष्मी मोरजकर यांच उपोषण",
       "link": "https://www.youtube.com/watch?v=-hns7ZqzsOA",
       "image": "https://i.ytimg.com/vi/-hns7ZqzsOA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ज्येष्ठ इतिहास अभ्यासकांसह युवा इतिहास संशोधकांना पुरस्कार प्रदान | 'शिवसंस्कार' सन्मान सोहळा",
-      "link": "https://www.youtube.com/watch?v=S6c5hwORrJQ",
-      "image": "https://i.ytimg.com/vi/S6c5hwORrJQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
