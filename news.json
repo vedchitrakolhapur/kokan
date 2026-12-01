@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Dec 2026, 07:00 AM",
+  "updated_at": "01 Dec 2026, 07:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Ambabai Temple Kolhapur : कोल्हापूरच्या अंबाबाई मंदिराचा जागतिक गौरव",
+          "link": "https://kokansadlive.com/maharashtra/global-recognition-for-the-ambabai-temple-in-kolhapur/36560",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36560_pic_20261201.1236.webp",
+          "date": "12:28"
+        },
+        {
           "title": "Kolhapur Shaktipeeth Expressway Protest : शेतकऱ्यांनी उधळली शक्तीपीठ महामार्गाची मोजणी",
           "link": "https://kokansadlive.com/maharashtra/farmers-disrupt-the-survey-for-the-shaktipeeth-highway/36558",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36558_pic_20261201.1222.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/sharad-pawar-hospitalised-mumbai-dehydration-supriya-sule-health-update/36324",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36324_pic_20261126.1610.webp",
           "date": "Nov 26"
-        },
-        {
-          "title": "Tripuri Purnima Significance : त्रिपुरारीच्या रात्री सातेरीचा जागर का ?",
-          "link": "https://kokansadlive.com/maharashtra/tripuri-purnima-significance-tripurari-purnima-konkan-sateri-jatra/36214",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36214_pic_20261123.2115.webp",
-          "date": "Nov 23"
         }
       ]
     },
