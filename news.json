@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 05:15 AM",
+  "updated_at": "01 Dec 2026, 05:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Dodamarg News : नरेंद्र मोदींच्या नेतृत्वाखाली डिलिमिटेशनचा निर्णय देशासाठी महत्त्वपूर्ण",
+          "link": "https://kokansadlive.com/kokan/the-decision-on-delimitation-under-the-leadership-of-narendra-modi-is-significant-for-the-country/36553",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36553_pic_20261201.1051.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Water Shortage Restriction : पिण्याच्या पाण्याचा गैरवापर रोखण्यासाठी शासनाचा मोठा निर्णय",
           "link": "https://kokansadlive.com/kokan/government-takes-major-decision-to-curb-misuse-of-drinking-water/36552",
@@ -176,12 +182,6 @@
           "title": "Malvan News : मांगराला आग लागून छप्पराचे मोठे नुकसान",
           "link": "https://kokansadlive.com/kokan/malvan-news-mangrala-fire-causes-extensive-damage-to-thatch/36504",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36504_pic_20261130.1506.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Devgad News : तालुकास्तरीय विज्ञान प्रदर्शनात वाडा हायस्कूलचा वरचष्मा",
-          "link": "https://kokansadlive.com/kokan/wada-high-school-dominates-taluka-level-science-exhibition/36503",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36503_pic_20261130.1346.webp",
           "date": "November 30, 2026"
         }
       ]
