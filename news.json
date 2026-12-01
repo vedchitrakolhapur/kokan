@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 11:30 AM",
+  "updated_at": "01 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devgad News :  बंधाऱ्यात पाणीसाठ्यासाठी ग्रामस्थांची धडपड",
+          "link": "https://kokansadlive.com/kokan/villagers-struggle-to-store-water-in-the-dam/36582",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36582_pic_20261201.1711.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Vaibhavwadi news : आचिर्णेत ४ डिसेंबरला वनस्पती उद्यानाचे भूमिपूजन",
           "link": "https://kokansadlive.com/kokan/groundbreaking-ceremony-for-the-botanical-garden-to-be-held-in-achirne-on-december-4/36580",
@@ -176,12 +182,6 @@
           "title": "Vengurla News : जनतेच्या समस्या जाणून विकासकामांना प्राधान्य : संजू परब",
           "link": "https://kokansadlive.com/kokan/prioritizing-development-work-by-understanding-the-public-s-issues-sanju-parab/36528",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36528_pic_20261130.1823.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Chiplun Flyover : चिपळूणकरांची वाहतूक कोंडीतून सुटका! मुंबई-गोवा महामार्गावरील कोकणातील सर्वाधिक लांबीच्या उड्डाणपुलाची एक मार्गिका सुरू",
-          "link": "https://kokansadlive.com/kokan/chiplun-flyover-opens-mumbai-goa-highway-traffic/36527",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36527_pic_20261130.1822.webp",
           "date": "November 30, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Goa Fake Call Centre Busted : अमेरिकन नागरिकांची आर्थिक फसवणूक करणाऱ्या बनावट कॉल सेंटरचा पर्दाफाश",
+          "link": "https://kokansadlive.com/crime/goa-fake-call-centre-busted-mapusa-six-arrested-us-citizens-fraud/36581",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36581_pic_20261201.1703.webp",
+          "date": "16:56"
+        },
+        {
           "title": "Goa Theft Case : घरफोडी करून १.७६ लाखांची रोकड लंपास करणारा राजस्थानचा संशयित अटकेत",
           "link": "https://kokansadlive.com/crime/valpoi-burglary-rajasthan-man-arrested-rs-1-76-lakh-recovered/36566",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36566_pic_20261201.1328.webp",
@@ -436,12 +442,6 @@
           "title": "Wildlife Crime : खवले मांजराच्या शिकारीचा पर्दाफाश",
           "link": "https://kokansadlive.com/crime/wildlife-crime-pangolin-poaching-exposed/36511",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36511_pic_20261130.1625.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Kumbharli Ghat Car Accident : कुंभार्ली घाटातील कार अपघातात दोघे जखमी",
-          "link": "https://kokansadlive.com/crime/kumbharli-ghat-car-accident-two-injured-chiplun-karad-road/36508",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36508_pic_20261130.1553.webp",
           "date": "Nov 30"
         }
       ]
