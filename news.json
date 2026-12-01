@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 05:30 AM",
+  "updated_at": "01 Dec 2026, 05:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devgad News : शौचालय दूरवस्था,पाणी चोरीच्या मुद्द्यावरून नगरपंचायत सभा गाजली",
+          "link": "https://kokansadlive.com/kokan/nagar-panchayat-meeting-gets-heated-over-issues-of-dilapidated-toilets-and-water-theft/36554",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36554_pic_20261201.1106.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "Dodamarg News : नरेंद्र मोदींच्या नेतृत्वाखाली डिलिमिटेशनचा निर्णय देशासाठी महत्त्वपूर्ण",
           "link": "https://kokansadlive.com/kokan/the-decision-on-delimitation-under-the-leadership-of-narendra-modi-is-significant-for-the-country/36553",
@@ -176,12 +182,6 @@
           "title": "Sawantwadi News : पेवर ब्लॉक बसविण्याच्या विकासकामाचे लोकार्पण",
           "link": "https://kokansadlive.com/kokan/inauguration-of-the-development-work-involving-the-installation-of-paver-blocks/36509",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36509_pic_20261130.1606.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Malvan News : मांगराला आग लागून छप्पराचे मोठे नुकसान",
-          "link": "https://kokansadlive.com/kokan/malvan-news-mangrala-fire-causes-extensive-damage-to-thatch/36504",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36504_pic_20261130.1506.webp",
           "date": "November 30, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गात HIVला प्रतिबंधाचा ‘ब्रेक’ | उपचारांना 100 टक्के ‘वेग' | World AIDS Day",
+      "link": "https://www.youtube.com/watch?v=qj_3Z9kABnE",
+      "image": "https://i.ytimg.com/vi/qj_3Z9kABnE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "देवस्थान इनाम जमीन गैरव्यवहार प्रकरण | वेंगुर्ल्यात पाचव्या दिवशीही उपोषण सुरू",
       "link": "https://www.youtube.com/watch?v=KjoYZDDmcNk",
       "image": "https://i.ytimg.com/vi/KjoYZDDmcNk/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "लोकसहभागातून उभा राहिला गडनदीवरील आदर्श बंधारा|पालकमंत्री नितेश राणेंनी केली पाहणी Nitesh Rane",
       "link": "https://www.youtube.com/watch?v=R7ZECrHpGCY",
       "image": "https://i.ytimg.com/vi/R7ZECrHpGCY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणसाद Live Prime Time Bulletin | 29-11-26 | Kokansad News",
-      "link": "https://www.youtube.com/watch?v=GgdbqQBHl00",
-      "image": "https://i.ytimg.com/vi/GgdbqQBHl00/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
