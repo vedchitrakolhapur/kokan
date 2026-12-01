@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Dec 2026, 05:45 AM",
+  "updated_at": "01 Dec 2026, 06:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "Sindhudurg HIV news :  सिंधुदुर्गात एचआयव्हीला प्रतिबंधाचा ‘ब्रेक’ | उपचारांना १०० टक्के ‘वेग'",
+          "link": "https://kokansadlive.com/health/a-break-on-hiv-in-sindhudurg/36555",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36555_pic_20261201.1120.webp",
+          "date": "11:12"
+        },
+        {
           "title": "धारगळ येथे मोफत आरोग्य तपासणी शिबिराला नागरिकांचा प्रतिसाद",
           "link": "https://kokansadlive.com/health/dhargal-free-health-checkup-camp-receives-citizen-response/36467",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36467_pic_20261129.1159.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/sindhudurg-will-be-forefront-of-my-village-a-healthy-village-campaign/36016",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36016_pic_20261118.1337.webp",
           "date": "Nov 18"
-        },
-        {
-          "title": "Cracked Heels in Winter : हिवाळ्यात टाचांना पडतात भेगा? त्वचारोग तज्ज्ञांनी सांगितले 'हे' प्रभावी उपाय",
-          "link": "https://kokansadlive.com/health/cracked-heels-winter-home-remedies-dermatologist-tips/35856",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35856_pic_20261113.1638.webp",
-          "date": "Nov 13"
         }
       ]
     }
