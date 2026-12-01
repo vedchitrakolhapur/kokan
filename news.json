@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 09:15 AM",
+  "updated_at": "01 Dec 2026, 09:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Pandharpur Wari documentary | वारकरी परंपरेवर आधारित माहितीपट",
+          "link": "https://kokansadlive.com/kokan/pandharpur-wari-documentary-based-on-warkari-tradition/36568",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36568_pic_20261201.1449.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "BJP Sevadoot Abhiyan : भाजपातर्फे १ डिसेंबरपासून राज्यभर 'सेवादूत अभियान'",
           "link": "https://kokansadlive.com/kokan/bjp-to-launch-sevadoot-abhiyan-across-the-state-starting-december-1st/36562",
@@ -176,12 +182,6 @@
           "title": "Ratnagiri News : कोकणात ‘गाव तिथे उद्योग’ उभारण्याचा मानस",
           "link": "https://kokansadlive.com/kokan/an-intention-to-establish-an-industry-in-every-village-in-the-konkan-region/36516",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36516_pic_20261130.1702.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Ratnagiri MIDC : रसायन कारखान्यांच्या संयुक्त तपासणीचे निर्देश",
-          "link": "https://kokansadlive.com/kokan/directives-for-joint-inspection-of-chemical-factories/36515",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36515_pic_20261130.1655.webp",
           "date": "November 30, 2026"
         }
       ]
