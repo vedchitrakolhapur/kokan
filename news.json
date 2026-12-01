@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Dec 2026, 12:15 PM",
+  "updated_at": "01 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Mukhyamantri Samruddha Panchayatraj Abhiyan : अणसुर,तुळसली, भालावल ग्रामपंचायतीचा उद्या सन्मान",
+          "link": "https://kokansadlive.com/kokan/ansur-tulasli-and-bhalaval-gram-panchayats-to-be-honored-tomorrow/36587",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36587_pic_20261201.1745.webp",
+          "date": "December 01, 2026"
+        },
         {
           "title": "माधवी पाटील यांना सावित्रीबाई फुले राज्य आदर्श शिक्षिका पुरस्कार",
           "link": "https://kokansadlive.com/kokan/madhavi-patil-receives-the-savitribai-phule-state-ideal-teacher-award/36586",
@@ -176,12 +182,6 @@
           "title": "३ डिसेंबरला जिल्हास्तरीय निमंत्रित भजन स्पर्धा",
           "link": "https://kokansadlive.com/kokan/district-level-invitational-bhajan-competition-on-december-3rd/36534",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36534_pic_20261130.1912.webp",
-          "date": "November 30, 2026"
-        },
-        {
-          "title": "Malvan News : धूपप्रतिबंधक बंधारा, रस्त्याच्या कामास सीआरझेड अंतर्गत परवानगी",
-          "link": "https://kokansadlive.com/kokan/public-representatives-and-villagers-of-tondavali-expressed-their-gratitude-to-nilesh-rane/36532",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36532_pic_20261130.1901.webp",
           "date": "November 30, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "सेवा, संवाद आणि संघटन बांधणीची मोहीम | भाजपचं 'सेवादूत अभियान' कसं असेल ?",
+      "link": "https://www.youtube.com/watch?v=4E0_oxXwX_U",
+      "image": "https://i.ytimg.com/vi/4E0_oxXwX_U/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सेवा, संवाद अन् संघटन बळकटीचा संगम | तालुकाध्यक्ष पप्पू परब | Vengurla",
+      "link": "https://www.youtube.com/watch?v=bcKrhqqGcDY",
+      "image": "https://i.ytimg.com/vi/bcKrhqqGcDY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "गोव्याच्या मुख्यमंत्र्यांनी घेतली पंतप्रधानांची भेट | गोव्यात येण्याचे दिले निमंत्रण | Goa CM",
       "link": "https://www.youtube.com/watch?v=v3ab3LbP7p4",
       "image": "https://i.ytimg.com/vi/v3ab3LbP7p4/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "ज्येष्ठ इतिहास अभ्यासकांसह युवा इतिहास संशोधकांना पुरस्कार प्रदान | 'शिवसंस्कार' सन्मान सोहळा",
       "link": "https://www.youtube.com/watch?v=S6c5hwORrJQ",
       "image": "https://i.ytimg.com/vi/S6c5hwORrJQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "‘अंगाई’ ऐकून प्रेक्षकांमधून उठली चिमुकली अन् गाठला थेट रंगमंच | Dashavatar",
-      "link": "https://www.youtube.com/watch?v=XSZAkk6NY9o",
-      "image": "https://i.ytimg.com/vi/XSZAkk6NY9o/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सुकलेल्या गवताला आग अन् पाहता पाहता मांगर पेटला | fire",
-      "link": "https://www.youtube.com/watch?v=QJmEhpL8pnE",
-      "image": "https://i.ytimg.com/vi/QJmEhpL8pnE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
