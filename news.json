@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Dec 2026, 03:45 PM",
+  "updated_at": "02 Dec 2026, 04:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "जामसंडेत एसटी वाहकाला दगडाने मारहाण",
+          "link": "https://kokansadlive.com/crime/st-bus-conductor-assaulted-with-a-stone-in-jamsande/36638",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36638_pic_20261202.2115.webp",
+          "date": "21:12"
+        },
+        {
           "title": "Pesticides Seized in Devgad : देवगडमध्ये कृषी विभागाची दुसरी मोठी कारवाई",
           "link": "https://kokansadlive.com/crime/pesticides-worth-36-lakh-seized-in-devgad-sindhudurg/36602",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36602_pic_20261201.2011.webp",
@@ -436,12 +442,6 @@
           "title": "Goa Modified Silencer Action : गोव्यात मॉडिफाइड सायलेन्सर लावून ध्वनीप्रदूषण करणाऱ्या दोघांवर कारवाई",
           "link": "https://kokansadlive.com/crime/goa-police-action-modified-silencer-noise-pollution/36517",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36517_pic_20261130.1707.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Delhi Bomb Threat 2026 : दिल्ली विधानसभेसह महापौर कार्यालयाला बॉम्बने उडवण्याची धमकी",
-          "link": "https://kokansadlive.com/crime/delhi-bomb-threat-assembly-mayor-office-email-december-2026/36514",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36514_pic_20261130.1649.webp",
           "date": "Nov 30"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "जीव मुठीत धरून प्रवास",
+      "link": "https://www.youtube.com/watch?v=-4AW0r7hDP8",
+      "image": "https://i.ytimg.com/vi/-4AW0r7hDP8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "जीव गेल्यास जबाबदार कोण ?",
       "link": "https://www.youtube.com/watch?v=FxpcJaeQosc",
       "image": "https://i.ytimg.com/vi/FxpcJaeQosc/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "लॅम्बोरगिनीचा 'आरकीला'त मुक्काम |  देशभरातून तब्बल 32 हून अधिक आलिशान कार्स Lamborghini",
       "link": "https://www.youtube.com/watch?v=uU7UfEuzY1U",
       "image": "https://i.ytimg.com/vi/uU7UfEuzY1U/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "PM मोदींच्या नेतृत्वाखाली डिलिमिटेशनचा निर्णय देशासाठी महत्त्वपूर्ण | विशाल परब यांचे प्रतिपादन",
-      "link": "https://www.youtube.com/watch?v=Vh_Qd1Yo_kE",
-      "image": "https://i.ytimg.com/vi/Vh_Qd1Yo_kE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
