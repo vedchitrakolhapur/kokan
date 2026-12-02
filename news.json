@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Dec 2026, 02:45 PM",
+  "updated_at": "02 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Diveagar History : दिवेआगरचा ११०० वर्षांचा गौरवशाली इतिहास! १०६० च्या ताम्रपटात आढळतो ‘दिवे’ गावाचा उल्लेख",
+          "link": "https://kokansadlive.com/kokan/diveagar-history-suvarn-ganesh-uttareshwar-temple/36634",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36634_pic_20261202.2025.webp",
+          "date": "December 02, 2026"
+        },
         {
           "title": "Devgad Agricultural Shops Strike : देवगडमध्ये कृषी सेवा केंद्रांचा संप",
           "link": "https://kokansadlive.com/kokan/devgad-agriculture-shops-strike-mango-farmers-demand-action/36633",
@@ -176,12 +182,6 @@
           "title": "150-Year-Old Tradition in Guhagar : उकळत्या तेलातून हाताने काढतात प्रसादाचे वडे! गुहागरच्या कुडली गावात १५० वर्षांची अनोखी परंपरा",
           "link": "https://kokansadlive.com/kokan/150-year-old-boiling-oil-vada-tradition-guhagar-kudali/36603",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36603_pic_20261201.2026.webp",
-          "date": "December 01, 2026"
-        },
-        {
-          "title": "BJP Sevadhoot Campaign in Banda : भाजपातर्फे १ डिसेंबरपासून राज्यभर 'सेवादूत अभियान'",
-          "link": "https://kokansadlive.com/kokan/bjp-sevadhoot-campaign-banda-december-1-to-25/36601",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36601_pic_20261201.2006.webp",
           "date": "December 01, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "नगराध्यक्ष संदेश पारकरांकडून नमो गार्डनची पाहणी",
+      "link": "https://www.youtube.com/watch?v=fwli0TyKWTA",
+      "image": "https://i.ytimg.com/vi/fwli0TyKWTA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "नगरपंचायतीला बदनाम करण्याचं काम करू नये",
+      "link": "https://www.youtube.com/watch?v=zD0Yxl9tXEk",
+      "image": "https://i.ytimg.com/vi/zD0Yxl9tXEk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "विद्यार्थ्यांनी रोखली दोन तास एसटी",
       "link": "https://www.youtube.com/watch?v=WEWLtkw-Dh8",
       "image": "https://i.ytimg.com/vi/WEWLtkw-Dh8/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "पालकमंत्र्यांच्या त्या निर्णयाचे स्वागतच | असं का म्हणाले काका ढोके ? | Kaka Dhoke",
       "link": "https://www.youtube.com/watch?v=EKKupbTqd7g",
       "image": "https://i.ytimg.com/vi/EKKupbTqd7g/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गात खळबळ | ‘वारेसूत्रा’च्या भोंदूबाबाला अंनिस, पोलिसांचा घरातच दणका | Report",
-      "link": "https://www.youtube.com/watch?v=hlO8iscIIZo",
-      "image": "https://i.ytimg.com/vi/hlO8iscIIZo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गात HIVला प्रतिबंधाचा ‘ब्रेक’ | उपचारांना 100 टक्के ‘वेग' | World AIDS Day",
-      "link": "https://www.youtube.com/watch?v=qj_3Z9kABnE",
-      "image": "https://i.ytimg.com/vi/qj_3Z9kABnE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
