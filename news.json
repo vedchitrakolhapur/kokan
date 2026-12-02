@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Dec 2026, 03:00 PM",
+  "updated_at": "02 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "हापूसच्या नावावरून आता थेट न्यायालयीन लढाईचे संकेत",
+      "link": "https://www.youtube.com/watch?v=BMqL1-MfZpU",
+      "image": "https://i.ytimg.com/vi/BMqL1-MfZpU/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नगराध्यक्ष संदेश पारकरांकडून नमो गार्डनची पाहणी",
       "link": "https://www.youtube.com/watch?v=fwli0TyKWTA",
       "image": "https://i.ytimg.com/vi/fwli0TyKWTA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "जनगणना 2027 साठी प्रशासन सज्ज | क्षेत्रीय प्रशिक्षकांना जिल्हाधिकाऱ्यांचे मार्गदर्शन | Census",
       "link": "https://www.youtube.com/watch?v=TF-ZkBrZv5M",
       "image": "https://i.ytimg.com/vi/TF-ZkBrZv5M/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पालकमंत्र्यांच्या त्या निर्णयाचे स्वागतच | असं का म्हणाले काका ढोके ? | Kaka Dhoke",
-      "link": "https://www.youtube.com/watch?v=EKKupbTqd7g",
-      "image": "https://i.ytimg.com/vi/EKKupbTqd7g/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
