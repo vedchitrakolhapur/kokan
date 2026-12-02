@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Dec 2026, 12:00 PM",
+  "updated_at": "02 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News : ग्राहकांच्या तक्रारींवर तातडीने कार्यवाही हवी : जिल्हाधिकारी तृप्ती धोडमिसे",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-collector-consumer-complaints-resolution-directions/36620",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36620_pic_20261202.1738.webp",
+          "date": "December 02, 2026"
+        },
         {
           "title": "सहा महिन्यांनंतरही पहिलीच्या चार विद्यार्थ्यांना पाठ्यपुस्तके नाहीत",
           "link": "https://kokansadlive.com/kokan/kudal-ghavanal-school-students-without-textbooks-six-months/36619",
@@ -176,12 +182,6 @@
           "title": "विज्ञान प्रदर्शनात सावर्डे विद्यालयाची चमकदार कामगिरी",
           "link": "https://kokansadlive.com/kokan/outstanding-performance-by-savarde-vidyalaya-at-the-science-exhibition/36583",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36583_pic_20261201.1719.webp",
-          "date": "December 01, 2026"
-        },
-        {
-          "title": "Devgad News :  बंधाऱ्यात पाणीसाठ्यासाठी ग्रामस्थांची धडपड",
-          "link": "https://kokansadlive.com/kokan/villagers-struggle-to-store-water-in-the-dam/36582",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36582_pic_20261201.1711.webp",
           "date": "December 01, 2026"
         }
       ]
