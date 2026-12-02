@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Dec 2026, 02:30 PM",
+  "updated_at": "02 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "विद्यार्थ्यांनी रोखली दोन तास एसटी",
+      "link": "https://www.youtube.com/watch?v=WEWLtkw-Dh8",
+      "image": "https://i.ytimg.com/vi/WEWLtkw-Dh8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "भाजपातर्फे राज्यभर 'सेवादूत अभियान'",
       "link": "https://www.youtube.com/watch?v=cS0viDr7fHg",
       "image": "https://i.ytimg.com/vi/cS0viDr7fHg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सिंधुदुर्गात HIVला प्रतिबंधाचा ‘ब्रेक’ | उपचारांना 100 टक्के ‘वेग' | World AIDS Day",
       "link": "https://www.youtube.com/watch?v=qj_3Z9kABnE",
       "image": "https://i.ytimg.com/vi/qj_3Z9kABnE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "देवस्थान इनाम जमीन गैरव्यवहार प्रकरण | वेंगुर्ल्यात पाचव्या दिवशीही उपोषण सुरू",
-      "link": "https://www.youtube.com/watch?v=KjoYZDDmcNk",
-      "image": "https://i.ytimg.com/vi/KjoYZDDmcNk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
