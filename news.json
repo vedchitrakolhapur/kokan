@@ -1,9 +1,21 @@
 {
-  "updated_at": "02 Dec 2026, 03:15 PM",
+  "updated_at": "02 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "अंधत्वावर मात करत स्वावलंबनाची वाटचाल",
+          "link": "https://kokansadlive.com/kokan/overcoming-blindness-path-to-self-reliance/36635",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36635_pic_20261202.2057.webp",
+          "date": "December 02, 2026"
+        },
+        {
+          "title": "Sindhudurg Unemployed Cooperative Societies : ...अन्यथा सामूहिक आत्मदहन करणार",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-unemployed-cooperative-societies-warn-mass-self-immolation-over-pending-government-work/36636",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36636_pic_20261202.2059.webp",
+          "date": "December 02, 2026"
+        },
         {
           "title": "Diveagar History : दिवेआगरचा ११०० वर्षांचा गौरवशाली इतिहास! १०६० च्या ताम्रपटात आढळतो ‘दिवे’ गावाचा उल्लेख",
           "link": "https://kokansadlive.com/kokan/diveagar-history-suvarn-ganesh-uttareshwar-temple/36634",
@@ -170,18 +182,6 @@
           "title": "नांदिवसे येथील स्वयंभू शंकर मंदिर परिसरातील साकवाच्या कामाला मुहूर्त",
           "link": "https://kokansadlive.com/kokan/work-begins-footbridge-vicinity-swayambhu-shankar-temple-nandivase/36605",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36605_pic_20261201.2042.webp",
-          "date": "December 01, 2026"
-        },
-        {
-          "title": "Kudal News : कुडाळ तालुक्यासाठी १४ कोटी ८१ लाखांचा निधी मंजूर",
-          "link": "https://kokansadlive.com/kokan/14-81-crore-fund-approved-kudal-vb-gram-g-scheme/36604",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36604_pic_20261201.2035.webp",
-          "date": "December 01, 2026"
-        },
-        {
-          "title": "150-Year-Old Tradition in Guhagar : उकळत्या तेलातून हाताने काढतात प्रसादाचे वडे! गुहागरच्या कुडली गावात १५० वर्षांची अनोखी परंपरा",
-          "link": "https://kokansadlive.com/kokan/150-year-old-boiling-oil-vada-tradition-guhagar-kudali/36603",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36603_pic_20261201.2026.webp",
           "date": "December 01, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "जीव गेल्यास जबाबदार कोण ?",
+      "link": "https://www.youtube.com/watch?v=FxpcJaeQosc",
+      "image": "https://i.ytimg.com/vi/FxpcJaeQosc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "डिलिमिटेशन बिल मंजूर झाल्याबद्दल वेंगुर्लेत जल्लोष",
+      "link": "https://www.youtube.com/watch?v=wuZ8T6HBqQk",
+      "image": "https://i.ytimg.com/vi/wuZ8T6HBqQk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "हापूसच्या नावावरून आता थेट न्यायालयीन लढाईचे संकेत",
       "link": "https://www.youtube.com/watch?v=BMqL1-MfZpU",
       "image": "https://i.ytimg.com/vi/BMqL1-MfZpU/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "PM मोदींच्या नेतृत्वाखाली डिलिमिटेशनचा निर्णय देशासाठी महत्त्वपूर्ण | विशाल परब यांचे प्रतिपादन",
       "link": "https://www.youtube.com/watch?v=Vh_Qd1Yo_kE",
       "image": "https://i.ytimg.com/vi/Vh_Qd1Yo_kE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पिण्याच्या पाण्याने गाडी धुता? | सावधान, आता थेट कारवाईचा बडगा | water",
-      "link": "https://www.youtube.com/watch?v=54WmEBgewLQ",
-      "image": "https://i.ytimg.com/vi/54WmEBgewLQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जनगणना 2027 साठी प्रशासन सज्ज | क्षेत्रीय प्रशिक्षकांना जिल्हाधिकाऱ्यांचे मार्गदर्शन | Census",
-      "link": "https://www.youtube.com/watch?v=TF-ZkBrZv5M",
-      "image": "https://i.ytimg.com/vi/TF-ZkBrZv5M/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
