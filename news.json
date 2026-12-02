@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Dec 2026, 07:00 AM",
+  "updated_at": "02 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Nilesh Rane Delimitation Bill : मतदारसंघ पुनर्रचना विधेयक ऐतिहासिक निर्णय",
+          "link": "https://kokansadlive.com/kokan/nilesh-rane-welcomes-delimitation-bill/36613",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36613_pic_20261202.1257.webp",
+          "date": "December 02, 2026"
+        },
         {
           "title": "Kusur Students ST Bus Protest : कुसूर येथे विद्यार्थ्यांचा रास्ता रोको",
           "link": "https://kokansadlive.com/kokan/kusur-students-road-blockade-late-st-bus-vaibhavwadi/36611",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/general-body-meetings-of-the-chiplun-panchayat-samiti/36573",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36573_pic_20261201.1529.webp",
           "date": "December 01, 2026"
-        },
-        {
-          "title": "Ratnagiri news : चिपळूणात ३ डिसेंबरला ‘जागतिक दिव्यांग दिन’",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-news-world-disability-day-in-chiplun-on-december-3/36571",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36571_pic_20261201.1517.webp",
-          "date": "December 01, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "TVS Jupiter 125 ABS SXC : टीव्हीएस ज्युपिटर १२५ चे नवे व्हेरिएंट लॉन्च, एबीएस ब्रेकिंगसह दमदार फीचर्स",
+          "link": "https://kokansadlive.com/national-international/tvs-jupiter-125-abs-sxc-launched-india-price-mileage-features/36612",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36612_pic_20261202.1247.webp",
+          "date": "12:36"
+        },
+        {
           "title": "Delimitation Bill : डीलिमिटेशन विधेयक लोकसभेत मंजूर झाल्याने भाजप कार्यकर्त्यांकडून देशभरात जल्लोष",
           "link": "https://kokansadlive.com/national-international/delimitation-bill-passed-in-lok-sabha-bjp-celebration/36596",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36596_pic_20261201.1926.webp",
@@ -306,12 +312,6 @@
           "title": "Goa School Holidays 2027 : गोवा शिक्षण खात्याकडून २०२७ च्या शालेय सुट्ट्यांची यादी जाहीर",
           "link": "https://kokansadlive.com/national-international/goa-school-holidays-list-2027-public-holidays/36533",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36533_pic_20261130.1903.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "गोव्यात निवडणुकीचे वारे! मंत्री बाबूश मोन्सेरात यांचे ओएसडी आग्नेलो डिकुन्हा यांचा राजीनामा",
-          "link": "https://kokansadlive.com/national-international/agnelo-da-cunha-resigns-osd-santa-cruz-goa-election/36526",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36526_pic_20261130.1813.webp",
           "date": "Nov 30"
         }
       ]
