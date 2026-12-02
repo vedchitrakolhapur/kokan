@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Dec 2026, 02:15 PM",
+  "updated_at": "02 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devgad Agricultural Shops Strike : देवगडमध्ये कृषी सेवा केंद्रांचा संप",
+          "link": "https://kokansadlive.com/kokan/devgad-agriculture-shops-strike-mango-farmers-demand-action/36633",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36633_pic_20261202.1951.webp",
+          "date": "December 02, 2026"
+        },
         {
           "title": "Devgad Jamsande Fish Market : देवगड-जामसंडेत ३.३८ कोटींच्या आधुनिक मासळी बाजाराला प्रशासकीय मान्यता",
           "link": "https://kokansadlive.com/kokan/devgad-jamsande-modern-fish-market-project-approval/36632",
@@ -176,12 +182,6 @@
           "title": "BJP Sevadhoot Campaign in Banda : भाजपातर्फे १ डिसेंबरपासून राज्यभर 'सेवादूत अभियान'",
           "link": "https://kokansadlive.com/kokan/bjp-sevadhoot-campaign-banda-december-1-to-25/36601",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36601_pic_20261201.2006.webp",
-          "date": "December 01, 2026"
-        },
-        {
-          "title": "देवगडमध्ये १२ डिसेंबरला राष्ट्रीय लोकअदालत",
-          "link": "https://kokansadlive.com/kokan/national-lok-adalat-held-in-devgad-on-december-12/36600",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36600_pic_20261201.1955.webp",
           "date": "December 01, 2026"
         }
       ]
