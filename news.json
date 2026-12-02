@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Dec 2026, 06:30 AM",
+  "updated_at": "02 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kusur Students ST Bus Protest : कुसूर येथे विद्यार्थ्यांचा रास्ता रोको",
+          "link": "https://kokansadlive.com/kokan/kusur-students-road-blockade-late-st-bus-vaibhavwadi/36611",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36611_pic_20261202.1204.webp",
+          "date": "December 02, 2026"
+        },
         {
           "title": "आरक्षणाचा जल्लोष करण्यापूर्वी महिलांच्या न्यायासाठी आवाज उठवला का ?",
           "link": "https://kokansadlive.com/kokan/sindhudurg-sakshi-wanjari-criticizes-bjp-women-leaders-womens-reservation/36610",
@@ -176,12 +182,6 @@
           "title": "Ratnagiri news : चिपळूणात ३ डिसेंबरला ‘जागतिक दिव्यांग दिन’",
           "link": "https://kokansadlive.com/kokan/ratnagiri-news-world-disability-day-in-chiplun-on-december-3/36571",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36571_pic_20261201.1517.webp",
-          "date": "December 01, 2026"
-        },
-        {
-          "title": "Chiplun gravity water scheme : चिपळूणच्या ग्रॅव्हिटी पाणी योजनेची मुख्य पाईपलाईन थेट गटारातून",
-          "link": "https://kokansadlive.com/kokan/main-pipeline-of-chiplun-s-gravity-based-water-supply-scheme-runs-directly-through-a-drain/36570",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36570_pic_20261201.1509.webp",
           "date": "December 01, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "भाजपातर्फे राज्यभर 'सेवादूत अभियान'",
+      "link": "https://www.youtube.com/watch?v=cS0viDr7fHg",
+      "image": "https://i.ytimg.com/vi/cS0viDr7fHg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कोकणसाद Live Prime Time Bulletin | 01-12-26 | Kokansad News",
       "link": "https://www.youtube.com/watch?v=jVx2V7RyN7g",
       "image": "https://i.ytimg.com/vi/jVx2V7RyN7g/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "देवस्थान इनाम जमीन गैरव्यवहार प्रकरण | वेंगुर्ल्यात पाचव्या दिवशीही उपोषण सुरू",
       "link": "https://www.youtube.com/watch?v=KjoYZDDmcNk",
       "image": "https://i.ytimg.com/vi/KjoYZDDmcNk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणसाद Live Prime Time Bulletin | 30-11-26 | Kokansad News",
-      "link": "https://www.youtube.com/watch?v=8N5tyKwljOc",
-      "image": "https://i.ytimg.com/vi/8N5tyKwljOc/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
