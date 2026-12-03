@@ -1,5 +1,5 @@
 {
-  "updated_at": "03 Dec 2026, 06:45 AM",
+  "updated_at": "03 Dec 2026, 07:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Goa Murder Cases : गोव्यात मारहाणीच्या दोन घटनांत दोघांचा मृत्यू; दोन्ही प्रकरणांत खुनाचे गुन्हे दाखल",
+          "link": "https://kokansadlive.com/crime/goa-two-men-die-in-separate-assault-cases-shapora-sakorda/36642",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36642_pic_20261203.1225.webp",
+          "date": "12:23"
+        },
+        {
           "title": "जामसंडेत एसटी वाहकाला दगडाने मारहाण",
           "link": "https://kokansadlive.com/crime/st-bus-conductor-assaulted-with-a-stone-in-jamsande/36638",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36638_pic_20261202.2115.webp",
@@ -436,12 +442,6 @@
           "title": "Purva Parab Death Case : पूर्वा परब मृत्यू प्रकरणाचा तपास मुंबईपर्यंत",
           "link": "https://kokansadlive.com/crime/purva-parab-death-case-kudal-police-investigation/36542",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36542_pic_20261130.2026.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Goa Modified Silencer Action : गोव्यात मॉडिफाइड सायलेन्सर लावून ध्वनीप्रदूषण करणाऱ्या दोघांवर कारवाई",
-          "link": "https://kokansadlive.com/crime/goa-police-action-modified-silencer-noise-pollution/36517",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36517_pic_20261130.1707.webp",
           "date": "Nov 30"
         }
       ]
