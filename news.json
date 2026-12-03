@@ -1,9 +1,21 @@
 {
-  "updated_at": "03 Dec 2026, 02:30 PM",
+  "updated_at": "03 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Vaibhavwadi Janata Darbar : वैभववाडीत शुक्रवारी पालकमंत्र्यांचा जनता दरबार",
+          "link": "https://kokansadlive.com/kokan/vaibhavwadi-janata-darbar-nitesh-rane-december-4/36687",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36687_pic_20261203.2003.webp",
+          "date": "December 03, 2026"
+        },
+        {
+          "title": "Devgad ST Bus Strike : एसटी कर्मचाऱ्यांच्या आंदोलनावर लेखी आश्वासनानंतर तोडगा",
+          "link": "https://kokansadlive.com/kokan/devgad-st-bus-strike-conductor-assault-jamsande/36686",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36686_pic_20261203.2000.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "Sindhudurg Divyang Bhavan : ओरोस येथे सुसज्ज दिव्यांग भवन उभारणार : पालकमंत्री नितेश राणे",
           "link": "https://kokansadlive.com/kokan/sindhudurg-divyang-bhavan-oros-announced-nitesh-rane-2026/36685",
@@ -170,18 +182,6 @@
           "title": "Sawantwadi Politics : जनतेसाठी उपनगराध्यक्षांनी सोडली मानाची खुर्ची",
           "link": "https://kokansadlive.com/kokan/sawantwadi-deputy-mayor-anil-niravdekar-sits-with-corporators/36651",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36651_pic_20261203.1506.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Sawantwadi Municipal Council Meeting : सेना-भाजप नगरसेवक सभागृहात भिडले",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-meeting-bjp-shiv-sena-clash-development-works/36650",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36650_pic_20261203.1358.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Sawantwadi Mathewada Jatra : राजघराण्याच्या स्मशानभूमीत भरते अनोखी जत्रा! सावंतवाडीत ४५० वर्षांची परंपरा आजही कायम",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-royal-cemetery-fair-sawant-bhosale-dynasty-history/36649",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36649_pic_20261203.1351.webp",
           "date": "December 03, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Sindhudurg Inter-School Karate Championship : परुळे हायस्कूलमध्ये तिसरी आंतरशालेय कराटे स्पर्धा उत्साहात",
+          "link": "https://kokansadlive.com/sports/parule-inter-school-karate-championship-sindhudurg/36688",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36688_pic_20261203.2010.webp",
+          "date": "20:06"
+        },
+        {
           "title": "Dyadaz Dance Studio Chiplun : महाराष्ट्राच्या क्रीडा इतिहासात डायडाज डान्स स्टुडिओचा नवा विक्रम",
           "link": "https://kokansadlive.com/sports/chiplun-dyadaz-dance-studio-wins-12th-consecutive-national-gold-2026/36678",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36678_pic_20261203.1902.webp",
@@ -567,18 +573,18 @@
           "link": "https://kokansadlive.com/sports/sindhudurg-cricket-team-selection-trials-sawantwadi-december-2-2026/36540",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36540_pic_20261130.2003.webp",
           "date": "Nov 30"
-        },
-        {
-          "title": "Sawantwadi Powerlifting Championship 2026 : जिद्द, मेहनत आणि कर्तृत्वाचा गौरव",
-          "link": "https://kokansadlive.com/sports/sawantwadi-girls-win-4-medals-west-zone-national-powerlifting-championship-2026/36538",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36538_pic_20261130.1942.webp",
-          "date": "Nov 30"
         }
       ]
     },
     {
       "name": "आरोग्य",
       "items": [
+        {
+          "title": "सचिन देसाईंच्या वाढदिवसानिमित्त परुळे येथे शुक्रवारी भव्य रक्तदान शिबिर",
+          "link": "https://kokansadlive.com/health/blood-donation-camp-held-parule-on-friday-sachin-desai-birthday/36689",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36689_pic_20261203.2014.webp",
+          "date": "20:11"
+        },
         {
           "title": "खेड तालुक्यातील १५ गावांमध्ये माता-बाल आरोग्य व पोषण सुधारणा प्रकल्पाचा शुभारंभ",
           "link": "https://kokansadlive.com/health/gharda-chemicals-rural-healthcare-project-15-villages-khed-ratnagiri/36647",
@@ -631,12 +637,6 @@
           "title": "Thyroid Surgery : शासकीय वैद्यकीय महाविद्यालयात थायरॉईड ग्रंथीच्या मोठ्या गलगंडावर यशस्वी शस्त्रक्रिया",
           "link": "https://kokansadlive.com/health/sindhudurg-government-hospital-successful-thyroid-goitre-surgery/36060",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36060_pic_20261119.1803.webp",
-          "date": "Nov 19"
-        },
-        {
-          "title": "Blood Donation : दुर्मिळ ‘ओ निगेटिव्ह’ रक्तगटासाठी रसिक दळवी यांचे अकरावे रक्तदान",
-          "link": "https://kokansadlive.com/health/rasik-dalvi-rare-o-negative-blood-donation-goa-medical-college/36051",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36051_pic_20261119.1530.webp",
           "date": "Nov 19"
         }
       ]
