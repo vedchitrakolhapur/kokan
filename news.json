@@ -1,9 +1,27 @@
 {
-  "updated_at": "03 Dec 2026, 01:45 PM",
+  "updated_at": "03 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "प्रा. प्रवीण बांदेकर यांना शिवाजी विद्यापीठाची पीएचडी",
+          "link": "https://kokansadlive.com/kokan/prof-pravin-bandekar-awarded-phd-by-shivaji-university/36682",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36682_pic_20261203.1925.webp",
+          "date": "December 03, 2026"
+        },
+        {
+          "title": "जागतिक दिव्यांग दिनानिमित्त सावंतवाडीत जनजागृती कार्यक्रम",
+          "link": "https://kokansadlive.com/kokan/awareness-program-sawantwadi-on-occasion-international-day-of-persons-with-disabilities/36681",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36681_pic_20261203.1923.webp",
+          "date": "December 03, 2026"
+        },
+        {
+          "title": "Chiplun Flyover Latest News : चिपळूणचा उड्डाणपूल डिसेंबरअखेर पूर्ण क्षमतेने वाहतुकीस होणार खुला",
+          "link": "https://kokansadlive.com/kokan/chiplun-flyover-likely-to-open-fully-by-december-end-2026/36680",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36680_pic_20261203.1917.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "Chiplun News : प्रस्तावित रस्त्यावरच शौचालयाचे बांधकाम",
           "link": "https://kokansadlive.com/kokan/chiplun-municipality-toilet-built-on-proposed-road-site-uktad/36679",
@@ -164,24 +182,6 @@
           "title": "टाटा सामाजिक विज्ञान संस्थेच्या पुढाकाराने जलसुरक्षेवर दोनदिवसीय कार्यशाळेचा शुभारंभ",
           "link": "https://kokansadlive.com/kokan/tiss-sindhudurg-disaster-management-water-safety-workshop-kudal/36646",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36646_pic_20261203.1252.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Marine Biodiversity Conservation in Maharashtra : महाराष्ट्राच्या ८७७ किमी किनारपट्टीवरील सागरी जैवविविधतेच्या संवर्धनावर भर",
-          "link": "https://kokansadlive.com/kokan/nitesh-rane-marine-biodiversity-conservation-maharashtra-coastline/36645",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36645_pic_20261203.1244.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Devgad Mango Conference 2026 : राजू शेट्टी यांच्या हस्ते आंबा परिषदेचे उद्घाटन",
-          "link": "https://kokansadlive.com/kokan/raju-shetti-inaugurates-mango-conference-2026-devgad/36644",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36644_pic_20261203.1236.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Devgad Water Shortage : विहिरी व पाणवठ्यांच्या स्वच्छतेसाठी तन्वी चांदोस्कर यांचा पुढाकार",
-          "link": "https://kokansadlive.com/kokan/devgad-jamsande-nagar-panchayat-well-cleaning-drive-water-shortage/36643",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36643_pic_20261203.1233.webp",
           "date": "December 03, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "नागरिकांना त्रास न होता रस्त्याचे काम पूर्ण करा",
+      "link": "https://www.youtube.com/watch?v=NoSc9BE-wcQ",
+      "image": "https://i.ytimg.com/vi/NoSc9BE-wcQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "व्यापारी आणि नागरिकांची संतोष नानचे यांनी मांडली बाजू",
+      "link": "https://www.youtube.com/watch?v=w8YSigERM8E",
+      "image": "https://i.ytimg.com/vi/w8YSigERM8E/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सभापीठावरील खुर्ची उपनगराध्यक्षांनी सोडली",
       "link": "https://www.youtube.com/watch?v=1KK2kDRqiZU",
       "image": "https://i.ytimg.com/vi/1KK2kDRqiZU/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "विद्यार्थ्यांनी रोखली दोन तास एसटी",
       "link": "https://www.youtube.com/watch?v=WEWLtkw-Dh8",
       "image": "https://i.ytimg.com/vi/WEWLtkw-Dh8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भाजपातर्फे राज्यभर 'सेवादूत अभियान'",
-      "link": "https://www.youtube.com/watch?v=cS0viDr7fHg",
-      "image": "https://i.ytimg.com/vi/cS0viDr7fHg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणसाद Live Prime Time Bulletin | 01-12-26 | Kokansad News",
-      "link": "https://www.youtube.com/watch?v=jVx2V7RyN7g",
-      "image": "https://i.ytimg.com/vi/jVx2V7RyN7g/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
