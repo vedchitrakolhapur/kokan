@@ -1,9 +1,15 @@
 {
-  "updated_at": "03 Dec 2026, 07:15 AM",
+  "updated_at": "03 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "टाटा सामाजिक विज्ञान संस्थेच्या पुढाकाराने जलसुरक्षेवर दोनदिवसीय कार्यशाळेचा शुभारंभ",
+          "link": "https://kokansadlive.com/kokan/tiss-sindhudurg-disaster-management-water-safety-workshop-kudal/36646",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36646_pic_20261203.1252.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "Marine Biodiversity Conservation in Maharashtra : महाराष्ट्राच्या ८७७ किमी किनारपट्टीवरील सागरी जैवविविधतेच्या संवर्धनावर भर",
           "link": "https://kokansadlive.com/kokan/nitesh-rane-marine-biodiversity-conservation-maharashtra-coastline/36645",
@@ -176,12 +182,6 @@
           "title": "Kusur Students ST Bus Protest : कुसूर येथे विद्यार्थ्यांचा रास्ता रोको",
           "link": "https://kokansadlive.com/kokan/kusur-students-road-blockade-late-st-bus-vaibhavwadi/36611",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36611_pic_20261202.1204.webp",
-          "date": "December 02, 2026"
-        },
-        {
-          "title": "आरक्षणाचा जल्लोष करण्यापूर्वी महिलांच्या न्यायासाठी आवाज उठवला का ?",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-sakshi-wanjari-criticizes-bjp-women-leaders-womens-reservation/36610",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36610_pic_20261202.1157.webp",
           "date": "December 02, 2026"
         }
       ]
