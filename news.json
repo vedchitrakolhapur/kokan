@@ -1,9 +1,21 @@
 {
-  "updated_at": "03 Dec 2026, 12:45 PM",
+  "updated_at": "03 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Samarth Sagarika Fishing Boat : तीन दिवस संपर्क तुटलेली ‘समर्थ सागरिका’ नौका सुखरूप",
+          "link": "https://kokansadlive.com/kokan/devgad-samarth-sagarika-fishing-boat-found-safe-after-three-days/36675",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36675_pic_20261203.1826.webp",
+          "date": "December 03, 2026"
+        },
+        {
+          "title": "Stray Bull in Mhapan : म्हापणच्या सड्यावर मोकाट बैलाचा उच्छाद",
+          "link": "https://kokansadlive.com/kokan/stray-bull-creates-fear-in-mhapan-sada-area-vengurla/36674",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36674_pic_20261203.1821.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "Ratnagiri CM Relief Fund : दुष्काळग्रस्त तालुक्यांत आता 'मुख्यमंत्री सहाय्यता कक्ष'",
           "link": "https://kokansadlive.com/kokan/ratnagiri-taluka-level-chief-minister-relief-fund-cells/36671",
@@ -170,18 +182,6 @@
           "title": "अंधत्वावर मात करत स्वावलंबनाची वाटचाल",
           "link": "https://kokansadlive.com/kokan/overcoming-blindness-path-to-self-reliance/36635",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36635_pic_20261202.2057.webp",
-          "date": "December 02, 2026"
-        },
-        {
-          "title": "Sindhudurg Unemployed Cooperative Societies : ...अन्यथा सामूहिक आत्मदहन करणार",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-unemployed-cooperative-societies-warn-mass-self-immolation-over-pending-government-work/36636",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36636_pic_20261202.2059.webp",
-          "date": "December 02, 2026"
-        },
-        {
-          "title": "Diveagar History : दिवेआगरचा ११०० वर्षांचा गौरवशाली इतिहास! १०६० च्या ताम्रपटात आढळतो ‘दिवे’ गावाचा उल्लेख",
-          "link": "https://kokansadlive.com/kokan/diveagar-history-suvarn-ganesh-uttareshwar-temple/36634",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36634_pic_20261202.2109.webp",
           "date": "December 02, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सभागृहात काय घडलं ?",
+      "link": "https://www.youtube.com/watch?v=f8oHarcdJBw",
+      "image": "https://i.ytimg.com/vi/f8oHarcdJBw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "4 वर्षात केसरकरांनी काय दिलं ?",
       "link": "https://www.youtube.com/watch?v=ujsAlFt46bY",
       "image": "https://i.ytimg.com/vi/ujsAlFt46bY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सावंतवाडी मटका अड्डयावर पोलिसांचा छापा| 2 लाख 10 हजारांचा मुद्देमाल जप्त | 7 जणांवर गुन्हा|Matka den",
       "link": "https://www.youtube.com/watch?v=sbDfrmZEEhM",
       "image": "https://i.ytimg.com/vi/sbDfrmZEEhM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "देवस्थान जमीन प्रकरणी तब्बल 5 दिवस चाललेले उपोषण अखेर मागे | सचिन देसाई यांची यशस्वी मध्यस्थी",
-      "link": "https://www.youtube.com/watch?v=86Vs8vGw7r0",
-      "image": "https://i.ytimg.com/vi/86Vs8vGw7r0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
