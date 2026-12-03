@@ -1,9 +1,15 @@
 {
-  "updated_at": "03 Dec 2026, 07:45 AM",
+  "updated_at": "03 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Pethmap-Muradpur Bridge Chiplun : चिपळूणवासीयांना नववर्षात वाहतूक कोंडीतून दिलासा",
+          "link": "https://kokansadlive.com/kokan/pethmap-muradpur-bridge-work-resumes-chiplun-new-year-opening/36648",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36648_pic_20261203.1330.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "टाटा सामाजिक विज्ञान संस्थेच्या पुढाकाराने जलसुरक्षेवर दोनदिवसीय कार्यशाळेचा शुभारंभ",
           "link": "https://kokansadlive.com/kokan/tiss-sindhudurg-disaster-management-water-safety-workshop-kudal/36646",
@@ -176,12 +182,6 @@
           "title": "Nilesh Rane Delimitation Bill : मतदारसंघ पुनर्रचना विधेयक ऐतिहासिक निर्णय",
           "link": "https://kokansadlive.com/kokan/nilesh-rane-welcomes-delimitation-bill/36613",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36613_pic_20261202.1257.webp",
-          "date": "December 02, 2026"
-        },
-        {
-          "title": "Kusur Students ST Bus Protest : कुसूर येथे विद्यार्थ्यांचा रास्ता रोको",
-          "link": "https://kokansadlive.com/kokan/kusur-students-road-blockade-late-st-bus-vaibhavwadi/36611",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36611_pic_20261202.1204.webp",
           "date": "December 02, 2026"
         }
       ]
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "खेड तालुक्यातील १५ गावांमध्ये माता-बाल आरोग्य व पोषण सुधारणा प्रकल्पाचा शुभारंभ",
+          "link": "https://kokansadlive.com/health/gharda-chemicals-rural-healthcare-project-15-villages-khed-ratnagiri/36647",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36647_pic_20261203.1325.webp",
+          "date": "13:12"
+        },
+        {
           "title": "Sindhudurg HIV news :  सिंधुदुर्गात एचआयव्हीला प्रतिबंधाचा ‘ब्रेक’ | उपचारांना १०० टक्के ‘वेग'",
           "link": "https://kokansadlive.com/health/a-break-on-hiv-in-sindhudurg/36555",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36555_pic_20261201.1120.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/rasik-dalvi-rare-o-negative-blood-donation-goa-medical-college/36051",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36051_pic_20261119.1530.webp",
           "date": "Nov 19"
-        },
-        {
-          "title": "'माझं गाव आरोग्य संपन्न गाव' अभियानात सिंधुदुर्ग अग्रेसर राहील",
-          "link": "https://kokansadlive.com/health/sindhudurg-will-be-forefront-of-my-village-a-healthy-village-campaign/36016",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36016_pic_20261118.1337.webp",
-          "date": "Nov 18"
         }
       ]
     }
