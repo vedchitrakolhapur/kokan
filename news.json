@@ -1,5 +1,5 @@
 {
-  "updated_at": "03 Dec 2026, 09:00 AM",
+  "updated_at": "03 Dec 2026, 09:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "खुर्ची महत्वाची नाही : ॲड. अनिल निरवडेकर",
+      "link": "https://www.youtube.com/watch?v=f3HbxAPr7Z0",
+      "image": "https://i.ytimg.com/vi/f3HbxAPr7Z0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "जीव मुठीत धरून प्रवास",
       "link": "https://www.youtube.com/watch?v=-4AW0r7hDP8",
       "image": "https://i.ytimg.com/vi/-4AW0r7hDP8/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "गोव्याच्या मुख्यमंत्र्यांनी घेतली पंतप्रधानांची भेट | गोव्यात येण्याचे दिले निमंत्रण | Goa CM",
       "link": "https://www.youtube.com/watch?v=v3ab3LbP7p4",
       "image": "https://i.ytimg.com/vi/v3ab3LbP7p4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "लॅम्बोरगिनीचा 'आरकीला'त मुक्काम |  देशभरातून तब्बल 32 हून अधिक आलिशान कार्स Lamborghini",
-      "link": "https://www.youtube.com/watch?v=uU7UfEuzY1U",
-      "image": "https://i.ytimg.com/vi/uU7UfEuzY1U/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
