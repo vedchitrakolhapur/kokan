@@ -1,9 +1,15 @@
 {
-  "updated_at": "03 Dec 2026, 10:00 AM",
+  "updated_at": "03 Dec 2026, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi Mathewada Jatra : ऐतिहासिक जत्रोत्सवास प्रारंभ",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-mathewada-jatra-shraddharaje-bhosale-khemsawant/36654",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36654_pic_20261203.1533.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "Dodamarg News : व्यापारी व नागरिकांना त्रास न होता रस्त्याचे काम नियोजनबद्ध पूर्ण करा",
           "link": "https://kokansadlive.com/kokan/nitesh-rane-reviews-dodamarg-goa-road-work-traffic-management/36653",
@@ -176,12 +182,6 @@
           "title": "सहा महिन्यांनंतरही पहिलीच्या चार विद्यार्थ्यांना पाठ्यपुस्तके नाहीत",
           "link": "https://kokansadlive.com/kokan/kudal-ghavanal-school-students-without-textbooks-six-months/36619",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36619_pic_20261202.1727.webp",
-          "date": "December 02, 2026"
-        },
-        {
-          "title": "Delimitation Bill Sindhudurg : डिलिमिटेशन विधेयक बहुमताने मंजूर हा नारी शक्तीचा विजय",
-          "link": "https://kokansadlive.com/kokan/delimitation-bill-approval-sindhudurg-women-empowerment-bjp/36618",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36618_pic_20261202.1715.webp",
           "date": "December 02, 2026"
         }
       ]
@@ -450,6 +450,12 @@
       "name": "मनोरंजन",
       "items": [
         {
+          "title": "Sawantwadi Festival 2026 : सावंतवाडीत 'इयर एंड'ला महोत्सव",
+          "link": "https://kokansadlive.com/entertainment/sawantwadi-year-end-festival-2026-saksham-stree-foundation/36655",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36655_pic_20261203.1540.webp",
+          "date": "15:36"
+        },
+        {
           "title": "सावंतवाडीत विक्रम ; एकाच दिवशी तीन संगीत नाटकांची विक्रमी दौड",
           "link": "https://kokansadlive.com/entertainment/sawantwadi-three-marathi-musical-plays-natya-parikrama-record/36541",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36541_pic_20261130.2018.webp",
@@ -501,12 +507,6 @@
           "title": "Konkan Kalaratna Award : मुंबईतील मालवणी महोत्‍सवात गौरव' शिर्के यांना ‘कोकण कलारत्‍न ’पुरस्‍कार प्रदान",
           "link": "https://kokansadlive.com/entertainment/dr-gaurav-shirke-konkan-kala-ratna-award-dashavatar-artist/36030",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36030_pic_20261118.1759.webp",
-          "date": "Nov 18"
-        },
-        {
-          "title": "दादा कोंडके यांच्या बहारदार गीतांचा रंगणार सुरेल कार्यक्रम",
-          "link": "https://kokansadlive.com/entertainment/delightful-musical-program-featuring-vibrant-songs-of-dada-kondke/36014",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36014_pic_20261118.1327.webp",
           "date": "Nov 18"
         }
       ]
