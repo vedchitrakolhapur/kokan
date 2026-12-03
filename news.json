@@ -1,9 +1,15 @@
 {
-  "updated_at": "03 Dec 2026, 12:00 PM",
+  "updated_at": "03 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News : सिंधुदुर्गच्या 'ऑन कॉल रक्तदाते' संस्थेला आंतरराष्ट्रीय पुरस्कार",
+          "link": "https://kokansadlive.com/kokan/on-call-blood-donors-sindhudurg-wins-international-award-tanjore/36667",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36667_pic_20261203.1734.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "युवराज लखमराजे भोसले यांची माडखोल येथील अवधूताश्रमाला सदिच्छा भेट",
           "link": "https://kokansadlive.com/kokan/yuvraj-lakhamraje-bhosale-pays-goodwill-visit-avadhutashram-madkhol/36666",
@@ -176,12 +182,6 @@
           "title": "Sindhudurg Marine Fish Conservation Workshop : सागरी माशांच्या संवर्धनासाठी कुडाळमध्ये ३ डिसेंबरला एकदिवसीय कार्यशाळा",
           "link": "https://kokansadlive.com/kokan/sindhudurg-marine-fish-conservation-workshop-2026/36631",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36631_pic_20261202.1933.webp",
-          "date": "December 02, 2026"
-        },
-        {
-          "title": "devgad Hapus Mango GI Tag : देवगड हापूसच्या अस्मितेसाठी आंबा बागायतदार आक्रमक",
-          "link": "https://kokansadlive.com/kokan/devgad-hapus-mango-growers-oppose-valsad-gi-tag/36630",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36630_pic_20261202.1922.webp",
           "date": "December 02, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Amboli National Karate Championship : आंबोलीच्या राष्ट्रीय कराटे स्पर्धेत किरण देसाई यांच्या अकॅडमीचे वर्चस्व",
+          "link": "https://kokansadlive.com/sports/amboli-national-karate-championship-kiran-desai-academy-wins-trophy/36668",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36668_pic_20261203.1743.webp",
+          "date": "17:40"
+        },
+        {
           "title": "Devgad News :  वाघोटण खाडीत रंगणार ‘सरखेल कान्होजी आंग्रे’ राज्यस्तरीय जलतरण स्पर्धा",
           "link": "https://kokansadlive.com/sports/sarkhel-kanhoji-angre-state-level-swimming-competition-to-be-held-in-waghotan-creek/36640",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36640_pic_20261203.1059.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/sri-lanka-a-beat-pakistan-a-asia-cup-rising-stars-final/36499",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36499_pic_20261130.1310.webp",
           "date": "Nov 30"
-        },
-        {
-          "title": "Vedant Pophale Modern Pentathlon : वराडकर हायस्कूलचा वेदांत पोफळे राज्यस्तरीय स्पर्धेसाठी पात्र",
-          "link": "https://kokansadlive.com/sports/vedant-pophale-state-level-modern-pentathlon-selection/36462",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36462_pic_20261128.2017.webp",
-          "date": "Nov 28"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "4 वर्षात केसरकरांनी काय दिलं ?",
+      "link": "https://www.youtube.com/watch?v=ujsAlFt46bY",
+      "image": "https://i.ytimg.com/vi/ujsAlFt46bY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "कलमठमध्ये गॅस सिलिंडरचा स्फोट",
       "link": "https://www.youtube.com/watch?v=w8pXLrCqbxI",
@@ -725,12 +731,6 @@
       "title": "देवस्थान जमीन प्रकरणी तब्बल 5 दिवस चाललेले उपोषण अखेर मागे | सचिन देसाई यांची यशस्वी मध्यस्थी",
       "link": "https://www.youtube.com/watch?v=86Vs8vGw7r0",
       "image": "https://i.ytimg.com/vi/86Vs8vGw7r0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सेवा, संवाद आणि संघटन बांधणीची मोहीम | भाजपचं 'सेवादूत अभियान' कसं असेल ?",
-      "link": "https://www.youtube.com/watch?v=4E0_oxXwX_U",
-      "image": "https://i.ytimg.com/vi/4E0_oxXwX_U/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
