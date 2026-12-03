@@ -1,5 +1,5 @@
 {
-  "updated_at": "03 Dec 2026, 03:00 PM",
+  "updated_at": "03 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,18 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Russian National Found Dead : तालुक्यात आढळला रशियन नागरिकाचा मृतदेह",
+          "link": "https://kokansadlive.com/crime/russian-national-found-dead-aronda-homestay-sawantwadi/36692",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36692_pic_20261203.2045.webp",
+          "date": "20:41"
+        },
+        {
+          "title": "Shapora Bar Murder Case : शापोरा येथील बारमध्‍ये पत्ते खेळताना रक्‍तरंजित थरार",
+          "link": "https://kokansadlive.com/crime/shapora-goa-bar-fight-murder-case-card-game-dispute/36691",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36691_pic_20261203.2039.webp",
+          "date": "20:24"
+        },
+        {
           "title": "Vaibhavwadi JCB Vandalism : एडगाव येथे जेसीबीची अज्ञाताकडून तोडफोड",
           "link": "https://kokansadlive.com/crime/vaibhavwadi-edgaon-jcb-vandalised-unknown-person-damage/36683",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36683_pic_20261203.1941.webp",
@@ -431,18 +443,6 @@
           "link": "https://kokansadlive.com/crime/sindhudurg-fake-godman-anis-exposed-after-40-years/36559",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36559_pic_20261201.1229.webp",
           "date": "Dec 1"
-        },
-        {
-          "title": "Kudal Theft News : कुडाळमध्ये चोरट्यांचा धुमाकूळ",
-          "link": "https://kokansadlive.com/crime/kudal-theft-two-flats-sonavade-post-office-burglary/36548",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36548_pic_20261130.2101.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Sawantwadi Crime News : सावंतवाडीत मटका अड्डयावर पोलिसांचा छापा",
-          "link": "https://kokansadlive.com/crime/sawantwadi-police-raid-online-matka-gambling-den/36547",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36547_pic_20261130.2055.webp",
-          "date": "Nov 30"
         }
       ]
     },
