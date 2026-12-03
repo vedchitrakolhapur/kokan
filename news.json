@@ -1,5 +1,5 @@
 {
-  "updated_at": "03 Dec 2026, 09:15 AM",
+  "updated_at": "03 Dec 2026, 09:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "कलमठमध्ये गॅस सिलिंडरचा स्फोट",
+      "link": "https://www.youtube.com/watch?v=w8pXLrCqbxI",
+      "image": "https://i.ytimg.com/vi/w8pXLrCqbxI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "शब्द दिला, कोट्यवधींचा निधीही दिला",
+      "link": "https://www.youtube.com/watch?v=cXyxHnWYtUI",
+      "image": "https://i.ytimg.com/vi/cXyxHnWYtUI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "खुर्ची महत्वाची नाही : ॲड. अनिल निरवडेकर",
       "link": "https://www.youtube.com/watch?v=f3HbxAPr7Z0",
       "image": "https://i.ytimg.com/vi/f3HbxAPr7Z0/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "सेवा, संवाद आणि संघटन बांधणीची मोहीम | भाजपचं 'सेवादूत अभियान' कसं असेल ?",
       "link": "https://www.youtube.com/watch?v=4E0_oxXwX_U",
       "image": "https://i.ytimg.com/vi/4E0_oxXwX_U/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सेवा, संवाद अन् संघटन बळकटीचा संगम | तालुकाध्यक्ष पप्पू परब | Vengurla",
-      "link": "https://www.youtube.com/watch?v=bcKrhqqGcDY",
-      "image": "https://i.ytimg.com/vi/bcKrhqqGcDY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोव्याच्या मुख्यमंत्र्यांनी घेतली पंतप्रधानांची भेट | गोव्यात येण्याचे दिले निमंत्रण | Goa CM",
-      "link": "https://www.youtube.com/watch?v=v3ab3LbP7p4",
-      "image": "https://i.ytimg.com/vi/v3ab3LbP7p4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
