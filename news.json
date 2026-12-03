@@ -1,5 +1,5 @@
 {
-  "updated_at": "03 Dec 2026, 01:00 PM",
+  "updated_at": "03 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "वसईतील शासकीय जमिनीवरील अतिक्रमणे नियमितीकरणासाठी अजय चौकेकर यांची सहअध्यक्षपदी नियुक्ती",
+          "link": "https://kokansadlive.com/maharashtra/vasai-government-land-encroachment-regularization-ajay-chauke-appointed-co-chairman/36676",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36676_pic_20261203.1843.webp",
+          "date": "18:41"
+        },
+        {
           "title": "Swadhar Yojana 2026-27 : स्वाधार योजना व शासकीय वसतिगृह प्रवेश अर्जांसाठी १५ डिसेंबरपर्यंत मुदतवाढ",
           "link": "https://kokansadlive.com/maharashtra/swadhar-yojana-2026-27-application-deadline-extended-december-15/36673",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36673_pic_20261203.1814.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/sindhudurg-airport-fly91-flight-technical-glitch-mopa-airport/36429",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36429_pic_20261128.1534.webp",
           "date": "Nov 28"
-        },
-        {
-          "title": "CM Relief Fund Social Stock Exchange : मुख्यमंत्री सहायता निधी आता सोशल स्टॉक एक्सचेंजवर",
-          "link": "https://kokansadlive.com/maharashtra/maharashtra-cm-relief-fund-social-stock-exchange-medical-aid/36404",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36404_pic_20261127.2018.webp",
-          "date": "Nov 27"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सभापीठावरील खुर्ची उपनगराध्यक्षांनी सोडली",
+      "link": "https://www.youtube.com/watch?v=1KK2kDRqiZU",
+      "image": "https://i.ytimg.com/vi/1KK2kDRqiZU/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सभागृहात काय घडलं ?",
       "link": "https://www.youtube.com/watch?v=f8oHarcdJBw",
       "image": "https://i.ytimg.com/vi/f8oHarcdJBw/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणसाद Live Prime Time Bulletin | 01-12-26 | Kokansad News",
       "link": "https://www.youtube.com/watch?v=jVx2V7RyN7g",
       "image": "https://i.ytimg.com/vi/jVx2V7RyN7g/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सावंतवाडी मटका अड्डयावर पोलिसांचा छापा| 2 लाख 10 हजारांचा मुद्देमाल जप्त | 7 जणांवर गुन्हा|Matka den",
-      "link": "https://www.youtube.com/watch?v=sbDfrmZEEhM",
-      "image": "https://i.ytimg.com/vi/sbDfrmZEEhM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
