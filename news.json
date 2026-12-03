@@ -1,9 +1,15 @@
 {
-  "updated_at": "03 Dec 2026, 11:00 AM",
+  "updated_at": "03 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Nitesh Rane Dodamarg : दोडामार्ग शहरातील रस्ता आहे त्याच स्थितीतच काँक्रिटचा करणार",
+          "link": "https://kokansadlive.com/kokan/dodamarg-road-widening-cancelled-nitesh-rane-assures-traders/36660",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36660_pic_20261203.1643.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "Sawantwadi News : सावंतवाडी नगरपरिषदेला डीपीडीसीचा सुमारे ६.६० कोटींचा निधी",
           "link": "https://kokansadlive.com/kokan/sawantwadi-municipality-rs-6-59-crore-development-fund-seva-doot-campaign/36659",
@@ -176,12 +182,6 @@
           "title": "Hedavi Veterinary Hospital : हेदवी येथील पशुवैद्यकीय दवाखान्याचे काम अपूर्ण स्थितीत व निष्कृष्ट दर्जाचे",
           "link": "https://kokansadlive.com/kokan/guhagar-hedavi-veterinary-hospital-building-work-incomplete/36624",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36624_pic_20261202.1843.webp",
-          "date": "December 02, 2026"
-        },
-        {
-          "title": "Chiplun News : चिपळूणमध्ये महामार्गालगतच्या गटारांची स्वच्छता आणि रस्ते दुरुस्तीची मागणी",
-          "link": "https://kokansadlive.com/kokan/chiplun-mumbai-goa-highway-drain-cleaning-shubham-pise/36623",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36623_pic_20261202.1834.webp",
           "date": "December 02, 2026"
         }
       ]
