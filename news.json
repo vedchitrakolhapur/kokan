@@ -1,9 +1,15 @@
 {
-  "updated_at": "03 Dec 2026, 02:00 PM",
+  "updated_at": "03 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "ShivSena Sindhudurg : रेडीत शिवसेनेचा भगवा फडकला",
+          "link": "https://kokansadlive.com/kokan/shivsena-new-branch-inaugurated-redi-vengurla-sanju-parab/36684",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36684_pic_20261203.1945.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "प्रा. प्रवीण बांदेकर यांना शिवाजी विद्यापीठाची पीएचडी",
           "link": "https://kokansadlive.com/kokan/prof-pravin-bandekar-awarded-phd-by-shivaji-university/36682",
@@ -176,12 +182,6 @@
           "title": "Pethmap-Muradpur Bridge Chiplun : चिपळूणवासीयांना नववर्षात वाहतूक कोंडीतून दिलासा",
           "link": "https://kokansadlive.com/kokan/pethmap-muradpur-bridge-work-resumes-chiplun-new-year-opening/36648",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36648_pic_20261203.1330.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "टाटा सामाजिक विज्ञान संस्थेच्या पुढाकाराने जलसुरक्षेवर दोनदिवसीय कार्यशाळेचा शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/tiss-sindhudurg-disaster-management-water-safety-workshop-kudal/36646",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36646_pic_20261203.1252.webp",
           "date": "December 03, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Vaibhavwadi JCB Vandalism : एडगाव येथे जेसीबीची अज्ञाताकडून तोडफोड",
+          "link": "https://kokansadlive.com/crime/vaibhavwadi-edgaon-jcb-vandalised-unknown-person-damage/36683",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36683_pic_20261203.1941.webp",
+          "date": "19:28"
+        },
+        {
           "title": "Goa Murder Cases : गोव्यात मारहाणीच्या दोन घटनांत दोघांचा मृत्यू; दोन्ही प्रकरणांत खुनाचे गुन्हे दाखल",
           "link": "https://kokansadlive.com/crime/goa-two-men-die-in-separate-assault-cases-shapora-sakorda/36642",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36642_pic_20261203.1225.webp",
@@ -436,12 +442,6 @@
           "title": "Sawantwadi Crime News : सावंतवाडीत मटका अड्डयावर पोलिसांचा छापा",
           "link": "https://kokansadlive.com/crime/sawantwadi-police-raid-online-matka-gambling-den/36547",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36547_pic_20261130.2055.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "Purva Parab Death Case : पूर्वा परब मृत्यू प्रकरणाचा तपास मुंबईपर्यंत",
-          "link": "https://kokansadlive.com/crime/purva-parab-death-case-kudal-police-investigation/36542",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36542_pic_20261130.2026.webp",
           "date": "Nov 30"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "वेंगुर्ल्यात शिवसेना नं १ करणार : संजू परब",
+      "link": "https://www.youtube.com/watch?v=n2Un3XwoTmE",
+      "image": "https://i.ytimg.com/vi/n2Un3XwoTmE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नागरिकांना त्रास न होता रस्त्याचे काम पूर्ण करा",
       "link": "https://www.youtube.com/watch?v=NoSc9BE-wcQ",
       "image": "https://i.ytimg.com/vi/NoSc9BE-wcQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "नगरपंचायतीला बदनाम करण्याचं काम करू नये",
       "link": "https://www.youtube.com/watch?v=zD0Yxl9tXEk",
       "image": "https://i.ytimg.com/vi/zD0Yxl9tXEk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विद्यार्थ्यांनी रोखली दोन तास एसटी",
-      "link": "https://www.youtube.com/watch?v=WEWLtkw-Dh8",
-      "image": "https://i.ytimg.com/vi/WEWLtkw-Dh8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
