@@ -1,9 +1,15 @@
 {
-  "updated_at": "03 Dec 2026, 01:30 PM",
+  "updated_at": "03 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Chiplun News : प्रस्तावित रस्त्यावरच शौचालयाचे बांधकाम",
+          "link": "https://kokansadlive.com/kokan/chiplun-municipality-toilet-built-on-proposed-road-site-uktad/36679",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36679_pic_20261203.1909.webp",
+          "date": "December 03, 2026"
+        },
         {
           "title": "BJP Seva Doot Campaign Chiplun : भाजपच्या सेवा दूत अभियानांतर्गत चिपळुणात रुग्णसेवेचा उपक्रम",
           "link": "https://kokansadlive.com/kokan/bjp-seva-doot-campaign-fruit-distribution-kamthe-hospital-chiplun/36677",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/devgad-jamsande-nagar-panchayat-well-cleaning-drive-water-shortage/36643",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36643_pic_20261203.1233.webp",
           "date": "December 03, 2026"
-        },
-        {
-          "title": "सुसंस्कृत आणि सक्षम युवा हेच देशाचे खरे भूषण : डॉ. अर्जुन कुंभार",
-          "link": "https://kokansadlive.com/kokan/cultured-and-capable-youth-are-the-real-ornament-of-the-nation-dr-arjun-kumbhar/36637",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36637_pic_20261202.2103.webp",
-          "date": "December 02, 2026"
         }
       ]
     },
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Dyadaz Dance Studio Chiplun : महाराष्ट्राच्या क्रीडा इतिहासात डायडाज डान्स स्टुडिओचा नवा विक्रम",
+          "link": "https://kokansadlive.com/sports/chiplun-dyadaz-dance-studio-wins-12th-consecutive-national-gold-2026/36678",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36678_pic_20261203.1902.webp",
+          "date": "18:53"
+        },
+        {
           "title": "Sindhudurg Police Sports Competition : पोलीस क्रीडा स्पर्धेत सिंधुदुर्गच्या खेळाडूंची दमदार कामगिरी",
           "link": "https://kokansadlive.com/sports/sindhudurg-shines-51st-konkan-regional-police-sports-competition/36672",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36672_pic_20261203.1809.webp",
@@ -566,12 +572,6 @@
           "title": "Sawantwadi Powerlifting Championship 2026 : जिद्द, मेहनत आणि कर्तृत्वाचा गौरव",
           "link": "https://kokansadlive.com/sports/sawantwadi-girls-win-4-medals-west-zone-national-powerlifting-championship-2026/36538",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36538_pic_20261130.1942.webp",
-          "date": "Nov 30"
-        },
-        {
-          "title": "National Karate Championship : राष्ट्रीय कराटे स्पर्धेत संघराज जाधवला सुवर्णपदके",
-          "link": "https://kokansadlive.com/sports/sanghraj-jadhav-wins-gold-medals-at-the-national-karate-championship/36529",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36529_pic_20261130.1832.webp",
           "date": "Nov 30"
         }
       ]
