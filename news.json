@@ -1,9 +1,15 @@
 {
-  "updated_at": "04 Dec 2026, 08:00 AM",
+  "updated_at": "04 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "चिपळूण शासकीय विश्रामगृहाची २ लाख १७ हजार ४९० रुपयांची थकबाकी",
+          "link": "https://kokansadlive.com/kokan/chiplun-government-rest-house-electricity-disconnected-pending-bill/36707",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36707_pic_20261204.1336.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "गोव्यातील मोरजीचा वार्षिक कानडीवंस दिवसोत्सव ८ व ९ डिसेंबरला",
           "link": "https://kokansadlive.com/kokan/morji-annual-kannadivans-utsav-december-8-9/36705",
@@ -176,12 +182,6 @@
           "title": "Vaibhavwadi Shanti River Cleaning : शांती नदीच्या काठाच्या स्वच्छतेसाठी सभापती सिद्धेश रावराणे सरसावले",
           "link": "https://kokansadlive.com/kokan/vaibhavwadi-shanti-river-cleaning-drive-siddhesh-ravarane/36665",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36665_pic_20261203.1717.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Agniveer Selection : सावंतवाडीच्या संचित शिरटावले यांची भारतीय सैन्यात अग्निवीर टेक्निकल पदावर निवड",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-sanchit-shirtawale-selected-agniveer-technical-indian-army/36664",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36664_pic_20261203.1711.webp",
           "date": "December 03, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "देवाची नव्हे 'राजा'ची जत्रा",
+      "link": "https://www.youtube.com/watch?v=U2G0AnlF7NI",
+      "image": "https://i.ytimg.com/vi/U2G0AnlF7NI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "तेजस एक्सप्रेस उशिराचे रडगाणे सुरूच",
       "link": "https://www.youtube.com/watch?v=cqw-aVwa_FI",
       "image": "https://i.ytimg.com/vi/cqw-aVwa_FI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "डिलिमिटेशन बिल मंजूर झाल्याबद्दल वेंगुर्लेत जल्लोष",
       "link": "https://www.youtube.com/watch?v=wuZ8T6HBqQk",
       "image": "https://i.ytimg.com/vi/wuZ8T6HBqQk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "हापूसच्या नावावरून आता थेट न्यायालयीन लढाईचे संकेत",
-      "link": "https://www.youtube.com/watch?v=BMqL1-MfZpU",
-      "image": "https://i.ytimg.com/vi/BMqL1-MfZpU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
