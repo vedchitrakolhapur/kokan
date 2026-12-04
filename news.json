@@ -1,9 +1,21 @@
 {
-  "updated_at": "04 Dec 2026, 01:15 PM",
+  "updated_at": "04 Dec 2026, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवगड तालुका रिक्षा चालक-मालक सेवा संघाच्या अध्यक्षपदी सुहास वाडेकर",
+          "link": "https://kokansadlive.com/kokan/suhas-wadekar-appointed-president-devgad-taluka-rickshaw-drivers-owners-service-association/36731",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36731_pic_20261204.1848.webp",
+          "date": "December 04, 2026"
+        },
+        {
+          "title": "Katkari Housing Project Vengurla : कातकरी समाजासाठी महाराष्ट्रातील पहिलाच शहरी घरकुल प्रकल्प वेंगुर्ल्यात",
+          "link": "https://kokansadlive.com/kokan/nitesh-rane-katkari-housing-project-23-houses-vengurla/36730",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36730_pic_20261204.1845.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "दुष्काळजन्य परिस्थितीत तिलारी कालव्याच्या कामामुळे सासोलीत पाणी टंचाई",
           "link": "https://kokansadlive.com/kokan/tilari-canal-water-shortage-farmers-protest-sasoli-dodamarg/36729",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/abhishek-shirsat-passes-away-kankavli-bhajani-buwa/36696",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36696_pic_20261204.1149.webp",
           "date": "December 04, 2026"
-        },
-        {
-          "title": "'फ्लाय ९१' च्या विघ्नांची उड्डाण संपेनात",
-          "link": "https://kokansadlive.com/kokan/fly-91-challenges-continue-to-fly/36695",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36695_pic_20261204.1131.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "शहरातील संघटन बळकटीसाठी शिवसेनेची मोर्चेबांधणी",
-          "link": "https://kokansadlive.com/kokan/shivsena-gears-up-to-strengthen-organization-in-city/36694",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36694_pic_20261204.1107.webp",
-          "date": "December 04, 2026"
         }
       ]
     },
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "महाराष्ट्र चेंबरच्या 'जनसंपर्क, माध्यमे व संवाद' समितीवर ॲड. नकुल पार्सेकर",
+          "link": "https://kokansadlive.com/maharashtra/adv-nakul-parsekar-appointed-public-relations-media-and-communication-committee-of-maharashtra-chamber/36732",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36732_pic_20261204.1855.webp",
+          "date": "18:49"
+        },
+        {
           "title": "Free E-Vehicle Mobile Shop Scheme Maharashtra : दिव्यांगांसाठी रोजगाराची संधी! शासनाकडून मोफत ई-व्हेईकल मोबाईल शॉप योजना",
           "link": "https://kokansadlive.com/maharashtra/maharashtra-free-e-vehicle-mobile-shop-scheme-divyang-2026/36713",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36713_pic_20261204.1526.webp",
@@ -371,12 +377,6 @@
           "title": "MSRTC Employees Protest : एसटी कर्मचाऱ्यांच्या न्याय्य हक्कांसाठी संयुक्त कृती समितीचा एल्गार",
           "link": "https://kokansadlive.com/maharashtra/msrtc-employees-statewide-protest-december-10/36455",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36455_pic_20261128.1924.webp",
-          "date": "Nov 28"
-        },
-        {
-          "title": "Maharashtra Primary Teachers Protest 2026 : १ डिसेंबरपासून शिक्षक प्रशासकीय व्हॉट्सऍप ग्रुपमधून बाहेर पडणार",
-          "link": "https://kokansadlive.com/maharashtra/maharashtra-primary-teachers-protest-december-1-whatsapp-groups-online-work/36430",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36430_pic_20261128.1544.webp",
           "date": "Nov 28"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "तीन दिवस संपर्क तुटलेली ‘समर्थ सागरिका’ नौका सुखरूप",
+      "link": "https://www.youtube.com/watch?v=MtvpofkJJ2o",
+      "image": "https://i.ytimg.com/vi/MtvpofkJJ2o/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "रशियन नागरिकाचा मृतदेह आढळल्याने खळबळ",
+      "link": "https://www.youtube.com/watch?v=UvPrJto4eCs",
+      "image": "https://i.ytimg.com/vi/UvPrJto4eCs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "तेजस एक्सप्रेस उशिराचे रडगाणे सुरूच",
       "link": "https://www.youtube.com/watch?v=cqw-aVwa_FI",
       "image": "https://i.ytimg.com/vi/cqw-aVwa_FI/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "जीव गेल्यास जबाबदार कोण ?",
       "link": "https://www.youtube.com/watch?v=FxpcJaeQosc",
       "image": "https://i.ytimg.com/vi/FxpcJaeQosc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "डिलिमिटेशन बिल मंजूर झाल्याबद्दल वेंगुर्लेत जल्लोष",
-      "link": "https://www.youtube.com/watch?v=wuZ8T6HBqQk",
-      "image": "https://i.ytimg.com/vi/wuZ8T6HBqQk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "हापूसच्या नावावरून आता थेट न्यायालयीन लढाईचे संकेत",
-      "link": "https://www.youtube.com/watch?v=BMqL1-MfZpU",
-      "image": "https://i.ytimg.com/vi/BMqL1-MfZpU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
