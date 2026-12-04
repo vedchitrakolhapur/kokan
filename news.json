@@ -1,9 +1,15 @@
 {
-  "updated_at": "04 Dec 2026, 03:15 PM",
+  "updated_at": "04 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kumbharli Ghat Road Condition : कुंभार्ली घाटातील डांबरीकरणाची खडी रस्त्यावर आल्याने अवजड वाहतुकीला धोका",
+          "link": "https://kokansadlive.com/kokan/kumbharli-ghat-road-condition-deteriorates-potholes-chiplun-karad-route/36746",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36746_pic_20261204.2051.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "अग्निशमन केंद्र अधिक सक्षम, सुसज्ज करण्यासाठी प्रयत्नशील राहणार",
           "link": "https://kokansadlive.com/kokan/kherdi-fire-station-inspection-shekhar-nikam-chiplun-fire-safety-facilities/36745",
@@ -176,12 +182,6 @@
           "title": "Kankavli Draft Development Plan : कणकवलीच्या प्रारूप विकास आराखड्यावर ४०८ हरकतींवर ८ ते १० डिसेंबरदरम्यान सुनावणी",
           "link": "https://kokansadlive.com/kokan/kankavli-draft-development-plan-hearing-408-objections/36712",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36712_pic_20261204.1518.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "Tilari Vijghar Road Work : दहा दिवसांच्या अल्टिमेटमचा परिणाम",
-          "link": "https://kokansadlive.com/kokan/tilari-vijghar-road-work-resumes-dodamarg-sandesh-vark/36711",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36711_pic_20261204.1510.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -644,6 +644,42 @@
   ],
   "youtube": [
     {
+      "title": "चविष्ट आणि ताज्या माशांसाठी ग्राहकांची पहिली पसंती 'पॉल सी'",
+      "link": "https://www.youtube.com/watch?v=yeZasb0r3ho",
+      "image": "https://i.ytimg.com/vi/yeZasb0r3ho/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "लोकशाहीची हत्या नव्हे तर... | नितेश राणे मुद्यावर बोलले",
+      "link": "https://www.youtube.com/watch?v=Z9aKqpSEom4",
+      "image": "https://i.ytimg.com/vi/Z9aKqpSEom4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "ही भाषा माझ्याकडे चालत नाही | पालकमंत्र्यांची अधिका-यांना तंबी",
+      "link": "https://www.youtube.com/watch?v=_l56Qn6q7hQ",
+      "image": "https://i.ytimg.com/vi/_l56Qn6q7hQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "पालकमंत्र्यांच्या माध्यमातून वैभववाडीच्या विकासाला नवी दिशा : सभापती सिद्धेश रावराणे",
+      "link": "https://www.youtube.com/watch?v=vQw3FMEE6UY",
+      "image": "https://i.ytimg.com/vi/vQw3FMEE6UY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "खासदार नारायण राणेंच्या संकल्पनांमुळे सिंधुदुर्गच नाव राज्यात झाले : प्रमोद कामत",
+      "link": "https://www.youtube.com/watch?v=yOySIh5n_oo",
+      "image": "https://i.ytimg.com/vi/yOySIh5n_oo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "शिवसेनेची ताकद दाखवून दिली जाईल : संजू परब | वेंगुर्ल्यात शिवसेनेचे संघटनात्मक शक्तिप्रदर्शन",
+      "link": "https://www.youtube.com/watch?v=cY_dib19mhM",
+      "image": "https://i.ytimg.com/vi/cY_dib19mhM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "औषध विक्रेत्यांचा संप मागे",
       "link": "https://www.youtube.com/watch?v=F2DQtAosOAA",
       "image": "https://i.ytimg.com/vi/F2DQtAosOAA/hqdefault.jpg",
@@ -695,42 +731,6 @@
       "title": "नागरिकांना त्रास न होता रस्त्याचे काम पूर्ण करा",
       "link": "https://www.youtube.com/watch?v=NoSc9BE-wcQ",
       "image": "https://i.ytimg.com/vi/NoSc9BE-wcQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "व्यापारी आणि नागरिकांची संतोष नानचे यांनी मांडली बाजू",
-      "link": "https://www.youtube.com/watch?v=w8YSigERM8E",
-      "image": "https://i.ytimg.com/vi/w8YSigERM8E/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सभापीठावरील खुर्ची उपनगराध्यक्षांनी सोडली",
-      "link": "https://www.youtube.com/watch?v=1KK2kDRqiZU",
-      "image": "https://i.ytimg.com/vi/1KK2kDRqiZU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सभागृहात काय घडलं ?",
-      "link": "https://www.youtube.com/watch?v=f8oHarcdJBw",
-      "image": "https://i.ytimg.com/vi/f8oHarcdJBw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "4 वर्षात केसरकरांनी काय दिलं ?",
-      "link": "https://www.youtube.com/watch?v=ujsAlFt46bY",
-      "image": "https://i.ytimg.com/vi/ujsAlFt46bY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कलमठमध्ये गॅस सिलिंडरचा स्फोट",
-      "link": "https://www.youtube.com/watch?v=w8pXLrCqbxI",
-      "image": "https://i.ytimg.com/vi/w8pXLrCqbxI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "शब्द दिला, कोट्यवधींचा निधीही दिला",
-      "link": "https://www.youtube.com/watch?v=cXyxHnWYtUI",
-      "image": "https://i.ytimg.com/vi/cXyxHnWYtUI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
