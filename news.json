@@ -1,9 +1,15 @@
 {
-  "updated_at": "04 Dec 2026, 03:45 PM",
+  "updated_at": "04 Dec 2026, 04:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News : संकट काळात जन्मलेल्या ‘अद्वैत’च्या आगमनाला प्रशासनाकडून मायेची जोड",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-collector-names-newborn-baby-advait-sawantwadi-shelter-home/36748",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36748_pic_20261204.2116.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "Kumbharli Ghat Road Condition : कुंभार्ली घाटातील डांबरीकरणाची खडी रस्त्यावर आल्याने अवजड वाहतुकीला धोका",
           "link": "https://kokansadlive.com/kokan/kumbharli-ghat-road-condition-deteriorates-potholes-chiplun-karad-route/36746",
@@ -176,12 +182,6 @@
           "title": "Lokshahi Din December 2026 : ७ डिसेंबर रोजी लोकशाही दिन",
           "link": "https://kokansadlive.com/kokan/sindhudurg-lokshahi-din-december-7-2026/36714",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36714_pic_20261204.1531.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "Kankavli Draft Development Plan : कणकवलीच्या प्रारूप विकास आराखड्यावर ४०८ हरकतींवर ८ ते १० डिसेंबरदरम्यान सुनावणी",
-          "link": "https://kokansadlive.com/kokan/kankavli-draft-development-plan-hearing-408-objections/36712",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36712_pic_20261204.1518.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "नगरपंचायतीचा जनता दरबार दहा मिनीटात उरकला..",
+      "link": "https://www.youtube.com/watch?v=sLBGAdgxA88",
+      "image": "https://i.ytimg.com/vi/sLBGAdgxA88/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "पालकमंत्र्यांच्या समोरच सीईओंची तक्रार..",
+      "link": "https://www.youtube.com/watch?v=0r_2Nr7NY_s",
+      "image": "https://i.ytimg.com/vi/0r_2Nr7NY_s/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "वनस्पती उद्यान पर्यटन वाढीसाठी महत्त्वाचा टप्पा ठरेल : डॉ. अपुर्वा बासूर",
       "link": "https://www.youtube.com/watch?v=TOAb7t4WHmc",
       "image": "https://i.ytimg.com/vi/TOAb7t4WHmc/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "तेजस एक्सप्रेस उशिराचे रडगाणे सुरूच",
       "link": "https://www.youtube.com/watch?v=cqw-aVwa_FI",
       "image": "https://i.ytimg.com/vi/cqw-aVwa_FI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सामान्य कार्यकर्त्यांपासून उपसभापतीपर्यंत | उपसभापती सचिन देसाई वाढदिवस विशेष",
-      "link": "https://www.youtube.com/watch?v=hK8SmxLASa0",
-      "image": "https://i.ytimg.com/vi/hK8SmxLASa0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वेंगुर्ल्यात शिवसेना नं १ करणार : संजू परब",
-      "link": "https://www.youtube.com/watch?v=n2Un3XwoTmE",
-      "image": "https://i.ytimg.com/vi/n2Un3XwoTmE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
