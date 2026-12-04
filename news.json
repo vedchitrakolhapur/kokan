@@ -1,5 +1,5 @@
 {
-  "updated_at": "04 Dec 2026, 08:15 AM",
+  "updated_at": "04 Dec 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Mumbai Goa Highway Accident : गणपतीपुळेहून नाशिकला जाताना कशेडी घाटात टाटा नेक्सॉन कार पलटी",
+          "link": "https://kokansadlive.com/crime/kashedi-ghat-tata-nexon-accident-mumbai-goa-highway-four-injured/36708",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36708_pic_20261204.1347.webp",
+          "date": "13:39"
+        },
+        {
           "title": "ST Bus Conductor Assault : एसटी वाहकाला दगडाने मारहाण",
           "link": "https://kokansadlive.com/crime/devgad-st-bus-conductor-assaulted-stone-attack-khakshi-titha/36699",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36699_pic_20261204.1217.webp",
@@ -436,12 +442,6 @@
           "title": "Goa Theft Case : घरफोडी करून १.७६ लाखांची रोकड लंपास करणारा राजस्थानचा संशयित अटकेत",
           "link": "https://kokansadlive.com/crime/valpoi-burglary-rajasthan-man-arrested-rs-1-76-lakh-recovered/36566",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36566_pic_20261201.1328.webp",
-          "date": "Dec 1"
-        },
-        {
-          "title": "Goa Job Fraud Case : अजित शंखवाळकरला जीएमसीमधून डिस्चार्ज मिळताच पोलिसांनी घेतले ताब्यात",
-          "link": "https://kokansadlive.com/crime/goa-government-job-fraud-ajit-shankhwalkar-police-custody/36564",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36564_pic_20261201.1318.webp",
           "date": "Dec 1"
         }
       ]
@@ -644,12 +644,6 @@
   ],
   "youtube": [
     {
-      "title": "देवाची नव्हे 'राजा'ची जत्रा",
-      "link": "https://www.youtube.com/watch?v=U2G0AnlF7NI",
-      "image": "https://i.ytimg.com/vi/U2G0AnlF7NI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
       "title": "तेजस एक्सप्रेस उशिराचे रडगाणे सुरूच",
       "link": "https://www.youtube.com/watch?v=cqw-aVwa_FI",
       "image": "https://i.ytimg.com/vi/cqw-aVwa_FI/hqdefault.jpg",
@@ -731,6 +725,12 @@
       "title": "डिलिमिटेशन बिल मंजूर झाल्याबद्दल वेंगुर्लेत जल्लोष",
       "link": "https://www.youtube.com/watch?v=wuZ8T6HBqQk",
       "image": "https://i.ytimg.com/vi/wuZ8T6HBqQk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "हापूसच्या नावावरून आता थेट न्यायालयीन लढाईचे संकेत",
+      "link": "https://www.youtube.com/watch?v=BMqL1-MfZpU",
+      "image": "https://i.ytimg.com/vi/BMqL1-MfZpU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
