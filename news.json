@@ -1,9 +1,21 @@
 {
-  "updated_at": "04 Dec 2026, 02:30 PM",
+  "updated_at": "04 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "‘उंटावरून शेळ्या हाकू नका’; बांधकाम विभागाला सदस्यांचा दम",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-zilla-parishad-road-proposals-15-day-deadline-construction-committee/36742",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36742_pic_20261204.2012.webp",
+          "date": "December 04, 2026"
+        },
+        {
+          "title": "मालवणकरांनो पाणी जपून वापरा! दुष्काळी परिस्थितीमुळे 'या' दिवशी पाणीपुरवठा बंद",
+          "link": "https://kokansadlive.com/kokan/malvan-water-supply-closed-monday-thursday-drought-water-shortage/36740",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36740_pic_20261204.2001.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "जिल्हा परिषदेच्या ५१.७५ कोटींच्या पुनर्सुधारित अंदाजपत्रकाला वित्त समितीची मंजुरी",
           "link": "https://kokansadlive.com/kokan/sindhudurg-zilla-parishad-budget-revised-51-crore-bhajani-mandals-funding/36739",
@@ -170,18 +182,6 @@
           "title": "Devgad Hapus GI Tag : देवगडमध्ये हापूसच्या जीआय हक्कांसाठी शेतकरी एकवटणार",
           "link": "https://kokansadlive.com/kokan/devgad-hapus-mango-gi-tag-meeting-konkan-farmers/36709",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36709_pic_20261204.1456.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "चिपळूण शासकीय विश्रामगृहाची २ लाख १७ हजार ४९० रुपयांची थकबाकी",
-          "link": "https://kokansadlive.com/kokan/chiplun-government-rest-house-electricity-disconnected-pending-bill/36707",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36707_pic_20261204.1336.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "गोव्यातील मोरजीचा वार्षिक कानडीवंस दिवसोत्सव ८ व ९ डिसेंबरला",
-          "link": "https://kokansadlive.com/kokan/morji-annual-kannadivans-utsav-december-8-9/36705",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36705_pic_20261204.1321.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "पैसे दुप्पट करण्याच्या आमिषाने पिंगुळीतील नागरिकांची लाखोंची फसवणूक",
+          "link": "https://kokansadlive.com/crime/pinguli-investment-fraud-money-doubling-scheme-vaibhav-naik-kudal/36741",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36741_pic_20261204.2007.webp",
+          "date": "20:03"
+        },
+        {
           "title": "एस.टी. कंडक्टर मारहाण प्रकरणी निवृत्त लष्करी कर्मचाऱ्याला जामीन",
           "link": "https://kokansadlive.com/crime/retired-army-personnel-granted-bail-in-st-conductor-assault-case-devgad/36723",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36723_pic_20261204.1817.webp",
@@ -436,12 +442,6 @@
           "title": "Pesticides Seized in Devgad : देवगडमध्ये कृषी विभागाची दुसरी मोठी कारवाई",
           "link": "https://kokansadlive.com/crime/pesticides-worth-36-lakh-seized-in-devgad-sindhudurg/36602",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36602_pic_20261201.2011.webp",
-          "date": "Dec 1"
-        },
-        {
-          "title": "Goa Fake Call Centre Busted : अमेरिकन नागरिकांची आर्थिक फसवणूक करणाऱ्या बनावट कॉल सेंटरचा पर्दाफाश",
-          "link": "https://kokansadlive.com/crime/goa-fake-call-centre-busted-mapusa-six-arrested-us-citizens-fraud/36581",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36581_pic_20261201.1703.webp",
           "date": "Dec 1"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "औषध विक्रेत्यांचा संप मागे",
+      "link": "https://www.youtube.com/watch?v=F2DQtAosOAA",
+      "image": "https://i.ytimg.com/vi/F2DQtAosOAA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "गावच्या रक्षणाची अनोखी प्रथा | गुराढोरांसह गावाबाहेर",
+      "link": "https://www.youtube.com/watch?v=Hb1MT7PVwGk",
+      "image": "https://i.ytimg.com/vi/Hb1MT7PVwGk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कुरटे बेटावर सागरी महासत्तेची मुहूर्तमेढ | शिवछत्रपतींचे अव्‍दितीय स्‍थापत्‍यशास्‍त्र NavyDay",
       "link": "https://www.youtube.com/watch?v=rigp-24OA38",
       "image": "https://i.ytimg.com/vi/rigp-24OA38/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "शब्द दिला, कोट्यवधींचा निधीही दिला",
       "link": "https://www.youtube.com/watch?v=cXyxHnWYtUI",
       "image": "https://i.ytimg.com/vi/cXyxHnWYtUI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खुर्ची महत्वाची नाही : ॲड. अनिल निरवडेकर",
-      "link": "https://www.youtube.com/watch?v=f3HbxAPr7Z0",
-      "image": "https://i.ytimg.com/vi/f3HbxAPr7Z0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जीव मुठीत धरून प्रवास",
-      "link": "https://www.youtube.com/watch?v=-4AW0r7hDP8",
-      "image": "https://i.ytimg.com/vi/-4AW0r7hDP8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
