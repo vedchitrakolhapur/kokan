@@ -1,5 +1,5 @@
 {
-  "updated_at": "04 Dec 2026, 01:30 PM",
+  "updated_at": "04 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कुरटे बेटावर सागरी महासत्तेची मुहूर्तमेढ | शिवछत्रपतींचे अव्‍दितीय स्‍थापत्‍यशास्‍त्र NavyDay",
+      "link": "https://www.youtube.com/watch?v=rigp-24OA38",
+      "image": "https://i.ytimg.com/vi/rigp-24OA38/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "तीन दिवस संपर्क तुटलेली ‘समर्थ सागरिका’ नौका सुखरूप",
       "link": "https://www.youtube.com/watch?v=MtvpofkJJ2o",
       "image": "https://i.ytimg.com/vi/MtvpofkJJ2o/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "जीव मुठीत धरून प्रवास",
       "link": "https://www.youtube.com/watch?v=-4AW0r7hDP8",
       "image": "https://i.ytimg.com/vi/-4AW0r7hDP8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जीव गेल्यास जबाबदार कोण ?",
-      "link": "https://www.youtube.com/watch?v=FxpcJaeQosc",
-      "image": "https://i.ytimg.com/vi/FxpcJaeQosc/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
