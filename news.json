@@ -1,9 +1,15 @@
 {
-  "updated_at": "04 Dec 2026, 06:00 AM",
+  "updated_at": "04 Dec 2026, 06:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "'फ्लाय ९१' च्या विघ्नांची उड्डाण संपेनात",
+          "link": "https://kokansadlive.com/kokan/fly-91-challenges-continue-to-fly/36695",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36695_pic_20261204.1131.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "शहरातील संघटन बळकटीसाठी शिवसेनेची मोर्चेबांधणी",
           "link": "https://kokansadlive.com/kokan/shivsena-gears-up-to-strengthen-organization-in-city/36694",
@@ -176,12 +182,6 @@
           "title": "Kudal News : कुडाळ नगरपंचायतीकडून ६८ दिव्यांगांना ५.८४ लाख रुपयांचे स्वयंरोजगार अनुदान",
           "link": "https://kokansadlive.com/kokan/kudal-nagar-panchayat-rs-5-84-lakh-self-employment-grant-68-divyang/36656",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36656_pic_20261203.1545.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Sawantwadi Mathewada Jatra : ऐतिहासिक जत्रोत्सवास प्रारंभ",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-mathewada-jatra-shraddharaje-bhosale-khemsawant/36654",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36654_pic_20261203.1533.webp",
           "date": "December 03, 2026"
         }
       ]
