@@ -1,5 +1,5 @@
 {
-  "updated_at": "04 Dec 2026, 04:00 PM",
+  "updated_at": "04 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कुडाळमध्ये ‘येता’ चा आमदार निलेश राणेंच्या हस्ते शुभारंभ",
+      "link": "https://www.youtube.com/watch?v=Cy0pEMEHoe0",
+      "image": "https://i.ytimg.com/vi/Cy0pEMEHoe0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नगरपंचायतीचा जनता दरबार दहा मिनीटात उरकला..",
       "link": "https://www.youtube.com/watch?v=sLBGAdgxA88",
       "image": "https://i.ytimg.com/vi/sLBGAdgxA88/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "रशियन नागरिकाचा मृतदेह आढळल्याने खळबळ",
       "link": "https://www.youtube.com/watch?v=UvPrJto4eCs",
       "image": "https://i.ytimg.com/vi/UvPrJto4eCs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "तेजस एक्सप्रेस उशिराचे रडगाणे सुरूच",
-      "link": "https://www.youtube.com/watch?v=cqw-aVwa_FI",
-      "image": "https://i.ytimg.com/vi/cqw-aVwa_FI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
