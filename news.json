@@ -1,9 +1,21 @@
 {
-  "updated_at": "04 Dec 2026, 07:45 AM",
+  "updated_at": "04 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "गोव्यातील मोरजीचा वार्षिक कानडीवंस दिवसोत्सव ८ व ९ डिसेंबरला",
+          "link": "https://kokansadlive.com/kokan/morji-annual-kannadivans-utsav-december-8-9/36705",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36705_pic_20261204.1321.webp",
+          "date": "December 04, 2026"
+        },
+        {
+          "title": "माडखोलच्या अवधूताश्रमात १० ते १२ डिसेंबरदरम्यान अवधूतानंद महाराजांचा २० वा पुण्यतिथी महोत्सव",
+          "link": "https://kokansadlive.com/kokan/avadhutashram-madkhol-avadhutanand-maharaj-20th-punyatithi-mahotsav-december-10-12/36704",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36704_pic_20261204.1317.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "सावंतवाडी पोलीस ठाण्यात अभ्यागत रजिस्टरच्या नोंदीत अनियमिततेचा आरोप",
           "link": "https://kokansadlive.com/kokan/allegations-of-irregularities-in-visitor-register-sawantwadi-police-station/36703",
@@ -170,18 +182,6 @@
           "title": "Agniveer Selection : सावंतवाडीच्या संचित शिरटावले यांची भारतीय सैन्यात अग्निवीर टेक्निकल पदावर निवड",
           "link": "https://kokansadlive.com/kokan/sawantwadi-sanchit-shirtawale-selected-agniveer-technical-indian-army/36664",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36664_pic_20261203.1711.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "आदर्श उपनगराध्यक्ष कसा असावा, याचा धडा ॲड. निरवडेकर घालून देत आहेत",
-          "link": "https://kokansadlive.com/kokan/how-ideal-deputy-mayor-should-be-adv-niravdekar-is-setting-an-example/36663",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36663_pic_20261203.1705.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "दहावीच्या विद्यार्थ्यांसाठी २० डिसेंबरला शिष्यवृत्ती परीक्षा",
-          "link": "https://kokansadlive.com/kokan/scholarship-examination-for-class-10-students-in-sawantwadi-on-december-20/36662",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36662_pic_20261203.1659.webp",
           "date": "December 03, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "मदर क्वीन्स इंग्लिश स्कूलच्या मंथन पास्ते, रेहान दुर्वेश यांची विभागीय कॅरम स्पर्धेसाठी निवड",
+          "link": "https://kokansadlive.com/sports/mother-queens-english-school-manthan-paste-rehan-durvesh-selected-for-divisional-carrom-competition/36706",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36706_pic_20261204.1325.webp",
+          "date": "13:22"
+        },
+        {
           "title": "Sindhudurg Inter-School Karate Championship : परुळे हायस्कूलमध्ये तिसरी आंतरशालेय कराटे स्पर्धा उत्साहात",
           "link": "https://kokansadlive.com/sports/parule-inter-school-karate-championship-sindhudurg/36688",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36688_pic_20261203.2010.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/the-excitement-of-the-legends-cup-returns-to-dodamarg-taluka/36567",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36567_pic_20261201.1338.webp",
           "date": "Dec 1"
-        },
-        {
-          "title": "Sindhudurg Cricket Team Selection Trials : मुलांच्या खुल्या गटातील लेदरबॉल क्रिकेट संघाची २ डिसेंबरला निवड चाचणी",
-          "link": "https://kokansadlive.com/sports/sindhudurg-cricket-team-selection-trials-sawantwadi-december-2-2026/36540",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36540_pic_20261130.2003.webp",
-          "date": "Nov 30"
         }
       ]
     },
