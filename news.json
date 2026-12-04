@@ -1,5 +1,5 @@
 {
-  "updated_at": "04 Dec 2026, 03:30 PM",
+  "updated_at": "04 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "RBI Repo Rate Hike : रेपो दरात ०.५० टक्के वाढ झाली तर होमलोनचा EMI किती वाढणार? वाचा सविस्तर",
+          "link": "https://kokansadlive.com/national-international/rbi-repo-rate-hike-home-loan-emi-increase-50-lakh-loan/36747",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36747_pic_20261204.2104.webp",
+          "date": "20:58"
+        },
+        {
           "title": "Goa Compressed Biogas Policy : शेण आणि शेतीच्या कचऱ्यातून मिळणार ऊर्जा, गोव्यात उभारणार ५ मोठे बायोगॅस प्रकल्प",
           "link": "https://kokansadlive.com/national-international/goa-compressed-biogas-policy-5-biogas-plants-subsidy/36614",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36614_pic_20261202.1501.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/goa-assembly-election-2027-congress-150-ticket-applications-girish-chodankar/36561",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36561_pic_20261201.1246.webp",
           "date": "Dec 1"
-        },
-        {
-          "title": "Thiruparankundram Deepam : १६० वर्षांनंतर थिरुपरंकुंद्रम टेकडीवर प्रज्वलित झाला कार्तिगई दीपम",
-          "link": "https://kokansadlive.com/national-international/thiruparankundram-deepam-lit-after-160-years-supreme-court-order/36550",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36550_pic_20261130.2120.webp",
-          "date": "Nov 30"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "वनस्पती उद्यान पर्यटन वाढीसाठी महत्त्वाचा टप्पा ठरेल : डॉ. अपुर्वा बासूर",
+      "link": "https://www.youtube.com/watch?v=TOAb7t4WHmc",
+      "image": "https://i.ytimg.com/vi/TOAb7t4WHmc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "चविष्ट आणि ताज्या माशांसाठी ग्राहकांची पहिली पसंती 'पॉल सी'",
       "link": "https://www.youtube.com/watch?v=yeZasb0r3ho",
       "image": "https://i.ytimg.com/vi/yeZasb0r3ho/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "वेंगुर्ल्यात शिवसेना नं १ करणार : संजू परब",
       "link": "https://www.youtube.com/watch?v=n2Un3XwoTmE",
       "image": "https://i.ytimg.com/vi/n2Un3XwoTmE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नागरिकांना त्रास न होता रस्त्याचे काम पूर्ण करा",
-      "link": "https://www.youtube.com/watch?v=NoSc9BE-wcQ",
-      "image": "https://i.ytimg.com/vi/NoSc9BE-wcQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
