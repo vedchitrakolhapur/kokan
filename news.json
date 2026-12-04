@@ -1,9 +1,15 @@
 {
-  "updated_at": "04 Dec 2026, 06:30 AM",
+  "updated_at": "04 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "CM Baliraja Shet Panand Road Scheme : मुख्यमंत्री बळीराजा शेत-पाणंद रस्ते योजनेला सिंधुदुर्गात प्रारंभ",
+          "link": "https://kokansadlive.com/kokan/cm-baliraja-shet-panand-road-scheme-sindhudurg-nitesh-rane/36698",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36698_pic_20261204.1211.webp",
+          "date": "December 04, 2026"
+        },
         {
           "title": "Konkan First Botanical Garden : आचिर्णेत कोकणातील पहिल्या वनस्पती उद्यानाचे भूमिपूजन",
           "link": "https://kokansadlive.com/kokan/konkan-first-botanical-garden-achirne-vaibhavwadi/36697",
@@ -176,12 +182,6 @@
           "title": "Sawantwadi News : सावंतवाडी नगरपरिषदेला डीपीडीसीचा सुमारे ६.६० कोटींचा निधी",
           "link": "https://kokansadlive.com/kokan/sawantwadi-municipality-rs-6-59-crore-development-fund-seva-doot-campaign/36659",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36659_pic_20261203.1627.webp",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "Sakhari Nate Fish Jetty : राजापुरातील साखरी नाटे जेटीचे काम अर्धवटच",
-          "link": "https://kokansadlive.com/kokan/sakhari-nate-fish-jetty-rs-118-crore-project-stalled-rajapur/36658",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36658_pic_20261203.1616.webp",
           "date": "December 03, 2026"
         }
       ]
