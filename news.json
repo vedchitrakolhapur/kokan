@@ -1,5 +1,5 @@
 {
-  "updated_at": "04 Dec 2026, 04:45 AM",
+  "updated_at": "04 Dec 2026, 05:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "तेजस एक्सप्रेस उशिराचे रडगाणे सुरूच",
+      "link": "https://www.youtube.com/watch?v=cqw-aVwa_FI",
+      "image": "https://i.ytimg.com/vi/cqw-aVwa_FI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सामान्य कार्यकर्त्यांपासून उपसभापतीपर्यंत | उपसभापती सचिन देसाई वाढदिवस विशेष",
       "link": "https://www.youtube.com/watch?v=hK8SmxLASa0",
       "image": "https://i.ytimg.com/vi/hK8SmxLASa0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "हापूसच्या नावावरून आता थेट न्यायालयीन लढाईचे संकेत",
       "link": "https://www.youtube.com/watch?v=BMqL1-MfZpU",
       "image": "https://i.ytimg.com/vi/BMqL1-MfZpU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नगराध्यक्ष संदेश पारकरांकडून नमो गार्डनची पाहणी",
-      "link": "https://www.youtube.com/watch?v=fwli0TyKWTA",
-      "image": "https://i.ytimg.com/vi/fwli0TyKWTA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
