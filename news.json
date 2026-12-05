@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 06:45 AM",
+  "updated_at": "05 Dec 2026, 07:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "जनता दरबारात तळवडे गावातील विविध समस्यांचे निवेदन",
+          "link": "https://kokansadlive.com/kokan/talwade-village-issues-nitesh-rane-janata-darbar-devgad/36751",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36751_pic_20261205.1225.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "Sindhudurg News : संकट काळात जन्मलेल्या ‘अद्वैत’च्या आगमनाला प्रशासनाकडून मायेची जोड",
           "link": "https://kokansadlive.com/kokan/sindhudurg-collector-names-newborn-baby-advait-sawantwadi-shelter-home/36748",
@@ -176,12 +182,6 @@
           "title": "शरद पवारांच्या निर्णयासोबत ठामपणे राहणार",
           "link": "https://kokansadlive.com/kokan/sharad-pawar-support-amit-samant-prasad-rege-sindhudurg-ncp-kudal/36715",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36715_pic_20261204.1710.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "Lokshahi Din December 2026 : ७ डिसेंबर रोजी लोकशाही दिन",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-lokshahi-din-december-7-2026/36714",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36714_pic_20261204.1531.webp",
           "date": "December 04, 2026"
         }
       ]
