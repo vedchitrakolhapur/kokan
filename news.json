@@ -1,5 +1,5 @@
 {
-  "updated_at": "05 Dec 2026, 01:00 PM",
+  "updated_at": "05 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Thane 180 Crore Investment Scam : सागर कारिवडेकरसह प्रीती आणि सचिन राणेंच्या अडचणीत वाढ",
+          "link": "https://kokansadlive.com/crime/thane-180-crore-investment-scam-preeti-rane-sagar-karivadekar/36774",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36774_pic_20261205.1830.webp",
+          "date": "18:27"
+        },
+        {
           "title": "Goa bike accident : गोव्यातील हरमल येथे दोन दुचाकींची समोरासमोर धडक",
           "link": "https://kokansadlive.com/crime/russian-national-killed-bike-accident-harmal-goa/36763",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36763_pic_20261205.1643.webp",
@@ -436,12 +442,6 @@
           "title": "एस.टी. कंडक्टर मारहाण प्रकरणी निवृत्त लष्करी कर्मचाऱ्याला जामीन",
           "link": "https://kokansadlive.com/crime/retired-army-personnel-granted-bail-in-st-conductor-assault-case-devgad/36723",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36723_pic_20261204.1817.webp",
-          "date": "Dec 4"
-        },
-        {
-          "title": "Mumbai Goa Highway Accident : गणपतीपुळेहून नाशिकला जाताना कशेडी घाटात टाटा नेक्सॉन कार पलटी",
-          "link": "https://kokansadlive.com/crime/kashedi-ghat-tata-nexon-accident-mumbai-goa-highway-four-injured/36708",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36708_pic_20261204.1347.webp",
           "date": "Dec 4"
         }
       ]
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "FREE Medical Camp : ओटवणे येथे ७ डिसेंबरला मोफत कान-नाक-घसा तपासणी शिबिर",
+          "link": "https://kokansadlive.com/health/otavane-free-ent-checkup-health-camp-sawantwadi-december-7-2026/36775",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36775_pic_20261205.1837.webp",
+          "date": "18:32"
+        },
+        {
           "title": "सचिन देसाईंच्या वाढदिवसानिमित्त परुळे येथे शुक्रवारी भव्य रक्तदान शिबिर",
           "link": "https://kokansadlive.com/health/blood-donation-camp-held-parule-on-friday-sachin-desai-birthday/36689",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36689_pic_20261203.2014.webp",
@@ -632,17 +638,17 @@
           "link": "https://kokansadlive.com/health/blood-testing-services-primary-health-centres-sawantwadi-taluka-closed/36132",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36132_pic_20261121.1927.webp",
           "date": "Nov 21"
-        },
-        {
-          "title": "Thyroid Surgery : शासकीय वैद्यकीय महाविद्यालयात थायरॉईड ग्रंथीच्या मोठ्या गलगंडावर यशस्वी शस्त्रक्रिया",
-          "link": "https://kokansadlive.com/health/sindhudurg-government-hospital-successful-thyroid-goitre-surgery/36060",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36060_pic_20261119.1803.webp",
-          "date": "Nov 19"
         }
       ]
     }
   ],
   "youtube": [
+    {
+      "title": "सिंधुदुर्गच्‍या ‘गुरु’ने घडविला देशाचा शिल्पकार | सिंधुदुर्ग आणि डॉ. आंबेडकर यांचे अतूट ऋणानुबंध",
+      "link": "https://www.youtube.com/watch?v=vJymIdyLFjg",
+      "image": "https://i.ytimg.com/vi/vJymIdyLFjg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 06. 12. 2026 | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=9-c3aUADoCA",
@@ -725,12 +731,6 @@
       "title": "वनस्पती उद्यान पर्यटन वाढीसाठी महत्त्वाचा टप्पा ठरेल : डॉ. अपुर्वा बासूर",
       "link": "https://www.youtube.com/watch?v=TOAb7t4WHmc",
       "image": "https://i.ytimg.com/vi/TOAb7t4WHmc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "चविष्ट आणि ताज्या माशांसाठी ग्राहकांची पहिली पसंती 'पॉल सी'",
-      "link": "https://www.youtube.com/watch?v=yeZasb0r3ho",
-      "image": "https://i.ytimg.com/vi/yeZasb0r3ho/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
