@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 02:00 PM",
+  "updated_at": "05 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "शेतपाणंद रस्त्यांसाठी कणकवली तहसीलदार दीक्षांत देशपांडे यांचा पुढाकार",
+          "link": "https://kokansadlive.com/kokan/kankavli-tehsildar-dikshant-deshpande-takes-the-initiative-for-shetpanand-roads/36778",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36778_pic_20261205.1937.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "मदर क्वीन्स इंग्लिश स्कूलच्या उमेझा शेख, नेहल मठकर यांचे वक्तृत्व स्पर्धेत तालुकास्तरावर यश",
           "link": "https://kokansadlive.com/kokan/mother-queens-english-school-sawantwadi-speech-competition-success-umeza-sheikh-nehal-mathkar/36771",
@@ -176,12 +182,6 @@
           "title": "Katkari Housing Project Vengurla : कातकरी समाजासाठी महाराष्ट्रातील पहिलाच शहरी घरकुल प्रकल्प वेंगुर्ल्यात",
           "link": "https://kokansadlive.com/kokan/nitesh-rane-katkari-housing-project-23-houses-vengurla/36730",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36730_pic_20261204.1845.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "दुष्काळजन्य परिस्थितीत तिलारी कालव्याच्या कामामुळे सासोलीत पाणी टंचाई",
-          "link": "https://kokansadlive.com/kokan/tilari-canal-water-shortage-farmers-protest-sasoli-dodamarg/36729",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36729_pic_20261204.1839.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -385,6 +385,18 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "कुडाळ शहरात गुटख्यावर पोलिसांचा छापा",
+          "link": "https://kokansadlive.com/crime/police-raid-on-gutkha-in-kudal-sindhudurg/36779",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36779_pic_20261205.1940.webp",
+          "date": "19:39"
+        },
+        {
+          "title": "शिवापूर कोठेवाडी येथील युवकाची आत्महत्या",
+          "link": "https://kokansadlive.com/crime/shivapur-kothewadi-youth-suicide/36777",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36777_pic_20261205.1933.webp",
+          "date": "19:30"
+        },
+        {
           "title": "Thane 180 Crore Investment Scam : सागर कारिवडेकरसह प्रीती आणि सचिन राणेंच्या अडचणीत वाढ",
           "link": "https://kokansadlive.com/crime/thane-180-crore-investment-scam-preeti-rane-sagar-karivadekar/36774",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36774_pic_20261205.1830.webp",
@@ -430,18 +442,6 @@
           "title": "Sawantwadi Crime : सावंतवाडीत बंद बंगला फोडून चोरी",
           "link": "https://kokansadlive.com/crime/sawantwadi-sarvodaya-nagar-house-burglary-gold-mangalsutra-silver-utensils-stolen/36743",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36743_pic_20261204.2021.webp",
-          "date": "Dec 4"
-        },
-        {
-          "title": "पैसे दुप्पट करण्याच्या आमिषाने पिंगुळीतील नागरिकांची लाखोंची फसवणूक",
-          "link": "https://kokansadlive.com/crime/pinguli-investment-fraud-money-doubling-scheme-vaibhav-naik-kudal/36741",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36741_pic_20261204.2007.webp",
-          "date": "Dec 4"
-        },
-        {
-          "title": "एस.टी. कंडक्टर मारहाण प्रकरणी निवृत्त लष्करी कर्मचाऱ्याला जामीन",
-          "link": "https://kokansadlive.com/crime/retired-army-personnel-granted-bail-in-st-conductor-assault-case-devgad/36723",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36723_pic_20261204.1817.webp",
           "date": "Dec 4"
         }
       ]
