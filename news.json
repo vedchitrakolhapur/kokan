@@ -1,5 +1,5 @@
 {
-  "updated_at": "05 Dec 2026, 06:30 AM",
+  "updated_at": "05 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "सावंतवाडीत गोवा बनावटीच्या दारूची तस्करी उघड",
+          "link": "https://kokansadlive.com/crime/sawantwadi-illegal-goa-liquor-seized-gujarat-man-detained/36750",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36750_pic_20261205.1214.webp",
+          "date": "12:07"
+        },
+        {
           "title": "मध्यरात्री समुद्रात मत्स्यव्यवसाय विभागाची कारवाई",
           "link": "https://kokansadlive.com/crime/devgad-karnataka-trawler-seized-illegal-fishing-maharashtra-waters/36749",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36749_pic_20261205.1148.webp",
@@ -436,12 +442,6 @@
           "title": "Vaibhavwadi JCB Vandalism : एडगाव येथे जेसीबीची अज्ञाताकडून तोडफोड",
           "link": "https://kokansadlive.com/crime/vaibhavwadi-edgaon-jcb-vandalised-unknown-person-damage/36683",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36683_pic_20261203.1941.webp",
-          "date": "Dec 3"
-        },
-        {
-          "title": "Goa Murder Cases : गोव्यात मारहाणीच्या दोन घटनांत दोघांचा मृत्यू; दोन्ही प्रकरणांत खुनाचे गुन्हे दाखल",
-          "link": "https://kokansadlive.com/crime/goa-two-men-die-in-separate-assault-cases-shapora-sakorda/36642",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36642_pic_20261203.1225.webp",
           "date": "Dec 3"
         }
       ]
