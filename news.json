@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 03:00 PM",
+  "updated_at": "05 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi Water Leakage : ऐन दुष्काळात सावंतवाडीत हजारो लिटर पाण्याची नासाडी",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-water-leakage-baherchawada-thousands-litres-wasted/36784",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36784_pic_20261205.2037.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "मांडकी-पालवण कृषी महाविद्यालयामध्ये जागतिक मृदा दिन उत्साहात साजरा",
           "link": "https://kokansadlive.com/kokan/mandki-palvan-agricultural-college-celebrates-world-soil-day-with-enthusiasm/36783",
@@ -176,12 +182,6 @@
           "title": "ShivSena Vengurla : वेंगुर्ल्यात शिवसेनेचे उद्या संघटनात्मक शक्तिप्रदर्शन",
           "link": "https://kokansadlive.com/kokan/shivsena-meet-venugurla-sanju-parab/36736",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36736_pic_20261204.1933.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "शहरात सत्ताधारी पक्षातील गटबाजी उफाळून आलीय : डॉ. जयेंद्र परुळेकर",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-politics-groupism-jayendra-parulekar-raises-questions/36735",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36735_pic_20261204.1927.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पदाच्या मागे न लागता कार्यकर्तृत्वातून पद मिळवा | सचिन देसाईना वाढदिनी नीलेश राणेंचे मार्गदर्शन",
+      "link": "https://www.youtube.com/watch?v=LCKhkAlOi70",
+      "image": "https://i.ytimg.com/vi/LCKhkAlOi70/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कोळंबचा पाणी प्रश्न सोडवणार : आ. निलेश राणे",
       "link": "https://www.youtube.com/watch?v=cBql8hPGl-A",
       "image": "https://i.ytimg.com/vi/cBql8hPGl-A/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सिंधुदुर्गातून चाऱ्याच्या गाड्या कोल्हापूरात",
       "link": "https://www.youtube.com/watch?v=l3CW-eLR43A",
       "image": "https://i.ytimg.com/vi/l3CW-eLR43A/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मतदारसंघ पुनर्रचनेवरून आमदार  निलेश राणेंच मोठं विधान",
-      "link": "https://www.youtube.com/watch?v=69eCHCdaR94",
-      "image": "https://i.ytimg.com/vi/69eCHCdaR94/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
