@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 08:15 AM",
+  "updated_at": "05 Dec 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कुसूरचा वाडिया जत्रोत्सव ७ व ८ डिसेंबरला",
+          "link": "https://kokansadlive.com/kokan/kusur-wadia-jatrotsav-held-on-december-7-and-8/36755",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36755_pic_20261205.1354.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "दोडामार्ग तालुक्यातील ४० लाभार्थ्यांचे निराधार योजनेचे प्रस्ताव मंजूर",
           "link": "https://kokansadlive.com/kokan/dodamarg-40-beneficiaries-approved-sanjay-gandhi-niradhar-shravanbal-scheme/36753",
@@ -176,12 +182,6 @@
           "title": "कुडाळ एमआयडीसीला मिळाली ऊर्जितावस्था : मोहन होडावडेकर",
           "link": "https://kokansadlive.com/kokan/kudal-midc-gets-revival-mohan-hodavadekar/36717",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36717_pic_20261204.1726.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "Sindhudurg Fisheries Development Workshop : मत्स्य व्यवसायाच्या विकासासाठी आधुनिक तंत्रज्ञानाचा स्वीकार करा",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-fisheries-development-workshop-manish-dalvi-nabard/36716",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36716_pic_20261204.1720.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Devgad News : जामसंडे येथे विनापरवाना कीटकनाशकांचा मोठा साठा आढळला",
+          "link": "https://kokansadlive.com/crime/devgad-illegal-pesticide-stock-found-jamsande-khakshi-junction/36754",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36754_pic_20261205.1353.webp",
+          "date": "13:48"
+        },
+        {
           "title": "सावंतवाडीत गोवा बनावटीच्या दारूची तस्करी उघड",
           "link": "https://kokansadlive.com/crime/sawantwadi-illegal-goa-liquor-seized-gujarat-man-detained/36750",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36750_pic_20261205.1214.webp",
@@ -436,12 +442,6 @@
           "title": "Shapora Bar Murder Case : शापोरा येथील बारमध्‍ये पत्ते खेळताना रक्‍तरंजित थरार",
           "link": "https://kokansadlive.com/crime/shapora-goa-bar-fight-murder-case-card-game-dispute/36691",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36691_pic_20261203.2039.webp",
-          "date": "Dec 3"
-        },
-        {
-          "title": "Vaibhavwadi JCB Vandalism : एडगाव येथे जेसीबीची अज्ञाताकडून तोडफोड",
-          "link": "https://kokansadlive.com/crime/vaibhavwadi-edgaon-jcb-vandalised-unknown-person-damage/36683",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36683_pic_20261203.1941.webp",
           "date": "Dec 3"
         }
       ]
