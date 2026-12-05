@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 10:00 AM",
+  "updated_at": "05 Dec 2026, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "श्री दत्तगुरू एजन्सीजच्या एम. जी. एल. गॅस पंपाचे उद्घाटन",
+          "link": "https://kokansadlive.com/kokan/mgl-gas-pump-inaugurated-vihur-murud-janjira-subhash-desai/36761",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36761_pic_20261205.1543.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "चिपळूणच्या खाऱ्या पाण्यावर दुबईत उपाय शोधण्याचे प्रयत्न",
           "link": "https://kokansadlive.com/kokan/chiplun-salty-water-problem-dubai-desalination-technology-umesh-sakpal/36759",
@@ -176,12 +182,6 @@
           "title": "Ek Ghas Charyacha Campaign Sindhudurg : दुष्काळग्रस्त पशुधनासाठी सिंधुदुर्गातून मदतीचा हात",
           "link": "https://kokansadlive.com/kokan/nitesh-rane-ek-ghas-charyacha-campaign-sindhudurg/36721",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36721_pic_20261204.1808.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "डामरे येथे ९ डिसेंबरला श्री गांगो देवी अनभवानीचा जत्रोत्सव",
-          "link": "https://kokansadlive.com/kokan/damre-shri-gango-devi-anubhavani-jatra-utsav-december-9/36720",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36720_pic_20261204.1804.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -385,7 +385,7 @@
       "name": "क्राईम",
       "items": [
         {
-          "title": "Banned gutkha seized : प्रतिबंधित गुटखा-पानमसाल्याचा साठा जप्त",
+          "title": "Banned gutkha seized : अवैध गुटखा-पानमसाल्याचा साठा जप्त",
           "link": "https://kokansadlive.com/crime/chiplun-banned-gutkha-pan-masala-seized-fda-raid/36760",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36760_pic_20261205.1528.webp",
           "date": "15:23"
