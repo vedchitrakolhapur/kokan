@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 02:30 PM",
+  "updated_at": "05 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Rajapur Bridge Collapse : तळगाव येथे जीर्ण साकव कोसळून दोन विद्यार्थी जखमी",
+          "link": "https://kokansadlive.com/kokan/rajapur-talgaon-iron-bridge-collapse-two-students-injured/36780",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36780_pic_20261205.2009.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "शेतपाणंद रस्त्यांसाठी कणकवली तहसीलदार दीक्षांत देशपांडे यांचा पुढाकार",
           "link": "https://kokansadlive.com/kokan/kankavli-tehsildar-dikshant-deshpande-takes-the-initiative-for-shetpanand-roads/36778",
@@ -176,12 +182,6 @@
           "title": "देवगड तालुका रिक्षा चालक-मालक सेवा संघाच्या अध्यक्षपदी सुहास वाडेकर",
           "link": "https://kokansadlive.com/kokan/suhas-wadekar-appointed-president-devgad-taluka-rickshaw-drivers-owners-service-association/36731",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36731_pic_20261204.1848.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "Katkari Housing Project Vengurla : कातकरी समाजासाठी महाराष्ट्रातील पहिलाच शहरी घरकुल प्रकल्प वेंगुर्ल्यात",
-          "link": "https://kokansadlive.com/kokan/nitesh-rane-katkari-housing-project-23-houses-vengurla/36730",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36730_pic_20261204.1845.webp",
           "date": "December 04, 2026"
         }
       ]
