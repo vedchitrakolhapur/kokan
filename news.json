@@ -1,5 +1,5 @@
 {
-  "updated_at": "05 Dec 2026, 06:15 AM",
+  "updated_at": "05 Dec 2026, 06:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "मध्यरात्री समुद्रात मत्स्यव्यवसाय विभागाची कारवाई",
+          "link": "https://kokansadlive.com/crime/devgad-karnataka-trawler-seized-illegal-fishing-maharashtra-waters/36749",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36749_pic_20261205.1148.webp",
+          "date": "11:42"
+        },
+        {
           "title": "Sawantwadi Crime : सावंतवाडीत बंद बंगला फोडून चोरी",
           "link": "https://kokansadlive.com/crime/sawantwadi-sarvodaya-nagar-house-burglary-gold-mangalsutra-silver-utensils-stolen/36743",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36743_pic_20261204.2021.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/goa-two-men-die-in-separate-assault-cases-shapora-sakorda/36642",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36642_pic_20261203.1225.webp",
           "date": "Dec 3"
-        },
-        {
-          "title": "जामसंडेत एसटी वाहकाला दगडाने मारहाण",
-          "link": "https://kokansadlive.com/crime/st-bus-conductor-assaulted-with-a-stone-in-jamsande/36638",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36638_pic_20261202.2115.webp",
-          "date": "Dec 2"
         }
       ]
     },
