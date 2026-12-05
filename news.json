@@ -1,5 +1,5 @@
 {
-  "updated_at": "05 Dec 2026, 02:15 PM",
+  "updated_at": "05 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "‘उंटावरून शेळ्या हाकू नका’ | बांधकाम विभागाला सदस्यांचा दम",
+      "link": "https://www.youtube.com/watch?v=HLChq5oiowI",
+      "image": "https://i.ytimg.com/vi/HLChq5oiowI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सहा महिने उलटले, तरी २७९ शाळांतील विद्यार्थ्यांना दुसरा गणवेश नाही",
+      "link": "https://www.youtube.com/watch?v=wgZkD6mMCFg",
+      "image": "https://i.ytimg.com/vi/wgZkD6mMCFg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "तब्बल ३२ लाखांचा मुद्देमाल जप्त | बेकायदा दारू वाहतूक",
       "link": "https://www.youtube.com/watch?v=oH3G1ZPv0Z4",
       "image": "https://i.ytimg.com/vi/oH3G1ZPv0Z4/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "जलस्रोतांजवळच्या दुर्घटना रोखण्यासाठी कार्यशाळा...",
       "link": "https://www.youtube.com/watch?v=j0AB4c4xNZk",
       "image": "https://i.ytimg.com/vi/j0AB4c4xNZk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कुडाळमध्ये ‘येता’ चा आमदार निलेश राणेंच्या हस्ते शुभारंभ",
-      "link": "https://www.youtube.com/watch?v=Cy0pEMEHoe0",
-      "image": "https://i.ytimg.com/vi/Cy0pEMEHoe0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नगरपंचायतीचा जनता दरबार दहा मिनीटात उरकला..",
-      "link": "https://www.youtube.com/watch?v=sLBGAdgxA88",
-      "image": "https://i.ytimg.com/vi/sLBGAdgxA88/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
