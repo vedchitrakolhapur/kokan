@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 11:15 AM",
+  "updated_at": "05 Dec 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg news : सिंधुदुर्गातील बांधकाम कामगारांना मोठा दिलासा",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-construction-workers-pending-applications-cleared-welfare-schemes/36764",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36764_pic_20261205.1654.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "श्री दत्तगुरू एजन्सीजच्या एम. जी. एल. गॅस पंपाचे उद्घाटन",
           "link": "https://kokansadlive.com/kokan/mgl-gas-pump-inaugurated-vihur-murud-janjira-subhash-desai/36761",
@@ -176,12 +182,6 @@
           "title": "Sawantwadi News : नाणोस पुलाच्या कामासाठी पंचायत समितीत जितेंद्र गावकर आक्रमक",
           "link": "https://kokansadlive.com/kokan/nanos-bridge-issue-jitendra-gavkar-hunger-strike-warning/36722",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36722_pic_20261204.1815.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "Ek Ghas Charyacha Campaign Sindhudurg : दुष्काळग्रस्त पशुधनासाठी सिंधुदुर्गातून मदतीचा हात",
-          "link": "https://kokansadlive.com/kokan/nitesh-rane-ek-ghas-charyacha-campaign-sindhudurg/36721",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36721_pic_20261204.1808.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 06. 12. 2026 | Kokansad Live",
+      "link": "https://www.youtube.com/watch?v=9-c3aUADoCA",
+      "image": "https://i.ytimg.com/vi/9-c3aUADoCA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सावंतवाडीत खाद्य महोत्सव : मोहिनी मडगावकर",
       "link": "https://www.youtube.com/watch?v=4ZEb8-xPYIo",
       "image": "https://i.ytimg.com/vi/4ZEb8-xPYIo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "चविष्ट आणि ताज्या माशांसाठी ग्राहकांची पहिली पसंती 'पॉल सी'",
       "link": "https://www.youtube.com/watch?v=yeZasb0r3ho",
       "image": "https://i.ytimg.com/vi/yeZasb0r3ho/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "लोकशाहीची हत्या नव्हे तर... | नितेश राणे मुद्यावर बोलले",
-      "link": "https://www.youtube.com/watch?v=Z9aKqpSEom4",
-      "image": "https://i.ytimg.com/vi/Z9aKqpSEom4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
