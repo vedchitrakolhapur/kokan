@@ -1,9 +1,15 @@
 {
-  "updated_at": "05 Dec 2026, 03:30 PM",
+  "updated_at": "05 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Dr. Babasaheb Ambedkar Sawantwadi Visit : वकील म्हणून डॉ. बाबासाहेब आंबेडकर सावंतवाडीत आले!",
+          "link": "https://kokansadlive.com/kokan/dr-babasaheb-ambedkar-historic-visit-sawantwadi-1935/36787",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36787_pic_20261205.2106.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "Sawantwadi Water Leakage : ऐन दुष्काळात सावंतवाडीत हजारो लिटर पाण्याची नासाडी",
           "link": "https://kokansadlive.com/kokan/sawantwadi-water-leakage-baherchawada-thousands-litres-wasted/36784",
@@ -176,12 +182,6 @@
           "title": "लोककला महोत्सवाच्या निमित्ताने मराठी भाषावृद्धी उपक्रमांतर्गत विविध स्पर्धा",
           "link": "https://kokansadlive.com/kokan/various-competitions-marathi-language-promotion-initiative-folk-art-festival-chiplun/36737",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36737_pic_20261204.1939.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "ShivSena Vengurla : वेंगुर्ल्यात शिवसेनेचे उद्या संघटनात्मक शक्तिप्रदर्शन",
-          "link": "https://kokansadlive.com/kokan/shivsena-meet-venugurla-sanju-parab/36736",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36736_pic_20261204.1933.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कुडाळ MIDC प्रगतीच्या मार्गावर | रेन वॉटर हार्वेस्टिंगची मागणी...",
+      "link": "https://www.youtube.com/watch?v=1LHXnC8V6kk",
+      "image": "https://i.ytimg.com/vi/1LHXnC8V6kk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पदाच्या मागे न लागता कार्यकर्तृत्वातून पद मिळवा | सचिन देसाईना वाढदिनी नीलेश राणेंचे मार्गदर्शन",
       "link": "https://www.youtube.com/watch?v=LCKhkAlOi70",
       "image": "https://i.ytimg.com/vi/LCKhkAlOi70/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कातकऱ्यांसाठी पहिलाच शहरी घरकुल प्रकल्प वेंगुर्ल्यात",
       "link": "https://www.youtube.com/watch?v=jpAQvfcP8-4",
       "image": "https://i.ytimg.com/vi/jpAQvfcP8-4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गातून चाऱ्याच्या गाड्या कोल्हापूरात",
-      "link": "https://www.youtube.com/watch?v=l3CW-eLR43A",
-      "image": "https://i.ytimg.com/vi/l3CW-eLR43A/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
