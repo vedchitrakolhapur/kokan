@@ -1,9 +1,27 @@
 {
-  "updated_at": "05 Dec 2026, 02:45 PM",
+  "updated_at": "05 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मांडकी-पालवण कृषी महाविद्यालयामध्ये जागतिक मृदा दिन उत्साहात साजरा",
+          "link": "https://kokansadlive.com/kokan/mandki-palvan-agricultural-college-celebrates-world-soil-day-with-enthusiasm/36783",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36783_pic_20261205.2029.webp",
+          "date": "December 05, 2026"
+        },
+        {
+          "title": "पोलीस स्टेशनसमोरील १३.९५ गुंठे जागा कुडाळ नगरपंचायतीच्या ताब्यात",
+          "link": "https://kokansadlive.com/kokan/police-station-13-95-gunta-land-handed-over-to-kudal-nagarpanchayat/36782",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36782_pic_20261205.2024.webp",
+          "date": "December 05, 2026"
+        },
+        {
+          "title": "Sawantwadi Moti Talav : प्रकाशाने उजळला बापूसाहेब महाराज पुतळा परिसर",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-lake-beautification-bapusaheb-maharaj-statue-lighting/36781",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36781_pic_20261205.2017.webp",
+          "date": "December 05, 2026"
+        },
         {
           "title": "Rajapur Bridge Collapse : तळगाव येथे जीर्ण साकव कोसळून दोन विद्यार्थी जखमी",
           "link": "https://kokansadlive.com/kokan/rajapur-talgaon-iron-bridge-collapse-two-students-injured/36780",
@@ -164,24 +182,6 @@
           "title": "शहरात सत्ताधारी पक्षातील गटबाजी उफाळून आलीय : डॉ. जयेंद्र परुळेकर",
           "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-politics-groupism-jayendra-parulekar-raises-questions/36735",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36735_pic_20261204.1927.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "सावंतवाडीत २५ ते २७ डिसेंबरदरम्यान खाद्य महोत्सवाचे आयोजन",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-food-festival-december-25-27/36734",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36734_pic_20261204.1923.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "CM Matsya Sampada Yojana : कोकणातील तरुणांसाठी मत्स्यव्यवसायातून रोजगार व उद्योजकतेच्या नव्या संधी : किरण वाघमारे",
-          "link": "https://kokansadlive.com/kokan/cm-matsya-sampada-yojana-awareness-campaign-devgad-250-students/36733",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36733_pic_20261204.1920.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "देवगड तालुका रिक्षा चालक-मालक सेवा संघाच्या अध्यक्षपदी सुहास वाडेकर",
-          "link": "https://kokansadlive.com/kokan/suhas-wadekar-appointed-president-devgad-taluka-rickshaw-drivers-owners-service-association/36731",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36731_pic_20261204.1848.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "कोळंबचा पाणी प्रश्न सोडवणार : आ. निलेश राणे",
+      "link": "https://www.youtube.com/watch?v=cBql8hPGl-A",
+      "image": "https://i.ytimg.com/vi/cBql8hPGl-A/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "देवगडच्या समुद्रात मध्यरात्री मत्स्यव्यवसाय विभागाची कारवाई",
+      "link": "https://www.youtube.com/watch?v=5f3udJafQCY",
+      "image": "https://i.ytimg.com/vi/5f3udJafQCY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कणकवली शहराच्या पर्यटनातला लागणार चार चांद",
+      "link": "https://www.youtube.com/watch?v=tp-2QmtOcNw",
+      "image": "https://i.ytimg.com/vi/tp-2QmtOcNw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "‘उंटावरून शेळ्या हाकू नका’ | बांधकाम विभागाला सदस्यांचा दम",
       "link": "https://www.youtube.com/watch?v=HLChq5oiowI",
       "image": "https://i.ytimg.com/vi/HLChq5oiowI/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "मतदारसंघ पुनर्रचनेवरून आमदार  निलेश राणेंच मोठं विधान",
       "link": "https://www.youtube.com/watch?v=69eCHCdaR94",
       "image": "https://i.ytimg.com/vi/69eCHCdaR94/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "लोकांची तोंड आंबट होतील | निलेश राणेंनी कोणाला काढला चिमटा..?",
-      "link": "https://www.youtube.com/watch?v=m7V1mYRvrBs",
-      "image": "https://i.ytimg.com/vi/m7V1mYRvrBs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सावंतवाडीत भरते 'राजा'ची जत्रा",
-      "link": "https://www.youtube.com/watch?v=-E9Iisq2Coc",
-      "image": "https://i.ytimg.com/vi/-E9Iisq2Coc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जलस्रोतांजवळच्या दुर्घटना रोखण्यासाठी कार्यशाळा...",
-      "link": "https://www.youtube.com/watch?v=j0AB4c4xNZk",
-      "image": "https://i.ytimg.com/vi/j0AB4c4xNZk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
