@@ -1,5 +1,5 @@
 {
-  "updated_at": "05 Dec 2026, 10:45 AM",
+  "updated_at": "05 Dec 2026, 11:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सावंतवाडीत खाद्य महोत्सव : मोहिनी मडगावकर",
+      "link": "https://www.youtube.com/watch?v=4ZEb8-xPYIo",
+      "image": "https://i.ytimg.com/vi/4ZEb8-xPYIo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "दुष्काळजन्य परिस्थितीत तिलारी कालव्याच्या कामामुळे सासोलीत पाणी टंचाई..?",
       "link": "https://www.youtube.com/watch?v=C9cSVA4uLZI",
       "image": "https://i.ytimg.com/vi/C9cSVA4uLZI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "लोकशाहीची हत्या नव्हे तर... | नितेश राणे मुद्यावर बोलले",
       "link": "https://www.youtube.com/watch?v=Z9aKqpSEom4",
       "image": "https://i.ytimg.com/vi/Z9aKqpSEom4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ही भाषा माझ्याकडे चालत नाही | पालकमंत्र्यांची अधिका-यांना तंबी",
-      "link": "https://www.youtube.com/watch?v=_l56Qn6q7hQ",
-      "image": "https://i.ytimg.com/vi/_l56Qn6q7hQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
