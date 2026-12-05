@@ -1,5 +1,5 @@
 {
-  "updated_at": "05 Dec 2026, 10:30 AM",
+  "updated_at": "05 Dec 2026, 10:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Goa-made liquor seized : सिंधुदुर्गातून गोवा बनावटीच्या दारूची राजापुरात वाहतूक",
+          "link": "https://kokansadlive.com/crime/goa-liquor-transport-sindhudurg-rajapur-police-seizure/36762",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36762_pic_20261205.1613.webp",
+          "date": "15:46"
+        },
+        {
           "title": "Banned gutkha seized : अवैध गुटखा-पानमसाल्याचा साठा जप्त",
           "link": "https://kokansadlive.com/crime/chiplun-banned-gutkha-pan-masala-seized-fda-raid/36760",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36760_pic_20261205.1528.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/devgad-st-bus-conductor-assaulted-stone-attack-khakshi-titha/36699",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36699_pic_20261204.1217.webp",
           "date": "Dec 4"
-        },
-        {
-          "title": "Russian National Found Dead : तालुक्यात आढळला रशियन नागरिकाचा मृतदेह",
-          "link": "https://kokansadlive.com/crime/russian-national-found-dead-aronda-homestay-sawantwadi/36692",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36692_pic_20261203.2045.webp",
-          "date": "Dec 3"
         }
       ]
     },
