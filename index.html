@@ -934,19 +934,23 @@
 
     // Share App & Rate App
     function shareApp() {
-      closeDrawer();
-      const shareData = {
-        title: 'Kokansad Live app',
-        text: 'कोकणातील ताज्या बातम्या, LIVE TV आणि दैनिक कोकणसाद ई-पेपरसाठी Kokansad Live App आजच install करून घ्या ..',
-        url: PLAY_STORE_URL
-      };
-      if (navigator.share) {
-        navigator.share(shareData).catch(() => {});
-      } else if (navigator.clipboard) {
-        navigator.clipboard.writeText(PLAY_STORE_URL);
-        alert('Play Store लिंक कॉपी झाली आहे!');
-      }
-    }
+  closeDrawer();
+
+  const shareMessage =
+    '*ताज्या बातम्या, LIVE TV आणि E - पेपरसाठी Kokansad Live App आजच install करा*\n' +
+    '👉' + PLAY_STORE_URL;
+
+  if (navigator.share) {
+    navigator.share({
+      title: 'Kokansad Live app',
+      text: shareMessage
+    }).catch(() => {});
+  } else if (navigator.clipboard) {
+    navigator.clipboard.writeText(shareMessage)
+      .then(() => alert('शेअर मेसेज कॉपी झाला आहे!'))
+      .catch(() => {});
+  }
+}
 
     function rateApp() {
       closeDrawer();
