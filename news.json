@@ -1,5 +1,5 @@
 {
-  "updated_at": "05 Dec 2026, 12:00 PM",
+  "updated_at": "05 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -190,6 +190,12 @@
       "name": "लक्ष्यवेधी",
       "items": [
         {
+          "title": "Dr. Babasaheb Ambedkar : सिंधुदुर्गच्‍या ‘गुरु’ने घडविला देशाचा शिल्पकार!",
+          "link": "https://kokansadlive.com/lakshavedi/dr-babasaheb-ambedkar-guru-krishna-arjun-keluskar-sindhudurg/36768",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36768_pic_20261205.1742.webp",
+          "date": "17:33"
+        },
+        {
           "title": "Indian Navy Day 2026 : ‘सिंधुदुर्ग’च्या इतिहासात आजच्या नौदलाचं गुपित",
           "link": "https://kokansadlive.com/lakshavedi/indian-navy-day-shivaji-maharaj-sindhudurg-fort-maratha-navy-history/36700",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36700_pic_20261204.1243.webp",
@@ -242,12 +248,6 @@
           "link": "https://kokansadlive.com/lakshavedi/ahmednagar-drought-fisheries-fishermen-relief-nitesh-rane/35621",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35621_pic_20261104.2011.webp",
           "date": "Nov 4"
-        },
-        {
-          "title": "Sindhudurg Bank : संकटांच्या कातळावर विकासाची पालवी !",
-          "link": "https://kokansadlive.com/lakshavedi/luck-changed-with-financial-help-from-sindhudurg-bank/35510",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35510_pic_20261102.1144.webp",
-          "date": "Nov 2"
         }
       ]
     },
