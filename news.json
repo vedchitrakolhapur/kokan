@@ -1,9 +1,15 @@
 {
-  "updated_at": "06 Dec 2026, 09:45 AM",
+  "updated_at": "06 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "शिक्षक चंद्रकांत सावंत यांनी दोन विद्यार्थीनींना घेतलं दत्तक",
+          "link": "https://kokansadlive.com/kokan/shikshak-chandrakant-sawant-adopts-two-girl-students/36794",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36794_pic_20261206.1515.webp",
+          "date": "December 06, 2026"
+        },
         {
           "title": "दोडामार्ग तालुका क्रीडा संकुल मैदानाचा प्रश्न लागणार मार्गी",
           "link": "https://kokansadlive.com/kokan/the-issue-regarding-the-dodamarg-taluka-sports-complex-ground-is-set-to-be-resolved/36793",
@@ -176,12 +182,6 @@
           "title": "अग्निशमन केंद्र अधिक सक्षम, सुसज्ज करण्यासाठी प्रयत्नशील राहणार",
           "link": "https://kokansadlive.com/kokan/kherdi-fire-station-inspection-shekhar-nikam-chiplun-fire-safety-facilities/36745",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36745_pic_20261204.2045.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "chiplun News : चिपळूणच्या पूरसंरक्षणासाठी २० कोटींची भिंत",
-          "link": "https://kokansadlive.com/kokan/chiplun-wangde-mohalla-20-crore-flood-protection-wall-foundation-shekhar-nikam/36744",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36744_pic_20261204.2036.webp",
           "date": "December 04, 2026"
         }
       ]
@@ -644,7 +644,7 @@
   ],
   "youtube": [
     {
-      "title": "हायड्रोफॉइल ‘देवयान’ बोटीचे लोकार्पण",
+      "title": "गेट वे ऑफ इंडियाला 'देवयान' च लोकार्पण",
       "link": "https://www.youtube.com/watch?v=6pizA70iUEA",
       "image": "https://i.ytimg.com/vi/6pizA70iUEA/hqdefault.jpg",
       "date": "YouTube Video"
