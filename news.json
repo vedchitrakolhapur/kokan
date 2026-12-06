@@ -1,5 +1,5 @@
 {
-  "updated_at": "06 Dec 2026, 03:00 PM",
+  "updated_at": "06 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "२६ बालवैज्ञानिकांची 'नासा' भरारी",
+      "link": "https://www.youtube.com/watch?v=2rsjd3vk7wI",
+      "image": "https://i.ytimg.com/vi/2rsjd3vk7wI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "ठाकरे शिवसेनेला राणेंचा धक्का",
       "link": "https://www.youtube.com/watch?v=7V0E9R8C1hQ",
       "image": "https://i.ytimg.com/vi/7V0E9R8C1hQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "महिला आरक्षण , डिलिमिटेशनमुळे महिला धोरणकर्ती बनणार",
       "link": "https://www.youtube.com/watch?v=ni706CmDs78",
       "image": "https://i.ytimg.com/vi/ni706CmDs78/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गच्‍या ‘गुरु’ने घडविला देशाचा शिल्पकार | सिंधुदुर्ग आणि डॉ. आंबेडकर यांचे अतूट ऋणानुबंध",
-      "link": "https://www.youtube.com/watch?v=vJymIdyLFjg",
-      "image": "https://i.ytimg.com/vi/vJymIdyLFjg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
