@@ -1,5 +1,5 @@
 {
-  "updated_at": "06 Dec 2026, 10:45 AM",
+  "updated_at": "06 Dec 2026, 11:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मच्छीमारांचे एक इंचही नुकसान होऊ देणार नाही",
+      "link": "https://www.youtube.com/watch?v=k3x_Y_Up7bQ",
+      "image": "https://i.ytimg.com/vi/k3x_Y_Up7bQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मतदारसंघांची संख्या वाढल्यास लोकांना खऱ्या अर्थाने न्याय",
       "link": "https://www.youtube.com/watch?v=2FKuDg-PAbg",
       "image": "https://i.ytimg.com/vi/2FKuDg-PAbg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "‘उंटावरून शेळ्या हाकू नका’ | बांधकाम विभागाला सदस्यांचा दम",
       "link": "https://www.youtube.com/watch?v=HLChq5oiowI",
       "image": "https://i.ytimg.com/vi/HLChq5oiowI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सहा महिने उलटले, तरी २७९ शाळांतील विद्यार्थ्यांना दुसरा गणवेश नाही",
-      "link": "https://www.youtube.com/watch?v=wgZkD6mMCFg",
-      "image": "https://i.ytimg.com/vi/wgZkD6mMCFg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
