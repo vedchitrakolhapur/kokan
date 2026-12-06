@@ -1,9 +1,21 @@
 {
-  "updated_at": "06 Dec 2026, 01:45 PM",
+  "updated_at": "06 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "जि. प. चे माजी उपाध्यक्ष विठ्ठलराव नाईकधुरे यांचं निधन",
+          "link": "https://kokansadlive.com/kokan/j-p-che-vitthalrao-naikdhure-yancham-nidhan/36802",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36802_pic_20261206.1928.webp",
+          "date": "December 06, 2026"
+        },
+        {
+          "title": "हापूस जीआयच्या संरक्षणासाठी सर्वोच्च न्यायालयापर्यंत लढा देणार",
+          "link": "https://kokansadlive.com/kokan/hapus-gi-protection-fight-supreme-court/36800",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36800_pic_20261206.1917.webp",
+          "date": "December 06, 2026"
+        },
         {
           "title": "रशियन नागरिकाच्या वास्तव्याची माहिती न दिल्याप्रकरणी गुन्हा दाखल",
           "link": "https://kokansadlive.com/kokan/case-registered-for-not-providing-information-on-russian-citizen-residence/36799",
@@ -170,18 +182,6 @@
           "title": "Ratnagiri News : रत्नागिरीत मुख्यालयी न राहणाऱ्या कर्मचाऱ्यांच्या घरभाडे भत्त्याचा प्रश्न ऐरणीवर",
           "link": "https://kokansadlive.com/kokan/ratnagiri-zilla-parishad-employees-hra-headquarters-residence-issue/36758",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36758_pic_20261205.1510.webp",
-          "date": "December 05, 2026"
-        },
-        {
-          "title": "पदाच्या मागे न लागता कार्यकर्तृत्वातून पद मिळवा",
-          "link": "https://kokansadlive.com/kokan/nilesh-rane-sachin-desai-birthday-celebration-parule-vengurla/36756",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36756_pic_20261205.1452.webp",
-          "date": "December 05, 2026"
-        },
-        {
-          "title": "कुसूरचा वाडिया जत्रोत्सव ७ व ८ डिसेंबरला",
-          "link": "https://kokansadlive.com/kokan/kusur-wadia-jatrotsav-held-on-december-7-and-8/36755",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36755_pic_20261205.1354.webp",
           "date": "December 05, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "आरोंद्याने पटकावले माणगाव क्रिकेट स्पर्धेचं विजेतेपद",
+          "link": "https://kokansadlive.com/sports/arondya-wins-mangaon-cricket-tournament-championship/36801",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36801_pic_20261206.1921.webp",
+          "date": "19:20"
+        },
+        {
           "title": "Deepak Kesarkar : सावंतवाडी, दोडामार्ग, वेंगुर्लेतील तालुका क्रीडांगणे दोन-तीन महिन्यांत पूर्ण क्षमतेने सुरू होणार",
           "link": "https://kokansadlive.com/sports/sawantwadi-dodamarg-vengurla-sports-complex-deepak-kesarkar/36773",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36773_pic_20261205.1825.webp",
@@ -566,12 +572,6 @@
           "title": "Sindhudurg News : सिंधुदुर्गात २ डिसेंबरपासून पश्चिम परिक्षेत्रीय पोलीस क्रीडा स्पर्धां",
           "link": "https://kokansadlive.com/sports/western-regional-police-sports-competitions-from-december-2-in-sindhudurga/36589",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36589_pic_20261201.1833.webp",
-          "date": "Dec 1"
-        },
-        {
-          "title": "International Rapid Rated Chess Tournament : सावंतवाडीच्या दिव्यांका नार्वेकर, बाळकृष्ण पेडणेकरची उत्कृष्ट खेळी",
-          "link": "https://kokansadlive.com/sports/excellent-performance-by-divyanka-narvekar-and-balkrishna-pednekar-from-sawantwadi/36578",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36578_pic_20261201.1643.webp",
           "date": "Dec 1"
         }
       ]
