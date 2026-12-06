@@ -1,5 +1,5 @@
 {
-  "updated_at": "06 Dec 2026, 10:00 AM",
+  "updated_at": "06 Dec 2026, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "ऐन दुष्काळात सावंतवाडीत हजारो लिटर पाण्याची नासाडी",
+      "link": "https://www.youtube.com/watch?v=C7YjlRh9sv0",
+      "image": "https://i.ytimg.com/vi/C7YjlRh9sv0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "गेट वे ऑफ इंडियाला 'देवयान' च लोकार्पण",
       "link": "https://www.youtube.com/watch?v=6pizA70iUEA",
       "image": "https://i.ytimg.com/vi/6pizA70iUEA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "‘अद्वैत’च्या आगमनाला प्रशासनाची मायेची जोड | नाव सुचवलं गोड गोड",
       "link": "https://www.youtube.com/watch?v=e_rQhc5GcNg",
       "image": "https://i.ytimg.com/vi/e_rQhc5GcNg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सावंतवाडीत खाद्य महोत्सव : मोहिनी मडगावकर",
-      "link": "https://www.youtube.com/watch?v=4ZEb8-xPYIo",
-      "image": "https://i.ytimg.com/vi/4ZEb8-xPYIo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
