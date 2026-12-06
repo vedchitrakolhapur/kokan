@@ -1,5 +1,5 @@
 {
-  "updated_at": "06 Dec 2026, 02:45 PM",
+  "updated_at": "06 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "ठाकरे शिवसेनेला राणेंचा धक्का",
+      "link": "https://www.youtube.com/watch?v=7V0E9R8C1hQ",
+      "image": "https://i.ytimg.com/vi/7V0E9R8C1hQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "विद्यार्थिनींचे शैक्षणिक पालकत्व",
+      "link": "https://www.youtube.com/watch?v=dhqubw7G5v8",
+      "image": "https://i.ytimg.com/vi/dhqubw7G5v8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पक्षबांधणी अधिक मजबूत करणार : संजू परब",
       "link": "https://www.youtube.com/watch?v=6gLxOJkCBHc",
       "image": "https://i.ytimg.com/vi/6gLxOJkCBHc/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "सिंधुदुर्गच्‍या ‘गुरु’ने घडविला देशाचा शिल्पकार | सिंधुदुर्ग आणि डॉ. आंबेडकर यांचे अतूट ऋणानुबंध",
       "link": "https://www.youtube.com/watch?v=vJymIdyLFjg",
       "image": "https://i.ytimg.com/vi/vJymIdyLFjg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 06. 12. 2026 | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=9-c3aUADoCA",
-      "image": "https://i.ytimg.com/vi/9-c3aUADoCA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कुडाळ MIDC प्रगतीच्या मार्गावर | रेन वॉटर हार्वेस्टिंगची मागणी...",
-      "link": "https://www.youtube.com/watch?v=1LHXnC8V6kk",
-      "image": "https://i.ytimg.com/vi/1LHXnC8V6kk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
