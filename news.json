@@ -1,13 +1,19 @@
 {
-  "updated_at": "06 Dec 2026, 02:00 PM",
+  "updated_at": "06 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
         {
+          "title": "विज्ञान प्रदर्शनात माधवराव पवार विद्यालयाची बाजी",
+          "link": "https://kokansadlive.com/kokan/madhavrao-pawar-vidyalaya-wins-science-exhibition/36804",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36804_pic_20261206.1944.webp",
+          "date": "December 06, 2026"
+        },
+        {
           "title": "जि. प. चे माजी उपाध्यक्ष विठ्ठलराव नाईकधुरे यांचं निधन",
           "link": "https://kokansadlive.com/kokan/j-p-che-vitthalrao-naikdhure-yancham-nidhan/36802",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36802_pic_20261206.1928.webp",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36802_pic_20261206.1930.webp",
           "date": "December 06, 2026"
         },
         {
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/chiplun-salty-water-problem-dubai-desalination-technology-umesh-sakpal/36759",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36759_pic_20261205.1522.webp",
           "date": "December 05, 2026"
-        },
-        {
-          "title": "Ratnagiri News : रत्नागिरीत मुख्यालयी न राहणाऱ्या कर्मचाऱ्यांच्या घरभाडे भत्त्याचा प्रश्न ऐरणीवर",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-zilla-parishad-employees-hra-headquarters-residence-issue/36758",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36758_pic_20261205.1510.webp",
-          "date": "December 05, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "तळागाळातील तरूण नेतृत्वातूनच स्वामी विवेकानंदांना अभिप्रेत असलेला समर्थ भारत घडेल : डॉ. राहुल कराड",
+          "link": "https://kokansadlive.com/national-international/samarth-bharat-will-be-built-through-grassroots-youth-leadership-as-envisioned-by-swami-vivekananda-dr-rahul-karad/36803",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36803_pic_20261206.1937.webp",
+          "date": "19:35"
+        },
+        {
           "title": "कर्मचाऱ्यांच्या वेतनवाढीलाही प्राधान्य द्यावे",
           "link": "https://kokansadlive.com/national-international/priority-should-also-be-given-to-salary-increases-for-employees/36790",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36790_pic_20261206.1136.webp",
@@ -306,12 +312,6 @@
           "title": "Pramod Sawant Meets PM Modi : मुख्यमंत्री डॉ. प्रमोद सावंत यांची पंतप्रधान मोदींशी भेट",
           "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-meets-pm-modi-amche-goem-viksit-goem-report/36575",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36575_pic_20261201.1542.webp",
-          "date": "Dec 1"
-        },
-        {
-          "title": "India GDP Growth | भारतीय अर्थव्यवस्थेची दमदार झेप",
-          "link": "https://kokansadlive.com/national-international/strong-growth-of-the-indian-economy/36565",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36565_pic_20261201.1326.webp",
           "date": "Dec 1"
         }
       ]
