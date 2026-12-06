@@ -1,9 +1,21 @@
 {
-  "updated_at": "06 Dec 2026, 08:00 AM",
+  "updated_at": "06 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कणकवली शहराचा पाणीपुरवठा खंडित होण्याची शक्यता",
+          "link": "https://kokansadlive.com/kokan/kankavli-city-water-supply-may-be-disrupted/36792",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36792_pic_20261206.1343.webp",
+          "date": "December 06, 2026"
+        },
+        {
+          "title": "कणकवलीत २० डिसेंबरला ऐतिहासिक विजयाचा जल्लोष",
+          "link": "https://kokansadlive.com/kokan/celebrations-of-a-historic-victory-in-kankavli-on-december-20/36791",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36791_pic_20261206.1334.webp",
+          "date": "December 06, 2026"
+        },
         {
           "title": "महापरिनिर्वाण दिनानिमित्त डॉ. बाबासाहेब आंबेडकरांना अभिवादन",
           "link": "https://kokansadlive.com/kokan/paying-tribute-to-dr-babasaheb-ambedkar-on-the-occasion-of-mahaparinirvan-din/36789",
@@ -170,18 +182,6 @@
           "title": "‘उंटावरून शेळ्या हाकू नका’; बांधकाम विभागाला सदस्यांचा दम",
           "link": "https://kokansadlive.com/kokan/sindhudurg-zilla-parishad-road-proposals-15-day-deadline-construction-committee/36742",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36742_pic_20261204.2012.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "मालवणकरांनो पाणी जपून वापरा! दुष्काळी परिस्थितीमुळे 'या' दिवशी पाणीपुरवठा बंद",
-          "link": "https://kokansadlive.com/kokan/malvan-water-supply-closed-monday-thursday-drought-water-shortage/36740",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36740_pic_20261204.2001.webp",
-          "date": "December 04, 2026"
-        },
-        {
-          "title": "जिल्हा परिषदेच्या ५१.७५ कोटींच्या पुनर्सुधारित अंदाजपत्रकाला वित्त समितीची मंजुरी",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-zilla-parishad-budget-revised-51-crore-bhajani-mandals-funding/36739",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36739_pic_20261204.1956.webp",
           "date": "December 04, 2026"
         }
       ]
