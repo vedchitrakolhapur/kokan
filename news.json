@@ -1,9 +1,21 @@
 {
-  "updated_at": "06 Dec 2026, 01:30 PM",
+  "updated_at": "06 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "रशियन नागरिकाच्या वास्तव्याची माहिती न दिल्याप्रकरणी गुन्हा दाखल",
+          "link": "https://kokansadlive.com/kokan/case-registered-for-not-providing-information-on-russian-citizen-residence/36799",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36799_pic_20261206.1912.webp",
+          "date": "December 06, 2026"
+        },
+        {
+          "title": "डॉ. बाबासाहेब आंबेडकरांना नगराध्यक्षांनी केलं अभिवादन",
+          "link": "https://kokansadlive.com/kokan/dr-babasaheb-ambedkar-honored-by-mayor/36798",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36798_pic_20261206.1908.webp",
+          "date": "December 06, 2026"
+        },
         {
           "title": "अधिवेशनाच्या पूर्वसंध्येला मुख्यमंत्र्यांच्या रामगिरी बंगल्यावर चहापानाचा कार्यक्रम",
           "link": "https://kokansadlive.com/kokan/chief-ministers-tea-program-on-eve-of-assembly-session/36797",
@@ -170,18 +182,6 @@
           "title": "कुसूरचा वाडिया जत्रोत्सव ७ व ८ डिसेंबरला",
           "link": "https://kokansadlive.com/kokan/kusur-wadia-jatrotsav-held-on-december-7-and-8/36755",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36755_pic_20261205.1354.webp",
-          "date": "December 05, 2026"
-        },
-        {
-          "title": "दोडामार्ग तालुक्यातील ४० लाभार्थ्यांचे निराधार योजनेचे प्रस्ताव मंजूर",
-          "link": "https://kokansadlive.com/kokan/dodamarg-40-beneficiaries-approved-sanjay-gandhi-niradhar-shravanbal-scheme/36753",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36753_pic_20261205.1250.webp",
-          "date": "December 05, 2026"
-        },
-        {
-          "title": "जनता दरबारात तळवडे गावातील विविध समस्यांचे निवेदन",
-          "link": "https://kokansadlive.com/kokan/talwade-village-issues-nitesh-rane-janata-darbar-devgad/36751",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36751_pic_20261205.1225.webp",
           "date": "December 05, 2026"
         }
       ]
