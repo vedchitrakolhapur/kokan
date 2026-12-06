@@ -1,5 +1,5 @@
 {
-  "updated_at": "06 Dec 2026, 12:15 PM",
+  "updated_at": "06 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "दिकपभाईंचा विकासाचा रथ पुढे नेण्यासाठी शिवसेना कटिबद्ध : बाळा दळवी",
+      "link": "https://www.youtube.com/watch?v=tt0XfHCq2iI",
+      "image": "https://i.ytimg.com/vi/tt0XfHCq2iI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कणकवलीत साजरा होतोय ऐतिहासिक विजयाचा जल्लोष",
       "link": "https://www.youtube.com/watch?v=4XQp7V3NFlo",
       "image": "https://i.ytimg.com/vi/4XQp7V3NFlo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "देवगडच्या समुद्रात मध्यरात्री मत्स्यव्यवसाय विभागाची कारवाई",
       "link": "https://www.youtube.com/watch?v=5f3udJafQCY",
       "image": "https://i.ytimg.com/vi/5f3udJafQCY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवली शहराच्या पर्यटनातला लागणार चार चांद",
-      "link": "https://www.youtube.com/watch?v=tp-2QmtOcNw",
-      "image": "https://i.ytimg.com/vi/tp-2QmtOcNw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
