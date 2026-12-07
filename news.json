@@ -1,5 +1,5 @@
 {
-  "updated_at": "07 Dec 2026, 08:30 AM",
+  "updated_at": "07 Dec 2026, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Chiplun Crime : चिपळूणमध्ये गावठी दारूच्या हातभट्टीवर पोलिसांचा छापा",
+          "link": "https://kokansadlive.com/crime/chiplun-police-raid-illegal-country-liquor-distillery-valope/36817",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36817_pic_20261207.1412.webp",
+          "date": "14:02"
+        },
+        {
           "title": "कुडाळ शहरात गुटख्यावर पोलिसांचा छापा",
           "link": "https://kokansadlive.com/crime/police-raid-on-gutkha-in-kudal-sindhudurg/36779",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36779_pic_20261205.1940.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/devgad-karnataka-trawler-seized-illegal-fishing-maharashtra-waters/36749",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36749_pic_20261205.1148.webp",
           "date": "Dec 5"
-        },
-        {
-          "title": "Sawantwadi Crime : सावंतवाडीत बंद बंगला फोडून चोरी",
-          "link": "https://kokansadlive.com/crime/sawantwadi-sarvodaya-nagar-house-burglary-gold-mangalsutra-silver-utensils-stolen/36743",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36743_pic_20261204.2021.webp",
-          "date": "Dec 4"
         }
       ]
     },
