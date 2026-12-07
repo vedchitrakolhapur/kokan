@@ -1,9 +1,21 @@
 {
-  "updated_at": "07 Dec 2026, 02:45 PM",
+  "updated_at": "07 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg Lok Sabha Constituency Delimitation : कोकणात ३ नवे खासदार, २४ आमदार? सिंधुदुर्गची समीकरणे उलटणार?",
+          "link": "https://kokansadlive.com/kokan/maharashtra-lok-sabha-delimitation-sindhudurg-separate-constituency-konkan/36844",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36844_pic_20261207.2023.webp",
+          "date": "December 07, 2026"
+        },
+        {
+          "title": "सावंतवाडीत शासकीय हमीभावाने भात खरेदीला प्रारंभ",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-paddy-procurement-starts-government-msp-2441-farmers-bonus-demand/36843",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36843_pic_20261207.2016.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "लोरे येथील १७ वर्षीय युवतीचा उपचारादरम्यान मृत्यू",
           "link": "https://kokansadlive.com/kokan/17-year-old-girl-dies-during-treatment-in-vaibhavwadi-lore/36842",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/accident-on-the-highway-at-kudal/36807",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36807_pic_20261207.1038.webp",
           "date": "December 07, 2026"
-        },
-        {
-          "title": "Accident News : प्रवासी बस आणि स्विफ्ट कारची समोरासमोर धडक",
-          "link": "https://kokansadlive.com/kokan/migrant-bus-and-swift-car-head-on-collision/36806",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36806_pic_20261207.1030.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "पालकमंत्र्यांचे संपर्क केंद्र प्रत्येक तालुक्यात सुरू करा : डाॅ. मधुकर घारपुरे",
-          "link": "https://kokansadlive.com/kokan/start-contact-centers-in-every-taluka-says-dr-madhukar-gharpure/36805",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36805_pic_20261206.1948.webp",
-          "date": "December 06, 2026"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "तरुणांनी राष्ट्रनिर्माणाच्या प्रक्रियेत झोकून द्यावे",
+      "link": "https://www.youtube.com/watch?v=lGLhAB2HH3o",
+      "image": "https://i.ytimg.com/vi/lGLhAB2HH3o/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "दुष्काळावर मात करत फुलवली ‘कणगी’ची समृद्ध शेती",
       "link": "https://www.youtube.com/watch?v=BNnoe3-NKjw",
       "image": "https://i.ytimg.com/vi/BNnoe3-NKjw/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "दिकपभाईंचा विकासाचा रथ पुढे नेण्यासाठी शिवसेना कटिबद्ध : बाळा दळवी",
       "link": "https://www.youtube.com/watch?v=tt0XfHCq2iI",
       "image": "https://i.ytimg.com/vi/tt0XfHCq2iI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवलीत साजरा होतोय ऐतिहासिक विजयाचा जल्लोष",
-      "link": "https://www.youtube.com/watch?v=4XQp7V3NFlo",
-      "image": "https://i.ytimg.com/vi/4XQp7V3NFlo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
