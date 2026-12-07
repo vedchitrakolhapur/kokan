@@ -1,9 +1,27 @@
 {
-  "updated_at": "07 Dec 2026, 02:30 PM",
+  "updated_at": "07 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "लोरे येथील १७ वर्षीय युवतीचा उपचारादरम्यान मृत्यू",
+          "link": "https://kokansadlive.com/kokan/17-year-old-girl-dies-during-treatment-in-vaibhavwadi-lore/36842",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36842_pic_20261207.2011.webp",
+          "date": "December 07, 2026"
+        },
+        {
+          "title": "चर्मकार समाजाचे सक्रिय कार्यकर्ते कै. चंदू वाडीकर यांना स्मृतिदिनी श्रद्धांजली",
+          "link": "https://kokansadlive.com/kokan/tribute-late-chandu-wadikar-active-worker-charmakar-community-on-his-death-anniversary/36841",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36841_pic_20261207.2008.webp",
+          "date": "December 07, 2026"
+        },
+        {
+          "title": "Sawantwadi News : भीषण अपघातात सिद्धार्थ कोकरे यांच्या दोन्ही पायांना गंभीर दुखापत",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-siddharth-kokare-tempo-accident-financial-help/36840",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36840_pic_20261207.2004.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "Drug Awareness Programme in Chiplun : व्यसनाधीन तरुण पिढी देशाचे भविष्य घडवू शकत नाही",
           "link": "https://kokansadlive.com/kokan/chiplun-police-drug-awareness-programme-school-students/36838",
@@ -164,24 +182,6 @@
           "title": "पालकमंत्र्यांचे संपर्क केंद्र प्रत्येक तालुक्यात सुरू करा : डाॅ. मधुकर घारपुरे",
           "link": "https://kokansadlive.com/kokan/start-contact-centers-in-every-taluka-says-dr-madhukar-gharpure/36805",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36805_pic_20261206.1948.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "विज्ञान प्रदर्शनात माधवराव पवार विद्यालयाची बाजी",
-          "link": "https://kokansadlive.com/kokan/madhavrao-pawar-vidyalaya-wins-science-exhibition/36804",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36804_pic_20261206.1944.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "जि. प. चे माजी उपाध्यक्ष विठ्ठलराव नाईकधुरे यांचं निधन",
-          "link": "https://kokansadlive.com/kokan/j-p-che-vitthalrao-naikdhure-yancham-nidhan/36802",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36802_pic_20261206.1930.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "हापूस जीआयच्या संरक्षणासाठी सर्वोच्च न्यायालयापर्यंत लढा देणार",
-          "link": "https://kokansadlive.com/kokan/hapus-gi-protection-fight-supreme-court/36800",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36800_pic_20261206.1917.webp",
           "date": "December 06, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "दुष्काळावर मात करत फुलवली ‘कणगी’ची समृद्ध शेती",
+      "link": "https://www.youtube.com/watch?v=BNnoe3-NKjw",
+      "image": "https://i.ytimg.com/vi/BNnoe3-NKjw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कणकवली नगरपंचायतचा पर्यटन महोत्सव",
+      "link": "https://www.youtube.com/watch?v=HR0gno9wVFU",
+      "image": "https://i.ytimg.com/vi/HR0gno9wVFU/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कोकणात 3 नवे खासदार, 24 आमदार? | सिंधुदुर्गची समीकरणे उलटणार? |राजकीय गणिते बिघडणार? Politics |Kokan",
       "link": "https://www.youtube.com/watch?v=SRrN9f5voZw",
       "image": "https://i.ytimg.com/vi/SRrN9f5voZw/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "कणकवलीत साजरा होतोय ऐतिहासिक विजयाचा जल्लोष",
       "link": "https://www.youtube.com/watch?v=4XQp7V3NFlo",
       "image": "https://i.ytimg.com/vi/4XQp7V3NFlo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मच्छीमारांचे एक इंचही नुकसान होऊ देणार नाही",
-      "link": "https://www.youtube.com/watch?v=k3x_Y_Up7bQ",
-      "image": "https://i.ytimg.com/vi/k3x_Y_Up7bQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मतदारसंघांची संख्या वाढल्यास लोकांना खऱ्या अर्थाने न्याय",
-      "link": "https://www.youtube.com/watch?v=2FKuDg-PAbg",
-      "image": "https://i.ytimg.com/vi/2FKuDg-PAbg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
