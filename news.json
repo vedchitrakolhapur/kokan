@@ -1,9 +1,15 @@
 {
-  "updated_at": "07 Dec 2026, 10:15 AM",
+  "updated_at": "07 Dec 2026, 10:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कै. नीता दीक्षित यांच्या स्मृतिप्रीत्यर्थ १६ व १७ जानेवारीला गायन स्पर्धा",
+          "link": "https://kokansadlive.com/kokan/singing-competition-held-on-january-16-and-17-in-memory-of-the-late-neeta-dixit/36819",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36819_pic_20261207.1553.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "Abid Naik Kankavli : महापरिनिर्वाण दिनानिमित्त अबिद नाईक यांच्याकडून महामानवाला अभिवादन",
           "link": "https://kokansadlive.com/kokan/kankavli-abid-naik-ambedkar-mahaparinirvan-din-tribute/36818",
@@ -176,12 +182,6 @@
           "title": "मांडकी-पालवण कृषी महाविद्यालयामध्ये जागतिक मृदा दिन उत्साहात साजरा",
           "link": "https://kokansadlive.com/kokan/mandki-palvan-agricultural-college-celebrates-world-soil-day-with-enthusiasm/36783",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36783_pic_20261205.2029.webp",
-          "date": "December 05, 2026"
-        },
-        {
-          "title": "पोलीस स्टेशनसमोरील १३.९५ गुंठे जागा कुडाळ नगरपंचायतीच्या ताब्यात",
-          "link": "https://kokansadlive.com/kokan/police-station-13-95-gunta-land-handed-over-to-kudal-nagarpanchayat/36782",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36782_pic_20261205.2024.webp",
           "date": "December 05, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Human Remains Found : कोटकामतेच्या जंगलात महिलेचे सांगाड्यासदृश अवशेष",
+          "link": "https://kokansadlive.com/crime/devgad-kotkamte-forest-woman-human-remains-found/36820",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36820_pic_20261207.1557.webp",
+          "date": "15:54"
+        },
+        {
           "title": "Chiplun Crime : चिपळूणमध्ये गावठी दारूच्या हातभट्टीवर पोलिसांचा छापा",
           "link": "https://kokansadlive.com/crime/chiplun-police-raid-illegal-country-liquor-distillery-valope/36817",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36817_pic_20261207.1412.webp",
@@ -436,12 +442,6 @@
           "title": "सावंतवाडीत गोवा बनावटीच्या दारूची तस्करी उघड",
           "link": "https://kokansadlive.com/crime/sawantwadi-illegal-goa-liquor-seized-gujarat-man-detained/36750",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36750_pic_20261205.1214.webp",
-          "date": "Dec 5"
-        },
-        {
-          "title": "मध्यरात्री समुद्रात मत्स्यव्यवसाय विभागाची कारवाई",
-          "link": "https://kokansadlive.com/crime/devgad-karnataka-trawler-seized-illegal-fishing-maharashtra-waters/36749",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36749_pic_20261205.1148.webp",
           "date": "Dec 5"
         }
       ]
