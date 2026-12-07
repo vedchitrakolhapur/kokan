@@ -1,5 +1,5 @@
 {
-  "updated_at": "07 Dec 2026, 03:15 PM",
+  "updated_at": "07 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "दादा कोंडके यांच्या बहारदार गीतांचा कार्यक्रम",
+      "link": "https://www.youtube.com/watch?v=HkwmFHbGfNE",
+      "image": "https://i.ytimg.com/vi/HkwmFHbGfNE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "तरुणांनी राष्ट्रनिर्माणाच्या प्रक्रियेत झोकून द्यावे",
       "link": "https://www.youtube.com/watch?v=lGLhAB2HH3o",
       "image": "https://i.ytimg.com/vi/lGLhAB2HH3o/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "जानेवारीपासून सर्वांसाठी गावभेट दौरा : आमदार दीपक केसरकर",
       "link": "https://www.youtube.com/watch?v=5gTzS_LT21A",
       "image": "https://i.ytimg.com/vi/5gTzS_LT21A/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "दिकपभाईंचा विकासाचा रथ पुढे नेण्यासाठी शिवसेना कटिबद्ध : बाळा दळवी",
-      "link": "https://www.youtube.com/watch?v=tt0XfHCq2iI",
-      "image": "https://i.ytimg.com/vi/tt0XfHCq2iI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
