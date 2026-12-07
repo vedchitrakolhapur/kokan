@@ -1,9 +1,15 @@
 {
-  "updated_at": "07 Dec 2026, 02:15 PM",
+  "updated_at": "07 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Drug Awareness Programme in Chiplun : व्यसनाधीन तरुण पिढी देशाचे भविष्य घडवू शकत नाही",
+          "link": "https://kokansadlive.com/kokan/chiplun-police-drug-awareness-programme-school-students/36838",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36838_pic_20261207.1951.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "Sanskrit Poetry Meet in Ratnagiri : रत्नागिरीत प्रथमच झालेल्या संस्कृत कवितासंमेलनात रसिक श्रोते मंत्रमुग्ध",
           "link": "https://kokansadlive.com/kokan/sanskrit-poetry-meet-ratnagiri-first-kavi-sammelan/36837",
@@ -176,12 +182,6 @@
           "title": "हापूस जीआयच्या संरक्षणासाठी सर्वोच्च न्यायालयापर्यंत लढा देणार",
           "link": "https://kokansadlive.com/kokan/hapus-gi-protection-fight-supreme-court/36800",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36800_pic_20261206.1917.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "रशियन नागरिकाच्या वास्तव्याची माहिती न दिल्याप्रकरणी गुन्हा दाखल",
-          "link": "https://kokansadlive.com/kokan/case-registered-for-not-providing-information-on-russian-citizen-residence/36799",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36799_pic_20261206.1912.webp",
           "date": "December 06, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Kudal Illegal Gutkha Case : कुडाळ गुटखा प्रकरणाला नवे वळण",
+          "link": "https://kokansadlive.com/crime/kudal-illegal-gutkha-case-two-more-arrests-48-lakh-seizure/36839",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36839_pic_20261207.1959.webp",
+          "date": "19:52"
+        },
+        {
           "title": "Human Remains Found : कोटकामतेच्या जंगलात महिलेचे सांगाड्यासदृश अवशेष",
           "link": "https://kokansadlive.com/crime/devgad-kotkamte-forest-woman-human-remains-found/36820",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36820_pic_20261207.1557.webp",
@@ -436,12 +442,6 @@
           "title": "Devgad News : जामसंडे येथे विनापरवाना कीटकनाशकांचा मोठा साठा आढळला",
           "link": "https://kokansadlive.com/crime/devgad-illegal-pesticide-stock-found-jamsande-khakshi-junction/36754",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36754_pic_20261205.1353.webp",
-          "date": "Dec 5"
-        },
-        {
-          "title": "सावंतवाडीत गोवा बनावटीच्या दारूची तस्करी उघड",
-          "link": "https://kokansadlive.com/crime/sawantwadi-illegal-goa-liquor-seized-gujarat-man-detained/36750",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36750_pic_20261205.1214.webp",
           "date": "Dec 5"
         }
       ]
