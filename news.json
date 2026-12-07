@@ -1,9 +1,21 @@
 {
-  "updated_at": "07 Dec 2026, 12:30 PM",
+  "updated_at": "07 Dec 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवरूख कनिष्ठ महाविद्यालयात आपत्ती व्यवस्थापन पूर्वतयारी प्रशिक्षण",
+          "link": "https://kokansadlive.com/kokan/disaster-management-preparedness-training-at-devrukh-junior-college/36827",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36827_pic_20261207.1807.webp",
+          "date": "December 07, 2026"
+        },
+        {
+          "title": "रामपूरजवळ तांबी नदीवर तांबडा-शेंदरी तवंग",
+          "link": "https://kokansadlive.com/kokan/rampur-near-tambhi-river-red-orange-bloom/36826",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36826_pic_20261207.1801.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "Sindhudurg News : सशस्त्र सेना ध्वजदिन निधी संकलनात सिंधुदुर्ग जिल्हा सलग दुसऱ्यांदा कोकण विभागात प्रथम",
           "link": "https://kokansadlive.com/kokan/sindhudurg-first-rank-konkan-armed-forces-flag-day-fund-collection-2026/36825",
@@ -170,18 +182,6 @@
           "title": "दोडामार्ग तालुका क्रीडा संकुल मैदानाचा प्रश्न लागणार मार्गी",
           "link": "https://kokansadlive.com/kokan/the-issue-regarding-the-dodamarg-taluka-sports-complex-ground-is-set-to-be-resolved/36793",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36793_pic_20261206.1404.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "कणकवली शहराचा पाणीपुरवठा खंडित होण्याची शक्यता",
-          "link": "https://kokansadlive.com/kokan/kankavli-city-water-supply-may-be-disrupted/36792",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36792_pic_20261206.1343.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "कणकवलीत २० डिसेंबरला ऐतिहासिक विजयाचा जल्लोष",
-          "link": "https://kokansadlive.com/kokan/celebrations-of-a-historic-victory-in-kankavli-on-december-20/36791",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36791_pic_20261206.1334.webp",
           "date": "December 06, 2026"
         }
       ]
