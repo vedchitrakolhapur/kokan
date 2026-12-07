@@ -1,9 +1,15 @@
 {
-  "updated_at": "07 Dec 2026, 02:00 PM",
+  "updated_at": "07 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sanskrit Poetry Meet in Ratnagiri : रत्नागिरीत प्रथमच झालेल्या संस्कृत कवितासंमेलनात रसिक श्रोते मंत्रमुग्ध",
+          "link": "https://kokansadlive.com/kokan/sanskrit-poetry-meet-ratnagiri-first-kavi-sammelan/36837",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36837_pic_20261207.1937.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "Chiplun News : कोकणच्या भावी पिढीसाठी आधुनिक शिक्षणाची नवी पहाट",
           "link": "https://kokansadlive.com/kokan/smart-tv-donation-hedvi-school-chiplun-konkan-digital-education/36832",
@@ -176,12 +182,6 @@
           "title": "रशियन नागरिकाच्या वास्तव्याची माहिती न दिल्याप्रकरणी गुन्हा दाखल",
           "link": "https://kokansadlive.com/kokan/case-registered-for-not-providing-information-on-russian-citizen-residence/36799",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36799_pic_20261206.1912.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "डॉ. बाबासाहेब आंबेडकरांना नगराध्यक्षांनी केलं अभिवादन",
-          "link": "https://kokansadlive.com/kokan/dr-babasaheb-ambedkar-honored-by-mayor/36798",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36798_pic_20261206.1908.webp",
           "date": "December 06, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोकणात 3 नवे खासदार, 24 आमदार? | सिंधुदुर्गची समीकरणे उलटणार? |राजकीय गणिते बिघडणार? Politics |Kokan",
+      "link": "https://www.youtube.com/watch?v=SRrN9f5voZw",
+      "image": "https://i.ytimg.com/vi/SRrN9f5voZw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "रानटी हत्तींवर वनविभागाने शोधला रामबाण उपाय | मंत्री नितेश राणेंनी घातलं होतं लक्ष Wild elephants",
       "link": "https://www.youtube.com/watch?v=qBGP9PA2PDQ",
       "image": "https://i.ytimg.com/vi/qBGP9PA2PDQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मतदारसंघांची संख्या वाढल्यास लोकांना खऱ्या अर्थाने न्याय",
       "link": "https://www.youtube.com/watch?v=2FKuDg-PAbg",
       "image": "https://i.ytimg.com/vi/2FKuDg-PAbg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भाजपा युवा नेते विशाल परब यांचे खानदेशात स्वागत",
-      "link": "https://www.youtube.com/watch?v=XKtV876a698",
-      "image": "https://i.ytimg.com/vi/XKtV876a698/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
