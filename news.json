@@ -1,9 +1,15 @@
 {
-  "updated_at": "07 Dec 2026, 01:00 PM",
+  "updated_at": "07 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Intelligent Wildlife Detection System in Sindhudurg : शेतीपिकांच्या संरक्षणासाठी सावंतवाडी वनविभागाचे नवे पाऊल",
+          "link": "https://kokansadlive.com/kokan/intelligent-wildlife-detection-system-sawantwadi-sindhudurg/36830",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36830_pic_20261207.1833.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "भारतीय हवाई दलाच्या चित्तथरारक एअर शोचा SVJCT स्कूलच्या विद्यार्थ्यांनी घेतला अनुभव",
           "link": "https://kokansadlive.com/kokan/chiplun-students-indian-air-force-air-show-pune-lohegaon/36829",
@@ -176,12 +182,6 @@
           "title": "स्वतंत्र 'सिंधुदुर्ग' लोकसभेचे वेध..!",
           "link": "https://kokansadlive.com/kokan/sindhudurg-lok-sabha-election-race/36796",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36796_pic_20261206.1725.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "आई - मुलाच्या मदतीला धावली सामाजिक बांधिलकी प्रतिष्ठान",
-          "link": "https://kokansadlive.com/kokan/mother-runs-to-son-s-aid-social-commitment-foundation/36795",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36795_pic_20261206.1721.webp",
           "date": "December 06, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "शिवसेना अधिक मोठा पक्ष म्हणून पुढे येईल",
+      "link": "https://www.youtube.com/watch?v=biWYskFKjac",
+      "image": "https://i.ytimg.com/vi/biWYskFKjac/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "बस आणि स्विफ्ट कार यांच्यात समोरासमोर धडक",
       "link": "https://www.youtube.com/watch?v=1ClBfZMGVUo",
       "image": "https://i.ytimg.com/vi/1ClBfZMGVUo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "ऐन दुष्काळात सावंतवाडीत हजारो लिटर पाण्याची नासाडी",
       "link": "https://www.youtube.com/watch?v=C7YjlRh9sv0",
       "image": "https://i.ytimg.com/vi/C7YjlRh9sv0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गेट वे ऑफ इंडियाला 'देवयान' च लोकार्पण",
-      "link": "https://www.youtube.com/watch?v=6pizA70iUEA",
-      "image": "https://i.ytimg.com/vi/6pizA70iUEA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
