@@ -1,9 +1,15 @@
 {
-  "updated_at": "07 Dec 2026, 08:00 AM",
+  "updated_at": "07 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Chiplun Savarde Fire : सावर्डे बाजारपेठेत कोकाटे फटाके दुकानाला भीषण आग",
+          "link": "https://kokansadlive.com/kokan/chiplun-savarde-firecracker-shop-massive-fire-two-shops-gutted/36815",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36815_pic_20261207.1333.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "बाबासाहेबांचे विचार स्वीकारले, पण जातीयता संपलीच नाही",
           "link": "https://kokansadlive.com/kokan/devgad-dr-sunil-athawale-ambedkar-mahaparinirvan-din/36814",
@@ -176,12 +182,6 @@
           "title": "Rajapur Bridge Collapse : तळगाव येथे जीर्ण साकव कोसळून दोन विद्यार्थी जखमी",
           "link": "https://kokansadlive.com/kokan/rajapur-talgaon-iron-bridge-collapse-two-students-injured/36780",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36780_pic_20261205.2009.webp",
-          "date": "December 05, 2026"
-        },
-        {
-          "title": "शेतपाणंद रस्त्यांसाठी कणकवली तहसीलदार दीक्षांत देशपांडे यांचा पुढाकार",
-          "link": "https://kokansadlive.com/kokan/kankavli-tehsildar-dikshant-deshpande-takes-the-initiative-for-shetpanand-roads/36778",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36778_pic_20261205.1937.webp",
           "date": "December 05, 2026"
         }
       ]
