@@ -1,5 +1,5 @@
 {
-  "updated_at": "07 Dec 2026, 11:30 AM",
+  "updated_at": "07 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गच्या जंगलात मानवी अवशेष | कोल्हापूरच्या महिलेचे असल्याचे उघड | Human remains",
+      "link": "https://www.youtube.com/watch?v=rt4QofGxyJI",
+      "image": "https://i.ytimg.com/vi/rt4QofGxyJI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "२६ बालवैज्ञानिकांची 'नासा' भरारी",
       "link": "https://www.youtube.com/watch?v=2rsjd3vk7wI",
       "image": "https://i.ytimg.com/vi/2rsjd3vk7wI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "प्रकाशाने उजळला बापूसाहेब महाराज पुतळा परिसर",
       "link": "https://www.youtube.com/watch?v=VhW4SnVCMM8",
       "image": "https://i.ytimg.com/vi/VhW4SnVCMM8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "महिला आरक्षण , डिलिमिटेशनमुळे महिला धोरणकर्ती बनणार",
-      "link": "https://www.youtube.com/watch?v=ni706CmDs78",
-      "image": "https://i.ytimg.com/vi/ni706CmDs78/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
