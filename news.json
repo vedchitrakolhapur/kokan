@@ -1,9 +1,21 @@
 {
-  "updated_at": "07 Dec 2026, 12:45 PM",
+  "updated_at": "07 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "भारतीय हवाई दलाच्या चित्तथरारक एअर शोचा SVJCT स्कूलच्या विद्यार्थ्यांनी घेतला अनुभव",
+          "link": "https://kokansadlive.com/kokan/chiplun-students-indian-air-force-air-show-pune-lohegaon/36829",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36829_pic_20261207.1827.webp",
+          "date": "December 07, 2026"
+        },
+        {
+          "title": "Ratnagiri News : २ वर्षांच्या चिमुकल्याने गिळले एक रुपयाचे नाणे",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-government-hospital-saves-child-swallowed-coin-endoscopy/36828",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36828_pic_20261207.1816.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "देवरूख कनिष्ठ महाविद्यालयात आपत्ती व्यवस्थापन पूर्वतयारी प्रशिक्षण",
           "link": "https://kokansadlive.com/kokan/disaster-management-preparedness-training-at-devrukh-junior-college/36827",
@@ -170,18 +182,6 @@
           "title": "आई - मुलाच्या मदतीला धावली सामाजिक बांधिलकी प्रतिष्ठान",
           "link": "https://kokansadlive.com/kokan/mother-runs-to-son-s-aid-social-commitment-foundation/36795",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36795_pic_20261206.1721.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "शिक्षक चंद्रकांत सावंत यांनी दोन विद्यार्थीनींना घेतलं दत्तक",
-          "link": "https://kokansadlive.com/kokan/shikshak-chandrakant-sawant-adopts-two-girl-students/36794",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36794_pic_20261206.1515.webp",
-          "date": "December 06, 2026"
-        },
-        {
-          "title": "दोडामार्ग तालुका क्रीडा संकुल मैदानाचा प्रश्न लागणार मार्गी",
-          "link": "https://kokansadlive.com/kokan/the-issue-regarding-the-dodamarg-taluka-sports-complex-ground-is-set-to-be-resolved/36793",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36793_pic_20261206.1404.webp",
           "date": "December 06, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "बस आणि स्विफ्ट कार यांच्यात समोरासमोर धडक",
+      "link": "https://www.youtube.com/watch?v=1ClBfZMGVUo",
+      "image": "https://i.ytimg.com/vi/1ClBfZMGVUo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गच्या जंगलात मानवी अवशेष | कोल्हापूरच्या महिलेचे असल्याचे उघड | Human remains",
       "link": "https://www.youtube.com/watch?v=rt4QofGxyJI",
       "image": "https://i.ytimg.com/vi/rt4QofGxyJI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "गेट वे ऑफ इंडियाला 'देवयान' च लोकार्पण",
       "link": "https://www.youtube.com/watch?v=6pizA70iUEA",
       "image": "https://i.ytimg.com/vi/6pizA70iUEA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "प्रकाशाने उजळला बापूसाहेब महाराज पुतळा परिसर",
-      "link": "https://www.youtube.com/watch?v=VhW4SnVCMM8",
-      "image": "https://i.ytimg.com/vi/VhW4SnVCMM8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
