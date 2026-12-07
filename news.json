@@ -1,9 +1,15 @@
 {
-  "updated_at": "07 Dec 2026, 06:30 AM",
+  "updated_at": "07 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Shiv Sena Sindhudurg : शिवसेनेच्या जिल्हा प्रवक्तेपदी प्रसाद गावडे यांची नियुक्ती",
+          "link": "https://kokansadlive.com/kokan/shiv-sena-sindhudurg-prasad-gawade-appointed-district-spokesperson/36809",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36809_pic_20261207.1213.webp",
+          "date": "December 07, 2026"
+        },
         {
           "title": "Kudal Accident : कुडाळ येथे महामार्गावर अपघात",
           "link": "https://kokansadlive.com/kokan/accident-on-the-highway-at-kudal/36807",
@@ -176,12 +182,6 @@
           "title": "दुष्काळी परिस्थितीतही खुडीतील तातू जोईल यांची कणगीची शेती बहरली",
           "link": "https://kokansadlive.com/kokan/devgad-farmer-tatu-joil-kanagi-cultivation-khudi-village/36766",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36766_pic_20261205.1716.webp",
-          "date": "December 05, 2026"
-        },
-        {
-          "title": "Nilesh Rane : आमदार निलेश राणेंचा कोळंबच्या पाणीप्रश्नासाठी पुढाकार",
-          "link": "https://kokansadlive.com/kokan/nilesh-rane-kolamb-village-water-crisis-malvan/36765",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36765_pic_20261205.1708.webp",
           "date": "December 05, 2026"
         }
       ]
