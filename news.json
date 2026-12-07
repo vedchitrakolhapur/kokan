@@ -1,5 +1,5 @@
 {
-  "updated_at": "07 Dec 2026, 01:45 PM",
+  "updated_at": "07 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa ST Political Reservation 2027 : २०२७ गोवा विधानसभा निवडणुकीपूर्वी एसटी समाजाला राजकीय आरक्षण मिळणार?",
+          "link": "https://kokansadlive.com/national-international/goa-st-political-reservation-2027-shripad-naik/36836",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36836_pic_20261207.1929.webp",
+          "date": "19:24"
+        },
+        {
           "title": "Goa Land Prices : गोव्यातील जमिनींचे दर सामान्यांच्या आवाक्याबाहेर",
           "link": "https://kokansadlive.com/national-international/goa-land-prices-viresh-borkar-demands-special-land-policy-for-goans/36834",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36834_pic_20261207.1914.webp",
@@ -306,12 +312,6 @@
           "title": "Delimitation Bill : डीलिमिटेशन विधेयक लोकसभेत मंजूर झाल्याने भाजप कार्यकर्त्यांकडून देशभरात जल्लोष",
           "link": "https://kokansadlive.com/national-international/delimitation-bill-passed-in-lok-sabha-bjp-celebration/36596",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36596_pic_20261201.1926.webp",
-          "date": "Dec 1"
-        },
-        {
-          "title": "Delimitation Bill 2026 : डिलिमिटेशन विधेयक लोकसभेत बहुमताने मंजूर",
-          "link": "https://kokansadlive.com/national-international/delimitation-bill-passed-in-lok-sabha-by-a-majority/36593",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36593_pic_20261201.1851.webp",
           "date": "Dec 1"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Dr Nitin Sagar Ironman 140.6 : डॉ. नितीन सनगर यांचे ‘आयर्नमॅन १४०.६’ स्पर्धेत यश",
+          "link": "https://kokansadlive.com/sports/ratnagiri-doctor-nitin-sagar-completes-ironman-140-6-muscat-oman/36835",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36835_pic_20261207.1921.webp",
+          "date": "19:16"
+        },
+        {
           "title": "आरोंद्याने पटकावले माणगाव क्रिकेट स्पर्धेचं विजेतेपद",
           "link": "https://kokansadlive.com/sports/arondya-wins-mangaon-cricket-tournament-championship/36801",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36801_pic_20261206.1921.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/sarkhel-kanhoji-angre-state-level-swimming-competition-to-be-held-in-waghotan-creek/36640",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36640_pic_20261203.1059.webp",
           "date": "Dec 3"
-        },
-        {
-          "title": "Sindhudurg News : सिंधुदुर्गात २ डिसेंबरपासून पश्चिम परिक्षेत्रीय पोलीस क्रीडा स्पर्धां",
-          "link": "https://kokansadlive.com/sports/western-regional-police-sports-competitions-from-december-2-in-sindhudurga/36589",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36589_pic_20261201.1833.webp",
-          "date": "Dec 1"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "रानटी हत्तींवर वनविभागाने शोधला रामबाण उपाय | मंत्री नितेश राणेंनी घातलं होतं लक्ष Wild elephants",
+      "link": "https://www.youtube.com/watch?v=qBGP9PA2PDQ",
+      "image": "https://i.ytimg.com/vi/qBGP9PA2PDQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "शिवसेना अधिक मोठा पक्ष म्हणून पुढे येईल",
       "link": "https://www.youtube.com/watch?v=biWYskFKjac",
@@ -725,12 +731,6 @@
       "title": "भाजपा युवा नेते विशाल परब यांचे खानदेशात स्वागत",
       "link": "https://www.youtube.com/watch?v=XKtV876a698",
       "image": "https://i.ytimg.com/vi/XKtV876a698/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ऐन दुष्काळात सावंतवाडीत हजारो लिटर पाण्याची नासाडी",
-      "link": "https://www.youtube.com/watch?v=C7YjlRh9sv0",
-      "image": "https://i.ytimg.com/vi/C7YjlRh9sv0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
