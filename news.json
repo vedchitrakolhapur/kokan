@@ -1,9 +1,15 @@
 {
-  "updated_at": "08 Dec 2026, 12:45 PM",
+  "updated_at": "08 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सावंतवाडीत रिक्षाचालकांना आरटीओचे मार्गदर्शन",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-rto-traffic-rules-advisory-auto-rickshaw-drivers/36890",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36890_pic_20261208.1819.webp",
+          "date": "December 08, 2026"
+        },
         {
           "title": "Vadhavan Port Project : वाढवण बंदरासाठी १३६ कोटींची वाढीव तरतूद",
           "link": "https://kokansadlive.com/kokan/maharashtra-136-crore-additional-fund-vadhavan-port-project-palghar/36889",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/district-level-mock-police-recruitment-to-be-held-in-sindhudurgnagari-on-december-13/36849",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36849_pic_20261208.1041.webp",
           "date": "December 08, 2026"
-        },
-        {
-          "title": "स्नेहसंमेलन उत्साहात ; अबालवृद्धांची मोठी गर्दी",
-          "link": "https://kokansadlive.com/kokan/annual-get-together-of-matoshree-parvati-raut-vidyalaya-redi-concluded-with-great-enthusiasm/36847",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36847_pic_20261207.2132.webp",
-          "date": "December 07, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "हरमल येथे राज्यस्तरीय भौतिकशास्त्र कार्यशाळेचे आयोजन",
+          "link": "https://kokansadlive.com/national-international/state-level-physics-workshop-organized-at-harmal/36891",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36891_pic_20261208.1825.webp",
+          "date": "18:21"
+        },
+        {
           "title": "Goa Assembly Constituencies : गोव्यात विधानसभा मतदारसंघ वाढीबाबत संभ्रम कायम",
           "link": "https://kokansadlive.com/national-international/goa-assembly-seats-60-not-confirmed-pramod-sawant/36856",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36856_pic_20261208.1258.webp",
@@ -306,12 +312,6 @@
           "title": "Goa Compressed Biogas Policy : शेण आणि शेतीच्या कचऱ्यातून मिळणार ऊर्जा, गोव्यात उभारणार ५ मोठे बायोगॅस प्रकल्प",
           "link": "https://kokansadlive.com/national-international/goa-compressed-biogas-policy-5-biogas-plants-subsidy/36614",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36614_pic_20261202.1501.webp",
-          "date": "Dec 2"
-        },
-        {
-          "title": "TVS Jupiter 125 ABS SXC : टीव्हीएस ज्युपिटर १२५ चे नवे व्हेरिएंट लॉन्च, एबीएस ब्रेकिंगसह दमदार फीचर्स",
-          "link": "https://kokansadlive.com/national-international/tvs-jupiter-125-abs-sxc-launched-india-price-mileage-features/36612",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36612_pic_20261202.1247.webp",
           "date": "Dec 2"
         }
       ]
