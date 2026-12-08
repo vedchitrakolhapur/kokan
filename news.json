@@ -1,9 +1,21 @@
 {
-  "updated_at": "08 Dec 2026, 11:45 AM",
+  "updated_at": "08 Dec 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "लोरे नं.१ ग्रामपंचायतीचा कुक्कट पालन स्वयंरोजगारातून शाश्वत विकासाचा प्रयत्न",
+          "link": "https://kokansadlive.com/kokan/lore-gram-sabha-173-women-farmer-certificates-1140-poultry-chicks-distributed/36881",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36881_pic_20261208.1725.webp",
+          "date": "December 08, 2026"
+        },
+        {
+          "title": "सागर संवर्धनासाठी वर्षभर अभ्यास, कृतीशील उपक्रम : नंदकुमार पटवर्धन",
+          "link": "https://kokansadlive.com/kokan/c-verse-sea-festival-2027-ratnagiri-ocean-conservation/36880",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36880_pic_20261208.1719.webp",
+          "date": "December 08, 2026"
+        },
         {
           "title": "बामणोली येथे श्री चंडकाई वाघजाई देवी दिनदर्शिकेचे १२ डिसेंबरला प्रकाशन",
           "link": "https://kokansadlive.com/kokan/bamnol-shri-chandakai-waghjai-devi-calendar-to-be-released-on-december-12/36879",
@@ -170,18 +182,6 @@
           "title": "सावंतवाडीत शासकीय हमीभावाने भात खरेदीला प्रारंभ",
           "link": "https://kokansadlive.com/kokan/sawantwadi-paddy-procurement-starts-government-msp-2441-farmers-bonus-demand/36843",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36843_pic_20261207.2016.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "लोरे येथील १७ वर्षीय युवतीचा उपचारादरम्यान मृत्यू",
-          "link": "https://kokansadlive.com/kokan/17-year-old-girl-dies-during-treatment-in-vaibhavwadi-lore/36842",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36842_pic_20261207.2011.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "चर्मकार समाजाचे सक्रिय कार्यकर्ते कै. चंदू वाडीकर यांना स्मृतिदिनी श्रद्धांजली",
-          "link": "https://kokansadlive.com/kokan/tribute-late-chandu-wadikar-active-worker-charmakar-community-on-his-death-anniversary/36841",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36841_pic_20261207.2008.webp",
           "date": "December 07, 2026"
         }
       ]
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "Arogya Samvad Yatra Sindhudurg : आरोग्य संवाद यात्रा ‘आरोग्याचा संवाद, जनतेच्या दारी’ उपक्रमाचा सिंधुदुर्ग जिल्ह्यात शुभारंभ",
+          "link": "https://kokansadlive.com/health/arogya-samvad-yatra-sindhudurg-health-awareness-campaign-2026-27-2/36883",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36883_pic_20261208.1729.webp",
+          "date": "17:26"
+        },
+        {
           "title": "Sawantwadi Sub-District Hospital : प्रसुती रूग्णांची गैरसोय टळली",
           "link": "https://kokansadlive.com/health/sawantwadi-hospital-appoints-7-contract-doctors-maternity-services/36876",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36876_pic_20261208.1649.webp",
@@ -632,17 +638,17 @@
           "link": "https://kokansadlive.com/health/spine-tumour-surgery-chiplun-patient-walks-again-four-days/36179",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36179_pic_20261123.1634.webp",
           "date": "Nov 23"
-        },
-        {
-          "title": "Sawantwadi Sub District Hospital  :  डॉ. रुपेश कुमार झा जनरल सर्जन सावंतवाडीत दाखल",
-          "link": "https://kokansadlive.com/health/sawantwadi-sub-district-hospital-dr-rupesh-kumar-jha-general-surgeon-joins-sawantwadi/36167",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36167_pic_20261123.1453.webp",
-          "date": "Nov 23"
         }
       ]
     }
   ],
   "youtube": [
+    {
+      "title": "वेर्ले फौजदारवाडी- मर्गजवाडी रस्त्याला ५ लाखांचा निधी",
+      "link": "https://www.youtube.com/watch?v=-vGEaB1JRn4",
+      "image": "https://i.ytimg.com/vi/-vGEaB1JRn4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "गोवा - नेसायमध्ये सोफा गोदामाला भीषण आग",
       "link": "https://www.youtube.com/watch?v=v3Z0KnjGMRE",
@@ -725,12 +731,6 @@
       "title": "सिंधुदुर्गच्या जंगलात मानवी अवशेष | कोल्हापूरच्या महिलेचे असल्याचे उघड | Human remains",
       "link": "https://www.youtube.com/watch?v=rt4QofGxyJI",
       "image": "https://i.ytimg.com/vi/rt4QofGxyJI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "२६ बालवैज्ञानिकांची 'नासा' भरारी",
-      "link": "https://www.youtube.com/watch?v=2rsjd3vk7wI",
-      "image": "https://i.ytimg.com/vi/2rsjd3vk7wI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
