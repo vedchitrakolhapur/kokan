@@ -1,13 +1,25 @@
 {
-  "updated_at": "08 Dec 2026, 02:45 PM",
+  "updated_at": "08 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
         {
+          "title": "महात्मा जोतीराव फुले महसूल लोक अदालत अभियानांतर्गत २८ डिसेंबर रोजी कुडाळ येथे सुनावणी",
+          "link": "https://kokansadlive.com/kokan/hearing-kudal-december-28-under-mahatma-jyotirao-phule-revenue-lok-adalat-campaign/36912",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36912_pic_20261208.2024.webp",
+          "date": "December 08, 2026"
+        },
+        {
+          "title": "Vetoba Temples in Sindhudurg : कोकणचा गाव राखणदार वेतोबा! सिंधुदुर्गात १४३ मंदिरांतून जपली जाते प्राचीन लोकदैवताची परंपरा",
+          "link": "https://kokansadlive.com/kokan/vetoba-konkan-guardian-deity-143-temples-sindhudurg-cultural-history/36911",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36911_pic_20261208.2019.webp",
+          "date": "December 08, 2026"
+        },
+        {
           "title": "लोकप्रतिनिधींना सन्मानाची व सौजन्याची वागणूक द्यावी",
           "link": "https://kokansadlive.com/kokan/sindhudurg-collector-trupti-dhodmise-directs-offices-to-respect-mps-mlas-public-representatives/36910",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36910_pic_20261208.2010.webp",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36910_pic_20261208.2022.webp",
           "date": "December 08, 2026"
         },
         {
@@ -170,18 +182,6 @@
           "title": "वळकुवाडीतील पाणीपुरवठा योजनेला मिळणार नवे पाईपलाइनचे बळ",
           "link": "https://kokansadlive.com/kokan/valkuwadi-water-supply-scheme-to-get-a-boost-with-a-new-pipeline/36873",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36873_pic_20261208.1616.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "कणकवलीत संत संताजी जगनाडे महाराज यांची ४०२ वी जयंती साजरी",
-          "link": "https://kokansadlive.com/kokan/kankavalit-sant-santaji-jagnade-maharaj-402-birth-anniversary/36871",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36871_pic_20261208.1552.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "देवगड तालुक्यातील दाभोळे-कोंडामा येथे अल्पवयीन मुलीची आत्महत्या",
-          "link": "https://kokansadlive.com/kokan/daphole-kondama-in-devgad-taluka-minor-girl-commits-suicide/36870",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36870_pic_20261208.1548.webp",
           "date": "December 08, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पहिलीतल्या पठ्ठयानं निकालच फिरवला | 'कुरकुरे' - खोडरबर वाटत जिंकली निवडणूक",
+      "link": "https://www.youtube.com/watch?v=T0Mr51fCaWQ",
+      "image": "https://i.ytimg.com/vi/T0Mr51fCaWQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "रस्त्याप्रश्नी ग्रामस्थांचा आक्रमक पवित्रा",
       "link": "https://www.youtube.com/watch?v=vQ6GBMVOIZM",
       "image": "https://i.ytimg.com/vi/vQ6GBMVOIZM/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणात 3 नवे खासदार, 24 आमदार? | सिंधुदुर्गची समीकरणे उलटणार? |राजकीय गणिते बिघडणार? Politics |Kokan",
       "link": "https://www.youtube.com/watch?v=SRrN9f5voZw",
       "image": "https://i.ytimg.com/vi/SRrN9f5voZw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "रानटी हत्तींवर वनविभागाने शोधला रामबाण उपाय | मंत्री नितेश राणेंनी घातलं होतं लक्ष Wild elephants",
-      "link": "https://www.youtube.com/watch?v=qBGP9PA2PDQ",
-      "image": "https://i.ytimg.com/vi/qBGP9PA2PDQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
