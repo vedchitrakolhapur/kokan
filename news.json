@@ -1,5 +1,5 @@
 {
-  "updated_at": "08 Dec 2026, 07:15 AM",
+  "updated_at": "08 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Assembly Constituencies : गोव्यात विधानसभा मतदारसंघ वाढीबाबत संभ्रम कायम",
+          "link": "https://kokansadlive.com/national-international/goa-assembly-seats-60-not-confirmed-pramod-sawant/36856",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36856_pic_20261208.1258.webp",
+          "date": "12:45"
+        },
+        {
           "title": "Goa ST Political Reservation 2027 : २०२७ गोवा विधानसभा निवडणुकीपूर्वी एसटी समाजाला राजकीय आरक्षण मिळणार?",
           "link": "https://kokansadlive.com/national-international/goa-st-political-reservation-2027-shripad-naik/36836",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36836_pic_20261207.1929.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/tvs-jupiter-125-abs-sxc-launched-india-price-mileage-features/36612",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36612_pic_20261202.1247.webp",
           "date": "Dec 2"
-        },
-        {
-          "title": "Delimitation Bill : डीलिमिटेशन विधेयक लोकसभेत मंजूर झाल्याने भाजप कार्यकर्त्यांकडून देशभरात जल्लोष",
-          "link": "https://kokansadlive.com/national-international/delimitation-bill-passed-in-lok-sabha-bjp-celebration/36596",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36596_pic_20261201.1926.webp",
-          "date": "Dec 1"
         }
       ]
     },
