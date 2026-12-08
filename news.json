@@ -1,9 +1,21 @@
 {
-  "updated_at": "08 Dec 2026, 07:30 AM",
+  "updated_at": "08 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "२३ व्या वर्धापन दिनानिमित्त खवणेश्वर मंदिरात धार्मिक, सांस्कृतिक कार्यक्रमांची मेजवानी",
+          "link": "https://kokansadlive.com/kokan/religious-cultural-programs-khavaneshwar-temple-occasion-of-23rd-anniversary/36858",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36858_pic_20261208.1312.webp",
+          "date": "December 08, 2026"
+        },
+        {
+          "title": "राजन नाईक यांची महाराष्ट्र चेंबरच्या राज्यस्तरीय पर्यटन व हॉस्पिटॅलिटी समितीवर निवड",
+          "link": "https://kokansadlive.com/kokan/rajan-naik-appointed-maharashtra-chamber-tourism-hospitality-committees/36857",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36857_pic_20261208.1307.webp",
+          "date": "December 08, 2026"
+        },
         {
           "title": "काव्यलेखन स्पर्धा व सन्मान सोहळा उत्साहात",
           "link": "https://kokansadlive.com/kokan/poetry-writing-competition-and-award-ceremony-held-with-enthusiasm-in-devgad/36854",
@@ -170,18 +182,6 @@
           "title": "कै. नीता दीक्षित यांच्या स्मृतिप्रीत्यर्थ १६ व १७ जानेवारीला गायन स्पर्धा",
           "link": "https://kokansadlive.com/kokan/singing-competition-held-on-january-16-and-17-in-memory-of-the-late-neeta-dixit/36819",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36819_pic_20261207.1553.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "Abid Naik Kankavli : महापरिनिर्वाण दिनानिमित्त अबिद नाईक यांच्याकडून महामानवाला अभिवादन",
-          "link": "https://kokansadlive.com/kokan/kankavli-abid-naik-ambedkar-mahaparinirvan-din-tribute/36818",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36818_pic_20261207.1529.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "Madkhol Swami Samarth Math : माडखोल येथे श्री स्वामी समर्थ मठाच्या मूर्तीचा काष्ठ शुद्धीकरण सोहळा संपन्न",
-          "link": "https://kokansadlive.com/kokan/madkhol-swami-samarth-math-wood-purification-ceremony-sawantwadi/36816",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36816_pic_20261207.1358.webp",
           "date": "December 07, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पंतप्रधान नरेंद्र मोदींचे विशाल परब यांनी मानले आभार",
+      "link": "https://www.youtube.com/watch?v=B0P-YQzjTkE",
+      "image": "https://i.ytimg.com/vi/B0P-YQzjTkE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "दादा कोंडके यांच्या बहारदार गीतांचा कार्यक्रम",
       "link": "https://www.youtube.com/watch?v=HkwmFHbGfNE",
       "image": "https://i.ytimg.com/vi/HkwmFHbGfNE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "शिवसेनेचा मेळावा शक्तिप्रदर्शन नसून वस्तुस्थिती दर्शवणारा",
       "link": "https://www.youtube.com/watch?v=I0-eaRd_hFQ",
       "image": "https://i.ytimg.com/vi/I0-eaRd_hFQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जानेवारीपासून सर्वांसाठी गावभेट दौरा : आमदार दीपक केसरकर",
-      "link": "https://www.youtube.com/watch?v=5gTzS_LT21A",
-      "image": "https://i.ytimg.com/vi/5gTzS_LT21A/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
