@@ -1,9 +1,15 @@
 {
-  "updated_at": "08 Dec 2026, 08:00 AM",
+  "updated_at": "08 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Vengurla Fishermen Registration Camp : वेंगुर्ल्यात मत्स्यपालन डिजिटल नोंदणी शिबिराला उत्स्फूर्त प्रतिसाद",
+          "link": "https://kokansadlive.com/kokan/vengurla-fishermen-digital-registration-camp-150-registered/36860",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36860_pic_20261208.1343.webp",
+          "date": "December 08, 2026"
+        },
         {
           "title": "पाट हायस्कूलला नाईक बंधूंकडून एक लाखांची देणगी",
           "link": "https://kokansadlive.com/kokan/pat-high-school-receives-rs-1-lakh-donation-from-naik-brothers/36859",
@@ -176,12 +182,6 @@
           "title": "दुःखातून पर्यावरण संवर्धनाचा अनोखा संदेश! अस्थी विसर्जनाऐवजी शेतात दफन करून औषधी वनस्पतींचे रोपण",
           "link": "https://kokansadlive.com/kokan/sangameshwar-sakhrapa-akshay-pawar-eco-friendly-ashes-plantation/36822",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36822_pic_20261207.1631.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "कै. राजाराम मराठे कृषी महाविद्यालयात जागतिक मृदा दिन साजरा",
-          "link": "https://kokansadlive.com/kokan/world-soil-day-celebrated-late-rajaram-marathe-college-of-agriculture/36821",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36821_pic_20261207.1612.webp",
           "date": "December 07, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "विद्यार्थ्यांच्या अंगभूत कलागुणांना संधीचे आकाश द्या : सौ. वेदिका विशाल परब",
+      "link": "https://www.youtube.com/watch?v=CVRdC0OBmXk",
+      "image": "https://i.ytimg.com/vi/CVRdC0OBmXk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पंतप्रधान नरेंद्र मोदींचे विशाल परब यांनी मानले आभार",
       "link": "https://www.youtube.com/watch?v=B0P-YQzjTkE",
       "image": "https://i.ytimg.com/vi/B0P-YQzjTkE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पक्षबांधणी अधिक मजबूत करणार : संजू परब",
       "link": "https://www.youtube.com/watch?v=6gLxOJkCBHc",
       "image": "https://i.ytimg.com/vi/6gLxOJkCBHc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "शिवसेनेचा मेळावा शक्तिप्रदर्शन नसून वस्तुस्थिती दर्शवणारा",
-      "link": "https://www.youtube.com/watch?v=I0-eaRd_hFQ",
-      "image": "https://i.ytimg.com/vi/I0-eaRd_hFQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
