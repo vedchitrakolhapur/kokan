@@ -1,9 +1,21 @@
 {
-  "updated_at": "08 Dec 2026, 01:30 PM",
+  "updated_at": "08 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "वडिलोपार्जित सामायिक जमिनीत परवानगीविना रस्ता",
+          "link": "https://kokansadlive.com/kokan/rajapur-pendkhale-road-work-started-without-landowners-permission-tree-cutting-complaint/36900",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36900_pic_20261208.1908.webp",
+          "date": "December 08, 2026"
+        },
+        {
+          "title": "राष्ट्रीय महामार्ग ६६ पासूनच्या प्रमुख जिल्हा मार्ग ७२ ला राज्य मार्गाचा दर्जा द्या",
+          "link": "https://kokansadlive.com/kokan/state-highway-status-for-major-district-road-72-from-national-highway-66/36899",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36899_pic_20261208.1901.webp",
+          "date": "December 08, 2026"
+        },
         {
           "title": "कासारवाडीतील साकवाचा प्रश्न मार्गी लावण्यासाठी रमेश सुद यांचा पुढाकार",
           "link": "https://kokansadlive.com/kokan/kasarwadi-sakavacha-question-to-resolve-ramesh-sud-initiative/36898",
@@ -170,18 +182,6 @@
           "title": "Vengurla Fishermen Registration Camp : वेंगुर्ल्यात मत्स्यपालन डिजिटल नोंदणी शिबिराला उत्स्फूर्त प्रतिसाद",
           "link": "https://kokansadlive.com/kokan/vengurla-fishermen-digital-registration-camp-150-registered/36860",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36860_pic_20261208.1343.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "पाट हायस्कूलला नाईक बंधूंकडून एक लाखांची देणगी",
-          "link": "https://kokansadlive.com/kokan/pat-high-school-receives-rs-1-lakh-donation-from-naik-brothers/36859",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36859_pic_20261208.1330.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "२३ व्या वर्धापन दिनानिमित्त खवणेश्वर मंदिरात धार्मिक, सांस्कृतिक कार्यक्रमांची मेजवानी",
-          "link": "https://kokansadlive.com/kokan/religious-cultural-programs-khavaneshwar-temple-occasion-of-23rd-anniversary/36858",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36858_pic_20261208.1312.webp",
           "date": "December 08, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "चिपळूणच्या मुग्धा शिर्केची महाराष्ट्राच्या कबड्डी संघात निवड",
+          "link": "https://kokansadlive.com/sports/chiplun-mugdha-shirke-selected-maharashtra-u18-kabaddi-team-khelo-india-youth-games/36901",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36901_pic_20261208.1911.webp",
+          "date": "19:08"
+        },
+        {
           "title": "Dr Nitin Sagar Ironman 140.6 : डॉ. नितीन सनगर यांचे ‘आयर्नमॅन १४०.६’ स्पर्धेत यश",
           "link": "https://kokansadlive.com/sports/ratnagiri-doctor-nitin-sagar-completes-ironman-140-6-muscat-oman/36835",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36835_pic_20261207.1921.webp",
@@ -566,12 +572,6 @@
           "title": "Amboli National Karate Championship : आंबोलीच्या राष्ट्रीय कराटे स्पर्धेत किरण देसाई यांच्या अकॅडमीचे वर्चस्व",
           "link": "https://kokansadlive.com/sports/amboli-national-karate-championship-kiran-desai-academy-wins-trophy/36668",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36668_pic_20261203.1743.webp",
-          "date": "Dec 3"
-        },
-        {
-          "title": "Devgad News :  वाघोटण खाडीत रंगणार ‘सरखेल कान्होजी आंग्रे’ राज्यस्तरीय जलतरण स्पर्धा",
-          "link": "https://kokansadlive.com/sports/sarkhel-kanhoji-angre-state-level-swimming-competition-to-be-held-in-waghotan-creek/36640",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36640_pic_20261203.1059.webp",
           "date": "Dec 3"
         }
       ]
@@ -643,6 +643,18 @@
     }
   ],
   "youtube": [
+    {
+      "title": "रस्त्याप्रश्नी ग्रामस्थांचा आक्रमक पवित्रा",
+      "link": "https://www.youtube.com/watch?v=vQ6GBMVOIZM",
+      "image": "https://i.ytimg.com/vi/vQ6GBMVOIZM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "आरक्षण कोणालाही विचारात न घेता केलं | नागरिकांचा आरोप",
+      "link": "https://www.youtube.com/watch?v=yspnC9SB1JQ",
+      "image": "https://i.ytimg.com/vi/yspnC9SB1JQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "भर गर्दीतून भूत स्टेजवर| मुंबईकरांचा श्वास रोखला| श्री क्षेत्र गाणगापूर प्रयोगाला रेकॉर्डब्रेक गर्दी",
       "link": "https://www.youtube.com/watch?v=bj_OZFWuEA8",
@@ -719,18 +731,6 @@
       "title": "रानटी हत्तींवर वनविभागाने शोधला रामबाण उपाय | मंत्री नितेश राणेंनी घातलं होतं लक्ष Wild elephants",
       "link": "https://www.youtube.com/watch?v=qBGP9PA2PDQ",
       "image": "https://i.ytimg.com/vi/qBGP9PA2PDQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "शिवसेना अधिक मोठा पक्ष म्हणून पुढे येईल",
-      "link": "https://www.youtube.com/watch?v=biWYskFKjac",
-      "image": "https://i.ytimg.com/vi/biWYskFKjac/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "बस आणि स्विफ्ट कार यांच्यात समोरासमोर धडक",
-      "link": "https://www.youtube.com/watch?v=1ClBfZMGVUo",
-      "image": "https://i.ytimg.com/vi/1ClBfZMGVUo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
