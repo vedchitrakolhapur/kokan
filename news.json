@@ -1,9 +1,15 @@
 {
-  "updated_at": "08 Dec 2026, 10:00 AM",
+  "updated_at": "08 Dec 2026, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi Swimming Pool : माझी वेदना ऐका...!",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-swimming-pool-closed-banner-demands-reopening/36869",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36869_pic_20261208.1541.webp",
+          "date": "December 08, 2026"
+        },
         {
           "title": "Dodamarg News : विद्यार्थिनीच्या अंगावर पंखा पडल्याच्या घटनेनंतर अभाविप आक्रमक",
           "link": "https://kokansadlive.com/kokan/dodamarg-school-fan-falls-on-student-abvp-demands-safety-inspection/36867",
@@ -176,12 +182,6 @@
           "title": "भारतीय हवाई दलाच्या चित्तथरारक एअर शोचा SVJCT स्कूलच्या विद्यार्थ्यांनी घेतला अनुभव",
           "link": "https://kokansadlive.com/kokan/chiplun-students-indian-air-force-air-show-pune-lohegaon/36829",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36829_pic_20261207.1827.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "Ratnagiri News : २ वर्षांच्या चिमुकल्याने गिळले एक रुपयाचे नाणे",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-government-hospital-saves-child-swallowed-coin-endoscopy/36828",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36828_pic_20261207.1816.webp",
           "date": "December 07, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Illegal Pesticides Seized in Devgad : देवगडमध्ये विनापरवाना कृषी निविष्ठांचा ३४.२७ लाखांचा साठा जप्त",
+          "link": "https://kokansadlive.com/crime/devgad-illegal-pesticides-fertilisers-stock-worth-34-lakh-case-registered/36868",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36868_pic_20261208.1536.webp",
+          "date": "15:33"
+        },
+        {
           "title": "Kudal Illegal Gutkha Case : कुडाळ गुटखा प्रकरणाला नवे वळण",
           "link": "https://kokansadlive.com/crime/kudal-illegal-gutkha-case-two-more-arrests-48-lakh-seizure/36839",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36839_pic_20261207.1959.webp",
@@ -436,12 +442,6 @@
           "title": "Banned gutkha seized : अवैध गुटखा-पानमसाल्याचा साठा जप्त",
           "link": "https://kokansadlive.com/crime/chiplun-banned-gutkha-pan-masala-seized-fda-raid/36760",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36760_pic_20261205.1528.webp",
-          "date": "Dec 5"
-        },
-        {
-          "title": "Devgad News : जामसंडे येथे विनापरवाना कीटकनाशकांचा मोठा साठा आढळला",
-          "link": "https://kokansadlive.com/crime/devgad-illegal-pesticide-stock-found-jamsande-khakshi-junction/36754",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36754_pic_20261205.1353.webp",
           "date": "Dec 5"
         }
       ]
