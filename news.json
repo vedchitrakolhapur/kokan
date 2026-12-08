@@ -1,9 +1,21 @@
 {
-  "updated_at": "08 Dec 2026, 11:30 AM",
+  "updated_at": "08 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "बामणोली येथे श्री चंडकाई वाघजाई देवी दिनदर्शिकेचे १२ डिसेंबरला प्रकाशन",
+          "link": "https://kokansadlive.com/kokan/bamnol-shri-chandakai-waghjai-devi-calendar-to-be-released-on-december-12/36879",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36879_pic_20261208.1712.webp",
+          "date": "December 08, 2026"
+        },
+        {
+          "title": "कामथे उपजिल्हा रुग्णालयातील अग्निशमन यंत्रणेच्या पूर्णत्वासाठी पाण्याच्या टाकीची गरज",
+          "link": "https://kokansadlive.com/kokan/kamthe-hospital-fire-safety-system-incomplete-water-tank-pending/36878",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36878_pic_20261208.1710.webp",
+          "date": "December 08, 2026"
+        },
         {
           "title": "मळई खाडीतील दलदलीत पोकलेन अडकला",
           "link": "https://kokansadlive.com/kokan/malai-creek-poclain-stuck-mud-devgad-protection-wall-work-delayed/36875",
@@ -170,18 +182,6 @@
           "title": "चर्मकार समाजाचे सक्रिय कार्यकर्ते कै. चंदू वाडीकर यांना स्मृतिदिनी श्रद्धांजली",
           "link": "https://kokansadlive.com/kokan/tribute-late-chandu-wadikar-active-worker-charmakar-community-on-his-death-anniversary/36841",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36841_pic_20261207.2008.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "Sawantwadi News : भीषण अपघातात सिद्धार्थ कोकरे यांच्या दोन्ही पायांना गंभीर दुखापत",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-siddharth-kokare-tempo-accident-financial-help/36840",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36840_pic_20261207.2004.webp",
-          "date": "December 07, 2026"
-        },
-        {
-          "title": "Drug Awareness Programme in Chiplun : व्यसनाधीन तरुण पिढी देशाचे भविष्य घडवू शकत नाही",
-          "link": "https://kokansadlive.com/kokan/chiplun-police-drug-awareness-programme-school-students/36838",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36838_pic_20261207.1951.webp",
           "date": "December 07, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "गोवा - नेसायमध्ये सोफा गोदामाला भीषण आग",
+      "link": "https://www.youtube.com/watch?v=v3Z0KnjGMRE",
+      "image": "https://i.ytimg.com/vi/v3Z0KnjGMRE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कचरा टाकणाऱ्यांविरुद्ध नगरपंचायतीचा कडक पवित्रा",
       "link": "https://www.youtube.com/watch?v=cq59cRpsrJg",
       "image": "https://i.ytimg.com/vi/cq59cRpsrJg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "२६ बालवैज्ञानिकांची 'नासा' भरारी",
       "link": "https://www.youtube.com/watch?v=2rsjd3vk7wI",
       "image": "https://i.ytimg.com/vi/2rsjd3vk7wI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ठाकरे शिवसेनेला राणेंचा धक्का",
-      "link": "https://www.youtube.com/watch?v=7V0E9R8C1hQ",
-      "image": "https://i.ytimg.com/vi/7V0E9R8C1hQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
