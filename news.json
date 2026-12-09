@@ -1,9 +1,27 @@
 {
-  "updated_at": "09 Dec 2026, 01:00 PM",
+  "updated_at": "09 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्गात १२ ते १८ डिसेंबरदरम्यान क्रीडा सप्ताह",
+          "link": "https://kokansadlive.com/kokan/sports-week-in-sindhudurg-from-12th-to-18th-december/36939",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36939_pic_20261209.1845.webp",
+          "date": "December 09, 2026"
+        },
+        {
+          "title": "कणकवलीकरांनो, उद्या पाणी जपून वापरा",
+          "link": "https://kokansadlive.com/kokan/residents-of-kankavli-please-use-water-sparingly-tomorrow/36938",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36938_pic_20261209.1840.webp",
+          "date": "December 09, 2026"
+        },
+        {
+          "title": "माजी सैनिक महिलांच्या बचत गटाची स्थापना",
+          "link": "https://kokansadlive.com/kokan/establishment-of-a-self-help-group-for-women-from-ex-servicemen-families/36937",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36937_pic_20261209.1835.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Sawantwadi News: मुक्या जीवांसाठी माणुसकी धावली",
           "link": "https://kokansadlive.com/kokan/humanity-stepped-forward-for-the-sake-of-voiceless-creatures/36936",
@@ -164,24 +182,6 @@
           "title": "‘द सोलार मॅन ऑफ इंडिया’ डॉ. सचिन शिगवण यांना ‘इन्स्पायरिंग इंडियन अवॉर्ड २०२६’",
           "link": "https://kokansadlive.com/kokan/chiplun-dr-sachin-shigwan-inspiring-indian-award-2026-solar-energy/36904",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36904_pic_20261208.1924.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "चिपळूण तालुक्यातील ग्रामसेवक वेळेत येत नाहीत",
-          "link": "https://kokansadlive.com/kokan/chiplun-gram-panchayat-officials-irregular-attendance-rti-activists-demand-biometric-cctv/36903",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36903_pic_20261208.1920.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "चिपळूणमध्ये डॉ. बाबासाहेब आंबेडकर वक्तृत्व स्पर्धेला उत्स्फूर्त प्रतिसाद",
-          "link": "https://kokansadlive.com/kokan/chiplun-dr-babasaheb-ambedkar-elocution-competition-winners-prem-kadam-sayali-mohite-sanket-mohite/36902",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36902_pic_20261208.1916.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "वडिलोपार्जित सामायिक जमिनीत परवानगीविना रस्ता",
-          "link": "https://kokansadlive.com/kokan/rajapur-pendkhale-road-work-started-without-landowners-permission-tree-cutting-complaint/36900",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36900_pic_20261208.1908.webp",
           "date": "December 08, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "कोकणात ‘युवा नांदी साहित्य संमेलनाचे उद्घाटन | Yuva nandi",
+      "link": "https://www.youtube.com/watch?v=jN9k0Nd80PY",
+      "image": "https://i.ytimg.com/vi/jN9k0Nd80PY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "मांद्रेत काँग्रेसचा भाजपविरोधात एल्गार | ‘घर घर चलो’तून सरकारला घेरलं",
+      "link": "https://www.youtube.com/watch?v=qhCTGm8XVQ4",
+      "image": "https://i.ytimg.com/vi/qhCTGm8XVQ4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "एकनाथ शिंदेंचा 'गोवा प्लॅन' तयार | कोणाचे टेन्शन वाढणार ? | 15 मतदारसंघांवर ठोकला दावा",
       "link": "https://www.youtube.com/watch?v=jEaH_UpnyKg",
       "image": "https://i.ytimg.com/vi/jEaH_UpnyKg/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "मिठबांवच्या महिला भजन मंडळाची स्वामी दरबारात भजनसेवा",
       "link": "https://www.youtube.com/watch?v=lTqSBTKsLp0",
       "image": "https://i.ytimg.com/vi/lTqSBTKsLp0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विद्यार्थ्यांच्या अंगभूत कलागुणांना संधीचे आकाश द्या : सौ. वेदिका विशाल परब",
-      "link": "https://www.youtube.com/watch?v=CVRdC0OBmXk",
-      "image": "https://i.ytimg.com/vi/CVRdC0OBmXk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पंतप्रधान नरेंद्र मोदींचे विशाल परब यांनी मानले आभार",
-      "link": "https://www.youtube.com/watch?v=B0P-YQzjTkE",
-      "image": "https://i.ytimg.com/vi/B0P-YQzjTkE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
