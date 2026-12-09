@@ -1,9 +1,21 @@
 {
-  "updated_at": "09 Dec 2026, 09:45 AM",
+  "updated_at": "09 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kankavli News:कणकवलीत बॉक्सेल ऐवजी वाय आकाराचा ब्रिज व्हावा",
+          "link": "https://kokansadlive.com/kokan/a-y-shaped-bridge-should-be-built-in-kankavli-instead-of-a-box-type-bridge/36930",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36930_pic_20261209.1528.webp",
+          "date": "December 09, 2026"
+        },
+        {
+          "title": "Sindhudurg News: जिल्हा प्रशासन वीर जवानांच्या, त्यांच्या कुटुंबीयांच्या पाठीशी",
+          "link": "https://kokansadlive.com/kokan/the-district-administration-stands-with-our-brave-soldiers-and-their-families/36929",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36929_pic_20261209.1515.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Dodamarg Nagar Panchayat : प्रशासनाचा निषेध करत नगरसेवकांचा सभात्याग",
           "link": "https://kokansadlive.com/kokan/corporators-walk-out-of-the-meeting-protesting-the-administration/36928",
@@ -170,18 +182,6 @@
           "title": "महसूल अधिकाऱ्यांकडील अर्धन्यायिक कामे नियमित दिवाणी न्यायालयांकडे वर्ग करा",
           "link": "https://kokansadlive.com/kokan/revenue-officials-semi-judicial-work-transfer-to-regular-civil-courts/36895",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36895_pic_20261208.1845.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "Sant Santaji Jagnade Maharaj Jayanti : संत संताजी जगनाडे महाराज जयंतीनिमित्त जिल्हाधिकारी तृप्ती धोडमिसे यांचे अभिवादन",
-          "link": "https://kokansadlive.com/kokan/sant-santaji-jagnade-maharaj-jayanti-sindhudurg-collector-tribute/36893",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36893_pic_20261208.1837.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "सावंतवाडीत रिक्षाचालकांना आरटीओचे मार्गदर्शन",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-rto-traffic-rules-advisory-auto-rickshaw-drivers/36890",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36890_pic_20261208.1819.webp",
           "date": "December 08, 2026"
         }
       ]
