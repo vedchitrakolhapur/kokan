@@ -1,5 +1,5 @@
 {
-  "updated_at": "09 Dec 2026, 03:45 PM",
+  "updated_at": "09 Dec 2026, 04:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोरगावात श्री ब्रह्मानंद स्वामींच्या दर्शनासाठी राजकीय दिग्गजांची मांदियाळी",
+      "link": "https://www.youtube.com/watch?v=XFBlXutmCNs",
+      "image": "https://i.ytimg.com/vi/XFBlXutmCNs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पारुल विद्यापीठाचा ऐतिहासिक दीक्षांत सोहळा",
       "link": "https://www.youtube.com/watch?v=x11dTMHgad4",
       "image": "https://i.ytimg.com/vi/x11dTMHgad4/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "भर गर्दीतून भूत स्टेजवर| मुंबईकरांचा श्वास रोखला| श्री क्षेत्र गाणगापूर प्रयोगाला रेकॉर्डब्रेक गर्दी",
       "link": "https://www.youtube.com/watch?v=bj_OZFWuEA8",
       "image": "https://i.ytimg.com/vi/bj_OZFWuEA8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वेर्ले फौजदारवाडी- मर्गजवाडी रस्त्याला ५ लाखांचा निधी",
-      "link": "https://www.youtube.com/watch?v=-vGEaB1JRn4",
-      "image": "https://i.ytimg.com/vi/-vGEaB1JRn4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
