@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 09:15 AM",
+  "updated_at": "09 Dec 2026, 09:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Vengurla News:पेंडूर ग्रामपंचायत वेंगुर्ले तालुक्यात प्रथम",
+          "link": "https://kokansadlive.com/kokan/pendur-gram-panchayat-ranks-first-in-vengurla-taluka/36927",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36927_pic_20261209.1447.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Sawantwadi News:‘नारीशक्तीचा विजय ; सावंतवाडीत जल्लोषाची लाट",
           "link": "https://kokansadlive.com/kokan/sawantwadi-news-narishakticha-vijay-sawantwadi-jalloshachi-laat/36926",
@@ -176,12 +182,6 @@
           "title": "Vadhavan Port Project : वाढवण बंदरासाठी १३६ कोटींची वाढीव तरतूद",
           "link": "https://kokansadlive.com/kokan/maharashtra-136-crore-additional-fund-vadhavan-port-project-palghar/36889",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36889_pic_20261208.1814.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "World Soil Day Sawantwadi : जागतिक मृदा दिनानिमित्त आजगावात ‘किसान गोष्टी’",
-          "link": "https://kokansadlive.com/kokan/world-soil-day-sawantwadi-kisan-gosti-soil-health-fertilizer-management-2/36888",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36888_pic_20261208.1806.webp",
           "date": "December 08, 2026"
         }
       ]
