@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 12:45 PM",
+  "updated_at": "09 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi News: मुक्या जीवांसाठी माणुसकी धावली",
+          "link": "https://kokansadlive.com/kokan/humanity-stepped-forward-for-the-sake-of-voiceless-creatures/36936",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36936_pic_20261209.1826.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Goa News: राजकीय घडामोडींवर माजी मुख्यमंत्र्यांची करडी नजर",
           "link": "https://kokansadlive.com/kokan/former-chief-minister-keeps-a-close-watch-on-political-developments/36935",
@@ -176,12 +182,6 @@
           "title": "वडिलोपार्जित सामायिक जमिनीत परवानगीविना रस्ता",
           "link": "https://kokansadlive.com/kokan/rajapur-pendkhale-road-work-started-without-landowners-permission-tree-cutting-complaint/36900",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36900_pic_20261208.1908.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "राष्ट्रीय महामार्ग ६६ पासूनच्या प्रमुख जिल्हा मार्ग ७२ ला राज्य मार्गाचा दर्जा द्या",
-          "link": "https://kokansadlive.com/kokan/state-highway-status-for-major-district-road-72-from-national-highway-66/36899",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36899_pic_20261208.1901.webp",
           "date": "December 08, 2026"
         }
       ]
