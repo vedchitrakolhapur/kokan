@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 04:45 AM",
+  "updated_at": "09 Dec 2026, 05:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devgad News : सूर्यकांत खवळे यांना फ्रान्सच्या केनेडी विद्यापीठाची मानद डॉक्टरेट",
+          "link": "https://kokansadlive.com/kokan/suryakant-khavale-awarded-honorary-doctorate-by-kennedy-university-france/36917",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36917_pic_20261209.1022.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "धरणातील गाळ शेतात नेण्यासाठी शेतकऱ्यांना आता एकरी १६ हजारांचे अनुदान",
           "link": "https://kokansadlive.com/kokan/maharashtra-galmukt-dharan-galyukt-shivar-scheme-farmers-40000-subsidy/36915",
@@ -176,12 +182,6 @@
           "title": "बामणोली येथे श्री चंडकाई वाघजाई देवी दिनदर्शिकेचे १२ डिसेंबरला प्रकाशन",
           "link": "https://kokansadlive.com/kokan/bamnol-shri-chandakai-waghjai-devi-calendar-to-be-released-on-december-12/36879",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36879_pic_20261208.1712.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "कामथे उपजिल्हा रुग्णालयातील अग्निशमन यंत्रणेच्या पूर्णत्वासाठी पाण्याच्या टाकीची गरज",
-          "link": "https://kokansadlive.com/kokan/kamthe-hospital-fire-safety-system-incomplete-water-tank-pending/36878",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36878_pic_20261208.1710.webp",
           "date": "December 08, 2026"
         }
       ]
