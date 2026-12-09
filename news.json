@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 09:30 AM",
+  "updated_at": "09 Dec 2026, 09:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Dodamarg Nagar Panchayat : प्रशासनाचा निषेध करत नगरसेवकांचा सभात्याग",
+          "link": "https://kokansadlive.com/kokan/corporators-walk-out-of-the-meeting-protesting-the-administration/36928",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36928_pic_20261209.1503.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Vengurla News:पेंडूर ग्रामपंचायत वेंगुर्ले तालुक्यात प्रथम",
           "link": "https://kokansadlive.com/kokan/pendur-gram-panchayat-ranks-first-in-vengurla-taluka/36927",
@@ -176,12 +182,6 @@
           "title": "सावंतवाडीत रिक्षाचालकांना आरटीओचे मार्गदर्शन",
           "link": "https://kokansadlive.com/kokan/sawantwadi-rto-traffic-rules-advisory-auto-rickshaw-drivers/36890",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36890_pic_20261208.1819.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "Vadhavan Port Project : वाढवण बंदरासाठी १३६ कोटींची वाढीव तरतूद",
-          "link": "https://kokansadlive.com/kokan/maharashtra-136-crore-additional-fund-vadhavan-port-project-palghar/36889",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36889_pic_20261208.1814.webp",
           "date": "December 08, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कणकवलीत श्री गणेश मंदिराचा असा होणार पाचवा वर्धापनदिन | Ganesha Temple",
+      "link": "https://www.youtube.com/watch?v=hTIBlbJGE9Q",
+      "image": "https://i.ytimg.com/vi/hTIBlbJGE9Q/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "दशावतारात 'लिटल' ट्विस्ट | 6 वर्षांच्या चिमुकल्या अथांग प्रभूने रंगवला संकासूर | Dashavatar",
       "link": "https://www.youtube.com/watch?v=5Eg67gnkplA",
       "image": "https://i.ytimg.com/vi/5Eg67gnkplA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "दुष्काळावर मात करत फुलवली ‘कणगी’ची समृद्ध शेती",
       "link": "https://www.youtube.com/watch?v=BNnoe3-NKjw",
       "image": "https://i.ytimg.com/vi/BNnoe3-NKjw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवली नगरपंचायतचा पर्यटन महोत्सव",
-      "link": "https://www.youtube.com/watch?v=HR0gno9wVFU",
-      "image": "https://i.ytimg.com/vi/HR0gno9wVFU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
