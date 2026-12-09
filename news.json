@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 01:30 PM",
+  "updated_at": "09 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "शाळेच्या विकासासाठी आजी-माजी विद्यार्थ्यांनी एकत्र यावे",
+          "link": "https://kokansadlive.com/kokan/current-and-former-students-should-come-together-for-the-development-of-the-school/36941",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36941_pic_20261209.1912.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "खूनाच्या गुन्ह्यातील आरोपीला  सशर्थ जामीन",
           "link": "https://kokansadlive.com/kokan/accused-in-murder-case-granted-conditional-bail/36940",
@@ -176,12 +182,6 @@
           "title": "Building Collapse : मरियम पॅलेस इमारतीचा दर्शनी भाग कोसळला",
           "link": "https://kokansadlive.com/kokan/mirjole-maryam-palace-building-partially-collapses-near-chiplun-no-casualties/36907",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36907_pic_20261208.1950.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "आंबडस येथे २५ ते ३० डिसेंबरदरम्यान जनकल्याण कीर्तन महोत्सव व गाथा पारायणाचे आयोजन",
-          "link": "https://kokansadlive.com/kokan/janakalyan-kirtan-mahotsav-and-gatha-parayan-held-ambdas-december-25-to-30/36905",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36905_pic_20261208.1932.webp",
           "date": "December 08, 2026"
         }
       ]
