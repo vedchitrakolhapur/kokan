@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 06:45 AM",
+  "updated_at": "09 Dec 2026, 07:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Konkan News : ‘सामाजिक सुरक्षा महाराष्ट्र नियम, २०२६’ लागू",
+          "link": "https://kokansadlive.com/kokan/social-security-maharashtra-rules-2026-applicable/36921",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36921_pic_20261209.1221.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Rajapur Mango Cashew Compensation : हिवाळी अधिवेशनात आंबा-काजू बागायतदारांच्या प्रश्नांचे गाऱ्हाणे",
           "link": "https://kokansadlive.com/kokan/grievances-of-mango-and-cashew-orchard-owners-raised-during-the-winter-session/36920",
@@ -176,12 +182,6 @@
           "title": "राष्ट्रीय जिल्हा परिषद सदस्य असोसिएशनच्या सिंधुदुर्ग जिल्हा संघटकपदी अ‍ॅड. नंदन वेंगुर्लेकर",
           "link": "https://kokansadlive.com/kokan/adv-nandan-vengurlekar-appointed-sindhudurg-district-organizer-national-zilla-parishad-members-association/36885",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36885_pic_20261208.1739.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "कसालमधील उड्डाणपुलाला संत संताजी जगनाडे महाराजांचे नाव द्या",
-          "link": "https://kokansadlive.com/kokan/kasal-madhil-uddhanpulala-sant-santaji-jagnade-maharajanche-nav-dya/36884",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36884_pic_20261208.1737.webp",
           "date": "December 08, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "दशावतारात 'लिटल' ट्विस्ट | 6 वर्षांच्या चिमुकल्या अथांग प्रभूने रंगवला संकासूर | Dashavatar",
+      "link": "https://www.youtube.com/watch?v=5Eg67gnkplA",
+      "image": "https://i.ytimg.com/vi/5Eg67gnkplA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पहिलीतल्या पठ्ठयानं निकालच फिरवला | 'कुरकुरे' - खोडरबर वाटत जिंकली निवडणूक",
       "link": "https://www.youtube.com/watch?v=T0Mr51fCaWQ",
       "image": "https://i.ytimg.com/vi/T0Mr51fCaWQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कणकवली नगरपंचायतचा पर्यटन महोत्सव",
       "link": "https://www.youtube.com/watch?v=HR0gno9wVFU",
       "image": "https://i.ytimg.com/vi/HR0gno9wVFU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणात 3 नवे खासदार, 24 आमदार? | सिंधुदुर्गची समीकरणे उलटणार? |राजकीय गणिते बिघडणार? Politics |Kokan",
-      "link": "https://www.youtube.com/watch?v=SRrN9f5voZw",
-      "image": "https://i.ytimg.com/vi/SRrN9f5voZw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
