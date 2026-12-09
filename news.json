@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 11:45 AM",
+  "updated_at": "09 Dec 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Goa News: राजकीय घडामोडींवर माजी मुख्यमंत्र्यांची करडी नजर",
+          "link": "https://kokansadlive.com/kokan/goa-news-former-chief-minister-keeps-a-close-watch-on-political-developments/36935",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36935_pic_20261209.1729.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Goa Politics : मांद्रे मतदारसंघात काँग्रेसचे ‘घर घर चलो’ अभियान",
           "link": "https://kokansadlive.com/kokan/congress-s-ghar-ghar-chalo-door-to-door-campaign-in-mandrem-constituency/36934",
@@ -176,12 +182,6 @@
           "title": "राष्ट्रीय महामार्ग ६६ पासूनच्या प्रमुख जिल्हा मार्ग ७२ ला राज्य मार्गाचा दर्जा द्या",
           "link": "https://kokansadlive.com/kokan/state-highway-status-for-major-district-road-72-from-national-highway-66/36899",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36899_pic_20261208.1901.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "कासारवाडीतील साकवाचा प्रश्न मार्गी लावण्यासाठी रमेश सुद यांचा पुढाकार",
-          "link": "https://kokansadlive.com/kokan/kasarwadi-sakavacha-question-to-resolve-ramesh-sud-initiative/36898",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36898_pic_20261208.1858.webp",
           "date": "December 08, 2026"
         }
       ]
