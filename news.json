@@ -1,5 +1,5 @@
 {
-  "updated_at": "09 Dec 2026, 02:15 PM",
+  "updated_at": "09 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "पारुल विद्यापीठाचा ऐतिहासिक दीक्षांत सोहळा",
+      "link": "https://www.youtube.com/watch?v=x11dTMHgad4",
+      "image": "https://i.ytimg.com/vi/x11dTMHgad4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "हजारो भाविकांचा जनसागर ; कुसूरचा वाडिया जत्रोत्सव भक्तिमय वातावरणात",
+      "link": "https://www.youtube.com/watch?v=Z509PMfOj7Y",
+      "image": "https://i.ytimg.com/vi/Z509PMfOj7Y/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "वैभववाडीच्या शैक्षणिक विकासासाठी सहकार्य करा",
+      "link": "https://www.youtube.com/watch?v=ihE4LKkQaNo",
+      "image": "https://i.ytimg.com/vi/ihE4LKkQaNo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कोकणात ‘युवा नांदी साहित्य संमेलनाचे उद्घाटन | Yuva nandi",
       "link": "https://www.youtube.com/watch?v=jN9k0Nd80PY",
       "image": "https://i.ytimg.com/vi/jN9k0Nd80PY/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "वेर्ले फौजदारवाडी- मर्गजवाडी रस्त्याला ५ लाखांचा निधी",
       "link": "https://www.youtube.com/watch?v=-vGEaB1JRn4",
       "image": "https://i.ytimg.com/vi/-vGEaB1JRn4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोवा - नेसायमध्ये सोफा गोदामाला भीषण आग",
-      "link": "https://www.youtube.com/watch?v=v3Z0KnjGMRE",
-      "image": "https://i.ytimg.com/vi/v3Z0KnjGMRE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कचरा टाकणाऱ्यांविरुद्ध नगरपंचायतीचा कडक पवित्रा",
-      "link": "https://www.youtube.com/watch?v=cq59cRpsrJg",
-      "image": "https://i.ytimg.com/vi/cq59cRpsrJg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मिठबांवच्या महिला भजन मंडळाची स्वामी दरबारात भजनसेवा",
-      "link": "https://www.youtube.com/watch?v=lTqSBTKsLp0",
-      "image": "https://i.ytimg.com/vi/lTqSBTKsLp0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
