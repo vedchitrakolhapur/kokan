@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 07:00 AM",
+  "updated_at": "09 Dec 2026, 07:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News: मुलींनी केवळ 'सुंदर' नाही, तर 'सबला आणि सक्षम' बनावे",
+          "link": "https://kokansadlive.com/kokan/girls-should-not-just-be-beautiful-they-should-become-strong-and-capable/36922",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36922_pic_20261209.1231.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Konkan News : ‘सामाजिक सुरक्षा महाराष्ट्र नियम, २०२६’ लागू",
           "link": "https://kokansadlive.com/kokan/social-security-maharashtra-rules-2026-applicable/36921",
@@ -176,12 +182,6 @@
           "title": "Sindhudurg Health Sub-Centres : जिल्ह्यातील १७ गावांत आरोग्य उपकेंद्रांच्या इमारती उभारणार",
           "link": "https://kokansadlive.com/kokan/sindhudurg-17-health-sub-centre-buildings-10-40-crore-fund-approved/36886",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36886_pic_20261208.1743.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "राष्ट्रीय जिल्हा परिषद सदस्य असोसिएशनच्या सिंधुदुर्ग जिल्हा संघटकपदी अ‍ॅड. नंदन वेंगुर्लेकर",
-          "link": "https://kokansadlive.com/kokan/adv-nandan-vengurlekar-appointed-sindhudurg-district-organizer-national-zilla-parishad-members-association/36885",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36885_pic_20261208.1739.webp",
           "date": "December 08, 2026"
         }
       ]
