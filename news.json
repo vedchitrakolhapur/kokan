@@ -1,5 +1,5 @@
 {
-  "updated_at": "09 Dec 2026, 08:30 AM",
+  "updated_at": "09 Dec 2026, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -190,6 +190,12 @@
       "name": "लक्ष्यवेधी",
       "items": [
         {
+          "title": "Sindhudurg News : सत्तेच्या बाजारात 'निष्ठा' जपणारा शिलेदार",
+          "link": "https://kokansadlive.com/lakshavedi/a-loyalist-who-upholds-allegiance-in-the-marketplace-of-power/36925",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36925_pic_20261209.1402.webp",
+          "date": "13:56"
+        },
+        {
           "title": "Aravali Vetoba Temple : कोकणचा ‘तिरूपती !’",
           "link": "https://kokansadlive.com/lakshavedi/aravali-vetoba-temple-konkan-tirupati/36924",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36924_pic_20261209.1341.webp",
@@ -242,12 +248,6 @@
           "link": "https://kokansadlive.com/lakshavedi/mahamari-vishuchika-dashavatar-natak-konkan-40-shows/36011",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36011_pic_20261118.1235.webp",
           "date": "Nov 18"
-        },
-        {
-          "title": "Sindhudurg to Navi Mumbai Flight Service : आकाशझेप !",
-          "link": "https://kokansadlive.com/lakshavedi/sindhudurg-navi-mumbai-flight-service-nitesh-rane-konkan-development/35975",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/35975_pic_20261117.1310.webp",
-          "date": "Nov 17"
         }
       ]
     },
