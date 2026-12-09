@@ -1,9 +1,15 @@
 {
-  "updated_at": "09 Dec 2026, 11:00 AM",
+  "updated_at": "09 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Goa Politics : मांद्रे मतदारसंघात काँग्रेसचे ‘घर घर चलो’ अभियान",
+          "link": "https://kokansadlive.com/kokan/congress-s-ghar-ghar-chalo-door-to-door-campaign-in-mandrem-constituency/36934",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36934_pic_20261209.1639.webp",
+          "date": "December 09, 2026"
+        },
         {
           "title": "Sindhudurg News : माजी मंत्री दीपक केसरकर यांच्या पाठपुराव्याला यश",
           "link": "https://kokansadlive.com/kokan/success-in-the-pursuit-of-former-minister-deepak-kesarkar/36933",
@@ -176,12 +182,6 @@
           "title": "कासारवाडीतील साकवाचा प्रश्न मार्गी लावण्यासाठी रमेश सुद यांचा पुढाकार",
           "link": "https://kokansadlive.com/kokan/kasarwadi-sakavacha-question-to-resolve-ramesh-sud-initiative/36898",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36898_pic_20261208.1858.webp",
-          "date": "December 08, 2026"
-        },
-        {
-          "title": "Basani Bagada Festival Ratnagiri : बसणी गावात बगाडा उत्सवाला भाविकांची गर्दी",
-          "link": "https://kokansadlive.com/kokan/basani-panchatan-devasthan-bagada-festival-ratnagiri/36897",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36897_pic_20261208.1851.webp",
           "date": "December 08, 2026"
         }
       ]
