@@ -1,9 +1,15 @@
 {
-  "updated_at": "10 Dec 2026, 01:00 PM",
+  "updated_at": "10 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "दापोलीतील आणखी पाच गावांना मिळणार 4 जी नेटवर्क",
+          "link": "https://kokansadlive.com/kokan/five-more-villages-in-dapoli-to-get-4g-network/36991",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36991_pic_20261210.1844.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "तुळस मतदारसंघात पाच सराव परीक्षांना सुरुवात",
           "link": "https://kokansadlive.com/kokan/five-practice-examinations-begin-in-the-tulas-constituency/36989",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/bjp-maharashtra-president-ravindra-chavan-meets-during-nagpur-winter-session/36954",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36954_pic_20261210.1232.webp",
           "date": "December 10, 2026"
-        },
-        {
-          "title": "Konkan Water Scarcity : कोकणातील पाणीटंचाईच्या प्रश्नावर भाजपाचे मंथन",
-          "link": "https://kokansadlive.com/kokan/bjp-deliberates-on-the-issue-of-water-scarcity-in-konkan/36953",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36953_pic_20261210.1217.webp",
-          "date": "December 10, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Mining : गोव्यातील खाण उद्योगाला चालना देण्यासाठी केंद्राची मदत घेणार",
+          "link": "https://kokansadlive.com/national-international/goa-mining-industry-pramod-sawant-meets-g-kishan-reddy/36990",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36990_pic_20261210.1844.webp",
+          "date": "18:28"
+        },
+        {
           "title": "BJP Goa Election Preparation : गोवा निवडणुकीसाठी भाजपकडून चंद्रशेखर बावनकुळे प्रभारीपदी",
           "link": "https://kokansadlive.com/national-international/bjp-goa-election-chandrashekhar-bawankule-incharge/36963",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36963_pic_20261210.1321.webp",
@@ -306,12 +312,6 @@
           "title": "तळागाळातील तरूण नेतृत्वातूनच स्वामी विवेकानंदांना अभिप्रेत असलेला समर्थ भारत घडेल : डॉ. राहुल कराड",
           "link": "https://kokansadlive.com/national-international/samarth-bharat-will-be-built-through-grassroots-youth-leadership-as-envisioned-by-swami-vivekananda-dr-rahul-karad/36803",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36803_pic_20261206.1937.webp",
-          "date": "Dec 6"
-        },
-        {
-          "title": "कर्मचाऱ्यांच्या वेतनवाढीलाही प्राधान्य द्यावे",
-          "link": "https://kokansadlive.com/national-international/priority-should-also-be-given-to-salary-increases-for-employees/36790",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36790_pic_20261206.1136.webp",
           "date": "Dec 6"
         }
       ]
