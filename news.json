@@ -1,9 +1,27 @@
 {
-  "updated_at": "10 Dec 2026, 03:00 PM",
+  "updated_at": "10 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "संभाव्य पाणीटंचाईच्या पार्श्वभूमीवर खेड नगरपरिषद ॲक्शन मोडवर",
+          "link": "https://kokansadlive.com/kokan/khed-municipal-council-in-action-mode-in-the-wake-of-potential-water-scarcity/37009",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37009_pic_20261210.2043.webp",
+          "date": "December 10, 2026"
+        },
+        {
+          "title": "Shekhar Nikam Konkan Issues : कोकणचे पाणी वळविण्यापूर्वी स्थानिक पिण्याच्या पाण्याला व सिंचनाला प्राधान्य द्या",
+          "link": "https://kokansadlive.com/kokan/shekhar-nikam-konkan-farmers-loan-waiver-laterite-stone-water-rights/37008",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37008_pic_20261210.2039.webp",
+          "date": "December 10, 2026"
+        },
+        {
+          "title": "मिरजोळी इमारत दुर्घटनेतील जबाबदार अधिकाऱ्यांवर कारवाई करा",
+          "link": "https://kokansadlive.com/kokan/take-action-against-officials-responsible-for-mirjoli-building-incident-chiplun/37007",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37007_pic_20261210.2032.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "चिपळुणात १५ ते १९ जानेवारीदरम्यान भव्य कीर्तनमाला",
           "link": "https://kokansadlive.com/kokan/chipalun-15-to-19-january-grand-kirtanmala/37006",
@@ -164,24 +182,6 @@
           "title": "Vaibhavwadi News : ई-रिक्षा योजनेतील अनामत रकमेची अट शिथिल करा",
           "link": "https://kokansadlive.com/kokan/relax-the-security-deposit-requirement-for-the-e-rickshaw-scheme/36975",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36975_pic_20261210.1553.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Kankavli News : खारेपाटण, साळीस्ते ग्रामपंचायतीची पुरस्कारासाठी निवड",
-          "link": "https://kokansadlive.com/kokan/kharepatan-and-saliste-gram-panchayats-selected-for-an-award/36974",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36974_pic_20261210.1546.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Omkar Elephant : तोरसेत धुडगूस घालून ओंकार सिंधुदुर्गात परतला",
-          "link": "https://kokansadlive.com/kokan/omkar-returned-to-sindhudurg/36973",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36973_pic_20261210.1535.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Goa Political News : सतीश शेटगावकर यांची प्रचारात आघाडी",
-          "link": "https://kokansadlive.com/kokan/satish-shetgaonkar-takes-the-lead-in-campaigning/36972",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36972_pic_20261210.1523.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "नवस फेडण्यासाठी देवाला होतो दगड अर्पण",
+      "link": "https://www.youtube.com/watch?v=7zYg4S60NmY",
+      "image": "https://i.ytimg.com/vi/7zYg4S60NmY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "देवगड - निपाणी महामार्गाच्या कामाच्या गुणवत्तेवरून नागरिक आक्रमक",
       "link": "https://www.youtube.com/watch?v=UUv4ocTOv8g",
       "image": "https://i.ytimg.com/vi/UUv4ocTOv8g/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "हजारो भाविकांचा जनसागर ; कुसूरचा वाडिया जत्रोत्सव भक्तिमय वातावरणात",
       "link": "https://www.youtube.com/watch?v=Z509PMfOj7Y",
       "image": "https://i.ytimg.com/vi/Z509PMfOj7Y/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वैभववाडीच्या शैक्षणिक विकासासाठी सहकार्य करा",
-      "link": "https://www.youtube.com/watch?v=ihE4LKkQaNo",
-      "image": "https://i.ytimg.com/vi/ihE4LKkQaNo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
