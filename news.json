@@ -1,5 +1,5 @@
 {
-  "updated_at": "10 Dec 2026, 06:00 PM",
+  "updated_at": "10 Dec 2026, 06:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "दोस्तीच्या दुनियेतील राजा माणूस विनोद राऊळ : ॲड‌. अनिल निरवडेकर",
+      "link": "https://www.youtube.com/watch?v=yYBPLExV3uU",
+      "image": "https://i.ytimg.com/vi/yYBPLExV3uU/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "फटाक्यांची ठिणगी पडली आणि घात झाला | श्री देव वेतोबा मंदिराच्या अन्नछत्र इमारतीला भीषण आग",
       "link": "https://www.youtube.com/watch?v=JJ6z4CLcbNs",
       "image": "https://i.ytimg.com/vi/JJ6z4CLcbNs/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पारुल विद्यापीठाचा ऐतिहासिक दीक्षांत सोहळा",
       "link": "https://www.youtube.com/watch?v=x11dTMHgad4",
       "image": "https://i.ytimg.com/vi/x11dTMHgad4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "हजारो भाविकांचा जनसागर ; कुसूरचा वाडिया जत्रोत्सव भक्तिमय वातावरणात",
-      "link": "https://www.youtube.com/watch?v=Z509PMfOj7Y",
-      "image": "https://i.ytimg.com/vi/Z509PMfOj7Y/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
