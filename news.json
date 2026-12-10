@@ -1,9 +1,21 @@
 {
-  "updated_at": "10 Dec 2026, 07:15 AM",
+  "updated_at": "10 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ratnagiri News : कृतिका खामकर हिची अखिल भारतीय कला संमेलनात निवड",
+          "link": "https://kokansadlive.com/kokan/krutika-khamkar-selected-for-the-all-india-art-convention/36958",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36958_pic_20261210.1256.webp",
+          "date": "December 10, 2026"
+        },
+        {
+          "title": "Vasundhara Sammelan Savarde : वसुंधरा संमेलनात सावर्डे विद्यालयाच्या विद्यार्थ्यांचा सहभाग",
+          "link": "https://kokansadlive.com/kokan/participation-of-savarde-school-students-in-the-vasundhara-conference/36957",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36957_pic_20261210.1246.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "बामणोली येथील चंडकाई वाघजाई मंदिराचा वर्धापन दिन",
           "link": "https://kokansadlive.com/kokan/anniversary-of-chandkai-waghjai-temple-in-bamanoli/36956",
@@ -170,18 +182,6 @@
           "title": "Dodamarg Nagar Panchayat : प्रशासनाचा निषेध करत नगरसेवकांचा सभात्याग",
           "link": "https://kokansadlive.com/kokan/corporators-walk-out-of-the-meeting-protesting-the-administration/36928",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36928_pic_20261209.1503.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Vengurla News:पेंडूर ग्रामपंचायत वेंगुर्ले तालुक्यात प्रथम",
-          "link": "https://kokansadlive.com/kokan/pendur-gram-panchayat-ranks-first-in-vengurla-taluka/36927",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36927_pic_20261209.1447.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Sawantwadi News:‘नारीशक्तीचा विजय ; सावंतवाडीत जल्लोषाची लाट",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-news-narishakticha-vijay-sawantwadi-jalloshachi-laat/36926",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36926_pic_20261209.1440.webp",
           "date": "December 09, 2026"
         }
       ]
