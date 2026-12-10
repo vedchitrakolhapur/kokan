@@ -1,9 +1,15 @@
 {
-  "updated_at": "10 Dec 2026, 05:45 AM",
+  "updated_at": "10 Dec 2026, 06:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Goa Liquor Factory Raid : गोव्यात बनावट दारू कारखान्यावर महाराष्ट्र अबकारी विभागाचा छापा",
+          "link": "https://kokansadlive.com/kokan/maharashtra-excise-department-raids-illicit-liquor-factory-in-goa/36951",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36951_pic_20261210.1126.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "Medha Gram Panchayat : मेढा ग्रामपंचायतीची तालुकास्तरावर बाजी",
           "link": "https://kokansadlive.com/kokan/medha-gram-panchayat-wins-at-the-taluka-level/36950",
@@ -176,12 +182,6 @@
           "title": "Devgad News : चाफेड नळपाणी योजनेच्या दुरुस्तीसाठी ९.४५ लाखांचा निधी",
           "link": "https://kokansadlive.com/kokan/funds-of-rs-9-45-lakh-for-repairs-to-the-chafed-piped-water-supply-scheme/36918",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36918_pic_20261209.1031.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Devgad News : सूर्यकांत खवळे यांना फ्रान्सच्या केनेडी विद्यापीठाची मानद डॉक्टरेट",
-          "link": "https://kokansadlive.com/kokan/suryakant-khavale-awarded-honorary-doctorate-by-kennedy-university-france/36917",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36917_pic_20261209.1022.webp",
           "date": "December 09, 2026"
         }
       ]
