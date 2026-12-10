@@ -1,9 +1,21 @@
 {
-  "updated_at": "10 Dec 2026, 07:45 AM",
+  "updated_at": "10 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Aravali Vetoba Temple Fire : आरवलीतील श्री देव वेतोबा मंदिराच्या अन्नछत्राला भीषण आग",
+          "link": "https://kokansadlive.com/kokan/aravali-shri-dev-vetoba-temple-fire-four-gas-cylinders-explode/36965",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36965_pic_20261210.1328.webp",
+          "date": "December 10, 2026"
+        },
+        {
+          "title": "Vengurla News : परुळेबाजार ग्रामपंचायतीची द्वितीय क्रमांकाची भरारी",
+          "link": "https://kokansadlive.com/kokan/parulebazar-gram-panchayat-s-second-major-leap-forward/36964",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36964_pic_20261210.1325.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "Malvan News : धान्य लाभार्थ्यांना ई-केवायसी बंधनकारक",
           "link": "https://kokansadlive.com/kokan/e-kyc-mandatory-for-food-grain-beneficiaries/36961",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/congress-s-ghar-ghar-chalo-door-to-door-campaign-in-mandrem-constituency/36934",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36934_pic_20261209.1639.webp",
           "date": "December 09, 2026"
-        },
-        {
-          "title": "Sindhudurg News : माजी मंत्री दीपक केसरकर यांच्या पाठपुराव्याला यश",
-          "link": "https://kokansadlive.com/kokan/success-in-the-pursuit-of-former-minister-deepak-kesarkar/36933",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36933_pic_20261209.1617.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Guhagar News: गुहागर तालुका ग्रामपंचायत कर्मचारी महासंघाच्या अध्यक्षपदी नितीन मोहिते",
-          "link": "https://kokansadlive.com/kokan/guhagar-taluka-grampanchayat-employees-federation-president-nitin-mohite/36932",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36932_pic_20261209.1557.webp",
-          "date": "December 09, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "BJP Goa Election Preparation : गोवा निवडणुकीसाठी भाजपकडून चंद्रशेखर बावनकुळे प्रभारीपदी",
+          "link": "https://kokansadlive.com/national-international/bjp-goa-election-chandrashekhar-bawankule-incharge/36963",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36963_pic_20261210.1321.webp",
+          "date": "13:16"
+        },
+        {
           "title": "Supreme Court DDA Penalty | ३५ वर्षे पेन्शन रोखणे DDA ला भोवले",
           "link": "https://kokansadlive.com/national-international/withholding-pension-for-35-years-proves-costly-for-dda/36923",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36923_pic_20261209.1322.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/priority-should-also-be-given-to-salary-increases-for-employees/36790",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36790_pic_20261206.1136.webp",
           "date": "Dec 6"
-        },
-        {
-          "title": "Goa CM Pramod Sawant : गोव्यात सत्ताविरोधी नव्हे, तर भाजपसाठी अनुकूल वातावरण : मुख्यमंत्री प्रमोद सावंत",
-          "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-interview-developed-goa-2037/36772",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36772_pic_20261205.1819.webp",
-          "date": "Dec 5"
         }
       ]
     },
