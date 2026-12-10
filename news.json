@@ -1,5 +1,5 @@
 {
-  "updated_at": "10 Dec 2026, 11:45 AM",
+  "updated_at": "10 Dec 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पॉडकास्ट वाल्यांचाच पॉडकास्ट | 'मित्र म्हणे'ची Viral होण्याची स्टोरी | Soumitra Pote",
+      "link": "https://www.youtube.com/watch?v=iMXJZSzue8I",
+      "image": "https://i.ytimg.com/vi/iMXJZSzue8I/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "गोव्यात बनावट दारू कारखान्यावर महाराष्ट्र अबकारी विभागाचा छापा",
       "link": "https://www.youtube.com/watch?v=Q2ltwjQv4I4",
       "image": "https://i.ytimg.com/vi/Q2ltwjQv4I4/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पहिलीतल्या पठ्ठयानं निकालच फिरवला | 'कुरकुरे' - खोडरबर वाटत जिंकली निवडणूक",
       "link": "https://www.youtube.com/watch?v=T0Mr51fCaWQ",
       "image": "https://i.ytimg.com/vi/T0Mr51fCaWQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "रस्त्याप्रश्नी ग्रामस्थांचा आक्रमक पवित्रा",
-      "link": "https://www.youtube.com/watch?v=vQ6GBMVOIZM",
-      "image": "https://i.ytimg.com/vi/vQ6GBMVOIZM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
