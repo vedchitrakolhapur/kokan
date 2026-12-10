@@ -1,13 +1,31 @@
 {
-  "updated_at": "10 Dec 2026, 07:30 AM",
+  "updated_at": "10 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
         {
+          "title": "Malvan News : धान्य लाभार्थ्यांना ई-केवायसी बंधनकारक",
+          "link": "https://kokansadlive.com/kokan/e-kyc-mandatory-for-food-grain-beneficiaries/36961",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36961_pic_20261210.1311.webp",
+          "date": "December 10, 2026"
+        },
+        {
+          "title": "Malvan News : अनियमित बस फेऱ्यांमुळे विद्यार्थ्यांची मोठी गैरसोय",
+          "link": "https://kokansadlive.com/kokan/students-suffer-a-lot-due-to-irregular-bus-routes/36960",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36960_pic_20261210.1306.webp",
+          "date": "December 10, 2026"
+        },
+        {
           "title": "Ratnagiri News : कृतिका खामकर हिची अखिल भारतीय कला संमेलनात निवड",
           "link": "https://kokansadlive.com/kokan/krutika-khamkar-selected-for-the-all-india-art-convention/36958",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36958_pic_20261210.1256.webp",
+          "date": "December 10, 2026"
+        },
+        {
+          "title": "हर्णेत दुर्मिळ ‘चित्रांग नायकूळ’ सापाला जीवदान",
+          "link": "https://kokansadlive.com/kokan/rare-slender-racer-snake-rescued-in-harne-dapoli/36959",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36959_pic_20261210.1302.webp",
           "date": "December 10, 2026"
         },
         {
@@ -164,24 +182,6 @@
           "title": "Guhagar News: गुहागर तालुका ग्रामपंचायत कर्मचारी महासंघाच्या अध्यक्षपदी नितीन मोहिते",
           "link": "https://kokansadlive.com/kokan/guhagar-taluka-grampanchayat-employees-federation-president-nitin-mohite/36932",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36932_pic_20261209.1557.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Kankavli News:कणकवलीत बॉक्सेल ऐवजी वाय आकाराचा ब्रिज व्हावा",
-          "link": "https://kokansadlive.com/kokan/a-y-shaped-bridge-should-be-built-in-kankavli-instead-of-a-box-type-bridge/36930",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36930_pic_20261209.1528.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Sindhudurg News: जिल्हा प्रशासन वीर जवानांच्या, त्यांच्या कुटुंबीयांच्या पाठीशी",
-          "link": "https://kokansadlive.com/kokan/the-district-administration-stands-with-our-brave-soldiers-and-their-families/36929",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36929_pic_20261209.1515.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Dodamarg Nagar Panchayat : प्रशासनाचा निषेध करत नगरसेवकांचा सभात्याग",
-          "link": "https://kokansadlive.com/kokan/corporators-walk-out-of-the-meeting-protesting-the-administration/36928",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36928_pic_20261209.1503.webp",
           "date": "December 09, 2026"
         }
       ]
