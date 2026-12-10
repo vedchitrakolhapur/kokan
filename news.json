@@ -1,9 +1,15 @@
 {
-  "updated_at": "10 Dec 2026, 03:15 PM",
+  "updated_at": "10 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Shekhar Nikam : चिपळूण-संगमेश्वरच्या विकासासाठी आमदार शेखर निकम आक्रमक",
+          "link": "https://kokansadlive.com/kokan/shekhar-nikam-chiplun-development-demands-assembly-152-crore-water-scheme/37010",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37010_pic_20261210.2049.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "संभाव्य पाणीटंचाईच्या पार्श्वभूमीवर खेड नगरपरिषद ॲक्शन मोडवर",
           "link": "https://kokansadlive.com/kokan/khed-municipal-council-in-action-mode-in-the-wake-of-potential-water-scarcity/37009",
@@ -176,12 +182,6 @@
           "title": "Kudal News : उद्योजक श्रीधर पेडणेकर यांचा भंडारी समाजाच्या वतीने सत्कार",
           "link": "https://kokansadlive.com/kokan/entrepreneur-shridhar-pednekar-felicitated-by-the-bhandari-community/36976",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36976_pic_20261210.1558.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Vaibhavwadi News : ई-रिक्षा योजनेतील अनामत रकमेची अट शिथिल करा",
-          "link": "https://kokansadlive.com/kokan/relax-the-security-deposit-requirement-for-the-e-rickshaw-scheme/36975",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36975_pic_20261210.1553.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -450,6 +450,12 @@
       "name": "मनोरंजन",
       "items": [
         {
+          "title": "Dilip Kulkarni Kon Honaar Crorepati : चिपळूणचे दिलीप कुलकर्णी ठरले ‘कोण होणार करोडपती’चे पहिले करोडपती",
+          "link": "https://kokansadlive.com/entertainment/dilip-kulkarni-wins-1-crore-kon-honaar-crorepati-madhuri-dixit/37011",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37011_pic_20261210.2058.webp",
+          "date": "20:51"
+        },
+        {
           "title": "OTT Releases 11 December: नेटफ्लिक्स ते जिओ हॉटस्टारवर मनोरंजनाचा धमाका; पाहा नवे चित्रपट आणि वेब सीरिजची यादी",
           "link": "https://kokansadlive.com/entertainment/ott-releases-december-11-netflix-jiohotstar-new-movies-web-series/36979",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36979_pic_20261210.1622.webp",
@@ -502,12 +508,6 @@
           "link": "https://kokansadlive.com/entertainment/daryaa-short-film-selected-57th-iffi-2026-sindhudurg/36048",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36048_pic_20261119.1515.webp",
           "date": "Nov 19"
-        },
-        {
-          "title": "दशावताराचा खरा 'डॉन' काळाच्या पडद्याआड",
-          "link": "https://kokansadlive.com/entertainment/veteran-dashavatar-artist-mahadev-jiji-chodankar-passes-away/36034",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36034_pic_20261118.1913.webp",
-          "date": "Nov 18"
         }
       ]
     },
