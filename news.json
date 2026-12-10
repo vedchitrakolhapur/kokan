@@ -1,5 +1,5 @@
 {
-  "updated_at": "10 Dec 2026, 02:30 PM",
+  "updated_at": "10 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Rajmata Jijau Scholarship Scheme : राज्य सरकारची नवी योजना; मराठा समाजातील विद्यार्थिनींना दरवर्षी ३ हजार रुपयांपर्यंत शिष्यवृत्ती",
+          "link": "https://kokansadlive.com/maharashtra/rajmata-jijau-scholarship-scheme-maratha-girl-students-maharashtra/37003",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37003_pic_20261210.2013.webp",
+          "date": "20:03"
+        },
+        {
           "title": "Maharashtra Waqf Land Decision : वक्फ बोर्डाच्या नावाखाली हडपलेल्या जमिनी मूळ मालकांना परत मिळणार",
           "link": "https://kokansadlive.com/maharashtra/maharashtra-waqf-board-land-return-original-owners-nitesh-rane/36969",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36969_pic_20261210.1353.webp",
@@ -371,12 +377,6 @@
           "title": "Swadhar Yojana 2026-27 : स्वाधार योजना व शासकीय वसतिगृह प्रवेश अर्जांसाठी १५ डिसेंबरपर्यंत मुदतवाढ",
           "link": "https://kokansadlive.com/maharashtra/swadhar-yojana-2026-27-application-deadline-extended-december-15/36673",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36673_pic_20261203.1814.webp",
-          "date": "Dec 3"
-        },
-        {
-          "title": "Union Cabinet : केंद्रीय मंत्रिमंडळाचा लवकरच शपथविधी",
-          "link": "https://kokansadlive.com/maharashtra/union-cabinet-to-be-sworn-in-soon/36639",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36639_pic_20261203.1042.webp",
           "date": "Dec 3"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "देवगड - निपाणी महामार्गाच्या कामाच्या गुणवत्तेवरून नागरिक आक्रमक",
+      "link": "https://www.youtube.com/watch?v=UUv4ocTOv8g",
+      "image": "https://i.ytimg.com/vi/UUv4ocTOv8g/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "माजी मंत्री दीपक केसरकर यांच्या पाठपुराव्याला यश | ५ कोटी ५० लाखांचा निधी मंजूर",
+      "link": "https://www.youtube.com/watch?v=_vBaWosi6fE",
+      "image": "https://i.ytimg.com/vi/_vBaWosi6fE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "'वक्फ बोर्डाने हिंदूंच्या अनेक जमिनी हडपल्या..?",
+      "link": "https://www.youtube.com/watch?v=uwbljIp_Nos",
+      "image": "https://i.ytimg.com/vi/uwbljIp_Nos/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "फटाक्यांची ठिणगी पडली आणि घात झाला | श्री देव वेतोबा मंदिराच्या अन्नछत्र इमारतीला भीषण आग",
       "link": "https://www.youtube.com/watch?v=3Ir5kUx0BB0",
       "image": "https://i.ytimg.com/vi/3Ir5kUx0BB0/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "वैभववाडीच्या शैक्षणिक विकासासाठी सहकार्य करा",
       "link": "https://www.youtube.com/watch?v=ihE4LKkQaNo",
       "image": "https://i.ytimg.com/vi/ihE4LKkQaNo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणात ‘युवा नांदी साहित्य संमेलनाचे उद्घाटन | Yuva nandi",
-      "link": "https://www.youtube.com/watch?v=jN9k0Nd80PY",
-      "image": "https://i.ytimg.com/vi/jN9k0Nd80PY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मांद्रेत काँग्रेसचा भाजपविरोधात एल्गार | ‘घर घर चलो’तून सरकारला घेरलं",
-      "link": "https://www.youtube.com/watch?v=qhCTGm8XVQ4",
-      "image": "https://i.ytimg.com/vi/qhCTGm8XVQ4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "एकनाथ शिंदेंचा 'गोवा प्लॅन' तयार | कोणाचे टेन्शन वाढणार ? | 15 मतदारसंघांवर ठोकला दावा",
-      "link": "https://www.youtube.com/watch?v=jEaH_UpnyKg",
-      "image": "https://i.ytimg.com/vi/jEaH_UpnyKg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
