@@ -1,9 +1,15 @@
 {
-  "updated_at": "10 Dec 2026, 02:15 PM",
+  "updated_at": "10 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "एसटीच्या खाजगीकरणा विरोधात कणकवलीत एसटी कर्मचारी कृती समितीचे राज्यव्यापी धरणे आंदोलन",
+          "link": "https://kokansadlive.com/kokan/kankavli-st-employees-protest-against-privatisation-vaibhav-naik-support/37002",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37002_pic_20261210.1955.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "Vashishti River Desilting : वाशिष्ठी नदी गाळमुक्तीच्या कामाला चिपळूणमध्ये प्रारंभ",
           "link": "https://kokansadlive.com/kokan/nam-foundation-vashishti-river-desilting-work-chiplun/37001",
@@ -176,12 +182,6 @@
           "title": "Aravali Vetoba Temple Fire : किरण पालयेकरांच्या प्रसंगावधानाने आरवलीत मोठा अनर्थ टळला!",
           "link": "https://kokansadlive.com/kokan/aravali-shri-dev-vetoba-temple-fire-four-gas-cylinders-explode/36965",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36965_pic_20261210.1328.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Vengurla News : परुळेबाजार ग्रामपंचायतीची द्वितीय क्रमांकाची भरारी",
-          "link": "https://kokansadlive.com/kokan/parulebazar-gram-panchayat-s-second-major-leap-forward/36964",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36964_pic_20261210.1325.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "फटाक्यांची ठिणगी पडली आणि घात झाला | श्री देव वेतोबा मंदिराच्या अन्नछत्र इमारतीला भीषण आग",
+      "link": "https://www.youtube.com/watch?v=3Ir5kUx0BB0",
+      "image": "https://i.ytimg.com/vi/3Ir5kUx0BB0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "गोव्यासाठी भाजपचे 'मिशन 30 प्लस' | दिल्ली दरबारी रणनीतीवर शिक्कामोर्तब",
       "link": "https://www.youtube.com/watch?v=nszGDQqqN1Y",
       "image": "https://i.ytimg.com/vi/nszGDQqqN1Y/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "एकनाथ शिंदेंचा 'गोवा प्लॅन' तयार | कोणाचे टेन्शन वाढणार ? | 15 मतदारसंघांवर ठोकला दावा",
       "link": "https://www.youtube.com/watch?v=jEaH_UpnyKg",
       "image": "https://i.ytimg.com/vi/jEaH_UpnyKg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भाजपची सावंतवाडीत नारीशक्ती सन्मान रॅली | Women's Power",
-      "link": "https://www.youtube.com/watch?v=jXwUVlRs9-g",
-      "image": "https://i.ytimg.com/vi/jXwUVlRs9-g/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
