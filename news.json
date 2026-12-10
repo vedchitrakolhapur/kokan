@@ -1,9 +1,21 @@
 {
-  "updated_at": "10 Dec 2026, 12:45 PM",
+  "updated_at": "10 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "तुळस मतदारसंघात पाच सराव परीक्षांना सुरुवात",
+          "link": "https://kokansadlive.com/kokan/five-practice-examinations-begin-in-the-tulas-constituency/36989",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36989_pic_20261210.1827.webp",
+          "date": "December 10, 2026"
+        },
+        {
+          "title": "Kankavli Nagar Panchayat : कणकवली नगरपंचायतीची तत्परता",
+          "link": "https://kokansadlive.com/kokan/promptness-of-the-kankavli-nagar-panchayat/36988",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36988_pic_20261210.1820.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "देवगड बीचवर रंगणार ‘जल्लोष महोत्सव’चा धमाका",
           "link": "https://kokansadlive.com/kokan/jallosh-mahotsav-to-bring-a-spectacular-celebration-to-devgad-beach/36986",
@@ -170,18 +182,6 @@
           "title": "Konkan Water Scarcity : कोकणातील पाणीटंचाईच्या प्रश्नावर भाजपाचे मंथन",
           "link": "https://kokansadlive.com/kokan/bjp-deliberates-on-the-issue-of-water-scarcity-in-konkan/36953",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36953_pic_20261210.1217.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Aravali Vetoba Temple Fire : आरवली वेतोबा देवस्थानच्या अन्नछत्र इमारतीला आग",
-          "link": "https://kokansadlive.com/kokan/fire-breaks-out-at-the-annachhatra-building-of-aravalli-vetoba-devasthan/36952",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36952_pic_20261210.1136.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Goa Liquor Factory Raid : गोव्यात बनावट दारू कारखान्यावर महाराष्ट्र अबकारी विभागाचा छापा",
-          "link": "https://kokansadlive.com/kokan/maharashtra-excise-department-raids-illicit-liquor-factory-in-goa/36951",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36951_pic_20261210.1126.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "गोव्यासाठी भाजपचे 'मिशन 30 प्लस' | दिल्ली दरबारी रणनीतीवर शिक्कामोर्तब",
+      "link": "https://www.youtube.com/watch?v=nszGDQqqN1Y",
+      "image": "https://i.ytimg.com/vi/nszGDQqqN1Y/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "तेजस एक्सप्रेसचा 'लेटमार्क' सुरूच",
+      "link": "https://www.youtube.com/watch?v=xfYaX4BBSjQ",
+      "image": "https://i.ytimg.com/vi/xfYaX4BBSjQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "हत्ती प्रश्नावर होणार दिल्लीत बैठक",
+      "link": "https://www.youtube.com/watch?v=jNhvvpQe4eQ",
+      "image": "https://i.ytimg.com/vi/jNhvvpQe4eQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "श्री देव वेतोबा जत्रोत्सवाला भाविकांचा जनसागर..",
       "link": "https://www.youtube.com/watch?v=7ZUOo1dgk2s",
       "image": "https://i.ytimg.com/vi/7ZUOo1dgk2s/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "भाजपची सावंतवाडीत नारीशक्ती सन्मान रॅली | Women's Power",
       "link": "https://www.youtube.com/watch?v=jXwUVlRs9-g",
       "image": "https://i.ytimg.com/vi/jXwUVlRs9-g/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खाडीच्या दलदलीत रुतला पोकलेन | ठेकेदाराची दमछाक | Poclain got stuck",
-      "link": "https://www.youtube.com/watch?v=9qwJNZOKt2s",
-      "image": "https://i.ytimg.com/vi/9qwJNZOKt2s/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवलीत श्री गणेश मंदिराचा असा होणार पाचवा वर्धापनदिन | Ganesha Temple",
-      "link": "https://www.youtube.com/watch?v=hTIBlbJGE9Q",
-      "image": "https://i.ytimg.com/vi/hTIBlbJGE9Q/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "दशावतारात 'लिटल' ट्विस्ट | 6 वर्षांच्या चिमुकल्या अथांग प्रभूने रंगवला संकासूर | Dashavatar",
-      "link": "https://www.youtube.com/watch?v=5Eg67gnkplA",
-      "image": "https://i.ytimg.com/vi/5Eg67gnkplA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
