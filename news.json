@@ -1,9 +1,15 @@
 {
-  "updated_at": "10 Dec 2026, 10:30 AM",
+  "updated_at": "10 Dec 2026, 10:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi News : आरपीडीच्या उपप्राचार्यपदी प्रा. संतोष पाथरवट यांची नियुक्ती",
+          "link": "https://kokansadlive.com/kokan/prof-santosh-patharwat-appointed-as-vice-principal-of-rpd/36977",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36977_pic_20261210.1609.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "Kudal News : उद्योजक श्रीधर पेडणेकर यांचा भंडारी समाजाच्या वतीने सत्कार",
           "link": "https://kokansadlive.com/kokan/entrepreneur-shridhar-pednekar-felicitated-by-the-bhandari-community/36976",
@@ -176,12 +182,6 @@
           "title": "देवगड-जामसंडेत पाणीटंचाईच्या संभाव्य संकटासाठी नियोजन करा",
           "link": "https://kokansadlive.com/kokan/demand-by-water-supply-chairperson-tanvi-chandoskar/36942",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36942_pic_20261209.1918.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "शाळेच्या विकासासाठी आजी-माजी विद्यार्थ्यांनी एकत्र यावे",
-          "link": "https://kokansadlive.com/kokan/current-and-former-students-should-come-together-for-the-development-of-the-school/36941",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36941_pic_20261209.1912.webp",
           "date": "December 09, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "गोव्यात बनावट दारू कारखान्यावर महाराष्ट्र अबकारी विभागाचा छापा",
+      "link": "https://www.youtube.com/watch?v=Q2ltwjQv4I4",
+      "image": "https://i.ytimg.com/vi/Q2ltwjQv4I4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्ग - रत्नागिरीतच 2.87 लाख हेक्टर जमीन पडीक|बड्या मालकांना उत्पादनासाठी सरकारची डेडलाईन Kokan",
       "link": "https://www.youtube.com/watch?v=7n1NAKPguV8",
       "image": "https://i.ytimg.com/vi/7n1NAKPguV8/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "रस्त्याप्रश्नी ग्रामस्थांचा आक्रमक पवित्रा",
       "link": "https://www.youtube.com/watch?v=vQ6GBMVOIZM",
       "image": "https://i.ytimg.com/vi/vQ6GBMVOIZM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आरक्षण कोणालाही विचारात न घेता केलं | नागरिकांचा आरोप",
-      "link": "https://www.youtube.com/watch?v=yspnC9SB1JQ",
-      "image": "https://i.ytimg.com/vi/yspnC9SB1JQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
