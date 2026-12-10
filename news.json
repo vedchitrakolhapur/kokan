@@ -1,9 +1,15 @@
 {
-  "updated_at": "10 Dec 2026, 09:45 AM",
+  "updated_at": "10 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Goa Political News : सतीश शेटगावकर यांची प्रचारात आघाडी",
+          "link": "https://kokansadlive.com/kokan/satish-shetgaonkar-takes-the-lead-in-campaigning/36972",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36972_pic_20261210.1523.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "Goa Land Sale Controversy : पालये बावखान वाड्याचा ऐतिहासिक एल्गार",
           "link": "https://kokansadlive.com/kokan/the-historic-call-to-action-of-the-palaye-bavkhan-wada/36971",
@@ -176,12 +182,6 @@
           "title": "माजी सैनिक महिलांच्या बचत गटाची स्थापना",
           "link": "https://kokansadlive.com/kokan/establishment-of-a-self-help-group-for-women-from-ex-servicemen-families/36937",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36937_pic_20261209.1835.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Sawantwadi News: मुक्या जीवांसाठी माणुसकी धावली",
-          "link": "https://kokansadlive.com/kokan/humanity-stepped-forward-for-the-sake-of-voiceless-creatures/36936",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36936_pic_20261209.1826.webp",
           "date": "December 09, 2026"
         }
       ]
