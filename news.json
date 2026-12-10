@@ -1,9 +1,15 @@
 {
-  "updated_at": "10 Dec 2026, 06:00 AM",
+  "updated_at": "10 Dec 2026, 06:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Aravali Vetoba Temple Fire : आरवली वेतोबा देवस्थानच्या अन्नछत्र इमारतीला आग",
+          "link": "https://kokansadlive.com/kokan/fire-breaks-out-at-the-annachhatra-building-of-aravalli-vetoba-devasthan/36952",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36952_pic_20261210.1136.webp",
+          "date": "December 10, 2026"
+        },
         {
           "title": "Goa Liquor Factory Raid : गोव्यात बनावट दारू कारखान्यावर महाराष्ट्र अबकारी विभागाचा छापा",
           "link": "https://kokansadlive.com/kokan/maharashtra-excise-department-raids-illicit-liquor-factory-in-goa/36951",
@@ -176,12 +182,6 @@
           "title": "Konkan Railway Delay : एकेरी’ रुळावर 'डबल' त्रास !",
           "link": "https://kokansadlive.com/kokan/konkan-railway-delay-single-track-double-trouble/36919",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36919_pic_20261209.1039.webp",
-          "date": "December 09, 2026"
-        },
-        {
-          "title": "Devgad News : चाफेड नळपाणी योजनेच्या दुरुस्तीसाठी ९.४५ लाखांचा निधी",
-          "link": "https://kokansadlive.com/kokan/funds-of-rs-9-45-lakh-for-repairs-to-the-chafed-piped-water-supply-scheme/36918",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36918_pic_20261209.1031.webp",
           "date": "December 09, 2026"
         }
       ]
