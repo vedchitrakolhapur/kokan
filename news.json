@@ -1,9 +1,21 @@
 {
-  "updated_at": "11 Dec 2026, 11:30 AM",
+  "updated_at": "11 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "विनोद राऊळ यांच्या वाढदिवसाचे औचित्य",
+          "link": "https://kokansadlive.com/kokan/vinod-raul-birthday-celebration/37028",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37028_pic_20261211.1711.webp",
+          "date": "December 11, 2026"
+        },
+        {
+          "title": "Sindhudurg News : कुडाळ-माणगाव खोऱ्यातील आकारीपड जमिनींचा प्रश्न सोडविण्यास निलेश राणेंना मोठं यश",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-akaripadh-land-rights-nilesh-nitesh-rane/37027",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37027_pic_20261211.1704.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "वाढदिनी सरमळेत रुग्णवाहिकेचे लोकार्पण",
           "link": "https://kokansadlive.com/kokan/sarmale-ambulance-inauguration-vinod-raul-birthday/37026",
@@ -170,18 +182,6 @@
           "title": "दापोलीतील आणखी पाच गावांना मिळणार 4 जी नेटवर्क",
           "link": "https://kokansadlive.com/kokan/five-more-villages-in-dapoli-to-get-4g-network/36991",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36991_pic_20261210.1844.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "तुळस मतदारसंघात पाच सराव परीक्षांना सुरुवात",
-          "link": "https://kokansadlive.com/kokan/five-practice-examinations-begin-in-the-tulas-constituency/36989",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36989_pic_20261210.1827.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Kankavli Nagar Panchayat : कणकवली नगरपंचायतीची तत्परता",
-          "link": "https://kokansadlive.com/kokan/promptness-of-the-kankavli-nagar-panchayat/36988",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36988_pic_20261210.1820.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गात डेमो पोलीस भरती | तरुणांना प्रशिक्षणाची मोठी संधी | जिजाऊच्या निलेश सांबरेंचा पुढाकार",
+      "link": "https://www.youtube.com/watch?v=8cD_a0AH5Yw",
+      "image": "https://i.ytimg.com/vi/8cD_a0AH5Yw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "उच्चशिक्षित तरुणाने धरला शेतीचा ध्यास",
       "link": "https://www.youtube.com/watch?v=MJtOJmmvNF8",
       "image": "https://i.ytimg.com/vi/MJtOJmmvNF8/hqdefault.jpg",
@@ -716,7 +722,7 @@
       "date": "YouTube Video"
     },
     {
-      "title": "युट्युबमधून आता करियर करणं खरंच शक्य आहे ? | Soumitra Pote",
+      "title": "पॉडकास्ट वाल्यांचाच पॉडकास्ट | 'मित्र म्हणे'ची Viral होण्याची स्टोरी | Soumitra Pote",
       "link": "https://www.youtube.com/watch?v=iMXJZSzue8I",
       "image": "https://i.ytimg.com/vi/iMXJZSzue8I/hqdefault.jpg",
       "date": "YouTube Video"
@@ -725,12 +731,6 @@
       "title": "गोव्यात बनावट दारू कारखान्यावर महाराष्ट्र अबकारी विभागाचा छापा",
       "link": "https://www.youtube.com/watch?v=Q2ltwjQv4I4",
       "image": "https://i.ytimg.com/vi/Q2ltwjQv4I4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्ग - रत्नागिरीतच 2.87 लाख हेक्टर जमीन पडीक|बड्या मालकांना उत्पादनासाठी सरकारची डेडलाईन Kokan",
-      "link": "https://www.youtube.com/watch?v=7n1NAKPguV8",
-      "image": "https://i.ytimg.com/vi/7n1NAKPguV8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
