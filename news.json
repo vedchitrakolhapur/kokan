@@ -1,9 +1,27 @@
 {
-  "updated_at": "11 Dec 2026, 01:45 PM",
+  "updated_at": "11 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "आरोंदा-शिरोडा आणि सावंतवाडी-कवठणी-किनळे मार्गावरील एसटी फेऱ्या अनियमित",
+          "link": "https://kokansadlive.com/kokan/aronda-shirda-and-sawantwadi-kavthani-kinle-routes-st-bus-services-irregular/37038",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37038_pic_20261211.1927.webp",
+          "date": "December 11, 2026"
+        },
+        {
+          "title": "आंतरराष्ट्रीय मंचावर दयानंद कुबल यांच्या कार्याचा गौरव",
+          "link": "https://kokansadlive.com/kokan/dayanand-kubal-rex-karmaveer-silver-award-social-work-konkan-ngo-india/37037",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37037_pic_20261211.1924.webp",
+          "date": "December 11, 2026"
+        },
+        {
+          "title": "सावंतवाडी नगरपरिषदेचा महिलांसाठी ‘किचन गार्डन’ उपक्रम",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-kitchen-garden-training-women-organic-vegetables/37036",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37036_pic_20261211.1921.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "न्हावेलीला तिलारीचे पाणी लवकरच मिळणार",
           "link": "https://kokansadlive.com/kokan/nhaveli-will-soon-receive-water-from-the-tilari-project/37035",
@@ -164,24 +182,6 @@
           "title": "वैभववाडीत २० विद्यार्थ्यांना संगणक प्रशिक्षणाची प्रमाणपत्रे",
           "link": "https://kokansadlive.com/kokan/computer-training-certificates-awarded-to-20-students-in-vaibhavwadi/37000",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37000_pic_20261210.1933.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "आरवली वेतोबा देवस्थानच्या अन्नछत्र इमारतीची भाजपा पदाधिकाऱ्यांकडून पाहणी",
-          "link": "https://kokansadlive.com/kokan/bjp-office-bearers-inspect-annachhatra-building-vetoba-temple-arawali/36999",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36999_pic_20261210.1930.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Ratnagiri News : नरवणच्या व्याघ्रांबरी देवीचा प्रसिद्ध बगाडा उत्सव उत्साहात",
-          "link": "https://kokansadlive.com/kokan/famous-bagada-festival-of-goddess-vyaghrambari-in-narvan-celebrated-with-great-enthusiasm/36996",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36996_pic_20261210.1905.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Ratnagiri News : ५३ वर्षांत २८ कुटुंबांचे प्रश्न प्रलंबित",
-          "link": "https://kokansadlive.com/kokan/issues-of-28-families-remain-pending-for-53-years/36995",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36995_pic_20261210.1857.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "महामार्गावर पर्यटकांची कडक तपासणी",
+      "link": "https://www.youtube.com/watch?v=mJrOxvbmmB4",
+      "image": "https://i.ytimg.com/vi/mJrOxvbmmB4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सामाजिक बांधिलकी, मैत्री जपणारा माणूस ''विनोद राऊळ'' : विशाल परब",
       "link": "https://www.youtube.com/watch?v=Qg9OGge-TsQ",
       "image": "https://i.ytimg.com/vi/Qg9OGge-TsQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "गोव्यासाठी भाजपचे 'मिशन 30 प्लस' | दिल्ली दरबारी रणनीतीवर शिक्कामोर्तब",
       "link": "https://www.youtube.com/watch?v=nszGDQqqN1Y",
       "image": "https://i.ytimg.com/vi/nszGDQqqN1Y/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "तेजस एक्सप्रेसचा 'लेटमार्क' सुरूच",
-      "link": "https://www.youtube.com/watch?v=xfYaX4BBSjQ",
-      "image": "https://i.ytimg.com/vi/xfYaX4BBSjQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
