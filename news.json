@@ -1,9 +1,21 @@
 {
-  "updated_at": "11 Dec 2026, 03:00 PM",
+  "updated_at": "11 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "भाजप नेते विनोद राऊळ यांचा वाढदिवस उत्साहात साजरा",
+          "link": "https://kokansadlive.com/kokan/bjp-leader-vinod-rauls-birthday-celebrated-with-enthusiasm/37051",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37051_pic_20261211.2037.webp",
+          "date": "December 11, 2026"
+        },
+        {
+          "title": "आंबेली येथे काँक्रीट मिक्सर ट्रक थेट खड्ड्यात",
+          "link": "https://kokansadlive.com/kokan/ambeli-concrete-mixer-truck-falls-into-pit/37050",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37050_pic_20261211.2033.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "भुईबावडा पशुवैद्यकीय दवाखान्याला नवीन इमारतीची मागणी",
           "link": "https://kokansadlive.com/kokan/demand-for-a-new-building-for-the-bhuibawada-veterinary-clinic/37047",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/shekhar-nikam-chiplun-development-demands-assembly-152-crore-water-scheme/37010",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37010_pic_20261210.2049.webp",
           "date": "December 10, 2026"
-        },
-        {
-          "title": "संभाव्य पाणीटंचाईच्या पार्श्वभूमीवर खेड नगरपरिषद ॲक्शन मोडवर",
-          "link": "https://kokansadlive.com/kokan/khed-municipal-council-in-action-mode-in-the-wake-of-potential-water-scarcity/37009",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37009_pic_20261210.2043.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Shekhar Nikam Konkan Issues : कोकणचे पाणी वळविण्यापूर्वी स्थानिक पिण्याच्या पाण्याला व सिंचनाला प्राधान्य द्या",
-          "link": "https://kokansadlive.com/kokan/shekhar-nikam-konkan-farmers-loan-waiver-laterite-stone-water-rights/37008",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37008_pic_20261210.2039.webp",
-          "date": "December 10, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Sindhudurg Agricultural Land Sales : मोपा विमानतळामुळे सिंधुदुर्गातील जमीन व्यवहारांना वेग",
+          "link": "https://kokansadlive.com/national-international/mopa-airport-impact-sindhudurg-agricultural-land-sale-deals/37052",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37052_pic_20261211.2044.webp",
+          "date": "20:40"
+        },
+        {
           "title": "चैत्र पौर्णिमेला शिवपिंडीला स्पर्श करतात चंद्रकिरण! गोव्यातील १,५०० वर्षे जुन्या चंद्रेश्वर मंदिराचे अद्भुत रहस्य",
           "link": "https://kokansadlive.com/national-international/chandreshwar-bhoothnath-temple-goa-chaitra-purnima-moonlight/37048",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37048_pic_20261211.2019.webp",
@@ -306,12 +312,6 @@
           "title": "SVEEP अभियानांतर्गत निबंध व प्रश्नमंजुषा स्पर्धा उत्साहात संपन्न",
           "link": "https://kokansadlive.com/national-international/essay-quiz-competitions-held-great-enthusiasm-under-the-sveep-campaign/36892",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36892_pic_20261208.1832.webp",
-          "date": "Dec 8"
-        },
-        {
-          "title": "हरमल येथे राज्यस्तरीय भौतिकशास्त्र कार्यशाळेचे आयोजन",
-          "link": "https://kokansadlive.com/national-international/state-level-physics-workshop-organized-at-harmal/36891",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36891_pic_20261208.1825.webp",
           "date": "Dec 8"
         }
       ]
