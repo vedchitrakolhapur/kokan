@@ -1,9 +1,15 @@
 {
-  "updated_at": "11 Dec 2026, 01:00 PM",
+  "updated_at": "11 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Adishti Devi Jatra 2026 : खांबाळे येथे २० डिसेंबरला श्री देवी आदिष्टीचा सप्ताह अन् जत्रोत्सव",
+          "link": "https://kokansadlive.com/kokan/khambale-adishti-devi-jatra-bhajan-festival-vaibhavwadi-2026/37034",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37034_pic_20261211.1842.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "Dodamarg News : दोडामार्गात खासगी जमिनीत परवानगीविना विद्युत खांब उभारल्याचा आरोप",
           "link": "https://kokansadlive.com/kokan/dodamarg-msedcl-electricity-poles-private-land-protest/37031",
@@ -176,12 +182,6 @@
           "title": "Devrai Land Ratnagiri : 6 हजार 500 एकर देवराई जमिनी शासनमुक्त करा",
           "link": "https://kokansadlive.com/kokan/free-6-500-acres-of-devrai-sacred-grove-land-from-government-control/36994",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36994_pic_20261210.1854.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "देवरूखात १९, २० ला ग्रंथालय संघाचे अधिवेशन",
-          "link": "https://kokansadlive.com/kokan/devrukh-19-20-la-library-association-convention/36993",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36993_pic_20261210.1851.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "सातार्डा येथे बेकायदेशीर पेट्रोल साठ्यावर पोलिसांचा छापा",
+          "link": "https://kokansadlive.com/crime/police-raid-illegal-petrol-stockpile-in-satarda/37033",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37033_pic_20261211.1837.webp",
+          "date": "18:22"
+        },
+        {
           "title": "Sindhudurg Crime News : पान शॉपचे सिल सात दिवसात हटविण्याचे न्यायालयाचे आदेश",
           "link": "https://kokansadlive.com/crime/sindhudurg-court-orders-unsealing-vaibhavwadi-pan-shop/37019",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37019_pic_20261211.1401.webp",
@@ -436,12 +442,6 @@
           "title": "Thane 180 Crore Investment Scam : सागर कारिवडेकरसह प्रीती आणि सचिन राणेंच्या अडचणीत वाढ",
           "link": "https://kokansadlive.com/crime/thane-180-crore-investment-scam-preeti-rane-sagar-karivadekar/36774",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36774_pic_20261205.1830.webp",
-          "date": "Dec 5"
-        },
-        {
-          "title": "Goa bike accident : गोव्यातील हरमल येथे दोन दुचाकींची समोरासमोर धडक",
-          "link": "https://kokansadlive.com/crime/russian-national-killed-bike-accident-harmal-goa/36763",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36763_pic_20261205.1643.webp",
           "date": "Dec 5"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सभागृहात मोठ्या माशांचा विषय",
+      "link": "https://www.youtube.com/watch?v=iuYIScCGGPg",
+      "image": "https://i.ytimg.com/vi/iuYIScCGGPg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गात डेमो पोलीस भरती | तरुणांना प्रशिक्षणाची मोठी संधी | जिजाऊच्या निलेश सांबरेंचा पुढाकार",
       "link": "https://www.youtube.com/watch?v=8cD_a0AH5Yw",
       "image": "https://i.ytimg.com/vi/8cD_a0AH5Yw/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मेन स्ट्रीम मिडीया पेक्षा युट्युब कसं देतं स्वातंत्र्य ? | मित्र म्हणे हिट का झालं ? | Soumitra Pote",
       "link": "https://www.youtube.com/watch?v=iMXJZSzue8I",
       "image": "https://i.ytimg.com/vi/iMXJZSzue8I/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोव्यात बनावट दारू कारखान्यावर महाराष्ट्र अबकारी विभागाचा छापा",
-      "link": "https://www.youtube.com/watch?v=Q2ltwjQv4I4",
-      "image": "https://i.ytimg.com/vi/Q2ltwjQv4I4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
