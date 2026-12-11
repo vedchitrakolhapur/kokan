@@ -1,9 +1,15 @@
 {
-  "updated_at": "11 Dec 2026, 01:30 PM",
+  "updated_at": "11 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "न्हावेलीला तिलारीचे पाणी लवकरच मिळणार",
+          "link": "https://kokansadlive.com/kokan/nhaveli-will-soon-receive-water-from-the-tilari-project/37035",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37035_pic_20261211.1912.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "Adishti Devi Jatra 2026 : खांबाळे येथे २० डिसेंबरला श्री देवी आदिष्टीचा सप्ताह अन् जत्रोत्सव",
           "link": "https://kokansadlive.com/kokan/khambale-adishti-devi-jatra-bhajan-festival-vaibhavwadi-2026/37034",
@@ -176,12 +182,6 @@
           "title": "Ratnagiri News : ५३ वर्षांत २८ कुटुंबांचे प्रश्न प्रलंबित",
           "link": "https://kokansadlive.com/kokan/issues-of-28-families-remain-pending-for-53-years/36995",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36995_pic_20261210.1857.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Devrai Land Ratnagiri : 6 हजार 500 एकर देवराई जमिनी शासनमुक्त करा",
-          "link": "https://kokansadlive.com/kokan/free-6-500-acres-of-devrai-sacred-grove-land-from-government-control/36994",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36994_pic_20261210.1854.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सामाजिक बांधिलकी, मैत्री जपणारा माणूस ''विनोद राऊळ'' : विशाल परब",
+      "link": "https://www.youtube.com/watch?v=Qg9OGge-TsQ",
+      "image": "https://i.ytimg.com/vi/Qg9OGge-TsQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सभागृहात मंत्र्यांची अनुपस्थिती",
       "link": "https://www.youtube.com/watch?v=Pd7a4TxiTuo",
       "image": "https://i.ytimg.com/vi/Pd7a4TxiTuo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "तेजस एक्सप्रेसचा 'लेटमार्क' सुरूच",
       "link": "https://www.youtube.com/watch?v=xfYaX4BBSjQ",
       "image": "https://i.ytimg.com/vi/xfYaX4BBSjQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "हत्ती प्रश्नावर होणार दिल्लीत बैठक",
-      "link": "https://www.youtube.com/watch?v=jNhvvpQe4eQ",
-      "image": "https://i.ytimg.com/vi/jNhvvpQe4eQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
