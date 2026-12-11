@@ -1,9 +1,15 @@
 {
-  "updated_at": "11 Dec 2026, 07:30 AM",
+  "updated_at": "11 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्ग-गोव्यातील मराठा समाजाचा २० डिसेंबरला वधू-वर महामेळावा",
+          "link": "https://kokansadlive.com/kokan/mega-matrimonial-meet-for-maratha-community-from-sindhudurg-and-goa-held-december-20/37017",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37017_pic_20261211.1303.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "AYUSH Healthcare Facilities in Sindhudurg : जि.प. अध्यक्ष प्रमोद कामत, सभापती प्रितेश राऊळ यांची आयुष हॉस्पिटलला भेट",
           "link": "https://kokansadlive.com/kokan/sindhudurg-ayush-healthcare-facilities-oros-redi-goa-hospital-visit/37016",
@@ -176,12 +182,6 @@
           "title": "मळगाव खानोलकर वाचन मंदिरचा रौप्य महोत्सवी सोहळा",
           "link": "https://kokansadlive.com/kokan/malgaon-khanolkar-vachan-mandir-silver-jubilee-celebration/36983",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36983_pic_20261210.1759.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "महायुती सरकारच्या कारभारावर नारायण राणेंनी उपस्थित केले प्रश्न",
-          "link": "https://kokansadlive.com/kokan/narayan-rane-mahayuti-government-congress-sakshi-vanjari-reaction/36982",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36982_pic_20261210.1753.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "उच्चशिक्षित तरुणाने धरला शेतीचा ध्यास",
+      "link": "https://www.youtube.com/watch?v=MJtOJmmvNF8",
+      "image": "https://i.ytimg.com/vi/MJtOJmmvNF8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "जर्मनीमधील नोकरीच्या संधींविषयी माहिती",
+      "link": "https://www.youtube.com/watch?v=4ZPOKIwIwGs",
+      "image": "https://i.ytimg.com/vi/4ZPOKIwIwGs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "दोस्तीच्या दुनियेतील राजा माणूस विनोद राऊळ : ॲड‌. अनिल निरवडेकर",
       "link": "https://www.youtube.com/watch?v=yYBPLExV3uU",
       "image": "https://i.ytimg.com/vi/yYBPLExV3uU/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "सिंधुदुर्ग - रत्नागिरीतच 2.87 लाख हेक्टर जमीन पडीक|बड्या मालकांना उत्पादनासाठी सरकारची डेडलाईन Kokan",
       "link": "https://www.youtube.com/watch?v=7n1NAKPguV8",
       "image": "https://i.ytimg.com/vi/7n1NAKPguV8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोरगावात श्री ब्रह्मानंद स्वामींच्या दर्शनासाठी राजकीय दिग्गजांची मांदियाळी",
-      "link": "https://www.youtube.com/watch?v=XFBlXutmCNs",
-      "image": "https://i.ytimg.com/vi/XFBlXutmCNs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पारुल विद्यापीठाचा ऐतिहासिक दीक्षांत सोहळा",
-      "link": "https://www.youtube.com/watch?v=x11dTMHgad4",
-      "image": "https://i.ytimg.com/vi/x11dTMHgad4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
