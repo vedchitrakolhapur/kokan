@@ -1,5 +1,5 @@
 {
-  "updated_at": "11 Dec 2026, 08:30 AM",
+  "updated_at": "11 Dec 2026, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sindhudurg Crime News : पान शॉपचे सिल सात दिवसात हटविण्याचे न्यायालयाचे आदेश",
+          "link": "https://kokansadlive.com/crime/sindhudurg-court-orders-unsealing-vaibhavwadi-pan-shop/37019",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37019_pic_20261211.1401.webp",
+          "date": "13:55"
+        },
+        {
           "title": "सार्वजनिक विहिरीवरील पंप चोरीस",
           "link": "https://kokansadlive.com/crime/pump-stolen-from-public-well-in-kankavali/36894",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36894_pic_20261208.1840.webp",
@@ -436,12 +442,6 @@
           "title": "Goa bike accident : गोव्यातील हरमल येथे दोन दुचाकींची समोरासमोर धडक",
           "link": "https://kokansadlive.com/crime/russian-national-killed-bike-accident-harmal-goa/36763",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36763_pic_20261205.1643.webp",
-          "date": "Dec 5"
-        },
-        {
-          "title": "Goa-made liquor seized : सिंधुदुर्गातून गोवा बनावटीच्या दारूची राजापुरात वाहतूक",
-          "link": "https://kokansadlive.com/crime/goa-liquor-transport-sindhudurg-rajapur-police-seizure/36762",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36762_pic_20261205.1613.webp",
           "date": "Dec 5"
         }
       ]
