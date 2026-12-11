@@ -1,9 +1,15 @@
 {
-  "updated_at": "11 Dec 2026, 05:45 AM",
+  "updated_at": "11 Dec 2026, 06:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devgad News : कुणकेश्वरात राष्ट्रीय सेवा योजना श्रमसंस्कार शिबिराचा श्रीगणेशा",
+          "link": "https://kokansadlive.com/kokan/national-service-scheme-nss-labour-for-character-building-camp-begins-in-kunkeshwar/37015",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37015_pic_20261211.1120.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "Kudal News : नेरूरपारमध्ये आगीत चार गवताच्या गंजी खाक",
           "link": "https://kokansadlive.com/kokan/four-haystacks-gutted-in-fire-in-nerurpar/37014",
@@ -176,12 +182,6 @@
           "title": "सावंतवाडी उपजिल्हा रुग्णालयातील आयसीयूचा एसी पुन्हा बंद",
           "link": "https://kokansadlive.com/kokan/sawantwadi-subdistrict-hospital-icu-ac-shuts-down-again/36981",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36981_pic_20261210.1737.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "सांगेली जायपीवाडीत बसथांबा उभारण्याच्या कामाचा शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/commencement-of-work-on-the-construction-of-a-bus-stop-in-jaypiwadi-sangeli/36980",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_36980_pic_20261210.1731.webp",
           "date": "December 10, 2026"
         }
       ]
