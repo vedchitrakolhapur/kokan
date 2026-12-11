@@ -1,9 +1,21 @@
 {
-  "updated_at": "11 Dec 2026, 02:15 PM",
+  "updated_at": "11 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्गातील लोककलावंतांना मिळणार १५.५० कोटींच्या अर्थसाहाय्य योजनेचा लाभ",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-folk-artists-1550-crore-maharashtra-government-scheme/37043",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37043_pic_20261211.1951.webp",
+          "date": "December 11, 2026"
+        },
+        {
+          "title": "आंतरराष्ट्रीय मानवाधिकार दिनानिमित्त विद्यार्थ्यांमध्ये मानवी हक्क व व्यसनमुक्तीबाबत जनजागृती",
+          "link": "https://kokansadlive.com/kokan/creating-awareness-students-human-rights-and-de-addiction-on-occasion-of-international-human-rights-day/37042",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37042_pic_20261211.1947.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "भाजप नेते विनोद राऊळ यांच्या वाढदिवसानिमित्त माडखोलमध्ये सामाजिक उपक्रम",
           "link": "https://kokansadlive.com/kokan/social-activities-in-madkhol-on-the-occasion-of-bjp-leader-vinod-raul-birthday/37041",
@@ -170,18 +182,6 @@
           "title": "कोकण मराठी साहित्य परिषदेची वार्षिक सभा २० डिसेंबर रोजी ठाण्यात",
           "link": "https://kokansadlive.com/kokan/annual-meeting-of-the-konkan-marathi-sahitya-parishad-to-be-held-in-thane-on-december-20/37005",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37005_pic_20261210.2026.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "सुभद्राबाई शिक्षण निधी, मुंबई या संस्थेचा वार्षिक शिष्यवृत्ती वितरण समारंभ संपन्न",
-          "link": "https://kokansadlive.com/kokan/subhadra-bai-education-fund-mumbai-annual-scholarship-distribution-ceremony-concludes/37004",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37004_pic_20261210.2020.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "एसटीच्या खाजगीकरणा विरोधात कणकवलीत एसटी कर्मचारी कृती समितीचे राज्यव्यापी धरणे आंदोलन",
-          "link": "https://kokansadlive.com/kokan/kankavli-st-employees-protest-against-privatisation-vaibhav-naik-support/37002",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37002_pic_20261210.1955.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -450,6 +450,12 @@
       "name": "मनोरंजन",
       "items": [
         {
+          "title": "वेंगुर्ल्यात मराठी चित्रपटांची पर्वणी",
+          "link": "https://kokansadlive.com/entertainment/a-treat-of-marathi-films-in-vengurla/37044",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37044_pic_20261211.1954.webp",
+          "date": "19:52"
+        },
+        {
           "title": "Dilip Kulkarni Kon Honaar Crorepati : चिपळूणचे दिलीप कुलकर्णी ठरले ‘कोण होणार करोडपती’चे पहिले करोडपती",
           "link": "https://kokansadlive.com/entertainment/dilip-kulkarni-wins-1-crore-kon-honaar-crorepati-madhuri-dixit/37011",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37011_pic_20261210.2058.webp",
@@ -502,12 +508,6 @@
           "link": "https://kokansadlive.com/entertainment/ormax-top-10-most-popular-actors-october-2026/36122",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36122_pic_20261121.1550.webp",
           "date": "Nov 21"
-        },
-        {
-          "title": "DARYAA Short Film IFFI 2026 : कोकणचा ‘दर्या’ झळकणार इफ्फीच्या मंचावर",
-          "link": "https://kokansadlive.com/entertainment/daryaa-short-film-selected-57th-iffi-2026-sindhudurg/36048",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36048_pic_20261119.1515.webp",
-          "date": "Nov 19"
         }
       ]
     },
