@@ -1,9 +1,21 @@
 {
-  "updated_at": "11 Dec 2026, 02:00 PM",
+  "updated_at": "11 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "भाजप नेते विनोद राऊळ यांच्या वाढदिवसानिमित्त माडखोलमध्ये सामाजिक उपक्रम",
+          "link": "https://kokansadlive.com/kokan/social-activities-in-madkhol-on-the-occasion-of-bjp-leader-vinod-raul-birthday/37041",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37041_pic_20261211.1943.webp",
+          "date": "December 11, 2026"
+        },
+        {
+          "title": "टेंबवाडीतील मंद प्रकाशाच्या पथदिव्यांमुळे नागरिकांच्या सुरक्षेचा प्रश्न ऐरणीवर",
+          "link": "https://kokansadlive.com/kokan/dimly-lit-streetlights-in-tembwadi-bring-the-issue-of-residents-safety-to-the-forefront/37040",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37040_pic_20261211.1940.webp",
+          "date": "December 11, 2026"
+        },
         {
           "title": "आरोंदा-शिरोडा आणि सावंतवाडी-कवठणी-किनळे मार्गावरील एसटी फेऱ्या अनियमित",
           "link": "https://kokansadlive.com/kokan/aronda-shirda-and-sawantwadi-kavthani-kinle-routes-st-bus-services-irregular/37038",
@@ -170,18 +182,6 @@
           "title": "एसटीच्या खाजगीकरणा विरोधात कणकवलीत एसटी कर्मचारी कृती समितीचे राज्यव्यापी धरणे आंदोलन",
           "link": "https://kokansadlive.com/kokan/kankavli-st-employees-protest-against-privatisation-vaibhav-naik-support/37002",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37002_pic_20261210.1955.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "Vashishti River Desilting : वाशिष्ठी नदी गाळमुक्तीच्या कामाला चिपळूणमध्ये प्रारंभ",
-          "link": "https://kokansadlive.com/kokan/nam-foundation-vashishti-river-desilting-work-chiplun/37001",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37001_pic_20261210.1944.webp",
-          "date": "December 10, 2026"
-        },
-        {
-          "title": "वैभववाडीत २० विद्यार्थ्यांना संगणक प्रशिक्षणाची प्रमाणपत्रे",
-          "link": "https://kokansadlive.com/kokan/computer-training-certificates-awarded-to-20-students-in-vaibhavwadi/37000",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37000_pic_20261210.1933.webp",
           "date": "December 10, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "सिंधुदुर्ग जिल्ह्यात १२ ते १८ डिसेंबरदरम्यान क्रीडा सप्ताहाचे आयोजन",
+          "link": "https://kokansadlive.com/sports/sports-week-organized-in-sindhudurg-district-from-december-12-to-18/37039",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37039_pic_20261211.1937.webp",
+          "date": "19:28"
+        },
+        {
           "title": "ओरोस येथे राज्यस्तरीय तायक्वांदो स्पर्धा रंगणार",
           "link": "https://kokansadlive.com/sports/state-level-taekwondo-competition-to-be-held-in-oros/37032",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37032_pic_20261211.1820.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/sarkhel-kanhoji-angre-swimming-marathon-waghotan-creek-devgad/36752",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36752_pic_20261205.1242.webp",
           "date": "Dec 5"
-        },
-        {
-          "title": "मदर क्वीन्स इंग्लिश स्कूलच्या मंथन पास्ते, रेहान दुर्वेश यांची विभागीय कॅरम स्पर्धेसाठी निवड",
-          "link": "https://kokansadlive.com/sports/mother-queens-english-school-manthan-paste-rehan-durvesh-selected-for-divisional-carrom-competition/36706",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36706_pic_20261204.1325.webp",
-          "date": "Dec 4"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "हिंदळेच्या कालभैरव जत्रोत्सवाला भाविकांची गर्दी",
+      "link": "https://www.youtube.com/watch?v=FXy18jDjDaQ",
+      "image": "https://i.ytimg.com/vi/FXy18jDjDaQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "महामार्गावर पर्यटकांची कडक तपासणी",
       "link": "https://www.youtube.com/watch?v=mJrOxvbmmB4",
@@ -725,12 +731,6 @@
       "title": "'वक्फ बोर्डाने हिंदूंच्या अनेक जमिनी हडपल्या..?",
       "link": "https://www.youtube.com/watch?v=uwbljIp_Nos",
       "image": "https://i.ytimg.com/vi/uwbljIp_Nos/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोव्यासाठी भाजपचे 'मिशन 30 प्लस' | दिल्ली दरबारी रणनीतीवर शिक्कामोर्तब",
-      "link": "https://www.youtube.com/watch?v=nszGDQqqN1Y",
-      "image": "https://i.ytimg.com/vi/nszGDQqqN1Y/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
