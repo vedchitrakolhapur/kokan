@@ -1,5 +1,5 @@
 {
-  "updated_at": "11 Dec 2026, 12:00 PM",
+  "updated_at": "11 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Mandrem Assembly Election 2027 : मांद्रेत राजकीय रणधुमाळीला सुरुवात! आरोलकर, पार्सेकर, सोपटे आणि कळंगुटकर यांच्यात चौरंगी लढतीचे संकेत",
+          "link": "https://kokansadlive.com/national-international/mandrem-assembly-election-2027-goa-politics/37030",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37030_pic_20261211.1740.webp",
+          "date": "17:34"
+        },
+        {
           "title": "Goa Congress 2027 : भाजपशी संबंध ठेवणाऱ्यांना काँग्रेसचा झटका; सांताक्रूझमधून आग्नेलो डिकुन्हा यांचा पत्ता कट",
           "link": "https://kokansadlive.com/national-international/goa-congress-rejects-candidate-applications-2027-assembly-elections/37018",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37018_pic_20261211.1349.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/goa-assembly-seats-60-not-confirmed-pramod-sawant/36856",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36856_pic_20261208.1258.webp",
           "date": "Dec 8"
-        },
-        {
-          "title": "Goa ST Political Reservation 2027 : २०२७ गोवा विधानसभा निवडणुकीपूर्वी एसटी समाजाला राजकीय आरक्षण मिळणार?",
-          "link": "https://kokansadlive.com/national-international/goa-st-political-reservation-2027-shripad-naik/36836",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36836_pic_20261207.1929.webp",
-          "date": "Dec 7"
         }
       ]
     },
@@ -722,7 +722,7 @@
       "date": "YouTube Video"
     },
     {
-      "title": "पॉडकास्ट वाल्यांचाच पॉडकास्ट | 'मित्र म्हणे'ची Viral होण्याची स्टोरी | Soumitra Pote",
+      "title": "युट्युबमधून आता करियर करणं खरंच शक्य आहे ? | Soumitra Pote",
       "link": "https://www.youtube.com/watch?v=iMXJZSzue8I",
       "image": "https://i.ytimg.com/vi/iMXJZSzue8I/hqdefault.jpg",
       "date": "YouTube Video"
