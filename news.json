@@ -1,9 +1,15 @@
 {
-  "updated_at": "12 Dec 2026, 10:30 AM",
+  "updated_at": "12 Dec 2026, 10:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Uday Samant Bhaskar Jadhav Meeting : नागपूर अधिवेशनात मंत्री उदय सामंत-आमदार भास्कर जाधवांचे 'गुफ्तगू'",
+          "link": "https://kokansadlive.com/kokan/uday-samant-bhaskar-jadhav-meeting-shivsena-unity/37069",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37069_pic_20261212.1606.webp",
+          "date": "December 12, 2026"
+        },
         {
           "title": "रत्नागिरी कऱ्हाडे ब्राह्मणसंघाचे रविवारी वार्षिक पुरस्कार वितरण",
           "link": "https://kokansadlive.com/kokan/ratnagiri-karhade-brahmin-sangh-annual-award-distribution-held-on-sunday/37068",
@@ -176,12 +182,6 @@
           "title": "Adishti Devi Jatra 2026 : खांबाळे येथे २० डिसेंबरला श्री देवी आदिष्टीचा सप्ताह अन् जत्रोत्सव",
           "link": "https://kokansadlive.com/kokan/khambale-adishti-devi-jatra-bhajan-festival-vaibhavwadi-2026/37034",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37034_pic_20261211.1842.webp",
-          "date": "December 11, 2026"
-        },
-        {
-          "title": "Dodamarg News : दोडामार्गात खासगी जमिनीत परवानगीविना विद्युत खांब उभारल्याचा आरोप",
-          "link": "https://kokansadlive.com/kokan/dodamarg-msedcl-electricity-poles-private-land-protest/37031",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37031_pic_20261211.1812.webp",
           "date": "December 11, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "शरद पवारांचे काम आमच्यासाठी प्रेरणादायी : नितेश राणे",
+      "link": "https://www.youtube.com/watch?v=3ZohDn1r9pY",
+      "image": "https://i.ytimg.com/vi/3ZohDn1r9pY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "भालचंद्र महाराजांच्या पुण्यतिथी महोत्सवाला प्रारंभ",
       "link": "https://www.youtube.com/watch?v=tzhgsKj6z6s",
       "image": "https://i.ytimg.com/vi/tzhgsKj6z6s/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "फटाक्यांची ठिणगी पडली आणि घात झाला | श्री देव वेतोबा मंदिराच्या अन्नछत्र इमारतीला भीषण आग",
       "link": "https://www.youtube.com/watch?v=JJ6z4CLcbNs",
       "image": "https://i.ytimg.com/vi/JJ6z4CLcbNs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नवस फेडण्यासाठी देवाला होतो दगड अर्पण",
-      "link": "https://www.youtube.com/watch?v=7zYg4S60NmY",
-      "image": "https://i.ytimg.com/vi/7zYg4S60NmY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
