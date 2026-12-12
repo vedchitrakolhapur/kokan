@@ -1,9 +1,15 @@
 {
-  "updated_at": "12 Dec 2026, 09:30 AM",
+  "updated_at": "12 Dec 2026, 09:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi News : शहरातील पाणी गळती अखेर थांबली",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-dattnagar-water-pipeline-leakage-repaired-siddharth-bhambure/37062",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37062_pic_20261212.1510.webp",
+          "date": "December 12, 2026"
+        },
         {
           "title": "पालकमंत्री नितेश राणे यांची सूर्यकांत वारंग यांच्या निवासस्थानी भेट",
           "link": "https://kokansadlive.com/kokan/guardian-minister-nitesh-rane-visits-suryakant-warang-residence/37060",
@@ -176,12 +182,6 @@
           "title": "सावर्डेतील कोकाटे परिवाराला वैश्य वाणी समाजाचा मदतीचा हात",
           "link": "https://kokansadlive.com/kokan/sawarde-market-fire-kokate-family-vaishya-vani-community-support/37024",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37024_pic_20261211.1608.webp",
-          "date": "December 11, 2026"
-        },
-        {
-          "title": "मंच-ताडाल खाडी पुलाच्या मंजुरीसाठी आमदार प्रमोद जठार यांचे प्रयत्न",
-          "link": "https://kokansadlive.com/kokan/maanch-tadal-creek-bridge-pramod-jathar-nitin-gadkari/37023",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37023_pic_20261211.1554.webp",
           "date": "December 11, 2026"
         }
       ]
