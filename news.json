@@ -1,5 +1,5 @@
 {
-  "updated_at": "12 Dec 2026, 12:30 PM",
+  "updated_at": "12 Dec 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -190,6 +190,12 @@
       "name": "लक्ष्यवेधी",
       "items": [
         {
+          "title": "होय, आमच्या TRP चा आकडा बोलतो !",
+          "link": "https://kokansadlive.com/lakshavedi/ho-amchya-trp-cha-akda-bolto-8/37073",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37073_pic_20261212.1808.webp",
+          "date": "18:02"
+        },
+        {
           "title": "Devgad News: बोगसगिरीची ‘कीड’!",
           "link": "https://kokansadlive.com/lakshavedi/action-taken-against-bogus-agricultural-chemicals-worth-crores-in-devgad/36931",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36931_pic_20261209.1542.webp",
@@ -242,12 +248,6 @@
           "link": "https://kokansadlive.com/lakshavedi/bhajan-tradition-maharashtra-history-double-bari-20-20-bhajan/36250",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36250_pic_20261124.2026.webp",
           "date": "Nov 24"
-        },
-        {
-          "title": "होय, आमच्या TRP चा आकडा बोलतो !",
-          "link": "https://kokansadlive.com/lakshavedi/ho-amchya-trp-cha-aakda-bolto/36137",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36137_pic_20261121.2025.webp",
-          "date": "Nov 21"
         }
       ]
     },
