@@ -1,5 +1,5 @@
 {
-  "updated_at": "12 Dec 2026, 02:45 PM",
+  "updated_at": "12 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "वीर लक्ष्मण रावराणे यांना हरिपाठातून अभिवादन",
+      "link": "https://www.youtube.com/watch?v=CMMMsYv3UUM",
+      "image": "https://i.ytimg.com/vi/CMMMsYv3UUM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "शौर्याची परंपरा त्यागाची प्रेरणा - स्मृतींचा अखंड वारसा | वीर लक्ष्मण रावराणे यांचा स्मृतिदिन साजरा",
       "link": "https://www.youtube.com/watch?v=ykxPzJjWLqA",
       "image": "https://i.ytimg.com/vi/ykxPzJjWLqA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सभागृहात मंत्र्यांची अनुपस्थिती",
       "link": "https://www.youtube.com/watch?v=Pd7a4TxiTuo",
       "image": "https://i.ytimg.com/vi/Pd7a4TxiTuo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्ग जिल्ह्यासाठी महसूल मंत्र्यांची मोठी घोषणा",
-      "link": "https://www.youtube.com/watch?v=s_OIBpYmEZk",
-      "image": "https://i.ytimg.com/vi/s_OIBpYmEZk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
