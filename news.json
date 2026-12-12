@@ -1,9 +1,15 @@
 {
-  "updated_at": "12 Dec 2026, 02:00 PM",
+  "updated_at": "12 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "ॲड. प्रविण पारकर यांचे निधन",
+          "link": "https://kokansadlive.com/kokan/adv-praveen-parkar-passes-away/37081",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37081_pic_20261212.1930.webp",
+          "date": "December 12, 2026"
+        },
         {
           "title": "ShivSena Vengurla : आता मैदानात उतरुन काम करा : संजू परब",
           "link": "https://kokansadlive.com/kokan/shivsena-vengurla-sanju-parab-gram-panchayat-election-preparation/37079",
@@ -176,12 +182,6 @@
           "title": "Sindhudurg Dairy Farming : सिंधुदुर्गात दुग्ध व्यवसायाला चालना देण्यासाठी १ हजार दुधाळ जनावरे आणण्याचे उद्दिष्ट",
           "link": "https://kokansadlive.com/kokan/sindhudurg-bank-1000-milch-animals-dairy-farming-sawantwadi/37045",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37045_pic_20261211.2004.webp",
-          "date": "December 11, 2026"
-        },
-        {
-          "title": "सिंधुदुर्गातील लोककलावंतांना मिळणार १५.५० कोटींच्या अर्थसाहाय्य योजनेचा लाभ",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-folk-artists-1550-crore-maharashtra-government-scheme/37043",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37043_pic_20261211.1951.webp",
           "date": "December 11, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "शौर्याची परंपरा त्यागाची प्रेरणा - स्मृतींचा अखंड वारसा | वीर लक्ष्मण रावराणे यांचा स्मृतिदिन साजरा",
+      "link": "https://www.youtube.com/watch?v=ykxPzJjWLqA",
+      "image": "https://i.ytimg.com/vi/ykxPzJjWLqA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "फोंडा घोणसरी धरणाचं पाणी जानवली नदीत सोडावे",
       "link": "https://www.youtube.com/watch?v=XCq13hkvJww",
       "image": "https://i.ytimg.com/vi/XCq13hkvJww/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सिंधुदुर्ग जिल्ह्यासाठी महसूल मंत्र्यांची मोठी घोषणा",
       "link": "https://www.youtube.com/watch?v=s_OIBpYmEZk",
       "image": "https://i.ytimg.com/vi/s_OIBpYmEZk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सभागृहात मोठ्या माशांचा विषय",
-      "link": "https://www.youtube.com/watch?v=iuYIScCGGPg",
-      "image": "https://i.ytimg.com/vi/iuYIScCGGPg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
