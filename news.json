@@ -1,9 +1,21 @@
 {
-  "updated_at": "12 Dec 2026, 01:00 PM",
+  "updated_at": "12 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मोबाईलला मारली गोळी, सावंतवाडीत मातीतल्या आठवणींच्या खेळांची धूम",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-khel-aathvanitle-traditional-games-event-abhinav-foundation/37075",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37075_pic_20261212.1839.webp",
+          "date": "December 12, 2026"
+        },
+        {
+          "title": "नाधवडे येथे १९ डिसेंबरपासून अखंड हरिनाम सप्ताह",
+          "link": "https://kokansadlive.com/kokan/akhand-harinam-week-from-december-19th-at-nadhavade/37074",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37074_pic_20261212.1835.webp",
+          "date": "December 12, 2026"
+        },
         {
           "title": "कोकणच्या संस्कृतीचा ठेवा हरवतोय! नारळ वाहून नेणारे पारंपरिक ‘झारग’ काळाच्या पडद्याआड",
           "link": "https://kokansadlive.com/kokan/traditional-konkan-zharg-coconut-carrying-tool-disappearing/37072",
@@ -170,18 +182,6 @@
           "title": "टेंबवाडीतील मंद प्रकाशाच्या पथदिव्यांमुळे नागरिकांच्या सुरक्षेचा प्रश्न ऐरणीवर",
           "link": "https://kokansadlive.com/kokan/dimly-lit-streetlights-in-tembwadi-bring-the-issue-of-residents-safety-to-the-forefront/37040",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37040_pic_20261211.1940.webp",
-          "date": "December 11, 2026"
-        },
-        {
-          "title": "आरोंदा-शिरोडा आणि सावंतवाडी-कवठणी-किनळे मार्गावरील एसटी फेऱ्या अनियमित",
-          "link": "https://kokansadlive.com/kokan/aronda-shirda-and-sawantwadi-kavthani-kinle-routes-st-bus-services-irregular/37038",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37038_pic_20261211.1927.webp",
-          "date": "December 11, 2026"
-        },
-        {
-          "title": "आंतरराष्ट्रीय मंचावर दयानंद कुबल यांच्या कार्याचा गौरव",
-          "link": "https://kokansadlive.com/kokan/dayanand-kubal-rex-karmaveer-silver-award-social-work-konkan-ngo-india/37037",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37037_pic_20261211.1924.webp",
           "date": "December 11, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "नितेश राणेंची वैभव नाईकांवर टीका | प्रश्न आकारीपडचा",
+      "link": "https://www.youtube.com/watch?v=UejEKF3Ig5k",
+      "image": "https://i.ytimg.com/vi/UejEKF3Ig5k/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पुरुषांच्या तुलनेत महिलांमध्ये थायरॉईडचा त्रास अधिक का होतो ? | Thyroid | Doctor LIVE",
       "link": "https://www.youtube.com/watch?v=Kyx90n6uhqg",
       "image": "https://i.ytimg.com/vi/Kyx90n6uhqg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सिंधुदुर्गात डेमो पोलीस भरती | तरुणांना प्रशिक्षणाची मोठी संधी | जिजाऊच्या निलेश सांबरेंचा पुढाकार",
       "link": "https://www.youtube.com/watch?v=8cD_a0AH5Yw",
       "image": "https://i.ytimg.com/vi/8cD_a0AH5Yw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "उच्चशिक्षित तरुणाने धरला शेतीचा ध्यास",
-      "link": "https://www.youtube.com/watch?v=MJtOJmmvNF8",
-      "image": "https://i.ytimg.com/vi/MJtOJmmvNF8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
