@@ -1,9 +1,15 @@
 {
-  "updated_at": "12 Dec 2026, 01:30 PM",
+  "updated_at": "12 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg New Charity Office Building : सिंधुदुर्गनगरीत ७.४३ कोटींच्या नवीन धर्मादाय कार्यालयाचे भूमिपूजन",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-new-charity-office-building-bhumi-pujan-nitesh-rane/37077",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37077_pic_20261212.1903.webp",
+          "date": "December 12, 2026"
+        },
         {
           "title": "GhodeMukh Jatra 2026 : वेंगुर्ल्यातील मातोंड-पेंडूरची प्रसिद्ध ‘घोडेमुख’ जत्रा; १० हजारांहून अधिक कोंबड्यांचा नवस फेडण्यासाठी भाविकांची गर्दी",
           "link": "https://kokansadlive.com/kokan/ghodemukh-jatra-matond-pendur-vengurla-sindhudurg/37076",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/creating-awareness-students-human-rights-and-de-addiction-on-occasion-of-international-human-rights-day/37042",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37042_pic_20261211.1947.webp",
           "date": "December 11, 2026"
-        },
-        {
-          "title": "भाजप नेते विनोद राऊळ यांच्या वाढदिवसानिमित्त माडखोलमध्ये सामाजिक उपक्रम",
-          "link": "https://kokansadlive.com/kokan/social-activities-in-madkhol-on-the-occasion-of-bjp-leader-vinod-raul-birthday/37041",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37041_pic_20261211.1943.webp",
-          "date": "December 11, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "RGP Goa : गोव्यात रिव्होल्युशनरी गोवन्स पक्षातील गटबाजी चव्हाट्यावर",
+          "link": "https://kokansadlive.com/national-international/rgp-internal-conflict-goa-parab-borkar-two-zp-members-expelled/37078",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37078_pic_20261212.1912.webp",
+          "date": "19:09"
+        },
+        {
           "title": "जयश्री अहिराव यांची मंत्री निळकंठ हळर्णकर यांच्याशी चर्चा",
           "link": "https://kokansadlive.com/national-international/jayshree-ahirrao-holds-discussions-with-minister-nilkanth-halarnkar/37061",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37061_pic_20261212.1403.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/bjp-goa-election-chandrashekhar-bawankule-incharge/36963",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36963_pic_20261210.1321.webp",
           "date": "Dec 10"
-        },
-        {
-          "title": "Supreme Court DDA Penalty | ३५ वर्षे पेन्शन रोखणे DDA ला भोवले",
-          "link": "https://kokansadlive.com/national-international/withholding-pension-for-35-years-proves-costly-for-dda/36923",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36923_pic_20261209.1322.webp",
-          "date": "Dec 9"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "फोंडा घोणसरी धरणाचं पाणी जानवली नदीत सोडावे",
+      "link": "https://www.youtube.com/watch?v=XCq13hkvJww",
+      "image": "https://i.ytimg.com/vi/XCq13hkvJww/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नितेश राणेंची वैभव नाईकांवर टीका | प्रश्न आकारीपडचा",
       "link": "https://www.youtube.com/watch?v=UejEKF3Ig5k",
       "image": "https://i.ytimg.com/vi/UejEKF3Ig5k/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सभागृहात मोठ्या माशांचा विषय",
       "link": "https://www.youtube.com/watch?v=iuYIScCGGPg",
       "image": "https://i.ytimg.com/vi/iuYIScCGGPg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गात डेमो पोलीस भरती | तरुणांना प्रशिक्षणाची मोठी संधी | जिजाऊच्या निलेश सांबरेंचा पुढाकार",
-      "link": "https://www.youtube.com/watch?v=8cD_a0AH5Yw",
-      "image": "https://i.ytimg.com/vi/8cD_a0AH5Yw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
