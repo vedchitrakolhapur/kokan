@@ -1,9 +1,15 @@
 {
-  "updated_at": "12 Dec 2026, 03:30 PM",
+  "updated_at": "12 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नाडण येथील सत्यवान वाडेकर यांचा मृत्यू",
+          "link": "https://kokansadlive.com/kokan/satyavan-wadekar-dies-in-nadan/37083",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37083_pic_20261212.2108.webp",
+          "date": "December 12, 2026"
+        },
         {
           "title": "सिद्धेश पेडणेकरांच्या स्नेहमेळाव्याला खासदार रवी किशन, संजू राठोडची विशेष उपस्थिती",
           "link": "https://kokansadlive.com/kokan/siddhesh-pednekar-sneh-melava-mp-ravi-kishan-sanjju-rathod-special-presence/37082",
@@ -176,12 +182,6 @@
           "title": "भुईबावडा पशुवैद्यकीय दवाखान्याला नवीन इमारतीची मागणी",
           "link": "https://kokansadlive.com/kokan/demand-for-a-new-building-for-the-bhuibawada-veterinary-clinic/37047",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37047_pic_20261211.2010.webp",
-          "date": "December 11, 2026"
-        },
-        {
-          "title": "आनंदीबाई रावराणे महाविद्यालयाचे सात दिवसीय निवासी श्रमसंस्कार शिबिर",
-          "link": "https://kokansadlive.com/kokan/seven-day-residential-shram-sanskar-camp-of-anandibai-ravarane-college/37046",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37046_pic_20261211.2007.webp",
           "date": "December 11, 2026"
         }
       ]
