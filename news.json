@@ -1,5 +1,5 @@
 {
-  "updated_at": "12 Dec 2026, 12:00 PM",
+  "updated_at": "12 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पुरुषांच्या तुलनेत महिलांमध्ये थायरॉईडचा त्रास अधिक का होतो ? | Thyroid | Doctor LIVE",
+      "link": "https://www.youtube.com/watch?v=Kyx90n6uhqg",
+      "image": "https://i.ytimg.com/vi/Kyx90n6uhqg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "बोगस औषधांची विक्री प्रकरण | काका ढोकेंनी मानले पालकमंत्र्यांचे आभार",
       "link": "https://www.youtube.com/watch?v=2xHc4Bw6k4A",
       "image": "https://i.ytimg.com/vi/2xHc4Bw6k4A/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "उच्चशिक्षित तरुणाने धरला शेतीचा ध्यास",
       "link": "https://www.youtube.com/watch?v=MJtOJmmvNF8",
       "image": "https://i.ytimg.com/vi/MJtOJmmvNF8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जर्मनीमधील नोकरीच्या संधींविषयी माहिती",
-      "link": "https://www.youtube.com/watch?v=4ZPOKIwIwGs",
-      "image": "https://i.ytimg.com/vi/4ZPOKIwIwGs/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
