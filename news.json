@@ -1,5 +1,5 @@
 {
-  "updated_at": "12 Dec 2026, 04:00 PM",
+  "updated_at": "12 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 12. 12. 2026 | Kokansad Live",
+      "link": "https://www.youtube.com/watch?v=FrWKJ1e598E",
+      "image": "https://i.ytimg.com/vi/FrWKJ1e598E/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "'मिलेनियल्स'मधील लहान मुलं पुन्हा दिसलं | 'जेन अल्फा'ही फिदा",
       "link": "https://www.youtube.com/watch?v=h2gxNTRaSMQ",
       "image": "https://i.ytimg.com/vi/h2gxNTRaSMQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "हिंदळेच्या कालभैरव जत्रोत्सवाला भाविकांची गर्दी",
       "link": "https://www.youtube.com/watch?v=FXy18jDjDaQ",
       "image": "https://i.ytimg.com/vi/FXy18jDjDaQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "महामार्गावर पर्यटकांची कडक तपासणी",
-      "link": "https://www.youtube.com/watch?v=mJrOxvbmmB4",
-      "image": "https://i.ytimg.com/vi/mJrOxvbmmB4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
