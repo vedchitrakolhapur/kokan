@@ -1,5 +1,5 @@
 {
-  "updated_at": "12 Dec 2026, 11:00 AM",
+  "updated_at": "12 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गातील जलसंधारणाची लोकचळवळ राज्यासाठी आदर्श : नितेश राणे",
+      "link": "https://www.youtube.com/watch?v=MRn5yejWToc",
+      "image": "https://i.ytimg.com/vi/MRn5yejWToc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "शरद पवारांचे काम आमच्यासाठी प्रेरणादायी : नितेश राणे",
       "link": "https://www.youtube.com/watch?v=3ZohDn1r9pY",
       "image": "https://i.ytimg.com/vi/3ZohDn1r9pY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "दोस्तीच्या दुनियेतील राजा माणूस विनोद राऊळ : ॲड‌. अनिल निरवडेकर",
       "link": "https://www.youtube.com/watch?v=yYBPLExV3uU",
       "image": "https://i.ytimg.com/vi/yYBPLExV3uU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "फटाक्यांची ठिणगी पडली आणि घात झाला | श्री देव वेतोबा मंदिराच्या अन्नछत्र इमारतीला भीषण आग",
-      "link": "https://www.youtube.com/watch?v=JJ6z4CLcbNs",
-      "image": "https://i.ytimg.com/vi/JJ6z4CLcbNs/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
