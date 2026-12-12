@@ -1,9 +1,15 @@
 {
-  "updated_at": "12 Dec 2026, 12:15 PM",
+  "updated_at": "12 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कोकणच्या संस्कृतीचा ठेवा हरवतोय! नारळ वाहून नेणारे पारंपरिक ‘झारग’ काळाच्या पडद्याआड",
+          "link": "https://kokansadlive.com/kokan/traditional-konkan-zharg-coconut-carrying-tool-disappearing/37072",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37072_pic_20261212.1757.webp",
+          "date": "December 12, 2026"
+        },
         {
           "title": "तिरोडा येथील ग्रामदेवता श्री देवी माऊलीचा वार्षिक जत्रौत्सव 14 डिसेंबरला",
           "link": "https://kokansadlive.com/kokan/annual-fair-shri-devi-mauli-tiroda-held-on-december-14/37071",
@@ -176,12 +182,6 @@
           "title": "आंतरराष्ट्रीय मंचावर दयानंद कुबल यांच्या कार्याचा गौरव",
           "link": "https://kokansadlive.com/kokan/dayanand-kubal-rex-karmaveer-silver-award-social-work-konkan-ngo-india/37037",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37037_pic_20261211.1924.webp",
-          "date": "December 11, 2026"
-        },
-        {
-          "title": "सावंतवाडी नगरपरिषदेचा महिलांसाठी ‘किचन गार्डन’ उपक्रम",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-kitchen-garden-training-women-organic-vegetables/37036",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37036_pic_20261211.1921.webp",
           "date": "December 11, 2026"
         }
       ]
