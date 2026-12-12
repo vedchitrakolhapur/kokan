@@ -1,5 +1,5 @@
 {
-  "updated_at": "12 Dec 2026, 03:00 PM",
+  "updated_at": "12 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "'मिलेनियल्स'मधील लहान मुलं पुन्हा दिसलं | 'जेन अल्फा'ही फिदा",
+      "link": "https://www.youtube.com/watch?v=h2gxNTRaSMQ",
+      "image": "https://i.ytimg.com/vi/h2gxNTRaSMQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "शेतकऱ्यांवर अन्याय न होता सिंधुदुर्गात गुंतवणूक व्हावी  | आमदार दीपक केसरकरांनी मांडला मुद्दा",
+      "link": "https://www.youtube.com/watch?v=8FKu97K_n7Q",
+      "image": "https://i.ytimg.com/vi/8FKu97K_n7Q/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "वीर लक्ष्मण रावराणे यांना हरिपाठातून अभिवादन",
       "link": "https://www.youtube.com/watch?v=CMMMsYv3UUM",
       "image": "https://i.ytimg.com/vi/CMMMsYv3UUM/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "महामार्गावर पर्यटकांची कडक तपासणी",
       "link": "https://www.youtube.com/watch?v=mJrOxvbmmB4",
       "image": "https://i.ytimg.com/vi/mJrOxvbmmB4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सामाजिक बांधिलकी, मैत्री जपणारा माणूस ''विनोद राऊळ'' : विशाल परब",
-      "link": "https://www.youtube.com/watch?v=Qg9OGge-TsQ",
-      "image": "https://i.ytimg.com/vi/Qg9OGge-TsQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सभागृहात मंत्र्यांची अनुपस्थिती",
-      "link": "https://www.youtube.com/watch?v=Pd7a4TxiTuo",
-      "image": "https://i.ytimg.com/vi/Pd7a4TxiTuo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
