@@ -1,9 +1,15 @@
 {
-  "updated_at": "13 Dec 2026, 03:45 PM",
+  "updated_at": "13 Dec 2026, 04:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सावंतवाडीत भाजपचे सेवा दूत अभियान",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-bjp-seva-doot-campaign/37109",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37109_pic_20261213.2118.webp",
+          "date": "December 13, 2026"
+        },
         {
           "title": "रेल्वेतून पडून प्रवाशाचा मृत्यू",
           "link": "https://kokansadlive.com/kokan/passenger-dies-after-falling-from-train/37108",
@@ -176,12 +182,6 @@
           "title": "Sindhudurg New Charity Office Building : सिंधुदुर्गनगरीत ७.४३ कोटींच्या नवीन धर्मादाय कार्यालयाचे भूमिपूजन",
           "link": "https://kokansadlive.com/kokan/sindhudurg-new-charity-office-building-bhumi-pujan-nitesh-rane/37077",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37077_pic_20261212.1903.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "GhodeMukh Jatra 2026 : वेंगुर्ल्यातील मातोंड-पेंडूरची प्रसिद्ध ‘घोडेमुख’ जत्रा; १० हजारांहून अधिक कोंबड्यांचा नवस फेडण्यासाठी भाविकांची गर्दी",
-          "link": "https://kokansadlive.com/kokan/ghodemukh-jatra-matond-pendur-vengurla-sindhudurg/37076",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37076_pic_20261212.1856.webp",
           "date": "December 12, 2026"
         }
       ]
