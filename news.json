@@ -1,9 +1,15 @@
 {
-  "updated_at": "13 Dec 2026, 09:30 AM",
+  "updated_at": "13 Dec 2026, 09:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "खेडमधील बोरज इथं अपघात",
+          "link": "https://kokansadlive.com/kokan/accident-in-boraj-khed/37094",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37094_pic_20261213.1508.webp",
+          "date": "December 13, 2026"
+        },
         {
           "title": "शिर्सेतल्या फिशमिल कंपनीला ग्रामस्थांचा विरोध होणार...?",
           "link": "https://kokansadlive.com/kokan/shirshetlya-fishmill-company-gramasthancha-virodh-honar/37093",
@@ -176,12 +182,6 @@
           "title": "Sawantwadi News : शहरातील पाणी गळती अखेर थांबली",
           "link": "https://kokansadlive.com/kokan/sawantwadi-dattnagar-water-pipeline-leakage-repaired-siddharth-bhambure/37062",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37062_pic_20261212.1510.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "पालकमंत्री नितेश राणे यांची सूर्यकांत वारंग यांच्या निवासस्थानी भेट",
-          "link": "https://kokansadlive.com/kokan/guardian-minister-nitesh-rane-visits-suryakant-warang-residence/37060",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37060_pic_20261212.1351.webp",
           "date": "December 12, 2026"
         }
       ]
