@@ -1,5 +1,5 @@
 {
-  "updated_at": "13 Dec 2026, 03:15 PM",
+  "updated_at": "13 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "श्री देव घोडेमुखच्या दर्शनास अलोट गर्दी",
+      "link": "https://www.youtube.com/watch?v=46RKQFqV51w",
+      "image": "https://i.ytimg.com/vi/46RKQFqV51w/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "निलेश सांबरेंसारखी चांगली माणसं राजकारणात यावीत",
       "link": "https://www.youtube.com/watch?v=Fpwi4cAZcbg",
       "image": "https://i.ytimg.com/vi/Fpwi4cAZcbg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "बोगस औषधांची विक्री प्रकरण | काका ढोकेंनी मानले पालकमंत्र्यांचे आभार",
       "link": "https://www.youtube.com/watch?v=2xHc4Bw6k4A",
       "image": "https://i.ytimg.com/vi/2xHc4Bw6k4A/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गातील जलसंधारणाची लोकचळवळ राज्यासाठी आदर्श : नितेश राणे",
-      "link": "https://www.youtube.com/watch?v=MRn5yejWToc",
-      "image": "https://i.ytimg.com/vi/MRn5yejWToc/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
