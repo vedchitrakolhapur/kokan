@@ -1,5 +1,5 @@
 {
-  "updated_at": "13 Dec 2026, 12:45 PM",
+  "updated_at": "13 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,12 +644,6 @@
   ],
   "youtube": [
     {
-      "title": "श्री देव घोडेमुखच्या दर्शनास अलोट गर्दी | कोंब्याचा जत्रोत्सव",
-      "link": "https://www.youtube.com/watch?v=INsaBCeH-8s",
-      "image": "https://i.ytimg.com/vi/INsaBCeH-8s/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
       "title": "वेंगुर्ल्याच्या विकासासाठी अपेक्षेपेक्षा अधिक निधी देणार",
       "link": "https://www.youtube.com/watch?v=Pb9p38Ut2is",
       "image": "https://i.ytimg.com/vi/Pb9p38Ut2is/hqdefault.jpg",
@@ -731,6 +725,12 @@
       "title": "शरद पवारांचे काम आमच्यासाठी प्रेरणादायी : नितेश राणे",
       "link": "https://www.youtube.com/watch?v=3ZohDn1r9pY",
       "image": "https://i.ytimg.com/vi/3ZohDn1r9pY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "भालचंद्र महाराजांच्या पुण्यतिथी महोत्सवाला प्रारंभ",
+      "link": "https://www.youtube.com/watch?v=tzhgsKj6z6s",
+      "image": "https://i.ytimg.com/vi/tzhgsKj6z6s/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
