@@ -1,9 +1,15 @@
 {
-  "updated_at": "13 Dec 2026, 12:15 PM",
+  "updated_at": "13 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "निवतीत पर्यटकांची बोट उलटली | १९ जणांचा बचाव",
+          "link": "https://kokansadlive.com/kokan/tourists-boat-capsizes-19-rescued/37097",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37097_pic_20261213.1755.webp",
+          "date": "December 13, 2026"
+        },
         {
           "title": "मकरंदबुवा सुमंत यांच्या श्रीरामकथा ज्ञानयज्ञ सप्ताहाची सांगता",
           "link": "https://kokansadlive.com/kokan/makarandbuva-sumant-shreeramkatha-dnyanyajna-saptah-sangata/37096",
@@ -176,12 +182,6 @@
           "title": "अर्जुन पुरस्कार विजेते अशोक शिंदे यांना एसजेएएम जीवनगौरव पुरस्कार प्रदान",
           "link": "https://kokansadlive.com/kokan/ashok-shinde-sjam-lifetime-achievement-award-kabaddi/37064",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37064_pic_20261212.1527.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "देवगडमध्ये आचरेकर दाम्पत्याच्या दातृत्वाप्रती कृतज्ञता दिन",
-          "link": "https://kokansadlive.com/kokan/devgad-acharekar-couple-gratitude-day-for-generosity/37063",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37063_pic_20261212.1521.webp",
           "date": "December 12, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "श्री देव घोडेमुखच्या दर्शनास अलोट गर्दी | कोंब्याचा जत्रोत्सव",
+      "link": "https://www.youtube.com/watch?v=INsaBCeH-8s",
+      "image": "https://i.ytimg.com/vi/INsaBCeH-8s/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "वेंगुर्ल्याच्या विकासासाठी अपेक्षेपेक्षा अधिक निधी देणार",
       "link": "https://www.youtube.com/watch?v=Pb9p38Ut2is",
       "image": "https://i.ytimg.com/vi/Pb9p38Ut2is/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "शरद पवारांचे काम आमच्यासाठी प्रेरणादायी : नितेश राणे",
       "link": "https://www.youtube.com/watch?v=3ZohDn1r9pY",
       "image": "https://i.ytimg.com/vi/3ZohDn1r9pY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भालचंद्र महाराजांच्या पुण्यतिथी महोत्सवाला प्रारंभ",
-      "link": "https://www.youtube.com/watch?v=tzhgsKj6z6s",
-      "image": "https://i.ytimg.com/vi/tzhgsKj6z6s/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
