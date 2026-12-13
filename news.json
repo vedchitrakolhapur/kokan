@@ -1,5 +1,5 @@
 {
-  "updated_at": "13 Dec 2026, 03:30 PM",
+  "updated_at": "13 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सार्वजनिक न्यासांच्या कामकाजात गतिमानता आणा : मंत्री नितेश राणे",
+      "link": "https://www.youtube.com/watch?v=lLawg5_AYZs",
+      "image": "https://i.ytimg.com/vi/lLawg5_AYZs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "श्री देव घोडेमुखच्या दर्शनास अलोट गर्दी",
       "link": "https://www.youtube.com/watch?v=46RKQFqV51w",
       "image": "https://i.ytimg.com/vi/46RKQFqV51w/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पुरुषांच्या तुलनेत महिलांमध्ये थायरॉईडचा त्रास अधिक का होतो ? | Thyroid | Doctor LIVE",
       "link": "https://www.youtube.com/watch?v=Kyx90n6uhqg",
       "image": "https://i.ytimg.com/vi/Kyx90n6uhqg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "बोगस औषधांची विक्री प्रकरण | काका ढोकेंनी मानले पालकमंत्र्यांचे आभार",
-      "link": "https://www.youtube.com/watch?v=2xHc4Bw6k4A",
-      "image": "https://i.ytimg.com/vi/2xHc4Bw6k4A/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
