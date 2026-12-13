@@ -1,5 +1,5 @@
 {
-  "updated_at": "13 Dec 2026, 04:30 PM",
+  "updated_at": "13 Dec 2026, 04:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "घोडेमुख जत्रोत्सवाला जनसागर",
+      "link": "https://www.youtube.com/watch?v=wLywNEmwgSo",
+      "image": "https://i.ytimg.com/vi/wLywNEmwgSo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सार्वजनिक न्यासांच्या कामकाजात गतिमानता आणा : मंत्री नितेश राणे",
       "link": "https://www.youtube.com/watch?v=lLawg5_AYZs",
       "image": "https://i.ytimg.com/vi/lLawg5_AYZs/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "नितेश राणेंची वैभव नाईकांवर टीका | प्रश्न आकारीपडचा",
       "link": "https://www.youtube.com/watch?v=UejEKF3Ig5k",
       "image": "https://i.ytimg.com/vi/UejEKF3Ig5k/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पुरुषांच्या तुलनेत महिलांमध्ये थायरॉईडचा त्रास अधिक का होतो ? | Thyroid | Doctor LIVE",
-      "link": "https://www.youtube.com/watch?v=Kyx90n6uhqg",
-      "image": "https://i.ytimg.com/vi/Kyx90n6uhqg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
