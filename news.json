@@ -1,9 +1,15 @@
 {
-  "updated_at": "13 Dec 2026, 11:30 AM",
+  "updated_at": "13 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मकरंदबुवा सुमंत यांच्या श्रीरामकथा ज्ञानयज्ञ सप्ताहाची सांगता",
+          "link": "https://kokansadlive.com/kokan/makarandbuva-sumant-shreeramkatha-dnyanyajna-saptah-sangata/37096",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37096_pic_20261213.1712.webp",
+          "date": "December 13, 2026"
+        },
         {
           "title": "खेडमधील बोरज इथं अपघात",
           "link": "https://kokansadlive.com/kokan/accident-in-boraj-khed/37094",
@@ -176,12 +182,6 @@
           "title": "देवगडमध्ये आचरेकर दाम्पत्याच्या दातृत्वाप्रती कृतज्ञता दिन",
           "link": "https://kokansadlive.com/kokan/devgad-acharekar-couple-gratitude-day-for-generosity/37063",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37063_pic_20261212.1521.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "Sawantwadi News : शहरातील पाणी गळती अखेर थांबली",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-dattnagar-water-pipeline-leakage-repaired-siddharth-bhambure/37062",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37062_pic_20261212.1510.webp",
           "date": "December 12, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "वेंगुर्ल्याच्या विकासासाठी अपेक्षेपेक्षा अधिक निधी देणार",
+      "link": "https://www.youtube.com/watch?v=Pb9p38Ut2is",
+      "image": "https://i.ytimg.com/vi/Pb9p38Ut2is/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कोकणच्या मातीतून मोठे अधिकारी घडतील",
+      "link": "https://www.youtube.com/watch?v=7-jG-XhAoEM",
+      "image": "https://i.ytimg.com/vi/7-jG-XhAoEM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "ओंकारने उडवली मडूरा ग्रामस्थांची झोप",
       "link": "https://www.youtube.com/watch?v=_w-Atj0wo7I",
       "image": "https://i.ytimg.com/vi/_w-Atj0wo7I/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "भालचंद्र महाराजांच्या पुण्यतिथी महोत्सवाला प्रारंभ",
       "link": "https://www.youtube.com/watch?v=tzhgsKj6z6s",
       "image": "https://i.ytimg.com/vi/tzhgsKj6z6s/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मांद्रेत 'मेगा' पॉलिटिकल ड्रामा | मुख्यमंत्री घडवणाऱ्या मांद्रेत 'चौरंगी' रणधुमाळी ? | Goa",
-      "link": "https://www.youtube.com/watch?v=MOPEszU4Ejk",
-      "image": "https://i.ytimg.com/vi/MOPEszU4Ejk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जमीनमालकाची पूर्वपरवानगी न घेता विद्युत खांब उभारला",
-      "link": "https://www.youtube.com/watch?v=BtpuAibWkp0",
-      "image": "https://i.ytimg.com/vi/BtpuAibWkp0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
