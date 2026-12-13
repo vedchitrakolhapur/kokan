@@ -1,5 +1,5 @@
 {
-  "updated_at": "13 Dec 2026, 05:30 PM",
+  "updated_at": "13 Dec 2026, 05:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "माणगाव खोऱ्यातील शेतकऱ्यांना मोठा दिलासा",
+      "link": "https://www.youtube.com/watch?v=NE25IuQof8A",
+      "image": "https://i.ytimg.com/vi/NE25IuQof8A/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "निलेश सांबरेंच्या सामाजिक कार्याच्या पाठीशी राणे कुटुंब",
       "link": "https://www.youtube.com/watch?v=rMdYowkG_0U",
       "image": "https://i.ytimg.com/vi/rMdYowkG_0U/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "शौर्याची परंपरा त्यागाची प्रेरणा - स्मृतींचा अखंड वारसा | वीर लक्ष्मण रावराणे यांचा स्मृतिदिन साजरा",
       "link": "https://www.youtube.com/watch?v=ykxPzJjWLqA",
       "image": "https://i.ytimg.com/vi/ykxPzJjWLqA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "फोंडा घोणसरी धरणाचं पाणी जानवली नदीत सोडावे",
-      "link": "https://www.youtube.com/watch?v=XCq13hkvJww",
-      "image": "https://i.ytimg.com/vi/XCq13hkvJww/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
