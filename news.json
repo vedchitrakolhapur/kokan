@@ -1,9 +1,15 @@
 {
-  "updated_at": "13 Dec 2026, 02:30 PM",
+  "updated_at": "13 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "रेल्वेतून पडून प्रवाशाचा मृत्यू",
+          "link": "https://kokansadlive.com/kokan/passenger-dies-after-falling-from-train/37108",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37108_pic_20261213.2002.webp",
+          "date": "December 13, 2026"
+        },
         {
           "title": "घसरून पडला आणि डोक्यावर आपटून जिवाला मुकला",
           "link": "https://kokansadlive.com/kokan/fell-and-hit-head-died/37107",
@@ -176,12 +182,6 @@
           "title": "GhodeMukh Jatra 2026 : वेंगुर्ल्यातील मातोंड-पेंडूरची प्रसिद्ध ‘घोडेमुख’ जत्रा; १० हजारांहून अधिक कोंबड्यांचा नवस फेडण्यासाठी भाविकांची गर्दी",
           "link": "https://kokansadlive.com/kokan/ghodemukh-jatra-matond-pendur-vengurla-sindhudurg/37076",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37076_pic_20261212.1856.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "मोबाईलला मारली गोळी, सावंतवाडीत मातीतल्या आठवणींच्या खेळांची धूम",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-khel-aathvanitle-traditional-games-event-abhinav-foundation/37075",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37075_pic_20261212.1839.webp",
           "date": "December 12, 2026"
         }
       ]
