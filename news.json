@@ -1,9 +1,15 @@
 {
-  "updated_at": "14 Dec 2026, 03:30 PM",
+  "updated_at": "14 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "निवती समुद्र दुर्घटनेत वाचवले प्राण",
+          "link": "https://kokansadlive.com/kokan/niwati-lighthouse-sea-rescue-local-lifeguards-honoured-vishal-parab-sindhudurg/37172",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37172_pic_20261214.2103.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "रत्नागिरीकरांच्या सेवेत ३०० आसन क्षमतेचे नूतनीकृत सभागृह दाखल",
           "link": "https://kokansadlive.com/kokan/ratnagiri-renovated-300-seater-auditorium-cultural-events-booking/37171",
@@ -176,12 +182,6 @@
           "title": "डॉ.चंद्रकांत सावंत यांच्याकडून पत्रकार मदन मुरकर यांच्या कार्याचा गौरव",
           "link": "https://kokansadlive.com/kokan/journalist-madan-murkar-s-work-lauded-by-dr-chandrakant-sawant/37135",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37135_pic_20261214.1600.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "अल्पसंख्याक हक्क दिन नियोजनपूर्वक साजरा करण्याची मागणी",
-          "link": "https://kokansadlive.com/kokan/minority-rights-day-demand-for-planned-celebration/37132",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37132_pic_20261214.1549.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पर्यटकांच्या प्रवासात वादाच विघ्न | कणकवलीत कारला आग, वाहन जळून खाक",
+      "link": "https://www.youtube.com/watch?v=J5Erq4rnT1Q",
+      "image": "https://i.ytimg.com/vi/J5Erq4rnT1Q/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "करासवाड्यात आगीचा थरार | धावती रिक्षा आगीच्या विळख्यात",
       "link": "https://www.youtube.com/watch?v=FSbJCU_p3oc",
       "image": "https://i.ytimg.com/vi/FSbJCU_p3oc/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "श्री देव घोडेमुखच्या दर्शनास अलोट गर्दी | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=46RKQFqV51w",
       "image": "https://i.ytimg.com/vi/46RKQFqV51w/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "निलेश सांबरेंसारखी चांगली माणसं राजकारणात यावीत | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=Fpwi4cAZcbg",
-      "image": "https://i.ytimg.com/vi/Fpwi4cAZcbg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
