@@ -1,9 +1,15 @@
 {
-  "updated_at": "14 Dec 2026, 02:00 PM",
+  "updated_at": "14 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kudal Wildlife Rescue : विहिरीत पडलेल्या रानडुकराच्या तीन पिल्लांना जीवदान",
+          "link": "https://kokansadlive.com/kokan/kudal-forest-department-rescues-three-wild-boar-piglets-from-well/37162",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37162_pic_20261214.1939.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "रोझरी चॅपेलसाठी नगरपरिषदेकडून 2 बेंचीस",
           "link": "https://kokansadlive.com/kokan/2-benches-from-the-municipal-council-for-the-rosary-chapel/37161",
@@ -176,12 +182,6 @@
           "title": "Malgaon Fire News : मळगाव येथे घराला भीषण आग",
           "link": "https://kokansadlive.com/kokan/major-fire-at-a-house-in-malgaon/37121",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37121_pic_20261214.1328.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "स्वामी स्वरूपानंद जन्मोत्सवानिमित्त आज षण्मासिकाचे प्रकाशन",
-          "link": "https://kokansadlive.com/kokan/publication-six-monthly-today-on-occasion-of-swami-swarupanand-birth-anniversary/37119",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37119_pic_20261214.1315.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "आमदारकीसाठी श्रीधर पेडणेकरांनी फिल्डिंग लावली ? | Shridhar Pednekar |",
+      "link": "https://www.youtube.com/watch?v=A0P81IwK-Ro",
+      "image": "https://i.ytimg.com/vi/A0P81IwK-Ro/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कुडाळ तालुक्यात २ हजार ३४७ धारकांच रेशन बंद ?",
       "link": "https://www.youtube.com/watch?v=POEYXFuFRcU",
       "image": "https://i.ytimg.com/vi/POEYXFuFRcU/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणच्या मातीतून मोठे अधिकारी घडतील | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=7-jG-XhAoEM",
       "image": "https://i.ytimg.com/vi/7-jG-XhAoEM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ओंकारने उडवली मडूरा ग्रामस्थांची झोप | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=_w-Atj0wo7I",
-      "image": "https://i.ytimg.com/vi/_w-Atj0wo7I/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
