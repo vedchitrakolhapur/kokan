@@ -1,9 +1,21 @@
 {
-  "updated_at": "14 Dec 2026, 07:15 AM",
+  "updated_at": "14 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Khed News :आदिल सरगुरो यांचा महामार्ग पोलिसांकडून सन्मान",
+          "link": "https://kokansadlive.com/kokan/adil-sarguro-honored-by-highway-police/37117",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37117_pic_20261214.1259.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "Chiplun News : दोन दिवस घशात अडकला माशाचा काटा",
+          "link": "https://kokansadlive.com/kokan/a-fish-bone-remained-stuck-in-the-throat-for-two-days/37115",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37115_pic_20261214.1250.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "Vashishthi Krushi Mahotsav 2027 : वाशिष्ठी कृषी महोत्सवात रंगणार पशुधन स्पर्धांचा थरार",
           "link": "https://kokansadlive.com/kokan/vashishthi-krushi-mahotsav-2027-livestock-competition-chiplun/37114",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/katkari-childrens-dark-future-gets-solar-energy-support/37084",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37084_pic_20261213.1113.webp",
           "date": "December 13, 2026"
-        },
-        {
-          "title": "नाडण येथील सत्यवान वाडेकर यांचा मृत्यू",
-          "link": "https://kokansadlive.com/kokan/satyavan-wadekar-dies-in-nadan/37083",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37083_pic_20261212.2108.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "सिद्धेश पेडणेकरांच्या स्नेहमेळाव्याला खासदार रवी किशन, संजू राठोडची विशेष उपस्थिती",
-          "link": "https://kokansadlive.com/kokan/siddhesh-pednekar-sneh-melava-mp-ravi-kishan-sanjju-rathod-special-presence/37082",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37082_pic_20261212.2009.webp",
-          "date": "December 12, 2026"
         }
       ]
     },
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "Walawalkar Hospital Dervan : डेरवण वालावलकर रुग्णालयात सात वर्षीय चिमुरडीला जीवनदान",
+          "link": "https://kokansadlive.com/health/walawalkar-hospital-dervan-saves-7-year-old-girl-life/37116",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37116_pic_20261214.1257.webp",
+          "date": "12:46"
+        },
+        {
           "title": "Arogya Samvad Yatra Sindhudurg : आरोग्य संवाद यात्रा ‘आरोग्याचा संवाद, जनतेच्या दारी’ उपक्रमाचा सिंधुदुर्गात शुभारंभ",
           "link": "https://kokansadlive.com/health/arogya-samvad-yatra-sindhudurg-health-awareness-campaign-2026-27-2/36883",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36883_pic_20261208.1729.webp",
@@ -632,17 +638,17 @@
           "link": "https://kokansadlive.com/health/new-coffin-at-sawantwadi-sub-district-hospital/36280",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36280_pic_20261125.1728.webp",
           "date": "Nov 25"
-        },
-        {
-          "title": "Success story : पाठीच्या कण्यातील गंभीर ट्युमरवर यशस्वी शस्त्रक्रिया",
-          "link": "https://kokansadlive.com/health/spine-tumour-surgery-chiplun-patient-walks-again-four-days/36179",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36179_pic_20261123.1634.webp",
-          "date": "Nov 23"
         }
       ]
     }
   ],
   "youtube": [
+    {
+      "title": "खेळाडूंना घडविणाऱ्या असोसिएशनच्या पाठीशी ठामपणे उभे राहू | पालकमंत्री नितेश राणे यांची ग्वाही",
+      "link": "https://www.youtube.com/watch?v=pjfAzQzzFAE",
+      "image": "https://i.ytimg.com/vi/pjfAzQzzFAE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "माणगाव खोऱ्यातील शेतकऱ्यांना मोठा दिलासा | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=NE25IuQof8A",
@@ -725,12 +731,6 @@
       "title": "वीर लक्ष्मण रावराणे यांना हरिपाठातून अभिवादन | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=CMMMsYv3UUM",
       "image": "https://i.ytimg.com/vi/CMMMsYv3UUM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "शौर्याची परंपरा त्यागाची प्रेरणा - स्मृतींचा अखंड वारसा | वीर लक्ष्मण रावराणे यांचा स्मृतिदिन साजरा",
-      "link": "https://www.youtube.com/watch?v=ykxPzJjWLqA",
-      "image": "https://i.ytimg.com/vi/ykxPzJjWLqA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
