@@ -1,9 +1,15 @@
 {
-  "updated_at": "14 Dec 2026, 07:45 AM",
+  "updated_at": "14 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Malgaon Fire News : मळगाव येथे घराला भीषण आग",
+          "link": "https://kokansadlive.com/kokan/major-fire-at-a-house-in-malgaon/37121",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37121_pic_20261214.1328.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "स्वामी स्वरूपानंद जन्मोत्सवानिमित्त आज षण्मासिकाचे प्रकाशन",
           "link": "https://kokansadlive.com/kokan/publication-six-monthly-today-on-occasion-of-swami-swarupanand-birth-anniversary/37119",
@@ -176,12 +182,6 @@
           "title": "टेंबवाडी ग्रामस्थांच्या तक्रारीची कणकवली नगरपंचायतीकडून दखल",
           "link": "https://kokansadlive.com/kokan/tembwadi-villagers-complaint-taken-note-of-kankavli-nagarpanchayat/37087",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37087_pic_20261213.1146.webp",
-          "date": "December 13, 2026"
-        },
-        {
-          "title": "कातकरी मुलांच्या अंधारलेल्या भविष्याला सौरऊर्जेचा आधार",
-          "link": "https://kokansadlive.com/kokan/katkari-childrens-dark-future-gets-solar-power-support/37086",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37086_pic_20261213.1142.webp",
           "date": "December 13, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Shambhu Ratna badminton tournament Ratnagiri : ‘शंभु रत्न’ बॅडमिंटन स्पर्धेत छत्रपती संभाजीनगर संघ विजेता",
+          "link": "https://kokansadlive.com/sports/chhatrapati-sambhajinagar-team-emerges-winner-at-shambhu-ratna-badminton-tournament/37120",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37120_pic_20261214.1321.webp",
+          "date": "13:16"
+        },
+        {
           "title": "Derwan school sports competition : डेरवण येथे राज्यस्तरीय शालेय मैदानी क्रीडा स्पर्धा",
           "link": "https://kokansadlive.com/sports/state-level-school-track-and-field-competitions-at-derwan/37113",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37113_pic_20261214.1239.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/ratnagiri-doctor-nitin-sagar-completes-ironman-140-6-muscat-oman/36835",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36835_pic_20261207.1921.webp",
           "date": "Dec 7"
-        },
-        {
-          "title": "आरोंद्याने पटकावले माणगाव क्रिकेट स्पर्धेचं विजेतेपद",
-          "link": "https://kokansadlive.com/sports/arondya-wins-mangaon-cricket-tournament-championship/36801",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36801_pic_20261206.1921.webp",
-          "date": "Dec 6"
         }
       ]
     },
