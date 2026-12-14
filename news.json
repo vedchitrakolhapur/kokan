@@ -1,9 +1,21 @@
 {
-  "updated_at": "14 Dec 2026, 01:30 PM",
+  "updated_at": "14 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्गात १७ डिसेंबरला पेंशनर्स डे साजरा होणार",
+          "link": "https://kokansadlive.com/kokan/pensioners-day-to-be-celebrated-in-sindhudurg-on-december-17/37159",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37159_pic_20261214.1905.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "माजगाव येथे बुधवारी 'जनता दरबार'चे आयोजन",
+          "link": "https://kokansadlive.com/kokan/janata-darbar-organized-in-majgaon-on-wednesday/37158",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37158_pic_20261214.1902.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "Omkar elephant case Sindhudurg : ओंकार हत्तीला त्रास देणाऱ्यांविरोधात आता गुन्हा",
           "link": "https://kokansadlive.com/kokan/case-now-registered-against-those-who-harassed-onkar-the-elephant/37157",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/ratnagiri-residents-left-spellbound-by-a-sitar-tabla-duet/37118",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37118_pic_20261214.1314.webp",
           "date": "December 14, 2026"
-        },
-        {
-          "title": "Khed News :आदिल सरगुरो यांचा महामार्ग पोलिसांकडून सन्मान",
-          "link": "https://kokansadlive.com/kokan/adil-sarguro-honored-by-highway-police/37117",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37117_pic_20261214.1259.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Chiplun News : दोन दिवस घशात अडकला माशाचा काटा",
-          "link": "https://kokansadlive.com/kokan/a-fish-bone-remained-stuck-in-the-throat-for-two-days/37115",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37115_pic_20261214.1250.webp",
-          "date": "December 14, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Assembly Elections 2027 : डिचोलीत भाजप उमेदवारीसाठी चुरस वाढली",
+          "link": "https://kokansadlive.com/national-international/goa-bicholim-kundan-falari-bjp-ticket-2027-elections/37160",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37160_pic_20261214.1905.webp",
+          "date": "18:53"
+        },
+        {
           "title": "MGP Goa Assembly Elections : मगोची १७ मतदारसंघांत निवडणुकीची तयारी",
           "link": "https://kokansadlive.com/national-international/mgp-goa-election-preparations-17-constituencies-sudin-dhavalikar-ponda/37155",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37155_pic_20261214.1850.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/jayshree-ahirrao-holds-discussions-with-minister-nilkanth-halarnkar/37061",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37061_pic_20261212.1403.webp",
           "date": "Dec 12"
-        },
-        {
-          "title": "Sindhudurg Agricultural Land Sales : मोपा विमानतळामुळे सिंधुदुर्गातील जमीन व्यवहारांना वेग",
-          "link": "https://kokansadlive.com/national-international/mopa-airport-impact-sindhudurg-agricultural-land-sale-deals/37052",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37052_pic_20261211.2044.webp",
-          "date": "Dec 11"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मृत्यूच्या लाटांना दिली मात | दत्तप्रसादने वाचवले १२ पर्यटकांचे प्राण",
+      "link": "https://www.youtube.com/watch?v=FmDkyC6uQ_w",
+      "image": "https://i.ytimg.com/vi/FmDkyC6uQ_w/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "म्हातारीची चूळ परिसरात भयंकर दुर्घटना",
       "link": "https://www.youtube.com/watch?v=4CP25XbmehE",
       "image": "https://i.ytimg.com/vi/4CP25XbmehE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "'मिलेनियल्स'मधील लहान मुलं पुन्हा दिसलं | 'जेन अल्फा'ही फिदा | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=h2gxNTRaSMQ",
       "image": "https://i.ytimg.com/vi/h2gxNTRaSMQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "शेतकऱ्यांवर अन्याय न होता सिंधुदुर्गात गुंतवणूक व्हावी  | आमदार दीपक केसरकरांनी मांडला मुद्दा",
-      "link": "https://www.youtube.com/watch?v=8FKu97K_n7Q",
-      "image": "https://i.ytimg.com/vi/8FKu97K_n7Q/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
