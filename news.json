@@ -1,9 +1,15 @@
 {
-  "updated_at": "14 Dec 2026, 01:45 PM",
+  "updated_at": "14 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "रोझरी चॅपेलसाठी नगरपरिषदेकडून 2 बेंचीस",
+          "link": "https://kokansadlive.com/kokan/2-benches-from-the-municipal-council-for-the-rosary-chapel/37161",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37161_pic_20261214.1928.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "सिंधुदुर्गात १७ डिसेंबरला पेंशनर्स डे साजरा होणार",
           "link": "https://kokansadlive.com/kokan/pensioners-day-to-be-celebrated-in-sindhudurg-on-december-17/37159",
@@ -176,12 +182,6 @@
           "title": "स्वामी स्वरूपानंद जन्मोत्सवानिमित्त आज षण्मासिकाचे प्रकाशन",
           "link": "https://kokansadlive.com/kokan/publication-six-monthly-today-on-occasion-of-swami-swarupanand-birth-anniversary/37119",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37119_pic_20261214.1315.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Ratnagiri news : सतार-तबल्याच्या जुगलबंदीने रत्नागिरीकर मंत्रमुग्ध",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-residents-left-spellbound-by-a-sitar-tabla-duet/37118",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37118_pic_20261214.1314.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "कुडाळ तालुक्यात २ हजार ३४७ धारकांच रेशन बंद ?",
+      "link": "https://www.youtube.com/watch?v=POEYXFuFRcU",
+      "image": "https://i.ytimg.com/vi/POEYXFuFRcU/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "उसगावात ८४३ कलाकारांचे 'वंदे मातरम' घुमट वादन",
+      "link": "https://www.youtube.com/watch?v=nvr7SvGWJM4",
+      "image": "https://i.ytimg.com/vi/nvr7SvGWJM4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मृत्यूच्या लाटांना दिली मात | दत्तप्रसादने वाचवले १२ पर्यटकांचे प्राण",
       "link": "https://www.youtube.com/watch?v=FmDkyC6uQ_w",
       "image": "https://i.ytimg.com/vi/FmDkyC6uQ_w/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "ओंकारने उडवली मडूरा ग्रामस्थांची झोप | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=_w-Atj0wo7I",
       "image": "https://i.ytimg.com/vi/_w-Atj0wo7I/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 12. 12. 2026 | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=FrWKJ1e598E",
-      "image": "https://i.ytimg.com/vi/FrWKJ1e598E/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "'मिलेनियल्स'मधील लहान मुलं पुन्हा दिसलं | 'जेन अल्फा'ही फिदा | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=h2gxNTRaSMQ",
-      "image": "https://i.ytimg.com/vi/h2gxNTRaSMQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
