@@ -1,9 +1,21 @@
 {
-  "updated_at": "14 Dec 2026, 03:00 PM",
+  "updated_at": "14 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "राज्यात पाली भाषा अकादमी आणि विद्यापीठ स्थापन करायला हवे : उद्घाटक डॉ. प्रदीप आगलावे",
+          "link": "https://kokansadlive.com/kokan/samayak-sahitya-sangiti-pali-language-academy-university-demand-dr-pradeep-agalave/37168",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37168_pic_20261214.2042.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "वॉटर कप स्पर्धेसाठी चिपळूण तालुक्यात पहिली नेतृत्व संवाद बैठक",
+          "link": "https://kokansadlive.com/kokan/water-cup-competition-chiplun-taluka-first-leadership-dialogue-meeting/37167",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37167_pic_20261214.2036.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "Sindhudurg News : सिंधुदुर्गच्या अप्पर जिल्हाधिकारीपदी हेमंत निकम रुजू",
           "link": "https://kokansadlive.com/kokan/hemant-nikam-takes-charge-additional-collector-sindhudurg/37165",
@@ -170,18 +182,6 @@
           "title": "Ratnagiri Damaged Bridges : जिल्ह्यात ६२२ नादुरुस्त साकव",
           "link": "https://kokansadlive.com/kokan/ratnagiri-622-damaged-bridges-3277-crore-repair-fund/37131",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37131_pic_20261214.1547.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "आदिवासी कर्मचाऱ्यांच्या प्रश्नांसाठी ऑफ्रोहतर्फे नागपुरात १५ रोजी आंदोलन",
-          "link": "https://kokansadlive.com/kokan/afroh-to-stage-a-protest-in-nagpur-on-the-15th-regarding-issues-faced-by-tribal-employees/37130",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37130_pic_20261214.1537.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Anjanvel Hospital Guhagar : अंजनवेल येथील रुग्णालय शासनाने ताब्यात घ्यावे",
-          "link": "https://kokansadlive.com/kokan/anjanvel-hospital-guhagar-reopening-demand-pramod-jathar/37129",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37129_pic_20261214.1534.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "नानोड्यातील घरफोड्यांचे गूढ उकलले | पोलिसांची धडाकेबाज कारवाई | ९ लाखांचे दागिने हस्तगत",
+      "link": "https://www.youtube.com/watch?v=jNcQfQuvjUI",
+      "image": "https://i.ytimg.com/vi/jNcQfQuvjUI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "आमदारकीसाठी श्रीधर पेडणेकरांनी फिल्डिंग लावली ? | Shridhar Pednekar |",
       "link": "https://www.youtube.com/watch?v=A0P81IwK-Ro",
       "image": "https://i.ytimg.com/vi/A0P81IwK-Ro/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "वेंगुर्ल्याच्या विकासासाठी अपेक्षेपेक्षा अधिक निधी देणार | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=Pb9p38Ut2is",
       "image": "https://i.ytimg.com/vi/Pb9p38Ut2is/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणच्या मातीतून मोठे अधिकारी घडतील | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=7-jG-XhAoEM",
-      "image": "https://i.ytimg.com/vi/7-jG-XhAoEM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
