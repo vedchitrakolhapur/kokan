@@ -1,9 +1,21 @@
 {
-  "updated_at": "14 Dec 2026, 10:30 AM",
+  "updated_at": "14 Dec 2026, 10:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Chiplun News : चिपळूणात पंचायतराज अभियानाच्या निकालावरून वाद",
+          "link": "https://kokansadlive.com/kokan/controversy-in-chiplun-over-the-results-of-the-panchayat-raj-abhiyan/37137",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37137_pic_20261214.1609.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "डॉ.चंद्रकांत सावंत यांच्याकडून पत्रकार मदन मुरकर यांच्या कार्याचा गौरव",
+          "link": "https://kokansadlive.com/kokan/journalist-madan-murkar-s-work-lauded-by-dr-chandrakant-sawant/37135",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37135_pic_20261214.1600.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "अल्पसंख्याक हक्क दिन नियोजनपूर्वक साजरा करण्याची मागणी",
           "link": "https://kokansadlive.com/kokan/minority-rights-day-demand-for-planned-celebration/37132",
@@ -170,18 +182,6 @@
           "title": "पाट हायस्कूलचा वार्षिक पारितोषिक वितरण सोहळा -  स्नेहसंमेलन जल्लोषात",
           "link": "https://kokansadlive.com/kokan/pat-high-school-annual-prize-distribution-ceremony-get-together-celebrated/37098",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37098_pic_20261213.1859.webp",
-          "date": "December 13, 2026"
-        },
-        {
-          "title": "निवतीत पर्यटकांची बोट उलटली | १९ जणांचा बचाव",
-          "link": "https://kokansadlive.com/kokan/tourists-boat-capsizes-19-rescued/37097",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37097_pic_20261213.1755.webp",
-          "date": "December 13, 2026"
-        },
-        {
-          "title": "मकरंदबुवा सुमंत यांच्या श्रीरामकथा ज्ञानयज्ञ सप्ताहाची सांगता",
-          "link": "https://kokansadlive.com/kokan/makarandbuva-sumant-shreeramkatha-dnyanyajna-saptah-sangata/37096",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37096_pic_20261213.1712.webp",
           "date": "December 13, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "9-Year-Old Manthan More : वय वर्षे ९, अंतर १७ किलोमीटर! चिपळूणच्या मंथन मोरेचा अरबी समुद्रात ऐतिहासिक पराक्रम",
+          "link": "https://kokansadlive.com/sports/9-year-old-manthan-more-17-km-arabian-sea-swim/37136",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37136_pic_20261214.1607.webp",
+          "date": "15:56"
+        },
+        {
           "title": "Shambhu Ratna badminton tournament Ratnagiri : ‘शंभु रत्न’ बॅडमिंटन स्पर्धेत छत्रपती संभाजीनगर संघ विजेता",
           "link": "https://kokansadlive.com/sports/chhatrapati-sambhajinagar-team-emerges-winner-at-shambhu-ratna-badminton-tournament/37120",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37120_pic_20261214.1321.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/chiplun-mugdha-shirke-selected-maharashtra-u18-kabaddi-team-khelo-india-youth-games/36901",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36901_pic_20261208.1911.webp",
           "date": "Dec 8"
-        },
-        {
-          "title": "Dr Nitin Sagar Ironman 140.6 : डॉ. नितीन सनगर यांचे ‘आयर्नमॅन १४०.६’ स्पर्धेत यश",
-          "link": "https://kokansadlive.com/sports/ratnagiri-doctor-nitin-sagar-completes-ironman-140-6-muscat-oman/36835",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36835_pic_20261207.1921.webp",
-          "date": "Dec 7"
         }
       ]
     },
