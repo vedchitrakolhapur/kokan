@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 08:00 PM",
+  "updated_at": "14 Dec 2026, 08:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "सावंतवाडीत राजकीय राडा!",
+          "link": "https://kokansadlive.com/crime/sawantwadi-political-chaos/37173",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37173_pic_20261215.0143.webp",
+          "date": "01:42"
+        },
+        {
           "title": "Sindhudurg News : तारकर्लीतील राड्यानंतर पर्यटकांचे पलायन",
           "link": "https://kokansadlive.com/crime/tourists-flee-following-the-incident-in-tarkarli/37125",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37125_pic_20261214.1433.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/chiplun-police-raid-illegal-country-liquor-distillery-valope/36817",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36817_pic_20261207.1412.webp",
           "date": "Dec 7"
-        },
-        {
-          "title": "कुडाळ शहरात गुटख्यावर पोलिसांचा छापा",
-          "link": "https://kokansadlive.com/crime/police-raid-on-gutkha-in-kudal-sindhudurg/36779",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36779_pic_20261205.1940.webp",
-          "date": "Dec 5"
         }
       ]
     },
