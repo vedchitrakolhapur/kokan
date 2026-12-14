@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 08:15 AM",
+  "updated_at": "14 Dec 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Microsoft outage IndiGo : मायक्रोसॉफ्टच्या तांत्रिक बिघाडाचा इंडिगोला फटका",
+          "link": "https://kokansadlive.com/maharashtra/indigo-hit-by-microsoft-technical-glitch/37123",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37123_pic_20261214.1349.webp",
+          "date": "13:44"
+        },
+        {
           "title": "Nitesh Rane : मोठ्या माशां’चा विषय निघताच मंत्री नितेश राणेंची आमदार परबांना गुगली",
           "link": "https://kokansadlive.com/maharashtra/nitesh-rane-anil-parab-big-fish-remark-legislative-council/37022",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37022_pic_20261211.1542.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/maharashtra-free-e-vehicle-mobile-shop-scheme-divyang-2026/36713",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36713_pic_20261204.1526.webp",
           "date": "Dec 4"
-        },
-        {
-          "title": "वसईतील शासकीय जमिनीवरील अतिक्रमणे नियमितीकरणासाठी अजय चौकेकर यांची सहअध्यक्षपदी नियुक्ती",
-          "link": "https://kokansadlive.com/maharashtra/vasai-government-land-encroachment-regularization-ajay-chauke-appointed-co-chairman/36676",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36676_pic_20261203.1843.webp",
-          "date": "Dec 3"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "म्हातारीची चूळ परिसरात भयंकर दुर्घटना",
+      "link": "https://www.youtube.com/watch?v=4CP25XbmehE",
+      "image": "https://i.ytimg.com/vi/4CP25XbmehE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "खेळाडूंना घडविणाऱ्या असोसिएशनच्या पाठीशी ठामपणे उभे राहू | पालकमंत्री नितेश राणे यांची ग्वाही",
       "link": "https://www.youtube.com/watch?v=pjfAzQzzFAE",
       "image": "https://i.ytimg.com/vi/pjfAzQzzFAE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "शेतकऱ्यांवर अन्याय न होता सिंधुदुर्गात गुंतवणूक व्हावी  | आमदार दीपक केसरकरांनी मांडला मुद्दा",
       "link": "https://www.youtube.com/watch?v=8FKu97K_n7Q",
       "image": "https://i.ytimg.com/vi/8FKu97K_n7Q/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वीर लक्ष्मण रावराणे यांना हरिपाठातून अभिवादन | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=CMMMsYv3UUM",
-      "image": "https://i.ytimg.com/vi/CMMMsYv3UUM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
