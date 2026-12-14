@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 04:00 PM",
+  "updated_at": "14 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गात प्रथमच राज्यस्तरीय बॅडमिंटन स्पर्धेचा थरार",
+      "link": "https://www.youtube.com/watch?v=Wm8smMa-RBY",
+      "image": "https://i.ytimg.com/vi/Wm8smMa-RBY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पर्यटकांच्या प्रवासात वादाच विघ्न | कणकवलीत कारला आग, वाहन जळून खाक",
       "link": "https://www.youtube.com/watch?v=J5Erq4rnT1Q",
       "image": "https://i.ytimg.com/vi/J5Erq4rnT1Q/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सार्वजनिक न्यासांच्या कामकाजात गतिमानता आणा : मंत्री नितेश राणे | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=lLawg5_AYZs",
       "image": "https://i.ytimg.com/vi/lLawg5_AYZs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "श्री देव घोडेमुखच्या दर्शनास अलोट गर्दी | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=46RKQFqV51w",
-      "image": "https://i.ytimg.com/vi/46RKQFqV51w/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
