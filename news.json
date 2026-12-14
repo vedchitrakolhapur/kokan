@@ -1,9 +1,21 @@
 {
-  "updated_at": "14 Dec 2026, 07:00 AM",
+  "updated_at": "14 Dec 2026, 07:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Vashishthi Krushi Mahotsav 2027 : वाशिष्ठी कृषी महोत्सवात रंगणार पशुधन स्पर्धांचा थरार",
+          "link": "https://kokansadlive.com/kokan/vashishthi-krushi-mahotsav-2027-livestock-competition-chiplun/37114",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37114_pic_20261214.1240.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "Ratnagiri news : वाशिष्ठी नदीतील गाळ उपशासाठी रॉयल्टी माफ होणार",
+          "link": "https://kokansadlive.com/kokan/royalty-to-be-waived-for-desilting-of-vashishti-river/37112",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37112_pic_20261214.1233.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "Dapoli nuclear project protest : ‘आम्हाला प्रकल्प नकोच!’",
           "link": "https://kokansadlive.com/kokan/we-don-t-want-the-project-at-all/37111",
@@ -170,18 +182,6 @@
           "title": "सिद्धेश पेडणेकरांच्या स्नेहमेळाव्याला खासदार रवी किशन, संजू राठोडची विशेष उपस्थिती",
           "link": "https://kokansadlive.com/kokan/siddhesh-pednekar-sneh-melava-mp-ravi-kishan-sanjju-rathod-special-presence/37082",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37082_pic_20261212.2009.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "ॲड. प्रविण पारकर यांचे निधन",
-          "link": "https://kokansadlive.com/kokan/adv-praveen-parkar-passes-away/37081",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37081_pic_20261212.1930.webp",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "ShivSena Vengurla : आता मैदानात उतरुन काम करा : संजू परब",
-          "link": "https://kokansadlive.com/kokan/shivsena-vengurla-sanju-parab-gram-panchayat-election-preparation/37079",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37079_pic_20261212.1920.webp",
           "date": "December 12, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Derwan school sports competition : डेरवण येथे राज्यस्तरीय शालेय मैदानी क्रीडा स्पर्धा",
+          "link": "https://kokansadlive.com/sports/state-level-school-track-and-field-competitions-at-derwan/37113",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37113_pic_20261214.1239.webp",
+          "date": "12:36"
+        },
+        {
           "title": "५१ व्या कोकण परिक्षेत्रीय पोलीस क्रीडा स्पर्धांच्या नियोजनाने सिंधुदुर्गची मान उंचावली",
           "link": "https://kokansadlive.com/sports/sindhudurg-51st-konkan-range-police-sports-meet-nitesh-rane/37080",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37080_pic_20261212.1926.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/arondya-wins-mangaon-cricket-tournament-championship/36801",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36801_pic_20261206.1921.webp",
           "date": "Dec 6"
-        },
-        {
-          "title": "Deepak Kesarkar : सावंतवाडी, दोडामार्ग, वेंगुर्लेतील तालुका क्रीडांगणे दोन-तीन महिन्यांत पूर्ण क्षमतेने सुरू होणार",
-          "link": "https://kokansadlive.com/sports/sawantwadi-dodamarg-vengurla-sports-complex-deepak-kesarkar/36773",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36773_pic_20261205.1825.webp",
-          "date": "Dec 5"
         }
       ]
     },
