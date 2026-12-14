@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 11:15 AM",
+  "updated_at": "14 Dec 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Bodgeshwar Temple Election : बोडगेश्वर देवस्थान निवडणुकीला सर्वोच्च न्यायालयाचा हिरवा कंदील",
+          "link": "https://kokansadlive.com/national-international/bodgeshwar-temple-election-supreme-court-254-members/37139",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37139_pic_20261214.1649.webp",
+          "date": "16:40"
+        },
+        {
           "title": "Goa BJP News : भाजपच्या राष्ट्रीय कार्यकारिणीत श्रीपाद नाईक आणि विश्वजीत राणे यांची वर्णी",
           "link": "https://kokansadlive.com/national-international/shripad-naik-vishwajit-rane-bjp-national-executive/37138",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37138_pic_20261214.1631.webp",
@@ -306,12 +312,6 @@
           "title": "Mandrem Assembly Election 2027 : मांद्रेत राजकीय रणधुमाळीला सुरुवात! आरोलकर, पार्सेकर, सोपटे आणि कळंगुटकर यांच्यात चौरंगी लढतीचे संकेत",
           "link": "https://kokansadlive.com/national-international/mandrem-assembly-election-2027-goa-politics/37030",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37030_pic_20261211.1740.webp",
-          "date": "Dec 11"
-        },
-        {
-          "title": "Goa Congress 2027 : भाजपशी संबंध ठेवणाऱ्यांना काँग्रेसचा झटका; सांताक्रूझमधून आग्नेलो डिकुन्हा यांचा पत्ता कट",
-          "link": "https://kokansadlive.com/national-international/goa-congress-rejects-candidate-applications-2027-assembly-elections/37018",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37018_pic_20261211.1349.webp",
           "date": "Dec 11"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Sindhudurg Badminton Championship 2026 : सिंधुदुर्गात प्रथमच राज्यस्तरीय बॅडमिंटन स्पर्धेचा थरार",
+          "link": "https://kokansadlive.com/sports/sindhudurg-maharashtra-state-sub-junior-badminton-championship-2026/37140",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37140_pic_20261214.1658.webp",
+          "date": "16:52"
+        },
+        {
           "title": "9-Year-Old Manthan More : वय वर्षे ९, अंतर १७ किलोमीटर! चिपळूणच्या मंथन मोरेचा अरबी समुद्रात ऐतिहासिक पराक्रम",
           "link": "https://kokansadlive.com/sports/9-year-old-manthan-more-17-km-arabian-sea-swim/37136",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37136_pic_20261214.1607.webp",
@@ -566,12 +572,6 @@
           "title": "51st Konkan Range Police Sports Meet : रायगड आणि मीरा-भाईंदर संघांचे वर्चस्व, सिंधुदुर्गच्या महिला खेळाडूंची खो-खोत चमक",
           "link": "https://kokansadlive.com/sports/51st-konkan-range-police-sports-meet-raigad-mira-bhayandar-champions-sindhudurg/36906",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36906_pic_20261208.1941.webp",
-          "date": "Dec 8"
-        },
-        {
-          "title": "चिपळूणच्या मुग्धा शिर्केची महाराष्ट्राच्या कबड्डी संघात निवड",
-          "link": "https://kokansadlive.com/sports/chiplun-mugdha-shirke-selected-maharashtra-u18-kabaddi-team-khelo-india-youth-games/36901",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36901_pic_20261208.1911.webp",
           "date": "Dec 8"
         }
       ]
