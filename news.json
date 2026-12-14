@@ -1,9 +1,27 @@
 {
-  "updated_at": "14 Dec 2026, 03:15 PM",
+  "updated_at": "14 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "रत्नागिरीकरांच्या सेवेत ३०० आसन क्षमतेचे नूतनीकृत सभागृह दाखल",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-renovated-300-seater-auditorium-cultural-events-booking/37171",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37171_pic_20261214.2059.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "रत्नागिरीत २१ डिसेंबरला जिल्हास्तरीय महिला लोकशाही दिन",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-district-level-women-democracy-day-december-21/37170",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37170_pic_20261214.2054.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "पूररेषेच्या जाचातून नागरिकांना दिलासा मिळण्याच्या आशा पल्लवित",
+          "link": "https://kokansadlive.com/kokan/chiplun-flood-line-affected-residents-relief-shekhar-nikam-assembly-meeting/37169",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37169_pic_20261214.2047.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "राज्यात पाली भाषा अकादमी आणि विद्यापीठ स्थापन करायला हवे : उद्घाटक डॉ. प्रदीप आगलावे",
           "link": "https://kokansadlive.com/kokan/samayak-sahitya-sangiti-pali-language-academy-university-demand-dr-pradeep-agalave/37168",
@@ -13,7 +31,7 @@
         {
           "title": "वॉटर कप स्पर्धेसाठी चिपळूण तालुक्यात पहिली नेतृत्व संवाद बैठक",
           "link": "https://kokansadlive.com/kokan/water-cup-competition-chiplun-taluka-first-leadership-dialogue-meeting/37167",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37167_pic_20261214.2036.webp",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37167_pic_20261214.2050.webp",
           "date": "December 14, 2026"
         },
         {
@@ -164,24 +182,6 @@
           "title": "अल्पसंख्याक हक्क दिन नियोजनपूर्वक साजरा करण्याची मागणी",
           "link": "https://kokansadlive.com/kokan/minority-rights-day-demand-for-planned-celebration/37132",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37132_pic_20261214.1549.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Sangameshwar Railway Station Protest : रेल्वे थांब्यासाठी संगमेश्वरात जानेवारीत आंदोलन",
-          "link": "https://kokansadlive.com/kokan/sangameshwar-railway-station-protest-four-express-train-stops/37133",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37133_pic_20261214.1554.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Vengurla News : वैभव नाईकांनी घेतले श्री देव घोडेमुखचे दर्शन",
-          "link": "https://kokansadlive.com/kokan/vaibhav-naik-offered-prayers-at-the-shrine-of-shri-dev-ghodemukh/37134",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37134_pic_20261214.1554.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Ratnagiri Damaged Bridges : जिल्ह्यात ६२२ नादुरुस्त साकव",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-622-damaged-bridges-3277-crore-repair-fund/37131",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37131_pic_20261214.1547.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "करासवाड्यात आगीचा थरार | धावती रिक्षा आगीच्या विळख्यात",
+      "link": "https://www.youtube.com/watch?v=FSbJCU_p3oc",
+      "image": "https://i.ytimg.com/vi/FSbJCU_p3oc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "IndiGo चा गोंधळ  विमानसेवा कोलमडली, प्रवाशांचे हाल बेहाल",
+      "link": "https://www.youtube.com/watch?v=BjzqUbkCdOM",
+      "image": "https://i.ytimg.com/vi/BjzqUbkCdOM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नानोड्यातील घरफोड्यांचे गूढ उकलले | पोलिसांची धडाकेबाज कारवाई | ९ लाखांचे दागिने हस्तगत",
       "link": "https://www.youtube.com/watch?v=jNcQfQuvjUI",
       "image": "https://i.ytimg.com/vi/jNcQfQuvjUI/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "निलेश सांबरेंसारखी चांगली माणसं राजकारणात यावीत | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=Fpwi4cAZcbg",
       "image": "https://i.ytimg.com/vi/Fpwi4cAZcbg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गॅस पाईपलाईन वाल्यांनी मुख्य पाईपलाईन फोडली | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=LVKvAFVdtfQ",
-      "image": "https://i.ytimg.com/vi/LVKvAFVdtfQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वेंगुर्ल्याच्या विकासासाठी अपेक्षेपेक्षा अधिक निधी देणार | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=Pb9p38Ut2is",
-      "image": "https://i.ytimg.com/vi/Pb9p38Ut2is/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
