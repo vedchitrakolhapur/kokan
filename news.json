@@ -1,9 +1,15 @@
 {
-  "updated_at": "14 Dec 2026, 12:30 PM",
+  "updated_at": "14 Dec 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "पूर्वजांनी सुरू केलेली गाव-हाटी जिवंत ठेवण्यासाठी एकसंघ व्हा",
+          "link": "https://kokansadlive.com/kokan/unite-to-keep-alive-the-village-traditions-started-by-our-ancestors/37150",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37150_pic_20261214.1805.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "Dodamarg News : भेकुर्लीतील पाणीटंचाईवर कायमस्वरूपी तोडग्याच्या दिशेने पाऊल",
           "link": "https://kokansadlive.com/kokan/steps-towards-a-permanent-solution-to-water-shortage-in-bhekurli/37148",
@@ -176,12 +182,6 @@
           "title": "रेल्वेतून पडून प्रवाशाचा मृत्यू",
           "link": "https://kokansadlive.com/kokan/passenger-dies-after-falling-from-train/37108",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37108_pic_20261213.2002.webp",
-          "date": "December 13, 2026"
-        },
-        {
-          "title": "घसरून पडला आणि डोक्यावर आपटून जिवाला मुकला",
-          "link": "https://kokansadlive.com/kokan/fell-and-hit-head-died/37107",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37107_pic_20261213.1958.webp",
           "date": "December 13, 2026"
         }
       ]
