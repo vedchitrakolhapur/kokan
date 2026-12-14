@@ -1,9 +1,21 @@
 {
-  "updated_at": "14 Dec 2026, 01:00 PM",
+  "updated_at": "14 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "National Lok Adalat News : राष्ट्रीय लोक अदालतीत तडजोडीतून ४२४ प्रकरणे निकाली",
+          "link": "https://kokansadlive.com/kokan/424-cases-settled-through-compromise-at-the-national-lok-adalat/37154",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37154_pic_20261214.1843.webp",
+          "date": "December 14, 2026"
+        },
+        {
+          "title": "Sawantwadi Bus stand : सावंतवाडीला मिळणार अत्याधुनिक बसस्थानक",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-bus-stand-gets-modern-bus-station/37153",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37153_pic_20261214.1835.webp",
+          "date": "December 14, 2026"
+        },
         {
           "title": "Malvan News : समुद्राच्या पोटातून ४२० किलो घोस्टनेट्स बाहेर",
           "link": "https://kokansadlive.com/kokan/420-kg-of-ghost-nets-recovered-from-the-depths-of-the-sea/37152",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/royalty-to-be-waived-for-desilting-of-vashishti-river/37112",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37112_pic_20261214.1233.webp",
           "date": "December 14, 2026"
-        },
-        {
-          "title": "Dapoli nuclear project protest : ‘आम्हाला प्रकल्प नकोच!’",
-          "link": "https://kokansadlive.com/kokan/we-don-t-want-the-project-at-all/37111",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37111_pic_20261214.1212.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "सावंतवाडीत भाजपचे सेवा दूत अभियान",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-bjp-seva-doot-campaign/37109",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37109_pic_20261213.2118.webp",
-          "date": "December 13, 2026"
         }
       ]
     },
