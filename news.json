@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 06:15 AM",
+  "updated_at": "14 Dec 2026, 06:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Meta Outage:मेटाचा सर्व्हर डाऊन",
+          "link": "https://kokansadlive.com/national-international/meta-s-server-is-down/37110",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37110_pic_20261214.1158.webp",
+          "date": "11:50"
+        },
+        {
           "title": "RGP Goa : गोव्यात रिव्होल्युशनरी गोवन्स पक्षातील गटबाजी चव्हाट्यावर",
           "link": "https://kokansadlive.com/national-international/rgp-internal-conflict-goa-parab-borkar-two-zp-members-expelled/37078",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37078_pic_20261212.1912.webp",
@@ -306,12 +312,6 @@
           "title": "Goa Mining : गोव्यातील खाण उद्योगाला चालना देण्यासाठी केंद्राची मदत घेणार",
           "link": "https://kokansadlive.com/national-international/goa-mining-industry-pramod-sawant-meets-g-kishan-reddy/36990",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36990_pic_20261210.1844.webp",
-          "date": "Dec 10"
-        },
-        {
-          "title": "BJP Goa Election Preparation : गोवा निवडणुकीसाठी भाजपकडून चंद्रशेखर बावनकुळे प्रभारीपदी",
-          "link": "https://kokansadlive.com/national-international/bjp-goa-election-chandrashekhar-bawankule-incharge/36963",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36963_pic_20261210.1321.webp",
           "date": "Dec 10"
         }
       ]
@@ -644,19 +644,19 @@
   ],
   "youtube": [
     {
-      "title": "माणगाव खोऱ्यातील शेतकऱ्यांना मोठा दिलासा",
+      "title": "माणगाव खोऱ्यातील शेतकऱ्यांना मोठा दिलासा | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=NE25IuQof8A",
       "image": "https://i.ytimg.com/vi/NE25IuQof8A/hqdefault.jpg",
       "date": "YouTube Video"
     },
     {
-      "title": "निलेश सांबरेंच्या सामाजिक कार्याच्या पाठीशी राणे कुटुंब",
+      "title": "निलेश सांबरेंच्या सामाजिक कार्याच्या पाठीशी राणे कुटुंब | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=rMdYowkG_0U",
       "image": "https://i.ytimg.com/vi/rMdYowkG_0U/hqdefault.jpg",
       "date": "YouTube Video"
     },
     {
-      "title": "घोडेमुख जत्रोत्सवाला जनसागर",
+      "title": "घोडेमुख जत्रोत्सवाला जनसागर | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=wLywNEmwgSo",
       "image": "https://i.ytimg.com/vi/wLywNEmwgSo/hqdefault.jpg",
       "date": "YouTube Video"
