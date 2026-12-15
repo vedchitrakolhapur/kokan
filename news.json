@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 11:30 AM",
+  "updated_at": "15 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "डॉ. बाबासाहेबांच्या गुरुवर्यांची गाथा नव्या पिढीपर्यंत!",
+          "link": "https://kokansadlive.com/kokan/kokansad-media-editor-sagar-chavan-honoured-guruvaraya-keluskar-sindhudurg/37198",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37198_pic_20261215.1704.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "शिरगांव पाडगरवाडी येथील श्री गिरावळ देवीचा 18 डिसेंबर रोजी डाळाप उत्सव",
           "link": "https://kokansadlive.com/kokan/shirgaon-padagarwadi-shri-giraval-devi-18-december-dalap-utsav/37197",
@@ -176,12 +182,6 @@
           "title": "महात्मा गांधी विद्यामंदिर तळेबाजार येथे १६ डिसेंबरला वार्षिक स्नेहसंमेलन",
           "link": "https://kokansadlive.com/kokan/annual-social-gathering-mahatma-gandhi-vidyamandir-talebazar-on-december-16/37164",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37164_pic_20261214.2007.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Khajanadevi Temple : ३६० चाळ्यांची मालकीण! वेंगुर्ल्यातील जागृत श्री खाजणादेवीची अद्भुत आख्यायिका",
-          "link": "https://kokansadlive.com/kokan/khajanadevi-temple-vengurla-history-legend-redya-jatra/37163",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37163_pic_20261214.2002.webp",
           "date": "December 14, 2026"
         }
       ]
