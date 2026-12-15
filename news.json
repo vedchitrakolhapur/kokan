@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 08:15 AM",
+  "updated_at": "15 Dec 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "संजू परब हल्ला प्रकरणावरून शिवसेना प्रवक्ते डॉ. जयेंद्र परुळेकर आक्रमक",
+          "link": "https://kokansadlive.com/kokan/shivsena-spokesperson-dr-jayendra-parulekar-takes-aggressive-stance-sanju-parab-attack-case/37186",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37186_pic_20261215.1352.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "वायंगणी ग्रामपंचायतीचा अजब कारभार! स्मशानभूमीत शौचालय उभारणीचा आरोप",
           "link": "https://kokansadlive.com/kokan/wayangani-gram-panchayat-toilet-construction-crematorium-corruption-protest-sindhudurg/37185",
@@ -176,12 +182,6 @@
           "title": "पूर्वजांनी सुरू केलेली गाव-हाटी जिवंत ठेवण्यासाठी एकसंघ व्हा",
           "link": "https://kokansadlive.com/kokan/unite-to-keep-alive-the-village-traditions-started-by-our-ancestors/37150",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37150_pic_20261214.1805.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Dodamarg News : भेकुर्लीतील पाणीटंचाईवर कायमस्वरूपी तोडग्याच्या दिशेने पाऊल",
-          "link": "https://kokansadlive.com/kokan/steps-towards-a-permanent-solution-to-water-shortage-in-bhekurli/37148",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37148_pic_20261214.1755.webp",
           "date": "December 14, 2026"
         }
       ]
