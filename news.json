@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 07:45 AM",
+  "updated_at": "15 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "वायंगणी ग्रामपंचायतीचा अजब कारभार! स्मशानभूमीत शौचालय उभारणीचा आरोप",
+          "link": "https://kokansadlive.com/kokan/wayangani-gram-panchayat-toilet-construction-crematorium-corruption-protest-sindhudurg/37185",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37185_pic_20261215.1327.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "शिवसेनेचे जिल्हाप्रमुख संजू परबांवरील भ्याड हल्ल्याचा निषेध",
           "link": "https://kokansadlive.com/kokan/shivsena-district-chief-sanju-parba-attacked-condemnation/37184",
@@ -176,12 +182,6 @@
           "title": "Dodamarg News : भेकुर्लीतील पाणीटंचाईवर कायमस्वरूपी तोडग्याच्या दिशेने पाऊल",
           "link": "https://kokansadlive.com/kokan/steps-towards-a-permanent-solution-to-water-shortage-in-bhekurli/37148",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37148_pic_20261214.1755.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "दीपक पटेकर यांच्या \"बकुळीची फुले\"ला उत्कृष्ट काव्यसंग्रह पुरस्कार प्रदान",
-          "link": "https://kokansadlive.com/kokan/deepak-patekar-bakuli-phule-award-best-poetry-collection/37149",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37149_pic_20261214.1757.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "निषेध करणारी माणसं 'पे-रोल'वरची",
+      "link": "https://www.youtube.com/watch?v=Ll60HNN2T3k",
+      "image": "https://i.ytimg.com/vi/Ll60HNN2T3k/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "जि. प. सदस्य नितीन राऊळ यांची गाडी फोडली",
       "link": "https://www.youtube.com/watch?v=KrAt2HDVjAY",
       "image": "https://i.ytimg.com/vi/KrAt2HDVjAY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "खेळाडूंना घडविणाऱ्या असोसिएशनच्या पाठीशी ठामपणे उभे राहू | पालकमंत्री नितेश राणे यांची ग्वाही",
       "link": "https://www.youtube.com/watch?v=pjfAzQzzFAE",
       "image": "https://i.ytimg.com/vi/pjfAzQzzFAE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "माणगाव खोऱ्यातील शेतकऱ्यांना मोठा दिलासा | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=NE25IuQof8A",
-      "image": "https://i.ytimg.com/vi/NE25IuQof8A/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
