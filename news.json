@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 01:15 PM",
+  "updated_at": "15 Dec 2026, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Narayan Rane meets Sanju Parab : राणे पिता-पूत्र संजू परब यांच्या भेटीसाठी बांद्यात",
+          "link": "https://kokansadlive.com/kokan/narayan-rane-nilesh-rane-meet-sanju-parab-banda-hospital/37205",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37205_pic_20261215.1847.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "Nilesh Rane Sanju Parab Attack : सुरुवात तुम्ही केली शेवट आम्ही करणार",
           "link": "https://kokansadlive.com/kokan/nilesh-rane-warning-sanju-parab-attack-accused-arrest-sindhudurg/37204",
@@ -176,12 +182,6 @@
           "title": "पूररेषेच्या जाचातून नागरिकांना दिलासा मिळण्याच्या आशा पल्लवित",
           "link": "https://kokansadlive.com/kokan/chiplun-flood-line-affected-residents-relief-shekhar-nikam-assembly-meeting/37169",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37169_pic_20261214.2047.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "राज्यात पाली भाषा अकादमी आणि विद्यापीठ स्थापन करायला हवे : उद्घाटक डॉ. प्रदीप आगलावे",
-          "link": "https://kokansadlive.com/kokan/samayak-sahitya-sangiti-pali-language-academy-university-demand-dr-pradeep-agalave/37168",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37168_pic_20261214.2042.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "मत्स्यव्यवसाय विभागाची मोठी कारवाई! महाराष्ट्राच्या सागरी हद्दीत घुसखोरी करणाऱ्या तीन परराज्यीय नौका जप्त",
+          "link": "https://kokansadlive.com/crime/illegal-fishing-boats-seized-devgad-vijaydurg-coast/37206",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37206_pic_20261215.1858.webp",
+          "date": "18:52"
+        },
+        {
           "title": "गोवा बनावटीची दारू विनापरवाना विक्रीसाठी बाळगल्या प्रकरणी आरोपीची निर्दोष मुक्तता",
           "link": "https://kokansadlive.com/crime/accused-acquitted-case-involving-possession-goa-made-liquor-sale-without-a-license/37188",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37188_pic_20261215.1518.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/devgad-illegal-pesticides-fertilisers-stock-worth-34-lakh-case-registered/36868",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36868_pic_20261208.1536.webp",
           "date": "Dec 8"
-        },
-        {
-          "title": "Kudal Illegal Gutkha Case : कुडाळ गुटखा प्रकरणाला नवे वळण",
-          "link": "https://kokansadlive.com/crime/kudal-illegal-gutkha-case-two-more-arrests-48-lakh-seizure/36839",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36839_pic_20261207.1959.webp",
-          "date": "Dec 7"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "दीपक कळंगुटकरांचं स्थानिक प्रश्नांवर परखड भाष्य | GOA",
+      "link": "https://www.youtube.com/watch?v=jeMiPfPXC9A",
+      "image": "https://i.ytimg.com/vi/jeMiPfPXC9A/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "निषेध करणारी माणसं 'पे-रोल'वरची",
       "link": "https://www.youtube.com/watch?v=Ll60HNN2T3k",
       "image": "https://i.ytimg.com/vi/Ll60HNN2T3k/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "म्हातारीची चूळ परिसरात भयंकर दुर्घटना",
       "link": "https://www.youtube.com/watch?v=4CP25XbmehE",
       "image": "https://i.ytimg.com/vi/4CP25XbmehE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खेळाडूंना घडविणाऱ्या असोसिएशनच्या पाठीशी ठामपणे उभे राहू | पालकमंत्री नितेश राणे यांची ग्वाही",
-      "link": "https://www.youtube.com/watch?v=pjfAzQzzFAE",
-      "image": "https://i.ytimg.com/vi/pjfAzQzzFAE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
