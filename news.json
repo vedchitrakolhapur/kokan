@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 06:30 AM",
+  "updated_at": "15 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "संजू परब यांची भाजप प्रदेशाध्यक्षांवर बोलण्याची पात्रता नाही",
+          "link": "https://kokansadlive.com/kokan/prabhakar-sawant-warning-sanju-parab-ravindra-chavan-sindhudurg/37180",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37180_pic_20261215.1201.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "देवसू येथे वनराई बंधाऱ्याची उभारणी",
           "link": "https://kokansadlive.com/kokan/devsu-vanrai-bandharachi-ubharni/37178",
@@ -176,12 +182,6 @@
           "title": "Adali Gram Panchayat Award : ’लोकसहभागातून विकास’ या सूत्रामुळे आडाळी ग्रा.पं.ला पुरस्कार",
           "link": "https://kokansadlive.com/kokan/adali-gram-panchayat-receives-an-award-for-its-development-through-public-participation-approach/37144",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37144_pic_20261214.1732.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "देवगड हायस्कूलला सीएसआर निधीतून ५० बेंचेसची भेट",
-          "link": "https://kokansadlive.com/kokan/devgad-high-school-receives-50-benches-through-csr-funding/37142",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37142_pic_20261214.1716.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "राड्यावर संजू परब स्फोटक बोलले",
+      "link": "https://www.youtube.com/watch?v=UQOGkW8u-RE",
+      "image": "https://i.ytimg.com/vi/UQOGkW8u-RE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गात प्रथमच राज्यस्तरीय बॅडमिंटन स्पर्धेचा थरार",
       "link": "https://www.youtube.com/watch?v=Wm8smMa-RBY",
       "image": "https://i.ytimg.com/vi/Wm8smMa-RBY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "घोडेमुख जत्रोत्सवाला जनसागर | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=wLywNEmwgSo",
       "image": "https://i.ytimg.com/vi/wLywNEmwgSo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सार्वजनिक न्यासांच्या कामकाजात गतिमानता आणा : मंत्री नितेश राणे | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=lLawg5_AYZs",
-      "image": "https://i.ytimg.com/vi/lLawg5_AYZs/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
