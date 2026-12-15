@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 05:15 PM",
+  "updated_at": "15 Dec 2026, 05:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नितीन राऊळ यांच्या वाहनाची तोडफोड",
+          "link": "https://kokansadlive.com/kokan/nitin-raoul-vehicle-vandalized/37216",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37216_pic_20261215.2255.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "संजू परब हल्ला प्रकरणाचा दोडामार्ग शिवसेनेकडून तीव्र निषेध",
           "link": "https://kokansadlive.com/kokan/sanju-parab-attack-case-dodamarg-shivsena-strong-condemnation/37215",
@@ -176,12 +182,6 @@
           "title": "संजू परब हल्ला प्रकरणात निलेश राणे मैदानात",
           "link": "https://kokansadlive.com/kokan/nilesh-rane-to-meet-sanju-parab-banda-hospital-attack-case/37181",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37181_pic_20261215.1225.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "संजू परब यांची भाजप प्रदेशाध्यक्षांवर बोलण्याची पात्रता नाही",
-          "link": "https://kokansadlive.com/kokan/prabhakar-sawant-warning-sanju-parab-ravindra-chavan-sindhudurg/37180",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37180_pic_20261215.1201.webp",
           "date": "December 15, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कडाक्याच्या थंडीत बांदा तापणार...?",
+      "link": "https://www.youtube.com/watch?v=eauNy2xguMo",
+      "image": "https://i.ytimg.com/vi/eauNy2xguMo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "रवींद्र चव्हाणांच्या पुढे निलेश राणे काहीच करु शकत नाहीत | राड्यावर वैभव नाईक यांची बोचरी टीका",
       "link": "https://www.youtube.com/watch?v=avvwmhoi7T0",
       "image": "https://i.ytimg.com/vi/avvwmhoi7T0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कुडाळ तालुक्यात २ हजार ३४७ धारकांच रेशन बंद ?",
       "link": "https://www.youtube.com/watch?v=POEYXFuFRcU",
       "image": "https://i.ytimg.com/vi/POEYXFuFRcU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "उसगावात ८४३ कलाकारांचे 'वंदे मातरम' घुमट वादन",
-      "link": "https://www.youtube.com/watch?v=nvr7SvGWJM4",
-      "image": "https://i.ytimg.com/vi/nvr7SvGWJM4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
