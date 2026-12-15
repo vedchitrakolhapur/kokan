@@ -1,5 +1,5 @@
 {
-  "updated_at": "15 Dec 2026, 07:45 PM",
+  "updated_at": "15 Dec 2026, 08:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "ही लढाई इथं संपली नाही : संजू परब",
+      "link": "https://www.youtube.com/watch?v=P6DcASu6FqA",
+      "image": "https://i.ytimg.com/vi/P6DcASu6FqA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कडाक्याच्या थंडीत बांदा तापणार...?",
       "link": "https://www.youtube.com/watch?v=eauNy2xguMo",
       "image": "https://i.ytimg.com/vi/eauNy2xguMo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "आमदारकीसाठी श्रीधर पेडणेकरांनी फिल्डिंग लावली ? | Shridhar Pednekar |",
       "link": "https://www.youtube.com/watch?v=A0P81IwK-Ro",
       "image": "https://i.ytimg.com/vi/A0P81IwK-Ro/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कुडाळ तालुक्यात २ हजार ३४७ धारकांच रेशन बंद ?",
-      "link": "https://www.youtube.com/watch?v=POEYXFuFRcU",
-      "image": "https://i.ytimg.com/vi/POEYXFuFRcU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
