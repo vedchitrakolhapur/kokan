@@ -1,9 +1,21 @@
 {
-  "updated_at": "15 Dec 2026, 05:00 AM",
+  "updated_at": "15 Dec 2026, 05:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवसू येथे वनराई बंधाऱ्याची उभारणी",
+          "link": "https://kokansadlive.com/kokan/devsu-vanrai-bandharachi-ubharni/37178",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37178_pic_20261215.1042.webp",
+          "date": "December 15, 2026"
+        },
+        {
+          "title": "सावंतवाडीत भाजपची तातडीची पत्रकार परिषद",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-bjp-urgent-press-conference/37177",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37177_pic_20261215.1037.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "राड्यावर भाजपा जिल्हाध्यक्षांची पत्रकार परिषद...?",
           "link": "https://kokansadlive.com/kokan/bjp-district-president-s-press-conference-on-the-riot/37175",
@@ -170,18 +182,6 @@
           "title": "देवगड हायस्कूलला सीएसआर निधीतून ५० बेंचेसची भेट",
           "link": "https://kokansadlive.com/kokan/devgad-high-school-receives-50-benches-through-csr-funding/37142",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37142_pic_20261214.1716.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Sindhudurg Bar Association Election 2026 : सिंधुदुर्ग जिल्हा बार असोसिएशनच्या अध्यक्षपदी ॲड. विवेक मांडकुलकर",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-bar-association-election-2026-vivek-mandkulkar/37143",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37143_pic_20261214.1726.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "साळगाव महाविद्यालयाच्या श्रमसंस्कार निवासी शिबिराचे पिंगुळीत उद्घाटन",
-          "link": "https://kokansadlive.com/kokan/inauguration-salgaon-college-shram-sanskar-residential-camp-in-pinguli/37141",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37141_pic_20261214.1709.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Attack Case : भाजपच्या विनोद राऊळ यांच्यासह २० ते २२ जणांवर गुन्हा दाखल",
+          "link": "https://kokansadlive.com/crime/banda-police-case-bjp-vinod-raul-attack-sanju-parab-insuli-dhaba/37176",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37176_pic_20261215.1031.webp",
+          "date": "10:25"
+        },
+        {
           "title": "सावंतवाडीत राजकीय राडा!",
           "link": "https://kokansadlive.com/crime/sawantwadi-political-chaos/37173",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37173_pic_20261215.0143.webp",
@@ -436,12 +442,6 @@
           "title": "Human Remains Found : कोटकामतेच्या जंगलात महिलेचे सांगाड्यासदृश अवशेष",
           "link": "https://kokansadlive.com/crime/devgad-kotkamte-forest-woman-human-remains-found/36820",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36820_pic_20261207.1557.webp",
-          "date": "Dec 7"
-        },
-        {
-          "title": "Chiplun Crime : चिपळूणमध्ये गावठी दारूच्या हातभट्टीवर पोलिसांचा छापा",
-          "link": "https://kokansadlive.com/crime/chiplun-police-raid-illegal-country-liquor-distillery-valope/36817",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36817_pic_20261207.1412.webp",
           "date": "Dec 7"
         }
       ]
@@ -692,6 +692,12 @@
       "date": "YouTube Video"
     },
     {
+      "title": "मृत्यूच्या लाटांना दिली मात | दत्तप्रसादने वाचवले १२ पर्यटकांचे प्राण",
+      "link": "https://www.youtube.com/watch?v=FmDkyC6uQ_w",
+      "image": "https://i.ytimg.com/vi/FmDkyC6uQ_w/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "म्हातारीची चूळ परिसरात भयंकर दुर्घटना",
       "link": "https://www.youtube.com/watch?v=4CP25XbmehE",
       "image": "https://i.ytimg.com/vi/4CP25XbmehE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सार्वजनिक न्यासांच्या कामकाजात गतिमानता आणा : मंत्री नितेश राणे | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=lLawg5_AYZs",
       "image": "https://i.ytimg.com/vi/lLawg5_AYZs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "श्री देव घोडेमुखच्या दर्शनास अलोट गर्दी | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=46RKQFqV51w",
-      "image": "https://i.ytimg.com/vi/46RKQFqV51w/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
