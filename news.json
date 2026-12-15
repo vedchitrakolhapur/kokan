@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 07:30 AM",
+  "updated_at": "15 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "शिवसेनेचे जिल्हाप्रमुख संजू परबांवरील भ्याड हल्ल्याचा निषेध",
+          "link": "https://kokansadlive.com/kokan/shivsena-district-chief-sanju-parba-attacked-condemnation/37184",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37184_pic_20261215.1310.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "संजू परब यांच्यावरील जीवघेण्या हल्ल्याची निःपक्षपाती चौकशी करा",
           "link": "https://kokansadlive.com/kokan/conduct-impartial-investigation-into-the-life-threatening-attack-on-sanju-parab/37183",
@@ -176,12 +182,6 @@
           "title": "दीपक पटेकर यांच्या \"बकुळीची फुले\"ला उत्कृष्ट काव्यसंग्रह पुरस्कार प्रदान",
           "link": "https://kokansadlive.com/kokan/deepak-patekar-bakuli-phule-award-best-poetry-collection/37149",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37149_pic_20261214.1757.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "Sawantwadi News : आयटीआय परिसरात विद्यार्थ्यांसाठी सिमेंट बेंचची व्यवस्था",
-          "link": "https://kokansadlive.com/kokan/cement-benches-provided-for-students-on-the-iti-campus/37147",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37147_pic_20261214.1746.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "जि. प. सदस्य नितीन राऊळ यांची गाडी फोडली",
+      "link": "https://www.youtube.com/watch?v=KrAt2HDVjAY",
+      "image": "https://i.ytimg.com/vi/KrAt2HDVjAY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "प्रदेशाध्यक्षांवर बोलायची संजू परब यांची पात्रता नाही : प्रभाकर सावंत",
       "link": "https://www.youtube.com/watch?v=utW837EUDqQ",
       "image": "https://i.ytimg.com/vi/utW837EUDqQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "माणगाव खोऱ्यातील शेतकऱ्यांना मोठा दिलासा | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=NE25IuQof8A",
       "image": "https://i.ytimg.com/vi/NE25IuQof8A/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "निलेश सांबरेंच्या सामाजिक कार्याच्या पाठीशी राणे कुटुंब | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=rMdYowkG_0U",
-      "image": "https://i.ytimg.com/vi/rMdYowkG_0U/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
