@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 01:45 PM",
+  "updated_at": "15 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "महाराष्ट्र राज्य मागासवर्ग आयोगाच्या सदस्यांचा सिंधुदुर्ग जिल्हा दौरा",
+          "link": "https://kokansadlive.com/kokan/visit-maharashtra-state-commission-for-backward-classes-members-to-sindhudurg-district/37208",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37208_pic_20261215.1923.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "नॅशनल सक्सेस ॲबॅकस स्पर्धेत सार्थक जाधवचा सहभाग",
           "link": "https://kokansadlive.com/kokan/sarthak-jadhav-participation-in-the-national-success-abacus-competition/37207",
@@ -176,12 +182,6 @@
           "title": "रत्नागिरीकरांच्या सेवेत ३०० आसन क्षमतेचे नूतनीकृत सभागृह दाखल",
           "link": "https://kokansadlive.com/kokan/ratnagiri-renovated-300-seater-auditorium-cultural-events-booking/37171",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37171_pic_20261214.2059.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "रत्नागिरीत २१ डिसेंबरला जिल्हास्तरीय महिला लोकशाही दिन",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-district-level-women-democracy-day-december-21/37170",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37170_pic_20261214.2054.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "वैयक्तिक पातळीवर जिल्ह्यातील एका तालुक्यात 'ती' घटना घडली| नितेश राणेंनी   एका वाक्यात विषय संपवला",
+      "link": "https://www.youtube.com/watch?v=hrdemajMjXE",
+      "image": "https://i.ytimg.com/vi/hrdemajMjXE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "दीपक कळंगुटकरांचं स्थानिक प्रश्नांवर परखड भाष्य | GOA",
       "link": "https://www.youtube.com/watch?v=jeMiPfPXC9A",
       "image": "https://i.ytimg.com/vi/jeMiPfPXC9A/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मृत्यूच्या लाटांना दिली मात | दत्तप्रसादने वाचवले १२ पर्यटकांचे प्राण",
       "link": "https://www.youtube.com/watch?v=FmDkyC6uQ_w",
       "image": "https://i.ytimg.com/vi/FmDkyC6uQ_w/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "म्हातारीची चूळ परिसरात भयंकर दुर्घटना",
-      "link": "https://www.youtube.com/watch?v=4CP25XbmehE",
-      "image": "https://i.ytimg.com/vi/4CP25XbmehE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
