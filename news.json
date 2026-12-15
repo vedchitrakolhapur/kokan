@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 07:00 AM",
+  "updated_at": "15 Dec 2026, 07:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sanju Parab Police Protection : संजू परब यांना तात्काळ पोलीस संरक्षण द्या",
+          "link": "https://kokansadlive.com/kokan/sanju-parab-police-protection-demand-attack-sindhudurg/37182",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37182_pic_20261215.1240.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "संजू परब हल्ला प्रकरणात निलेश राणे मैदानात",
           "link": "https://kokansadlive.com/kokan/nilesh-rane-to-meet-sanju-parab-banda-hospital-attack-case/37181",
@@ -176,12 +182,6 @@
           "title": "Aravali Vetoba Temple Fire : ‘देवस्थानाचे नुकसान ही केवळ मंदिराची हानी नाही, तर आपल्या श्रद्धेवर झालेला आघात आहे’",
           "link": "https://kokansadlive.com/kokan/aravali-vetoba-temple-fire-vishal-parab-financial-help/37146",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37146_pic_20261214.1741.webp",
-          "date": "December 14, 2026"
-        },
-        {
-          "title": "ॲड. प्रकाश रानडे यांना जिल्हा वकील संघटनेकडून श्रद्धांजली",
-          "link": "https://kokansadlive.com/kokan/tribute-paid-to-adv-prakash-ranade-by-the-district-bar-association/37145",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37145_pic_20261214.1740.webp",
           "date": "December 14, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "प्रदेशाध्यक्षांवर बोलायची संजू परब यांची पात्रता नाही : प्रभाकर सावंत",
+      "link": "https://www.youtube.com/watch?v=utW837EUDqQ",
+      "image": "https://i.ytimg.com/vi/utW837EUDqQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "राड्यावर संजू परब स्फोटक बोलले",
       "link": "https://www.youtube.com/watch?v=UQOGkW8u-RE",
       "image": "https://i.ytimg.com/vi/UQOGkW8u-RE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "निलेश सांबरेंच्या सामाजिक कार्याच्या पाठीशी राणे कुटुंब | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=rMdYowkG_0U",
       "image": "https://i.ytimg.com/vi/rMdYowkG_0U/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "घोडेमुख जत्रोत्सवाला जनसागर | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=wLywNEmwgSo",
-      "image": "https://i.ytimg.com/vi/wLywNEmwgSo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
