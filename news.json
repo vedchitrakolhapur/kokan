@@ -1,9 +1,15 @@
 {
-  "updated_at": "15 Dec 2026, 04:30 PM",
+  "updated_at": "15 Dec 2026, 04:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "संजू परब हल्ला प्रकरणाचा दोडामार्ग शिवसेनेकडून तीव्र निषेध",
+          "link": "https://kokansadlive.com/kokan/sanju-parab-attack-case-dodamarg-shivsena-strong-condemnation/37215",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37215_pic_20261215.2212.webp",
+          "date": "December 15, 2026"
+        },
         {
           "title": "1 मंत्री आणि 5 आमदार संजू परबांना भेटण्यासाठी रवाना?",
           "link": "https://kokansadlive.com/kokan/1-minister-and-5-mlas-leave-to-meet-sanju-parba/37213",
@@ -176,12 +182,6 @@
           "title": "संजू परब यांची भाजप प्रदेशाध्यक्षांवर बोलण्याची पात्रता नाही",
           "link": "https://kokansadlive.com/kokan/prabhakar-sawant-warning-sanju-parab-ravindra-chavan-sindhudurg/37180",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37180_pic_20261215.1201.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "देवसू येथे वनराई बंधाऱ्याची उभारणी",
-          "link": "https://kokansadlive.com/kokan/devsu-vanrai-bandharachi-ubharni/37178",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37178_pic_20261215.1042.webp",
           "date": "December 15, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "कुडाळ रेल्वे स्थानकातील चेन स्नॅचिंगचा गुन्हा उघड",
+          "link": "https://kokansadlive.com/crime/kudal-railway-station-chain-snatching-crime-uncovered/37214",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37214_pic_20261215.2201.webp",
+          "date": "21:53"
+        },
+        {
           "title": "मत्स्यव्यवसाय विभागाची मोठी कारवाई! महाराष्ट्राच्या सागरी हद्दीत घुसखोरी करणाऱ्या तीन परराज्यीय नौका जप्त",
           "link": "https://kokansadlive.com/crime/illegal-fishing-boats-seized-devgad-vijaydurg-coast/37206",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37206_pic_20261215.1858.webp",
@@ -436,12 +442,6 @@
           "title": "सार्वजनिक विहिरीवरील पंप चोरीस",
           "link": "https://kokansadlive.com/crime/pump-stolen-from-public-well-in-kankavali/36894",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36894_pic_20261208.1840.webp",
-          "date": "Dec 8"
-        },
-        {
-          "title": "Illegal Pesticides Seized in Devgad : देवगडमध्ये विनापरवाना कृषी निविष्ठांचा ३४.२७ लाखांचा साठा जप्त",
-          "link": "https://kokansadlive.com/crime/devgad-illegal-pesticides-fertilisers-stock-worth-34-lakh-case-registered/36868",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36868_pic_20261208.1536.webp",
           "date": "Dec 8"
         }
       ]
