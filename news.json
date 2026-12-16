@@ -1,9 +1,15 @@
 {
-  "updated_at": "16 Dec 2026, 03:00 PM",
+  "updated_at": "16 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "एनसीसीच्या कॅडेट्सना रस्ता सुरक्षा नियमांचे धडे",
+          "link": "https://kokansadlive.com/kokan/lessons-on-road-safety-rules-for-ncc-cadets/37243",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37243_pic_20261216.2032.webp",
+          "date": "December 16, 2026"
+        },
         {
           "title": "Bhutai Devi Goa : गावावर संकट येण्यापूर्वी जंगलात रडून सावध करणारी देवता! गोव्यातील पाळी गावची भुताई देवी चर्चेत",
           "link": "https://kokansadlive.com/kokan/bhutai-devi-pali-village-goa-folk-deity-legend/37242",
@@ -176,12 +182,6 @@
           "title": "डॉ. बाबासाहेबांच्या गुरुवर्यांची गाथा नव्या पिढीपर्यंत!",
           "link": "https://kokansadlive.com/kokan/kokansad-media-editor-sagar-chavan-honoured-guruvaraya-keluskar-sindhudurg/37198",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37198_pic_20261215.1704.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "शिरगांव पाडगरवाडी येथील श्री गिरावळ देवीचा 18 डिसेंबर रोजी डाळाप उत्सव",
-          "link": "https://kokansadlive.com/kokan/shirgaon-padagarwadi-shri-giraval-devi-18-december-dalap-utsav/37197",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37197_pic_20261215.1639.webp",
           "date": "December 15, 2026"
         }
       ]
