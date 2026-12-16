@@ -1,5 +1,5 @@
 {
-  "updated_at": "16 Dec 2026, 10:45 AM",
+  "updated_at": "16 Dec 2026, 11:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Palak Kokate National Netball Championship : मंडणगडच्या पलक कोकाटेची राष्ट्रीय नेटबॉल स्पर्धेत चमकदार कामगिरी",
+          "link": "https://kokansadlive.com/sports/palak-kokate-national-sub-junior-netball-championship-silver-medal/37225",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37225_pic_20261216.1617.webp",
+          "date": "16:09"
+        },
+        {
           "title": "Devgad Coastal Cyclothon 2027 : देवगडमध्ये २४ जानेवारीला भव्य कोस्टल सायक्लोथॉन",
           "link": "https://kokansadlive.com/sports/devgad-coastal-cyclothon-2027-sindhudurg-cycling-event/37179",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37179_pic_20261215.1144.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/district-level-kabaddi-tournament-in-devgad-on-december-22/37020",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37020_pic_20261211.1518.webp",
           "date": "Dec 11"
-        },
-        {
-          "title": "सीएम ट्रॉफी 2.0 स्पर्धेत मांद्रे मतदारसंघाची बाजी",
-          "link": "https://kokansadlive.com/sports/cm-trophy-2-0-competition-mandrem-constituency-wins/36916",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36916_pic_20261208.2049.webp",
-          "date": "Dec 8"
         }
       ]
     },
