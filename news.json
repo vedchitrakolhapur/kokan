@@ -1,9 +1,15 @@
 {
-  "updated_at": "16 Dec 2026, 08:30 AM",
+  "updated_at": "16 Dec 2026, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सर्जिकल स्ट्राईक ; गोवा आणि तामिळनाडूच्या ३ नौका जप्त",
+          "link": "https://kokansadlive.com/kokan/3-boats-from-goa-and-tamil-nadu-seized/37221",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37221_pic_20261216.1407.webp",
+          "date": "December 16, 2026"
+        },
         {
           "title": "संजू परब सावंतवाडी उपजिल्हा रुग्णालयात दाखल",
           "link": "https://kokansadlive.com/kokan/sanjoo-parab-admitted-to-sawantwadi-sub-district-hospital/37220",
@@ -176,12 +182,6 @@
           "title": "वायंगणी ग्रामपंचायतीचा अजब कारभार! स्मशानभूमीत शौचालय उभारणीचा आरोप",
           "link": "https://kokansadlive.com/kokan/wayangani-gram-panchayat-toilet-construction-crematorium-corruption-protest-sindhudurg/37185",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37185_pic_20261215.1327.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "शिवसेनेचे जिल्हाप्रमुख संजू परबांवरील भ्याड हल्ल्याचा निषेध",
-          "link": "https://kokansadlive.com/kokan/shivsena-district-chief-sanju-parba-attacked-condemnation/37184",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37184_pic_20261215.1310.webp",
           "date": "December 15, 2026"
         }
       ]
