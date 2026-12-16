@@ -1,9 +1,15 @@
 {
-  "updated_at": "16 Dec 2026, 04:00 PM",
+  "updated_at": "16 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Chiplun Water Crisis : चिपळुणात डिसेंबरमध्येच पाण्याचा ठणठणाट",
+          "link": "https://kokansadlive.com/kokan/chiplun-water-crisis-six-villages-demand-water-tankers/37253",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37253_pic_20261216.2134.webp",
+          "date": "December 16, 2026"
+        },
         {
           "title": "Rajapur News : जिल्हा परिषद बांधकाम विभागाच्या कार्यालयात राडा",
           "link": "https://kokansadlive.com/kokan/rajapur-zilla-parishad-officer-assaulted-by-contractors/37252",
@@ -176,12 +182,6 @@
           "title": "Mithmumbari Kayaking Project : पालकमंत्री नितेश राणेंच्या सूचनेने सूत्रे हलली",
           "link": "https://kokansadlive.com/kokan/mithmumbari-kayaking-project-floating-jetty-devgad/37212",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37212_pic_20261215.2044.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "राणेंची धमक आता नाही राहिली",
-          "link": "https://kokansadlive.com/kokan/vaibhav-naik-criticises-nilesh-rane-sanju-parab-attack-case/37211",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37211_pic_20261215.2031.webp",
           "date": "December 15, 2026"
         }
       ]
