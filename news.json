@@ -1,9 +1,21 @@
 {
-  "updated_at": "16 Dec 2026, 01:45 PM",
+  "updated_at": "16 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कोलगाव सोसायटीच्या रस्त्याचे महेश सारंग यांच्या हस्ते लोकार्पण",
+          "link": "https://kokansadlive.com/kokan/road-in-kolgaon-society-inaugurated-by-mahesh-sarang/37238",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37238_pic_20261216.1928.webp",
+          "date": "December 16, 2026"
+        },
+        {
+          "title": "Sanju Parab Attack : तलाठ्याला मारहाण, तरीही गुन्हा दाखल नाही",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-talathi-assault-illegal-sand-transport-sanju-parab/37236",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37236_pic_20261216.1916.webp",
+          "date": "December 16, 2026"
+        },
         {
           "title": "Sindhudurg District Library Conference 2026 : शिरोड्यात १९ डिसेंबरला सिंधुदुर्ग जिल्हा ग्रंथालय संघाचे ४० वे वार्षिक अधिवेशन",
           "link": "https://kokansadlive.com/kokan/sindhudurg-district-library-association-40th-annual-conference-shiroda/37235",
@@ -170,18 +182,6 @@
           "title": "Shekhar Nikam Konkan Farmers : कोकणात सोलर पंपाची सक्ती नको, गरजेनुसार इलेक्ट्रिक पंपाला मंजुरी द्या",
           "link": "https://kokansadlive.com/kokan/shekhar-nikam-electric-agricultural-pumps-konkan-farmers-cm-fadnavis/37195",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37195_pic_20261215.1618.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "Leopard Sighting : खेर्डी एमआयडीसीत मध्यरात्री बिबट्याचे दर्शन",
-          "link": "https://kokansadlive.com/kokan/leopard-sighting-kherdi-midc-chiplun-ratnagiri-photo/37194",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37194_pic_20261215.1610.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "पुलावर इलेक्ट्रिक ड्रिलिंग मशीनचा शॉक लागून कामगाराचा जागीच मृत्यू",
-          "link": "https://kokansadlive.com/kokan/worker-dies-on-bridge-from-electric-drilling-machine-shock/37193",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37193_pic_20261215.1606.webp",
           "date": "December 15, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात शहरातील तरुणाची चौकशी",
+          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-sawantwadi-police-investigation/37237",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37237_pic_20261216.1922.webp",
+          "date": "19:17"
+        },
+        {
           "title": "Sanju Parab Attack Case : शिवसेनेच्या अल्टिमेटनंतर पोलिसांची पथके रवाना",
           "link": "https://kokansadlive.com/crime/sawantwadi-sanju-parab-attack-case-police-search/37224",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37224_pic_20261216.1545.webp",
@@ -436,12 +442,6 @@
           "title": "महावितरणच्या उपकार्यकारी अभियंत्याच्या शासकीय कामात अडथळा",
           "link": "https://kokansadlive.com/crime/msedcl-officer-assaulted-dodamarg-electricity-poles-case/37049",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37049_pic_20261211.2025.webp",
-          "date": "Dec 11"
-        },
-        {
-          "title": "सातार्डा येथे बेकायदेशीर पेट्रोल साठ्यावर पोलिसांचा छापा",
-          "link": "https://kokansadlive.com/crime/police-raid-illegal-petrol-stockpile-in-satarda/37033",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37033_pic_20261211.1837.webp",
           "date": "Dec 11"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "राड्याला राजकीय रंग नको",
+      "link": "https://www.youtube.com/watch?v=An7GScI4pPw",
+      "image": "https://i.ytimg.com/vi/An7GScI4pPw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "२०२२ च्या जाहीरनाम्यातील ९० टक्के आश्वासनांची पूर्तता",
+      "link": "https://www.youtube.com/watch?v=HIUxGVoRr8I",
+      "image": "https://i.ytimg.com/vi/HIUxGVoRr8I/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "उदय सामंत फडणवीस ,चव्हाणांना भेटून विषय मिटवतील",
       "link": "https://www.youtube.com/watch?v=mmIQaifqgWA",
       "image": "https://i.ytimg.com/vi/mmIQaifqgWA/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "प्रदेशाध्यक्षांवर बोलायची संजू परब यांची पात्रता नाही : प्रभाकर सावंत",
       "link": "https://www.youtube.com/watch?v=utW837EUDqQ",
       "image": "https://i.ytimg.com/vi/utW837EUDqQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "राड्यावर संजू परब स्फोटक बोलले",
-      "link": "https://www.youtube.com/watch?v=UQOGkW8u-RE",
-      "image": "https://i.ytimg.com/vi/UQOGkW8u-RE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गात प्रथमच राज्यस्तरीय बॅडमिंटन स्पर्धेचा थरार",
-      "link": "https://www.youtube.com/watch?v=Wm8smMa-RBY",
-      "image": "https://i.ytimg.com/vi/Wm8smMa-RBY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
