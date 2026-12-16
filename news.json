@@ -1,5 +1,5 @@
 {
-  "updated_at": "16 Dec 2026, 12:00 PM",
+  "updated_at": "16 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Assembly Elections : गोवा विधानसभा निवडणुकीसाठी भाजपने फुंकले रणशिंग",
+          "link": "https://kokansadlive.com/national-international/goa-assembly-election-preparations-bawankule-bjp-meeting/37231",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37231_pic_20261216.1739.webp",
+          "date": "17:32"
+        },
+        {
           "title": "Goa Congress Alliance 2026 : भाजपविरोधात काँग्रेस, गोवा फॉरवर्ड आणि आरजी एकत्र",
           "link": "https://kokansadlive.com/national-international/goa-congress-goa-forward-rgp-alliance-announcement-december-2026/37203",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37203_pic_20261215.1840.webp",
@@ -306,12 +312,6 @@
           "title": "Goa Land Cases 2026 : कुळ, मुंडकार आणि ‘माझे घर’ योजनेच्या २,१७३ अर्जांचा निपटारा",
           "link": "https://kokansadlive.com/national-international/goa-clears-2173-pending-land-cases-special-saturday-hearings/37122",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37122_pic_20261214.1339.webp",
-          "date": "Dec 14"
-        },
-        {
-          "title": "Meta Outage:मेटाचा सर्व्हर डाऊन",
-          "link": "https://kokansadlive.com/national-international/meta-s-server-is-down/37110",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37110_pic_20261214.1158.webp",
           "date": "Dec 14"
         }
       ]
