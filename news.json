@@ -1,5 +1,5 @@
 {
-  "updated_at": "16 Dec 2026, 09:45 AM",
+  "updated_at": "16 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sawantwadi Crime News : भाजप जि.प. सदस्याची गाडी फोडल्याप्रकरणी दोघांवर गुन्हा दाखल",
+          "link": "https://kokansadlive.com/crime/sawantwadi-car-vandalism-case-cletus-fernandes/37222",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37222_pic_20261216.1525.webp",
+          "date": "15:13"
+        },
+        {
           "title": "कुडाळ रेल्वे स्थानकातील चेन स्नॅचिंगचा गुन्हा उघड",
           "link": "https://kokansadlive.com/crime/kudal-railway-station-chain-snatching-crime-uncovered/37214",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37214_pic_20261215.2201.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/sindhudurg-court-orders-unsealing-vaibhavwadi-pan-shop/37019",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37019_pic_20261211.1401.webp",
           "date": "Dec 11"
-        },
-        {
-          "title": "सार्वजनिक विहिरीवरील पंप चोरीस",
-          "link": "https://kokansadlive.com/crime/pump-stolen-from-public-well-in-kankavali/36894",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36894_pic_20261208.1840.webp",
-          "date": "Dec 8"
         }
       ]
     },
