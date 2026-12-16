@@ -1,5 +1,5 @@
 {
-  "updated_at": "16 Dec 2026, 02:00 PM",
+  "updated_at": "16 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Gold Jewellery Theft : चावीने कपाट उघडून चोरट्यांचा डल्ला",
+          "link": "https://kokansadlive.com/crime/phondaghat-gold-jewellery-theft-35-tola-kankavli/37239",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37239_pic_20261216.1936.webp",
+          "date": "19:30"
+        },
+        {
           "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात शहरातील तरुणाची चौकशी",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-sawantwadi-police-investigation/37237",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37237_pic_20261216.1922.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/tourists-flee-following-the-incident-in-tarkarli/37125",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37125_pic_20261214.1433.webp",
           "date": "Dec 14"
-        },
-        {
-          "title": "महावितरणच्या उपकार्यकारी अभियंत्याच्या शासकीय कामात अडथळा",
-          "link": "https://kokansadlive.com/crime/msedcl-officer-assaulted-dodamarg-electricity-poles-case/37049",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37049_pic_20261211.2025.webp",
-          "date": "Dec 11"
         }
       ]
     },
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "काल सिंधुदुर्गात काय घडलं ? ; सभागृहात नाना पटोले राड्यावर बोलले",
+      "link": "https://www.youtube.com/watch?v=9Q7P0tS2rYM",
+      "image": "https://i.ytimg.com/vi/9Q7P0tS2rYM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सिंधुदुर्गातील राडा प्रकरणावरून अधिवेशन पेटलं",
+      "link": "https://www.youtube.com/watch?v=cZNHkd6j73M",
+      "image": "https://i.ytimg.com/vi/cZNHkd6j73M/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "राड्याला राजकीय रंग नको",
       "link": "https://www.youtube.com/watch?v=An7GScI4pPw",
       "image": "https://i.ytimg.com/vi/An7GScI4pPw/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "निषेध करणारी माणसं 'पे-रोल'वरची",
       "link": "https://www.youtube.com/watch?v=Ll60HNN2T3k",
       "image": "https://i.ytimg.com/vi/Ll60HNN2T3k/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जि. प. सदस्य नितीन राऊळ यांची गाडी फोडली",
-      "link": "https://www.youtube.com/watch?v=KrAt2HDVjAY",
-      "image": "https://i.ytimg.com/vi/KrAt2HDVjAY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "प्रदेशाध्यक्षांवर बोलायची संजू परब यांची पात्रता नाही : प्रभाकर सावंत",
-      "link": "https://www.youtube.com/watch?v=utW837EUDqQ",
-      "image": "https://i.ytimg.com/vi/utW837EUDqQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
