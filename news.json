@@ -1,5 +1,5 @@
 {
-  "updated_at": "16 Dec 2026, 09:30 AM",
+  "updated_at": "16 Dec 2026, 09:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "...नाहीतर मी डिस्चार्ज घेऊन बाहेर पडेन : संजू परब",
+      "link": "https://www.youtube.com/watch?v=5QuVJXDdYB0",
+      "image": "https://i.ytimg.com/vi/5QuVJXDdYB0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "ही लढाई इथं संपली नाही : संजू परब",
       "link": "https://www.youtube.com/watch?v=P6DcASu6FqA",
       "image": "https://i.ytimg.com/vi/P6DcASu6FqA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "नानोड्यातील घरफोड्यांचे गूढ उकलले | पोलिसांची धडाकेबाज कारवाई | ९ लाखांचे दागिने हस्तगत",
       "link": "https://www.youtube.com/watch?v=jNcQfQuvjUI",
       "image": "https://i.ytimg.com/vi/jNcQfQuvjUI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आमदारकीसाठी श्रीधर पेडणेकरांनी फिल्डिंग लावली ? | Shridhar Pednekar |",
-      "link": "https://www.youtube.com/watch?v=A0P81IwK-Ro",
-      "image": "https://i.ytimg.com/vi/A0P81IwK-Ro/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
