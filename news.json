@@ -1,9 +1,15 @@
 {
-  "updated_at": "16 Dec 2026, 02:30 PM",
+  "updated_at": "16 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Datta Mandir Mangaon : माणगाव दत्त मंदिर ट्रस्टला मिळणार कृषी विभागाची जमीन",
+          "link": "https://kokansadlive.com/kokan/mangaon-datta-temple-agricultural-land-dattatray-bharne/37241",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37241_pic_20261216.2002.webp",
+          "date": "December 16, 2026"
+        },
         {
           "title": "कोलगाव सोसायटीच्या रस्त्याचे महेश सारंग यांच्या हस्ते लोकार्पण",
           "link": "https://kokansadlive.com/kokan/road-in-kolgaon-society-inaugurated-by-mahesh-sarang/37238",
@@ -176,12 +182,6 @@
           "title": "नवजवान मित्र मंडळ किजबिले वाडी बामणोली यांच्या दिनदर्शिकेचे प्रकाशन",
           "link": "https://kokansadlive.com/kokan/navjavan-mitra-mandal-kizbile-wadi-bamnoli-dinadarshikeche-prakashan/37196",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37196_pic_20261215.1629.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "Shekhar Nikam Konkan Farmers : कोकणात सोलर पंपाची सक्ती नको, गरजेनुसार इलेक्ट्रिक पंपाला मंजुरी द्या",
-          "link": "https://kokansadlive.com/kokan/shekhar-nikam-electric-agricultural-pumps-konkan-farmers-cm-fadnavis/37195",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37195_pic_20261215.1618.webp",
           "date": "December 15, 2026"
         }
       ]
