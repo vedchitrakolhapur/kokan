@@ -1,9 +1,21 @@
 {
-  "updated_at": "17 Dec 2026, 02:45 PM",
+  "updated_at": "17 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Konkan Hapus Mango GI Tag : कोकण हापूसच्या जीआय मानांकनाच्या संरक्षणासाठी प्रमोद जठार आक्रमक",
+          "link": "https://kokansadlive.com/kokan/konkan-hapus-mango-gi-tag-protection-pramod-jathar/37279",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37279_pic_20261217.2029.webp",
+          "date": "December 17, 2026"
+        },
+        {
+          "title": "रायगड ते सिंधुदुर्ग बसस्थानकांचे आधुनिकीकरण करुन अत्याधुनिक बसपोर्ट उभारणार",
+          "link": "https://kokansadlive.com/kokan/senior-citizens-free-st-travel-konkan-modern-busports/37278",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37278_pic_20261217.2017.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "रविराज पराडकर यांचे ‘छत्रपती शिवाजी महाराजांची धर्मनीती’ विषयावर व्याख्यान",
           "link": "https://kokansadlive.com/kokan/chhatrapati-shivaji-maharaj-dharmaniti-lecture-by-raviraj-paralkar/37277",
@@ -170,18 +182,6 @@
           "title": "Sanju Parab Assault : दोन पक्षांमध्ये वाद नको; भाजप-शिवसेनेचे संबंध चांगले",
           "link": "https://kokansadlive.com/kokan/sanju-parab-assault-case-nitesh-rane-statement-sindhudurg/37244",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37244_pic_20261216.2048.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "एनसीसीच्या कॅडेट्सना रस्ता सुरक्षा नियमांचे धडे",
-          "link": "https://kokansadlive.com/kokan/lessons-on-road-safety-rules-for-ncc-cadets/37243",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37243_pic_20261216.2032.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Bhutai Devi Goa : गावावर संकट येण्यापूर्वी जंगलात रडून सावध करणारी देवता! गोव्यातील पाळी गावची भुताई देवी चर्चेत",
-          "link": "https://kokansadlive.com/kokan/bhutai-devi-pali-village-goa-folk-deity-legend/37242",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37242_pic_20261216.2023.webp",
           "date": "December 16, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कणकवलीत जल्लोष ऐतिहासिक विजयाचा",
+      "link": "https://www.youtube.com/watch?v=7yJe0my4yRI",
+      "image": "https://i.ytimg.com/vi/7yJe0my4yRI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "धाबे दणाणून सोडणारा धाब्यावरचा राडा",
       "link": "https://www.youtube.com/watch?v=PPLdOKYZCxg",
       "image": "https://i.ytimg.com/vi/PPLdOKYZCxg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "...नाहीतर मी डिस्चार्ज घेऊन बाहेर पडेन : संजू परब",
       "link": "https://www.youtube.com/watch?v=5QuVJXDdYB0",
       "image": "https://i.ytimg.com/vi/5QuVJXDdYB0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ही लढाई इथं संपली नाही : संजू परब",
-      "link": "https://www.youtube.com/watch?v=P6DcASu6FqA",
-      "image": "https://i.ytimg.com/vi/P6DcASu6FqA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
