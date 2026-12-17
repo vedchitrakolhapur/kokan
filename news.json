@@ -1,9 +1,15 @@
 {
-  "updated_at": "17 Dec 2026, 03:15 PM",
+  "updated_at": "17 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ainari Caves Sindhudurg : सिंधुदुर्गच्या सह्याद्रीत दडलंय बकासुराचं निवासस्थान? ऐनारी गुहेतील महाभारतकालीन रहस्याने वाढवलं कुतूहल!",
+          "link": "https://kokansadlive.com/kokan/ainari-caves-sindhudurg-bhima-bakasura-mahabharata-legend/37282",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37282_pic_20261217.2051.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "चिखलगाव धरण प्रकल्पाचा प्रश्न आमदार प्रमोद जठार यांनी मांडला विधानपरिषदेत",
           "link": "https://kokansadlive.com/kokan/jadyarwadi-minor-irrigation-project-delayed-farmers-land-compensation/37281",
@@ -176,12 +182,6 @@
           "title": "Ratnagiri Leopard Rescue : भोके येथे विहिरीत पडला बिबट्या",
           "link": "https://kokansadlive.com/kokan/ratnagiri-leopard-rescue-80-feet-well-bhoke-village/37247",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37247_pic_20261216.2102.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "कुणकेश्वर येथे राष्ट्रीय सेवा योजना विशेष श्रमसंस्कार शिबिर उत्साहात",
-          "link": "https://kokansadlive.com/kokan/kunakeshwar-national-service-scheme-special-shramsanskar-camp-enthusiastically/37246",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37246_pic_20261216.2058.webp",
           "date": "December 16, 2026"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "राड्यातील संशयितांचा आज पोलीस ठाण्यात मुक्काम",
+      "link": "https://www.youtube.com/watch?v=mi_erw7Df7M",
+      "image": "https://i.ytimg.com/vi/mi_erw7Df7M/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "प्रदेशाध्यक्ष रविंद्र चव्हाणांचं अभिनंदन करतो",
+      "link": "https://www.youtube.com/watch?v=53Gs-nn1atw",
+      "image": "https://i.ytimg.com/vi/53Gs-nn1atw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "मांद्रे बालभवन केंद्राचे उद्घाटन",
+      "link": "https://www.youtube.com/watch?v=Lvivh5JSoIo",
+      "image": "https://i.ytimg.com/vi/Lvivh5JSoIo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "निवतीच्या धाडसी बोटचालक , लाईफ गार्डचा सन्मान",
       "link": "https://www.youtube.com/watch?v=No4ROAW5Qxc",
       "image": "https://i.ytimg.com/vi/No4ROAW5Qxc/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "२०२२ च्या जाहीरनाम्यातील ९० टक्के आश्वासनांची पूर्तता",
       "link": "https://www.youtube.com/watch?v=HIUxGVoRr8I",
       "image": "https://i.ytimg.com/vi/HIUxGVoRr8I/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "उदय सामंत फडणवीस ,चव्हाणांना भेटून विषय मिटवतील",
-      "link": "https://www.youtube.com/watch?v=mmIQaifqgWA",
-      "image": "https://i.ytimg.com/vi/mmIQaifqgWA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोवा , तमिळनाडूच्या ३ नौका जप्त",
-      "link": "https://www.youtube.com/watch?v=-Sv-TgLlUuA",
-      "image": "https://i.ytimg.com/vi/-Sv-TgLlUuA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विजयदुर्ग - तळेरे राज्य महामार्गाचे काम प्रगतीपथावर",
-      "link": "https://www.youtube.com/watch?v=mRNInWKwNAg",
-      "image": "https://i.ytimg.com/vi/mRNInWKwNAg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
