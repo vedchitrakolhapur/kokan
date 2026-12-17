@@ -1,5 +1,5 @@
 {
-  "updated_at": "17 Dec 2026, 08:30 AM",
+  "updated_at": "17 Dec 2026, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Narishakti Event in Korgao : कोरगावमध्ये २० डिसेंबरला ‘नारीशक्ती’ मेळाव्याचे आयोजन",
+          "link": "https://kokansadlive.com/national-international/narishakti-event-korgao-december-20-women-empowerment/37265",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37265_pic_20261217.1400.webp",
+          "date": "13:56"
+        },
+        {
           "title": "Goa BJP Election : विकासाचा अजेंडा मांडत काँग्रेस-आपवर सिद्धार्थ कुंकळयेकरांचा जोरदार हल्लाबोल",
           "link": "https://kokansadlive.com/national-international/goa-bjp-election-strategy-rajeev-chandrasekhar-development-agenda/37232",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37232_pic_20261216.1759.webp",
@@ -306,12 +312,6 @@
           "title": "Goa BJP News : भाजपच्या राष्ट्रीय कार्यकारिणीत श्रीपाद नाईक आणि विश्वजीत राणे यांची वर्णी",
           "link": "https://kokansadlive.com/national-international/shripad-naik-vishwajit-rane-bjp-national-executive/37138",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37138_pic_20261214.1631.webp",
-          "date": "Dec 14"
-        },
-        {
-          "title": "Ghumat Artists Goa Record : ऐतिहासिक विश्वविक्रम! उसगावात ८४३ कलाकारांचे 'वंदे मातरम' घुमट वादन",
-          "link": "https://kokansadlive.com/national-international/goa-843-ghumat-artists-vande-mataram-india-book-of-records/37124",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37124_pic_20261214.1413.webp",
           "date": "Dec 14"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोरगावात २० डिसेंबर रोजी ‘नारीशक्ती’ कार्यक्रम",
+      "link": "https://www.youtube.com/watch?v=JtB7csZEeIA",
+      "image": "https://i.ytimg.com/vi/JtB7csZEeIA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "काल सिंधुदुर्गात काय घडलं ? ; सभागृहात नाना पटोले राड्यावर बोलले",
       "link": "https://www.youtube.com/watch?v=9Q7P0tS2rYM",
       "image": "https://i.ytimg.com/vi/9Q7P0tS2rYM/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "दीपक कळंगुटकरांचं स्थानिक प्रश्नांवर परखड भाष्य | GOA",
       "link": "https://www.youtube.com/watch?v=jeMiPfPXC9A",
       "image": "https://i.ytimg.com/vi/jeMiPfPXC9A/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "निषेध करणारी माणसं 'पे-रोल'वरची",
-      "link": "https://www.youtube.com/watch?v=Ll60HNN2T3k",
-      "image": "https://i.ytimg.com/vi/Ll60HNN2T3k/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
