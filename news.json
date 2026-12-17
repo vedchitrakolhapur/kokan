@@ -1,9 +1,15 @@
 {
-  "updated_at": "17 Dec 2026, 05:45 AM",
+  "updated_at": "17 Dec 2026, 06:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devagd News : राष्ट्रीय लोकअदालतीत ४० प्रकरणे तडजोडीने निकाली",
+          "link": "https://kokansadlive.com/kokan/40-cases-settled-through-compromise-at-the-national-lok-adalat/37256",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37256_pic_20261217.1123.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "Sanju Parab Attack Case: आक्रमक शिवसैनिकांचा रस्त्यावर उतरण्याचा इशारा",
           "link": "https://kokansadlive.com/kokan/sanju-parab-attack-case-aggressive-shiv-sainiks-warn-of-street-protest/37255",
@@ -176,12 +182,6 @@
           "title": "नितीन राऊळ यांच्या वाहनाची तोडफोड",
           "link": "https://kokansadlive.com/kokan/nitin-raoul-vehicle-vandalized/37216",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37216_pic_20261215.2255.webp",
-          "date": "December 15, 2026"
-        },
-        {
-          "title": "संजू परब हल्ला प्रकरणाचा दोडामार्ग शिवसेनेकडून तीव्र निषेध",
-          "link": "https://kokansadlive.com/kokan/sanju-parab-attack-case-dodamarg-shivsena-strong-condemnation/37215",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37215_pic_20261215.2212.webp",
           "date": "December 15, 2026"
         }
       ]
