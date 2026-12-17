@@ -1,9 +1,15 @@
 {
-  "updated_at": "17 Dec 2026, 01:45 PM",
+  "updated_at": "17 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "शेतकऱ्यांच्या मोबदल्यावरून मनसे आक्रमक",
+          "link": "https://kokansadlive.com/kokan/farmers-compensation-mns-aggressive/37273",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37273_pic_20261217.1916.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "Sanju Parab Attack Case : ‘समर्पण नव्हे, हॉटेलमधून उचलले’",
           "link": "https://kokansadlive.com/kokan/sanju-parab-attack-case-shiv-sena-cancels-protest-19-suspects/37272",
@@ -176,12 +182,6 @@
           "title": "कोलगाव सोसायटीच्या रस्त्याचे महेश सारंग यांच्या हस्ते लोकार्पण",
           "link": "https://kokansadlive.com/kokan/road-in-kolgaon-society-inaugurated-by-mahesh-sarang/37238",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37238_pic_20261216.1928.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Sanju Parab Attack : तलाठ्याला मारहाण, तरीही गुन्हा दाखल नाही",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-talathi-assault-illegal-sand-transport-sanju-parab/37236",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37236_pic_20261216.1916.webp",
           "date": "December 16, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Vaibhavwadi POCSO Case : अल्पवयीन मुलीवर अत्याचार",
+          "link": "https://kokansadlive.com/crime/vaibhavwadi-pocso-case-man-arrested-minor-girl/37274",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37274_pic_20261217.1926.webp",
+          "date": "19:19"
+        },
+        {
           "title": "राजापुरात भरदिवसा घरफोडीचा प्रयत्न",
           "link": "https://kokansadlive.com/crime/rajapur-daylight-burglary-attempt-kodavali-police-investigation/37270",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37270_pic_20261217.1849.webp",
@@ -436,12 +442,6 @@
           "title": "मत्स्यव्यवसाय विभागाची मोठी कारवाई! महाराष्ट्राच्या सागरी हद्दीत घुसखोरी करणाऱ्या तीन परराज्यीय नौका जप्त",
           "link": "https://kokansadlive.com/crime/illegal-fishing-boats-seized-devgad-vijaydurg-coast/37206",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37206_pic_20261215.1858.webp",
-          "date": "Dec 15"
-        },
-        {
-          "title": "गोवा बनावटीची दारू विनापरवाना विक्रीसाठी बाळगल्या प्रकरणी आरोपीची निर्दोष मुक्तता",
-          "link": "https://kokansadlive.com/crime/accused-acquitted-case-involving-possession-goa-made-liquor-sale-without-a-license/37188",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37188_pic_20261215.1518.webp",
           "date": "Dec 15"
         }
       ]
