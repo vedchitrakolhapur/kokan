@@ -1,9 +1,15 @@
 {
-  "updated_at": "17 Dec 2026, 09:45 AM",
+  "updated_at": "17 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kankavli News : कणकवलीत २० रोजी ऐतिहासिक विजयाचा जल्लोष कार्यक्रम",
+          "link": "https://kokansadlive.com/kokan/kankavli-city-development-alliance-one-year-victory-celebration/37267",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37267_pic_20261217.1525.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "Sanju Parab Attack Case : २४ तास उलटूनही अटक नसल्याने सिंधुदुर्ग काँग्रेस आक्रमक",
           "link": "https://kokansadlive.com/kokan/sindhudurg-dhaba-assault-case-congress-arvind-mondkar-lock-protest/37266",
@@ -176,12 +182,6 @@
           "title": "पर्यटकांचे प्राण वाचवणाऱ्या लाईफ गार्ड्सचा निवतीत सत्कार",
           "link": "https://kokansadlive.com/kokan/lifeguards-who-saved-tourists-lives-felicitated-in-nivti/37230",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37230_pic_20261216.1723.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Sanju Parab Attack : बांद्यात तणावपूर्ण शांतता कायम",
-          "link": "https://kokansadlive.com/kokan/sanju-parab-attack-banda-police-security-sawantwadi/37229",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37229_pic_20261216.1716.webp",
           "date": "December 16, 2026"
         }
       ]
