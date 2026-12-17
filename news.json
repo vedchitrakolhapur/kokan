@@ -1,9 +1,15 @@
 {
-  "updated_at": "17 Dec 2026, 02:30 PM",
+  "updated_at": "17 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "रविराज पराडकर यांचे ‘छत्रपती शिवाजी महाराजांची धर्मनीती’ विषयावर व्याख्यान",
+          "link": "https://kokansadlive.com/kokan/chhatrapati-shivaji-maharaj-dharmaniti-lecture-by-raviraj-paralkar/37277",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37277_pic_20261217.2005.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "Sindhudurg Prohibitory Orders : जिल्ह्यात १ जानेवारीपर्यंत मनाई आदेश लागू",
           "link": "https://kokansadlive.com/kokan/sindhudurg-prohibitory-orders-new-year-2027/37275",
@@ -176,12 +182,6 @@
           "title": "Bhutai Devi Goa : गावावर संकट येण्यापूर्वी जंगलात रडून सावध करणारी देवता! गोव्यातील पाळी गावची भुताई देवी चर्चेत",
           "link": "https://kokansadlive.com/kokan/bhutai-devi-pali-village-goa-folk-deity-legend/37242",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37242_pic_20261216.2023.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Datta Mandir Mangaon : माणगाव दत्त मंदिर ट्रस्टला मिळणार कृषी विभागाची जमीन",
-          "link": "https://kokansadlive.com/kokan/mangaon-datta-temple-agricultural-land-dattatray-bharne/37241",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37241_pic_20261216.2002.webp",
           "date": "December 16, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "धाबे दणाणून सोडणारा धाब्यावरचा राडा",
+      "link": "https://www.youtube.com/watch?v=PPLdOKYZCxg",
+      "image": "https://i.ytimg.com/vi/PPLdOKYZCxg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "अटकपूर्व ऐवजी रविंद्र चव्हाणांचा मोठा निर्णय | थोड्याच वेळात...‌| Ravindra Chavan | Rada",
       "link": "https://www.youtube.com/watch?v=hD0d8mJh2Eg",
       "image": "https://i.ytimg.com/vi/hD0d8mJh2Eg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "ही लढाई इथं संपली नाही : संजू परब",
       "link": "https://www.youtube.com/watch?v=P6DcASu6FqA",
       "image": "https://i.ytimg.com/vi/P6DcASu6FqA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कडाक्याच्या थंडीत बांदा तापणार...?",
-      "link": "https://www.youtube.com/watch?v=eauNy2xguMo",
-      "image": "https://i.ytimg.com/vi/eauNy2xguMo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
