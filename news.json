@@ -1,9 +1,27 @@
 {
-  "updated_at": "17 Dec 2026, 03:45 PM",
+  "updated_at": "17 Dec 2026, 04:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "तलाठ्यांचा लढा पेटला",
+          "link": "https://kokansadlive.com/kokan/talathi-protest/37289",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37289_pic_20261217.2130.webp",
+          "date": "December 17, 2026"
+        },
+        {
+          "title": "जेईई, नीट परीक्षांबाबत २० डिसेंबरला पालकांसाठी मार्गदर्शन सत्र",
+          "link": "https://kokansadlive.com/kokan/jee-neet-pariksha-sambandhat-20-decemberla-palakansathi-margadarshan-satra/37286",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37286_pic_20261217.2123.webp",
+          "date": "December 17, 2026"
+        },
+        {
+          "title": "देवगड - जामसंडे येथे अतिक्रमण हटाव मोहीमेस सुरुवात",
+          "link": "https://kokansadlive.com/kokan/devgad-jamsande-encroachment-removal-drive-begins/37285",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37285_pic_20261217.2116.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "दोडामार्गमध्ये राष्ट्रीय लोकअदालतीला उत्स्फूर्त प्रतिसाद",
           "link": "https://kokansadlive.com/kokan/overwhelming-response-national-lok-adalat-in-dodamarg/37284",
@@ -164,24 +182,6 @@
           "title": "Rajapur News : जिल्हा परिषद बांधकाम विभागाच्या कार्यालयात राडा",
           "link": "https://kokansadlive.com/kokan/rajapur-zilla-parishad-officer-assaulted-by-contractors/37252",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37252_pic_20261216.2125.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Majhi Shala Sundar Shala : शिक्षकांनी घाम गाळून शाळा सजवल्या, आता प्रतीक्षा कौतुकाची",
-          "link": "https://kokansadlive.com/kokan/majhi-shala-sundar-shala-3-results-delay-teachers-demand-maharashtra/37251",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37251_pic_20261216.2121.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "पाणीटंचाईमुळे नळपाणी योजनेच्या ​कंत्राटदाराची चौकशी करा",
-          "link": "https://kokansadlive.com/kokan/water-scarcity-contractor-water-supply-scheme-inquiry/37250",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37250_pic_20261216.2114.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "इयत्ता ४ थी व ७ वी शिष्यवृत्ती परीक्षेसाठी २३ डिसेंबरपर्यंत मुदतवाढ",
-          "link": "https://kokansadlive.com/kokan/maharashtra-scholarship-exam-2027-class-4-7-online-application-last-date-extended-december-23/37249",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37249_pic_20261216.2108.webp",
           "date": "December 16, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "वझरेमध्ये अज्ञात चोरट्यांनी घर फोडले",
+          "link": "https://kokansadlive.com/crime/vazre-unknown-thieves-break-into-house/37288",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37288_pic_20261217.2129.webp",
+          "date": "21:28"
+        },
+        {
           "title": "Vaibhavwadi POCSO Case : अल्पवयीन मुलीवर अत्याचार",
           "link": "https://kokansadlive.com/crime/vaibhavwadi-pocso-case-man-arrested-minor-girl/37274",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37274_pic_20261217.1926.webp",
@@ -436,12 +442,6 @@
           "title": "कुडाळ रेल्वे स्थानकातील चेन स्नॅचिंगचा गुन्हा उघड",
           "link": "https://kokansadlive.com/crime/kudal-railway-station-chain-snatching-crime-uncovered/37214",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37214_pic_20261215.2201.webp",
-          "date": "Dec 15"
-        },
-        {
-          "title": "मत्स्यव्यवसाय विभागाची मोठी कारवाई! महाराष्ट्राच्या सागरी हद्दीत घुसखोरी करणाऱ्या तीन परराज्यीय नौका जप्त",
-          "link": "https://kokansadlive.com/crime/illegal-fishing-boats-seized-devgad-vijaydurg-coast/37206",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37206_pic_20261215.1858.webp",
           "date": "Dec 15"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Maharashtra State Sub-Junior Badminton Championship : राज्यस्तरीय बॅडमिंटन स्पर्धेला सिंधुदुर्गात प्रारंभ",
+          "link": "https://kokansadlive.com/sports/maharashtra-state-sub-junior-badminton-championship-begins-in-sindhudurg/37287",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37287_pic_20261217.2127.webp",
+          "date": "21:24"
+        },
+        {
           "title": "आयपीएल लिलावातील ५ सर्वात महागडे खेळाडू; मथीशा पथिराना २८ कोटींसह अव्वल, ऋषभ पंतचा मोडला विक्रम",
           "link": "https://kokansadlive.com/sports/ipl-auction-2027-top-5-most-expensive-players-matheesha-pathirana/37233",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37233_pic_20261216.1827.webp",
@@ -566,12 +572,6 @@
           "title": "सिंधुदुर्ग जिल्ह्यात १२ ते १८ डिसेंबरदरम्यान क्रीडा सप्ताहाचे आयोजन",
           "link": "https://kokansadlive.com/sports/sports-week-organized-in-sindhudurg-district-from-december-12-to-18/37039",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37039_pic_20261211.1937.webp",
-          "date": "Dec 11"
-        },
-        {
-          "title": "ओरोस येथे राज्यस्तरीय तायक्वांदो स्पर्धा रंगणार",
-          "link": "https://kokansadlive.com/sports/state-level-taekwondo-competition-to-be-held-in-oros/37032",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37032_pic_20261211.1820.webp",
           "date": "Dec 11"
         }
       ]
