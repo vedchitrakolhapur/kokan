@@ -1,5 +1,5 @@
 {
-  "updated_at": "17 Dec 2026, 01:00 PM",
+  "updated_at": "17 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Attack Case : २२ पैकी १९ संशयित आरोपी पोलिसांच्या ताब्यात, तिघे अद्याप फरार",
+          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-19-suspects-surrender-banda-police/37269",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37269_pic_20261217.1840.webp",
+          "date": "18:17"
+        },
+        {
           "title": "Sanju Parab Attack Case : मोठी बातमी; रवींद्र चव्हाणांचा मोठा निर्णय",
           "link": "https://kokansadlive.com/crime/ravindra-chavan-vinod-raut-banda-insuli-assault-case/37264",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37264_pic_20261217.1347.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack Case : भाजपच्या विनोद राऊळ यांच्यासह २० ते २२ जणांवर गुन्हा दाखल",
           "link": "https://kokansadlive.com/crime/banda-police-case-bjp-vinod-raul-attack-sanju-parab-insuli-dhaba/37176",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37176_pic_20261215.1031.webp",
-          "date": "Dec 15"
-        },
-        {
-          "title": "सावंतवाडीत राजकीय राडा!",
-          "link": "https://kokansadlive.com/crime/sawantwadi-political-chaos/37173",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37173_pic_20261215.0143.webp",
           "date": "Dec 15"
         }
       ]
