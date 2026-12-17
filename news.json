@@ -1,9 +1,21 @@
 {
-  "updated_at": "17 Dec 2026, 03:30 PM",
+  "updated_at": "17 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "दोडामार्गमध्ये राष्ट्रीय लोकअदालतीला उत्स्फूर्त प्रतिसाद",
+          "link": "https://kokansadlive.com/kokan/overwhelming-response-national-lok-adalat-in-dodamarg/37284",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37284_pic_20261217.2110.webp",
+          "date": "December 17, 2026"
+        },
+        {
+          "title": "Kankavli Tourism Festival : दुष्काळाच्या पार्श्वभूमीवर कणकवली पर्यटन महोत्सवाचा निधी पाणीटंचाई निवारणासाठी वापरा",
+          "link": "https://kokansadlive.com/kokan/kankavli-tourism-festival-fund-water-conservation-sindhudurg/37283",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37283_pic_20261217.2105.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "Ainari Caves Sindhudurg : सिंधुदुर्गच्या सह्याद्रीत दडलंय बकासुराचं निवासस्थान? ऐनारी गुहेतील महाभारतकालीन रहस्याने वाढवलं कुतूहल!",
           "link": "https://kokansadlive.com/kokan/ainari-caves-sindhudurg-bhima-bakasura-mahabharata-legend/37282",
@@ -170,18 +182,6 @@
           "title": "इयत्ता ४ थी व ७ वी शिष्यवृत्ती परीक्षेसाठी २३ डिसेंबरपर्यंत मुदतवाढ",
           "link": "https://kokansadlive.com/kokan/maharashtra-scholarship-exam-2027-class-4-7-online-application-last-date-extended-december-23/37249",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37249_pic_20261216.2108.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Ratnagiri News : शासकीय जमिनीवरील निवासी अतिक्रमणे नियमित करण्यासाठी अर्ज करावेत",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-government-land-encroachment-regularisation-application-deadline-december-31-2026/37248",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37248_pic_20261216.2106.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Ratnagiri Leopard Rescue : भोके येथे विहिरीत पडला बिबट्या",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-leopard-rescue-80-feet-well-bhoke-village/37247",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37247_pic_20261216.2102.webp",
           "date": "December 16, 2026"
         }
       ]
@@ -644,7 +644,7 @@
   ],
   "youtube": [
     {
-      "title": "राड्यातील संशयितांचा आज पोलीस ठाण्यात मुक्काम",
+      "title": "विनोद राऊळसह १९ जणांचा पोलिस ठाण्यात मुक्काम",
       "link": "https://www.youtube.com/watch?v=mi_erw7Df7M",
       "image": "https://i.ytimg.com/vi/mi_erw7Df7M/hqdefault.jpg",
       "date": "YouTube Video"
