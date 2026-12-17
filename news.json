@@ -1,9 +1,15 @@
 {
-  "updated_at": "17 Dec 2026, 01:15 PM",
+  "updated_at": "17 Dec 2026, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नागपूर हिवाळी अधिवेशनात रत्नागिरी तालुका तलाठी संघाचे धरणे आंदोलन",
+          "link": "https://kokansadlive.com/kokan/protest-ratnagiri-taluka-talathi-association-during-nagpur-maharashtra-winter-session-2026/37271",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37271_pic_20261217.1853.webp",
+          "date": "December 17, 2026"
+        },
         {
           "title": "Consumer Awareness Campaign in Sindhudurg : सिंधुदुर्गनगरीत ‘सजग विद्यार्थी ग्राहक अभियान’ राबविणार",
           "link": "https://kokansadlive.com/kokan/consumer-awareness-campaign-students-sindhudurg-december-19/37268",
@@ -176,12 +182,6 @@
           "title": "Sindhudurg District Library Conference 2026 : शिरोड्यात १९ डिसेंबरला सिंधुदुर्ग जिल्हा ग्रंथालय संघाचे ४० वे वार्षिक अधिवेशन",
           "link": "https://kokansadlive.com/kokan/sindhudurg-district-library-association-40th-annual-conference-shiroda/37235",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37235_pic_20261216.1857.webp",
-          "date": "December 16, 2026"
-        },
-        {
-          "title": "Sindhudurg News : न्यायालयीन इमारतींच्या कामांना गती देण्यासाठी नारायण राणे सरसावले",
-          "link": "https://kokansadlive.com/kokan/narayan-rane-sindhudurg-court-building-lawyers-hall-projects/37234",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37234_pic_20261216.1850.webp",
           "date": "December 16, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "राजापुरात भरदिवसा घरफोडीचा प्रयत्न",
+          "link": "https://kokansadlive.com/crime/rajapur-daylight-burglary-attempt-kodavali-police-investigation/37270",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37270_pic_20261217.1849.webp",
+          "date": "18:45"
+        },
+        {
           "title": "Sanju Parab Attack Case : २२ पैकी १९ संशयित आरोपी पोलिसांच्या ताब्यात, तिघे अद्याप फरार",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-19-suspects-surrender-banda-police/37269",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37269_pic_20261217.1840.webp",
@@ -436,12 +442,6 @@
           "title": "गोवा बनावटीची दारू विनापरवाना विक्रीसाठी बाळगल्या प्रकरणी आरोपीची निर्दोष मुक्तता",
           "link": "https://kokansadlive.com/crime/accused-acquitted-case-involving-possession-goa-made-liquor-sale-without-a-license/37188",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37188_pic_20261215.1518.webp",
-          "date": "Dec 15"
-        },
-        {
-          "title": "Sanju Parab Attack Case : भाजपच्या विनोद राऊळ यांच्यासह २० ते २२ जणांवर गुन्हा दाखल",
-          "link": "https://kokansadlive.com/crime/banda-police-case-bjp-vinod-raul-attack-sanju-parab-insuli-dhaba/37176",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37176_pic_20261215.1031.webp",
           "date": "Dec 15"
         }
       ]
