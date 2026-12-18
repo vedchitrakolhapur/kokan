@@ -1,9 +1,15 @@
 {
-  "updated_at": "18 Dec 2026, 06:30 AM",
+  "updated_at": "18 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Cat Attack News : पिसाळलेल्या बोक्याचा बालकासह दोघांवर हल्ला",
+          "link": "https://kokansadlive.com/kokan/chiplun-cat-attack-child-man-kavitalthali/37301",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37301_pic_20261218.1205.webp",
+          "date": "December 18, 2026"
+        },
         {
           "title": "गढीताम्हाणे-सडेवाडी एसटी फेरीला वर्षपूर्ती",
           "link": "https://kokansadlive.com/kokan/first-anniversary-gadhitamhane-sadewadi-st-bus-service/37299",
@@ -176,12 +182,6 @@
           "title": "Sanju Parab Attack : शिंदेच्या सेनेसाठी ठाकरे सेना मैदानात?",
           "link": "https://kokansadlive.com/kokan/sawantwadi-dhaba-clash-rupesh-raut-demands-police-protection/37260",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37260_pic_20261217.1250.webp",
-          "date": "December 17, 2026"
-        },
-        {
-          "title": "Dodamarg News : AI तंत्रज्ञानाच्या माध्यमातून झाडाची ओळख होणार : मनिष दळवी",
-          "link": "https://kokansadlive.com/kokan/trees-will-be-identified-through-ai-technology-manish-dalvi/37259",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37259_pic_20261217.1211.webp",
           "date": "December 17, 2026"
         }
       ]
