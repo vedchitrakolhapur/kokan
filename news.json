@@ -1,9 +1,21 @@
 {
-  "updated_at": "18 Dec 2026, 02:45 PM",
+  "updated_at": "18 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवगडच्या रस्त्यांवर दुर्गंधीयुक्त पाणी सोडणाऱ्या मच्छी वाहतूक वाहनांना ग्रामस्थांनी रोखले",
+          "link": "https://kokansadlive.com/kokan/villagers-stop-fish-transport-vehicles-releasing-foul-smelling-water-on-devgad-roads/37334",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37334_pic_20261218.2025.webp",
+          "date": "December 18, 2026"
+        },
+        {
+          "title": "अधिकारी सभेला फिरेनात, सदस्यांचा योजनांवर बहिष्काराचा पवित्रा",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-zilla-parishad-social-welfare-committee-officer-absence/37333",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37333_pic_20261218.2022.webp",
+          "date": "December 18, 2026"
+        },
         {
           "title": "सिंधुदुर्गातील १२१ गावांना अधिकृत स्मशानभूमीच नाही! अंत्यसंस्कारासाठी ग्रामस्थांची परवड",
           "link": "https://kokansadlive.com/kokan/sindhudurg-121-villages-without-cremation-grounds/37331",
@@ -170,18 +182,6 @@
           "title": "हिंदूराष्ट्र समन्वय समितीने पाण्याचा अपव्यय लक्षात आणून दिला",
           "link": "https://kokansadlive.com/kokan/hindurastra-samiti-highlights-water-wastage/37293",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37293_pic_20261217.2144.webp",
-          "date": "December 17, 2026"
-        },
-        {
-          "title": "ट्रेन प्रवासात ज्येष्ठाचा मृत्यू",
-          "link": "https://kokansadlive.com/kokan/senior-dies-during-train-journey/37292",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37292_pic_20261217.2139.webp",
-          "date": "December 17, 2026"
-        },
-        {
-          "title": "डिजिटल न्यूज प्रकाशकांसाठी स्वतंत्र नोंदणी प्रणालीची मागणी विधानसभेत",
-          "link": "https://kokansadlive.com/kokan/demand-for-independent-registration-system-for-digital-news-publishers-in-assembly/37291",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37291_pic_20261217.2138.webp",
           "date": "December 17, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "हॉटेलनजीक लावलेली दुचाकी चोरीस",
+          "link": "https://kokansadlive.com/crime/kankavli-janavali-hotel-near-bike-stolen/37332",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37332_pic_20261218.2017.webp",
+          "date": "20:15"
+        },
+        {
           "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणातील 22 संशयितांना ५ दिवसांची पोलीस कोठडी",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-5-day-police-custody/37317",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37317_pic_20261218.1640.webp",
@@ -436,12 +442,6 @@
           "title": "राजापुरात भरदिवसा घरफोडीचा प्रयत्न",
           "link": "https://kokansadlive.com/crime/rajapur-daylight-burglary-attempt-kodavali-police-investigation/37270",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37270_pic_20261217.1849.webp",
-          "date": "Dec 17"
-        },
-        {
-          "title": "Sanju Parab Attack Case : २२ पैकी १९ संशयित आरोपी पोलिसांच्या ताब्यात, तिघे अद्याप फरार",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-19-suspects-surrender-banda-police/37269",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37269_pic_20261217.1840.webp",
           "date": "Dec 17"
         }
       ]
