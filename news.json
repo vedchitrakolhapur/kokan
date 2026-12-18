@@ -1,9 +1,15 @@
 {
-  "updated_at": "18 Dec 2026, 11:00 AM",
+  "updated_at": "18 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवगड-निपाणी महामार्गावरील अतिक्रमणधारकांना नगरपंचायतीचा अल्टिमेटम",
+          "link": "https://kokansadlive.com/kokan/devgad-nipani-highway-encroachers-given-ultimatum-by-nagar-panchayat/37316",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37316_pic_20261218.1634.webp",
+          "date": "December 18, 2026"
+        },
         {
           "title": "कुडाळ-वेंगुर्ला रस्त्यावर कचऱ्याची 'रांगोळी'",
           "link": "https://kokansadlive.com/kokan/kudal-vengurla-road-garbage-rangoli/37315",
@@ -176,12 +182,6 @@
           "title": "शेतकऱ्यांच्या मोबदल्यावरून मनसे आक्रमक",
           "link": "https://kokansadlive.com/kokan/farmers-compensation-mns-aggressive/37273",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37273_pic_20261217.1916.webp",
-          "date": "December 17, 2026"
-        },
-        {
-          "title": "Sanju Parab Attack Case : ‘समर्पण नव्हे, हॉटेलमधून उचलले’",
-          "link": "https://kokansadlive.com/kokan/sanju-parab-attack-case-shiv-sena-cancels-protest-19-suspects/37272",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37272_pic_20261217.1910.webp",
           "date": "December 17, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणातील 22 संशयितांना ५ दिवसांची पोलीस कोठडी",
+          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-5-day-police-custody/37317",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37317_pic_20261218.1640.webp",
+          "date": "16:35"
+        },
+        {
           "title": "Sanju Parab Attack Case : बचाव पक्षाचा न्यायालयीन कोठडीसाठी आग्रह, सरकारी पक्षाचा विरोध",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-police-vs-judicial-custody/37308",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37308_pic_20261218.1509.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack Case : २२ पैकी १९ संशयित आरोपी पोलिसांच्या ताब्यात, तिघे अद्याप फरार",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-19-suspects-surrender-banda-police/37269",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37269_pic_20261217.1840.webp",
-          "date": "Dec 17"
-        },
-        {
-          "title": "Sanju Parab Attack Case : मोठी बातमी; रवींद्र चव्हाणांचा मोठा निर्णय",
-          "link": "https://kokansadlive.com/crime/ravindra-chavan-vinod-raut-banda-insuli-assault-case/37264",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37264_pic_20261217.1347.webp",
           "date": "Dec 17"
         }
       ]
