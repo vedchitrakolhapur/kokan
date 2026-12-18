@@ -1,5 +1,5 @@
 {
-  "updated_at": "18 Dec 2026, 03:30 PM",
+  "updated_at": "18 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Fish Pav in Maharashtra : वडापावच्या धर्तीवर आता राज्यभर मिळणार ‘फिशपाव’",
+          "link": "https://kokansadlive.com/maharashtra/fish-pav-maharashtra-nitesh-rane-fisheries-department/37342",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37342_pic_20261218.2104.webp",
+          "date": "21:01"
+        },
+        {
           "title": "'सेक्युलरिझम' ही काँग्रेसने निर्माण केलेली घाण : मंत्री नितेश राणे",
           "link": "https://kokansadlive.com/maharashtra/nitesh-rane-hindu-aikya-melava-nagpur-secularism-hindu-rashtra-statement/37338",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37338_pic_20261218.2047.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/maharashtra-waqf-board-land-return-original-owners-nitesh-rane/36969",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36969_pic_20261210.1353.webp",
           "date": "Dec 10"
-        },
-        {
-          "title": "Maharashtra Delimitation Bill : महाराष्ट्र विधानसभेत डिलिमिटेशन विधेयक मंजूर",
-          "link": "https://kokansadlive.com/maharashtra/maharashtra-assembly-passes-delimitation-bill-sixth-state/36877",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36877_pic_20261208.1659.webp",
-          "date": "Dec 8"
         }
       ]
     },
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "कोकण पर्यटनाला सागरी बूस्टर",
+      "link": "https://www.youtube.com/watch?v=PSmHYwXXRnk",
+      "image": "https://i.ytimg.com/vi/PSmHYwXXRnk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "निवती समुद्र दुर्घटनेत वाचवले प्राण",
+      "link": "https://www.youtube.com/watch?v=J0h-Kx9Bw4I",
+      "image": "https://i.ytimg.com/vi/J0h-Kx9Bw4I/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "विशाल परब यांच्यातर्फे सावंतवाडी रेल्वे स्थानकावर बाकड्यांचे वाटप",
       "link": "https://www.youtube.com/watch?v=LQMAAxzZQLA",
       "image": "https://i.ytimg.com/vi/LQMAAxzZQLA/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "कोरगावात २० डिसेंबर रोजी ‘नारीशक्ती’ कार्यक्रम",
       "link": "https://www.youtube.com/watch?v=JtB7csZEeIA",
       "image": "https://i.ytimg.com/vi/JtB7csZEeIA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "काल सिंधुदुर्गात काय घडलं ? ; सभागृहात नाना पटोले राड्यावर बोलले",
-      "link": "https://www.youtube.com/watch?v=9Q7P0tS2rYM",
-      "image": "https://i.ytimg.com/vi/9Q7P0tS2rYM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गातील राडा प्रकरणावरून अधिवेशन पेटलं",
-      "link": "https://www.youtube.com/watch?v=cZNHkd6j73M",
-      "image": "https://i.ytimg.com/vi/cZNHkd6j73M/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
