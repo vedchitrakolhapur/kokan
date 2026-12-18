@@ -1,9 +1,21 @@
 {
-  "updated_at": "18 Dec 2026, 03:00 PM",
+  "updated_at": "18 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "म्हापशात १९ व २० डिसेंबरला २२ वे शेकोटी साहित्य संमेलन",
+          "link": "https://kokansadlive.com/kokan/22nd-shakoti-literary-conference-mapusa-goa-december-2026/37336",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37336_pic_20261218.2036.webp",
+          "date": "December 18, 2026"
+        },
+        {
+          "title": "Sindhudurg Credit Deposit Ratio : जिल्ह्याचा पहिल्यांदाच सीडी रेशो ६१.१० टक्क्यांवर",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-credit-deposit-ratio-reaches-61-percent-first-time/37335",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37335_pic_20261218.2031.webp",
+          "date": "December 18, 2026"
+        },
         {
           "title": "देवगडच्या रस्त्यांवर दुर्गंधीयुक्त पाणी सोडणाऱ्या मच्छी वाहतूक वाहनांना ग्रामस्थांनी रोखले",
           "link": "https://kokansadlive.com/kokan/villagers-stop-fish-transport-vehicles-releasing-foul-smelling-water-on-devgad-roads/37334",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/devgad-high-school-annual-social-gathering-on-december-22/37298",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37298_pic_20261218.1052.webp",
           "date": "December 18, 2026"
-        },
-        {
-          "title": "धामणवणे येथील श्री देवी विठलाई मंदिराचा शनिवारी २३ वा वर्धापनदिन सोहळा",
-          "link": "https://kokansadlive.com/kokan/23rd-anniversary-celebration-shri-devi-vithalai-temple-dhamanwane-held-on-saturday/37296",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37296_pic_20261217.2153.webp",
-          "date": "December 17, 2026"
-        },
-        {
-          "title": "हिंदूराष्ट्र समन्वय समितीने पाण्याचा अपव्यय लक्षात आणून दिला",
-          "link": "https://kokansadlive.com/kokan/hindurastra-samiti-highlights-water-wastage/37293",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37293_pic_20261217.2144.webp",
-          "date": "December 17, 2026"
         }
       ]
     },
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "विवाहित महिलेला धमकावून लैंगिक अत्याचार",
+          "link": "https://kokansadlive.com/crime/kankavli-married-woman-threatened-repeated-sexual-assault-case-accused-arrested/37337",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37337_pic_20261218.2038.webp",
+          "date": "20:37"
+        },
+        {
           "title": "हॉटेलनजीक लावलेली दुचाकी चोरीस",
           "link": "https://kokansadlive.com/crime/kankavli-janavali-hotel-near-bike-stolen/37332",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37332_pic_20261218.2017.webp",
@@ -436,12 +442,6 @@
           "title": "Vaibhavwadi POCSO Case : अल्पवयीन मुलीवर अत्याचार",
           "link": "https://kokansadlive.com/crime/vaibhavwadi-pocso-case-man-arrested-minor-girl/37274",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37274_pic_20261217.1926.webp",
-          "date": "Dec 17"
-        },
-        {
-          "title": "राजापुरात भरदिवसा घरफोडीचा प्रयत्न",
-          "link": "https://kokansadlive.com/crime/rajapur-daylight-burglary-attempt-kodavali-police-investigation/37270",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37270_pic_20261217.1849.webp",
           "date": "Dec 17"
         }
       ]
