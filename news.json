@@ -1,9 +1,15 @@
 {
-  "updated_at": "19 Dec 2026, 12:15 PM",
+  "updated_at": "19 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Vaibhavwadi News : महिला, विद्यार्थिनींच्या सुरक्षेसाठी नगराध्यक्षांच पोलिसांना निवेदन",
+          "link": "https://kokansadlive.com/kokan/women-safety-measures-vaibhavwadi-shraddha-ravarane/37366",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37366_pic_20261219.1751.webp",
+          "date": "December 19, 2026"
+        },
         {
           "title": "Sawantwadi Gas Pipeline Leak : फटाक्यांच्या दुकानाजवळ गॅस पाईपलाईन फुटल्याने खळबळ",
           "link": "https://kokansadlive.com/kokan/sawantwadi-mngl-gas-pipeline-leak-mathewada/37364",
@@ -176,12 +182,6 @@
           "title": "फार्मर आयडीची अट शिथिल करून कोकणातील अधिकाधिक शेतकऱ्यांना योजनांचा लाभ देणार",
           "link": "https://kokansadlive.com/kokan/farmer-id-relaxation-konkan-farmers-nitesh-rane/37325",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37325_pic_20261218.1939.webp",
-          "date": "December 18, 2026"
-        },
-        {
-          "title": "घळभरणी कामाचा २० डिसेंबरला पालकमंत्र्यांच्या हस्ते शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/naradave-dam-project-filling-ceremony-sindhudurg/37324",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37324_pic_20261218.1936.webp",
           "date": "December 18, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Guhagar Illegal Gun Case : गुहागरमध्ये विनापरवाना बंदूक अन् दोन जिवंत काडतुसे जप्त",
+          "link": "https://kokansadlive.com/crime/guhagar-illegal-gun-case-three-booked-unlicensed-firearm/37365",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37365_pic_20261219.1747.webp",
+          "date": "17:43"
+        },
+        {
           "title": "Mumbai Goa Highway Accident : हळवल फाट्याच्या तीव्र वळणावर पुन्हा अपघात",
           "link": "https://kokansadlive.com/crime/kankavli-halwal-phata-container-accident-mumbai-goa-highway/37357",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37357_pic_20261219.1633.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-police-custody/37297",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37297_pic_20261218.1039.webp",
           "date": "Dec 18"
-        },
-        {
-          "title": "वझरेमध्ये अज्ञात चोरट्यांनी घर फोडले",
-          "link": "https://kokansadlive.com/crime/vazre-unknown-thieves-break-into-house/37288",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37288_pic_20261217.2129.webp",
-          "date": "Dec 17"
         }
       ]
     },
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "गोव्याच्या मुक्तिदिनाचा मान पत्रादेवीला मिळणार का ?|मुक्तिसंग्रामाचा साक्षीदार न्यायाच्या प्रतीक्षेत",
+      "link": "https://www.youtube.com/watch?v=tJ8Nbb_xCzs",
+      "image": "https://i.ytimg.com/vi/tJ8Nbb_xCzs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "खांबाळेत रंगणार हरिनाम सप्ताह - भजन महोत्सव | नामवंत भजनी बुवांची उपस्थिती",
+      "link": "https://www.youtube.com/watch?v=yi5-iCOuZQs",
+      "image": "https://i.ytimg.com/vi/yi5-iCOuZQs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "'ओंकार'ने पुन्हा केली गाडीची तोडफोड | वन विभागाच्या पथकाला धरलं धारेवर | Onkar Hatti",
       "link": "https://www.youtube.com/watch?v=F-WTRifzCgc",
       "image": "https://i.ytimg.com/vi/F-WTRifzCgc/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "निवती समुद्र दुर्घटनेत वाचवले प्राण",
       "link": "https://www.youtube.com/watch?v=J0h-Kx9Bw4I",
       "image": "https://i.ytimg.com/vi/J0h-Kx9Bw4I/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विशाल परब यांच्यातर्फे सावंतवाडी रेल्वे स्थानकावर बाकड्यांचे वाटप",
-      "link": "https://www.youtube.com/watch?v=LQMAAxzZQLA",
-      "image": "https://i.ytimg.com/vi/LQMAAxzZQLA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मायकल लोबोंना सुदेश मयेकर यांचे प्रत्युत्तर",
-      "link": "https://www.youtube.com/watch?v=xTZ3BW8NGkc",
-      "image": "https://i.ytimg.com/vi/xTZ3BW8NGkc/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
