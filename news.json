@@ -1,5 +1,5 @@
 {
-  "updated_at": "19 Dec 2026, 08:45 AM",
+  "updated_at": "19 Dec 2026, 09:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "'ओंकार'ने पुन्हा केली गाडीची तोडफोड | वन विभागाच्या पथकाला धरलं धारेवर | Onkar Hatti",
+      "link": "https://www.youtube.com/watch?v=F-WTRifzCgc",
+      "image": "https://i.ytimg.com/vi/F-WTRifzCgc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पिंगुळी रस्त्यावर कचऱ्याचे ढिगारे | अस्वच्छतेमुळे पर्यटकांसह ग्रामस्थ त्रस्त Uncleanliness",
       "link": "https://www.youtube.com/watch?v=szM6htxjIz8",
       "image": "https://i.ytimg.com/vi/szM6htxjIz8/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मायकल लोबोंना सुदेश मयेकर यांचे प्रत्युत्तर",
       "link": "https://www.youtube.com/watch?v=xTZ3BW8NGkc",
       "image": "https://i.ytimg.com/vi/xTZ3BW8NGkc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विनोद राऊळसह १९ जणांचा पोलिस ठाण्यात मुक्काम",
-      "link": "https://www.youtube.com/watch?v=mi_erw7Df7M",
-      "image": "https://i.ytimg.com/vi/mi_erw7Df7M/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
