@@ -1,5 +1,5 @@
 {
-  "updated_at": "19 Dec 2026, 04:00 PM",
+  "updated_at": "19 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 20. 12. 2026 | Kokansad Live",
+      "link": "https://www.youtube.com/watch?v=INWPKHNL9u0",
+      "image": "https://i.ytimg.com/vi/INWPKHNL9u0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "थेट कार्यवाही | कोकणसाद LIVE चा मोठा IMPACT | स्मशानभूमी प्रश्नावर पालकमंत्र्यांनी घेतली दखल",
       "link": "https://www.youtube.com/watch?v=M0mVWJyAhbs",
       "image": "https://i.ytimg.com/vi/M0mVWJyAhbs/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "विनोद राऊळसह २२ जणांना ५ दिवसांची पोलीस कोठडी",
       "link": "https://www.youtube.com/watch?v=OONyMV8kzVw",
       "image": "https://i.ytimg.com/vi/OONyMV8kzVw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जामिनावर सुटताच बाँडसाठी ओरोसला आणण्याच्या प्रक्रियेवर आक्षेप",
-      "link": "https://www.youtube.com/watch?v=IfuxMdJbAlU",
-      "image": "https://i.ytimg.com/vi/IfuxMdJbAlU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
