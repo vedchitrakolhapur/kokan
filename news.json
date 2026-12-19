@@ -1,5 +1,5 @@
 {
-  "updated_at": "19 Dec 2026, 03:45 PM",
+  "updated_at": "19 Dec 2026, 04:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -56,6 +56,12 @@
           "title": "वाघोटण येथे पोलीस पाटील दिन उत्साहात साजरा",
           "link": "https://kokansadlive.com/kokan/police-patil-day-celebrated-with-enthusiasm-at-waghotan/37374",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37374_pic_20261219.2002.webp",
+          "date": "December 19, 2026"
+        },
+        {
+          "title": "Sindhudurg Crematorium Issue : सिंधुदुर्गातील १२१ गावांचा स्मशानभूमीचा प्रश्न मार्गी लागणार",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-crematorium-facility-121-villages-nitesh-rane/37373",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37373_pic_20261219.2120.webp",
           "date": "December 19, 2026"
         },
         {
@@ -176,12 +182,6 @@
           "title": "डिगसच्या रस्त्यासाठी १० लाखांचा निधी मंजूर",
           "link": "https://kokansadlive.com/kokan/funds-of-10-lakh-sanctioned-for-digas-road/37345",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37345_pic_20261219.1211.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "Omkar Elephant : ओंकार हत्तीचा पुन्हा धुमाकूळ; स्विफ्ट कारची तोडफोड",
-          "link": "https://kokansadlive.com/kokan/omkar-elephant-attack-insuli-sawantwadi-swift-car-damage/37344",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37344_pic_20261219.1204.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "थेट कार्यवाही | कोकणसाद LIVE चा मोठा IMPACT | स्मशानभूमी प्रश्नावर पालकमंत्र्यांनी घेतली दखल",
+      "link": "https://www.youtube.com/watch?v=M0mVWJyAhbs",
+      "image": "https://i.ytimg.com/vi/M0mVWJyAhbs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "महिलांसारखा पुरुषांमध्येही होतो मॅनोपोज ? | हार्मोन्सचं असंतुलन शरीरात करते गडबड |Hormonal imbalance",
       "link": "https://www.youtube.com/watch?v=igmWvpQqN_4",
       "image": "https://i.ytimg.com/vi/igmWvpQqN_4/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "जामिनावर सुटताच बाँडसाठी ओरोसला आणण्याच्या प्रक्रियेवर आक्षेप",
       "link": "https://www.youtube.com/watch?v=IfuxMdJbAlU",
       "image": "https://i.ytimg.com/vi/IfuxMdJbAlU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "संदेश पारकरांनी घेतली शरद पवारांची भेट",
-      "link": "https://www.youtube.com/watch?v=oNPwf9ALzTY",
-      "image": "https://i.ytimg.com/vi/oNPwf9ALzTY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
