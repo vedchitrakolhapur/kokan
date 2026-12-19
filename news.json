@@ -1,9 +1,21 @@
 {
-  "updated_at": "19 Dec 2026, 02:30 PM",
+  "updated_at": "19 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्गवासियांनी जनगणनेत डिजिटल साक्षरतेची अचूक नोंद घ्या",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-digital-literacy-census-awareness-collector-trupti-dhodmise/37375",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37375_pic_20261219.2009.webp",
+          "date": "December 19, 2026"
+        },
+        {
+          "title": "वाघोटण येथे पोलीस पाटील दिन उत्साहात साजरा",
+          "link": "https://kokansadlive.com/kokan/police-patil-day-celebrated-with-enthusiasm-at-waghotan/37374",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37374_pic_20261219.2002.webp",
+          "date": "December 19, 2026"
+        },
         {
           "title": "मराठा समाज देवगड तालुका यांच्यावतीने 2027 च्या दिनदर्शिकेचे अनावरण",
           "link": "https://kokansadlive.com/kokan/maratha-samaj-devgad-taluka-unveils-2027-calendar/37371",
@@ -170,18 +182,6 @@
           "title": "अधिकारी सभेला फिरेनात, सदस्यांचा योजनांवर बहिष्काराचा पवित्रा",
           "link": "https://kokansadlive.com/kokan/sindhudurg-zilla-parishad-social-welfare-committee-officer-absence/37333",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37333_pic_20261218.2022.webp",
-          "date": "December 18, 2026"
-        },
-        {
-          "title": "सिंधुदुर्गातील १२१ गावांना अधिकृत स्मशानभूमीच नाही! अंत्यसंस्कारासाठी ग्रामस्थांची परवड",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-121-villages-without-cremation-grounds/37331",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37331_pic_20261218.2012.webp",
-          "date": "December 18, 2026"
-        },
-        {
-          "title": "श्री स्वामी समर्थ मठ वायंगणीचा १४ वा वर्धापन दिन सोहळा",
-          "link": "https://kokansadlive.com/kokan/14th-anniversary-celebration-of-the-shri-swami-samarth-math-vayangani/37330",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37330_pic_20261218.2001.webp",
           "date": "December 18, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "महिलांसारखा पुरुषांमध्येही होतो मॅनोपोज ? | हार्मोन्सचं असंतुलन शरीरात करते गडबड |Hormonal imbalance",
+      "link": "https://www.youtube.com/watch?v=igmWvpQqN_4",
+      "image": "https://i.ytimg.com/vi/igmWvpQqN_4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "हळवल फाट्यावर कंटेनर पलटी होऊन भीषण अपघात | एक गंभीर जखमी | ACCIDENT",
       "link": "https://www.youtube.com/watch?v=-XbVmRhcbts",
       "image": "https://i.ytimg.com/vi/-XbVmRhcbts/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "संदेश पारकरांनी घेतली शरद पवारांची भेट",
       "link": "https://www.youtube.com/watch?v=oNPwf9ALzTY",
       "image": "https://i.ytimg.com/vi/oNPwf9ALzTY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकण पर्यटनाला सागरी बूस्टर",
-      "link": "https://www.youtube.com/watch?v=PSmHYwXXRnk",
-      "image": "https://i.ytimg.com/vi/PSmHYwXXRnk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
