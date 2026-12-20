@@ -1,9 +1,15 @@
 {
-  "updated_at": "20 Dec 2026, 07:45 AM",
+  "updated_at": "20 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Nardave Dam Project : नरडवे धरणाच्या घळभरणी कामाचा नितेश राणे, निलेश राणे यांच्या हस्ते शुभारंभ",
+          "link": "https://kokansadlive.com/kokan/nardave-dam-work-begins-48-villages-to-benefit-sindhudurg/37391",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37391_pic_20261220.1328.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "कोकणातील संस्कृती आणि कला आंतरराष्ट्रीय स्तरावर पोहोचविण्याचा ध्यास : अच्युत सावंत भोसले",
           "link": "https://kokansadlive.com/kokan/yashwantrao-bhonsale-international-school-annual-gathering-sawantwadi/37390",
@@ -176,12 +182,6 @@
           "title": "Medicinal Plant Farming in Dodamarg : पश्चिम घाटातील औषधी वनस्पतींच्या संवर्धनातून शेतकऱ्यांना रोजगाराची नवी संधी",
           "link": "https://kokansadlive.com/kokan/medicinal-plant-farming-training-dodamarg-digambar-mokat/37354",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37354_pic_20261219.1516.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "Tarkarli Korjai Ferry Service : दोन तासांचा प्रवास होणार अवघ्या १० मिनिटांत",
-          "link": "https://kokansadlive.com/kokan/tarkarli-korjai-ferry-service-malvan-vengurla/37353",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37353_pic_20261219.1359.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "इन्सुलीत ओंकार हत्तीचा धुमाकूळ सुरूच",
+      "link": "https://www.youtube.com/watch?v=yvtZzCUqfPM",
+      "image": "https://i.ytimg.com/vi/yvtZzCUqfPM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "रेल्वेचा डबा रुळावरून घसरला",
+      "link": "https://www.youtube.com/watch?v=DVuZgKotau4",
+      "image": "https://i.ytimg.com/vi/DVuZgKotau4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
       "link": "https://www.youtube.com/watch?v=J_BrjZKxrCI",
       "image": "https://i.ytimg.com/vi/J_BrjZKxrCI/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "माजी उपमुख्यमंत्री बाबू आजगांवकर यांनी घेतले श्री ब्राह्मणी देवीचे दर्शन | Babu Azgaonkar",
       "link": "https://www.youtube.com/watch?v=09yvqURNfCM",
       "image": "https://i.ytimg.com/vi/09yvqURNfCM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ठेकेदाराच्या प्रतिनिधीला सभेत झापलं",
-      "link": "https://www.youtube.com/watch?v=aoqCXKuoMMI",
-      "image": "https://i.ytimg.com/vi/aoqCXKuoMMI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कृषीचा कर्मचारी बनला ठेकेदार: देवानंद पालांडे",
-      "link": "https://www.youtube.com/watch?v=4AD6SeByUrU",
-      "image": "https://i.ytimg.com/vi/4AD6SeByUrU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
