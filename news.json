@@ -1,5 +1,5 @@
 {
-  "updated_at": "20 Dec 2026, 10:15 AM",
+  "updated_at": "20 Dec 2026, 10:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -25,7 +25,7 @@
         {
           "title": "Nardave Dam Project : नरडवे धरणाच्या घळभरणी कामाचा नितेश राणे, निलेश राणे यांच्या हस्ते शुभारंभ",
           "link": "https://kokansadlive.com/kokan/nardave-dam-work-begins-48-villages-to-benefit-sindhudurg/37391",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37391_pic_20261220.1328.webp",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37391_pic_20261220.1550.webp",
           "date": "December 20, 2026"
         },
         {
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "अधिक उपचारासाठी जाणार गोव्यातील खासगी रुग्णालयात",
+      "link": "https://www.youtube.com/watch?v=D9ju5l_dh68",
+      "image": "https://i.ytimg.com/vi/D9ju5l_dh68/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "रेल्वेचा डबा रुळावरून घसरला",
       "link": "https://www.youtube.com/watch?v=4fLW4LSEpZQ",
       "image": "https://i.ytimg.com/vi/4fLW4LSEpZQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पिंगुळी रस्त्यावर कचऱ्याचे ढिगारे | अस्वच्छतेमुळे पर्यटकांसह ग्रामस्थ त्रस्त Uncleanliness",
       "link": "https://www.youtube.com/watch?v=szM6htxjIz8",
       "image": "https://i.ytimg.com/vi/szM6htxjIz8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आधुनिक फेरी बोट सिंधुदुर्गात दाखल | मालवण - तारकर्लीतील वाहतूक कोंडीवर जलवाहतुकीचा पर्याय Ferry boat",
-      "link": "https://www.youtube.com/watch?v=PQ5HX82kusk",
-      "image": "https://i.ytimg.com/vi/PQ5HX82kusk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
