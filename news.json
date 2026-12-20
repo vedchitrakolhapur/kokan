@@ -1,5 +1,5 @@
 {
-  "updated_at": "20 Dec 2026, 10:00 AM",
+  "updated_at": "20 Dec 2026, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "रेल्वेचा डबा रुळावरून घसरला",
+      "link": "https://www.youtube.com/watch?v=4fLW4LSEpZQ",
+      "image": "https://i.ytimg.com/vi/4fLW4LSEpZQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "गोवा मुक्तिदिनानिमित्त अरविंद केजरीवाल आझाद मैदानावर",
       "link": "https://www.youtube.com/watch?v=lRBlwE35dzg",
       "image": "https://i.ytimg.com/vi/lRBlwE35dzg/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "आधुनिक फेरी बोट सिंधुदुर्गात दाखल | मालवण - तारकर्लीतील वाहतूक कोंडीवर जलवाहतुकीचा पर्याय Ferry boat",
       "link": "https://www.youtube.com/watch?v=PQ5HX82kusk",
       "image": "https://i.ytimg.com/vi/PQ5HX82kusk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पेडणे उपजिल्हाधिकारी कार्यालयात गोवा मुक्तिदिन उत्साहात | Goa Liberation Day",
-      "link": "https://www.youtube.com/watch?v=emFSqw7ae6c",
-      "image": "https://i.ytimg.com/vi/emFSqw7ae6c/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
