@@ -1,9 +1,15 @@
 {
-  "updated_at": "20 Dec 2026, 11:15 AM",
+  "updated_at": "20 Dec 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "झोळंबे गाव आयुष मंत्रालयाच्या माध्यमातून ‘औषधी वनस्पती गाव’ म्हणून घोषित",
+          "link": "https://kokansadlive.com/kokan/zolambe-village-declared-medicinal-plants-village-sindhudurg/37397",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37397_pic_20261220.1647.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "Cashew Flowering : दुष्काळाच्या काळात काजूची झाडे मोहरण्यास सुरुवात",
           "link": "https://kokansadlive.com/kokan/cashew-flowering-ratnagiri-cold-weather-farmers-hope-higher-yield/37395",
@@ -176,12 +182,6 @@
           "title": "Kankavli Tourism Festival 2027 : कणकवली पर्यटन महोत्सवानिमित्त विविध स्पर्धा",
           "link": "https://kokansadlive.com/kokan/kankavli-tourism-festival-2027-competitions-january-7-10/37362",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37362_pic_20261219.1714.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "Shri Devi Adishti Jatra 2026 : खांबाळे येथील श्री देवी आदिष्टीचा वार्षिक हरिनाम सप्ताह व जत्रोत्सव २० डिसेंबरला",
-          "link": "https://kokansadlive.com/kokan/shri-devi-adishti-jatra-harinam-saptah-khambale-vaibhavwadi/37361",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37361_pic_20261219.1707.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -645,8 +645,8 @@
   "youtube": [
     {
       "title": "अधिक उपचारासाठी जाणार गोव्यातील खासगी रुग्णालयात",
-      "link": "https://www.youtube.com/watch?v=D9ju5l_dh68",
-      "image": "https://i.ytimg.com/vi/D9ju5l_dh68/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=4UzMWWCuttw",
+      "image": "https://i.ytimg.com/vi/4UzMWWCuttw/hqdefault.jpg",
       "date": "YouTube Video"
     },
     {
