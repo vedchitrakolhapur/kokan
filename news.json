@@ -1,9 +1,15 @@
 {
-  "updated_at": "20 Dec 2026, 03:00 PM",
+  "updated_at": "20 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "केंद्रस्तरीय कला-क्रीडा स्पर्धेत साळशी नं. १ शाळेचे घवघवीत यश",
+          "link": "https://kokansadlive.com/kokan/central-level-art-sports-competition-salshi-no-1-school-achieves-resounding-success/37416",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37416_pic_20261220.2033.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "आई वडिलांबरोबर शिक्षकांचा नेहमी आदर करा आणि चांगला माणूस बना",
           "link": "https://kokansadlive.com/kokan/respect-teachers-parents-always-become-good-person/37415",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/rajapur-rural-hospital-upgraded-100-bed-sub-district-hospital-pramod-jathar/37380",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37380_pic_20261219.2055.webp",
           "date": "December 19, 2026"
-        },
-        {
-          "title": "सावर्डे विद्यालयात ‘जल्लोष’ सांस्कृतिक कार्यक्रमातून पर्यावरण संवर्धनाचा जागर",
-          "link": "https://kokansadlive.com/kokan/awareness-environmental-conservation-through-jallosh-cultural-program-savarde-vidyalaya/37379",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37379_pic_20261219.2043.webp",
-          "date": "December 19, 2026"
         }
       ]
     },
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "महाराष्ट्र पत्रकार कल्याण निधीचे राज्यस्तरीय ‘दर्पण’ पुरस्कार जाहीर",
+          "link": "https://kokansadlive.com/maharashtra/maharashtra-journalist-welfare-fund-state-level-darpan-awards-announced/37417",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37417_pic_20261220.2037.webp",
+          "date": "20:34"
+        },
+        {
           "title": "Fish Pav in Maharashtra : वडापावच्या धर्तीवर आता राज्यभर मिळणार ‘फिशपाव’",
           "link": "https://kokansadlive.com/maharashtra/fish-pav-maharashtra-nitesh-rane-fisheries-department/37342",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37342_pic_20261218.2104.webp",
@@ -371,12 +377,6 @@
           "title": "Rajmata Jijau Scholarship Scheme : राज्य सरकारची नवी योजना; मराठा समाजातील विद्यार्थिनींना दरवर्षी ३ हजार रुपयांपर्यंत शिष्यवृत्ती",
           "link": "https://kokansadlive.com/maharashtra/rajmata-jijau-scholarship-scheme-maratha-girl-students-maharashtra/37003",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37003_pic_20261210.2013.webp",
-          "date": "Dec 10"
-        },
-        {
-          "title": "Maharashtra Waqf Land Decision : वक्फ बोर्डाच्या नावाखाली हडपलेल्या जमिनी मूळ मालकांना परत मिळणार",
-          "link": "https://kokansadlive.com/maharashtra/maharashtra-waqf-board-land-return-original-owners-nitesh-rane/36969",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36969_pic_20261210.1353.webp",
           "date": "Dec 10"
         }
       ]
