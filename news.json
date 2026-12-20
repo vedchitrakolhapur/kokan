@@ -1,9 +1,21 @@
 {
-  "updated_at": "20 Dec 2026, 08:00 AM",
+  "updated_at": "20 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "पेढे दत्तनगर चोपडे शितपवाडी येथे २३ पासून दत्त जयंती सोहळा",
+          "link": "https://kokansadlive.com/kokan/datt-jayanti-sohala-starts-from-23rd-in-pedhe-dattnagar-chopade-shitapwadi/37393",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37393_pic_20261220.1343.webp",
+          "date": "December 20, 2026"
+        },
+        {
+          "title": "सावर्डे विद्यालयात भव्य गणित प्रदर्शन उत्साहात संपन्न",
+          "link": "https://kokansadlive.com/kokan/mathematics-exhibition-govindrao-nikam-school-sawarde-chiplun/37392",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37392_pic_20261220.1339.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "Nardave Dam Project : नरडवे धरणाच्या घळभरणी कामाचा नितेश राणे, निलेश राणे यांच्या हस्ते शुभारंभ",
           "link": "https://kokansadlive.com/kokan/nardave-dam-work-begins-48-villages-to-benefit-sindhudurg/37391",
@@ -170,18 +182,6 @@
           "title": "देवगड महाविद्यालयात २३ व २४ डिसेंबरला ‘युथ फेस्टिव्हल २०२६’",
           "link": "https://kokansadlive.com/kokan/youth-festival-2026-held-devgad-college-on-december-23-and-24/37359",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37359_pic_20261219.1653.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "बांदेगाव-गिर्ये येथील श्री गणेश मंदिराचा ४८ वा वर्धापनदिन २५ व २६ डिसेंबरला",
-          "link": "https://kokansadlive.com/kokan/bandegaon-girye-shri-ganesh-mandir-48th-anniversary-december-25-26/37358",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37358_pic_20261219.1647.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "Medicinal Plant Farming in Dodamarg : पश्चिम घाटातील औषधी वनस्पतींच्या संवर्धनातून शेतकऱ्यांना रोजगाराची नवी संधी",
-          "link": "https://kokansadlive.com/kokan/medicinal-plant-farming-training-dodamarg-digambar-mokat/37354",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37354_pic_20261219.1516.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -391,12 +391,6 @@
           "date": "12:37"
         },
         {
-          "title": "Beef seized : गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
-          "link": "https://kokansadlive.com/crime/seven-booked-illegal-cow-slaughter-meat-sale-sawantwadi-2/37387",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37387_pic_20261220.1241.webp",
-          "date": "12:37"
-        },
-        {
           "title": "Guhagar Illegal Gun Case : गुहागरमध्ये विनापरवाना बंदूक अन् दोन जिवंत काडतुसे जप्त",
           "link": "https://kokansadlive.com/crime/guhagar-illegal-gun-case-three-booked-unlicensed-firearm/37365",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37365_pic_20261219.1747.webp",
@@ -442,6 +436,12 @@
           "title": "Sanju Parab Attack Case : ठरवून बनवलेली खोटी केस",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-sawantwadi-court-police-custody/37306",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37306_pic_20261218.1435.webp",
+          "date": "Dec 18"
+        },
+        {
+          "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात कोर्टात जोरदार युक्तिवाद",
+          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-sawantwadi-court/37305",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37305_pic_20261218.1412.webp",
           "date": "Dec 18"
         }
       ]
