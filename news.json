@@ -1,9 +1,15 @@
 {
-  "updated_at": "20 Dec 2026, 07:00 AM",
+  "updated_at": "20 Dec 2026, 07:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कोचरे येथील श्री गुरुदेव दत्त मंदिरात २२ ते २४ डिसेंबरदरम्यान दत्तजयंती उत्सव",
+          "link": "https://kokansadlive.com/kokan/dattajayanti-festival-held-at-shri-gurudev-datta-temple-kochare-december-22-to-24/37385",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37385_pic_20261220.1231.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "Elephant Omkar in Insuli : इन्सुलीत टाटा पंच कारसह बुलेटचे नुकसान",
           "link": "https://kokansadlive.com/kokan/elephant-omkar-damages-car-and-bullet-bike-in-insuli-sawantwadi/37384",
@@ -176,12 +182,6 @@
           "title": "प्रत्येक गावात महिला उद्योजक घडविणार : शिवानी सावंत",
           "link": "https://kokansadlive.com/kokan/pmfme-women-farmer-workshop-pilavali-chiplun-shivani-sawant/37350",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37350_pic_20261219.1342.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "चिपळूणमधील बायपास रस्ता की वाहनतळ?",
-          "link": "https://kokansadlive.com/kokan/chiplun-bypass-road-or-parking-lot/37349",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37349_pic_20261219.1314.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -385,6 +385,18 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Beef seized : गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
+          "link": "https://kokansadlive.com/crime/seven-booked-illegal-cow-slaughter-meat-sale-sawantwadi/37386",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37386_pic_20261220.1240.webp",
+          "date": "12:37"
+        },
+        {
+          "title": "Beef seized : गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
+          "link": "https://kokansadlive.com/crime/seven-booked-illegal-cow-slaughter-meat-sale-sawantwadi-2/37387",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37387_pic_20261220.1241.webp",
+          "date": "12:37"
+        },
+        {
           "title": "Guhagar Illegal Gun Case : गुहागरमध्ये विनापरवाना बंदूक अन् दोन जिवंत काडतुसे जप्त",
           "link": "https://kokansadlive.com/crime/guhagar-illegal-gun-case-three-booked-unlicensed-firearm/37365",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37365_pic_20261219.1747.webp",
@@ -430,18 +442,6 @@
           "title": "Sanju Parab Attack Case : ठरवून बनवलेली खोटी केस",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-sawantwadi-court-police-custody/37306",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37306_pic_20261218.1435.webp",
-          "date": "Dec 18"
-        },
-        {
-          "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात कोर्टात जोरदार युक्तिवाद",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-sawantwadi-court/37305",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37305_pic_20261218.1412.webp",
-          "date": "Dec 18"
-        },
-        {
-          "title": "Sanju Parab Attack Case : फरार तिन्ही संशयित पोलिसांच्या ताब्यात",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-police-custody/37297",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37297_pic_20261218.1039.webp",
           "date": "Dec 18"
         }
       ]
