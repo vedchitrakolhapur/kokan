@@ -1,9 +1,15 @@
 {
-  "updated_at": "20 Dec 2026, 01:00 PM",
+  "updated_at": "20 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "काडवली-काजवेवाडीत १५ ते २१ डिसेंबरदरम्यान अखंड हरिनाम सप्ताह सोहळा",
+          "link": "https://kokansadlive.com/kokan/kadvali-kajvewadi-uninterrupted-harinam-saptah-celebration-december-15-21/37405",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37405_pic_20261220.1840.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "१०० वर्षांपासून प्रलंबित २९ गावांचा आकारीपड जमिनींचा प्रश्न मार्गी लागणार",
           "link": "https://kokansadlive.com/kokan/aakaripad-land-issue-mangaon-valley-29-villages-kudal/37403",
@@ -176,12 +182,6 @@
           "title": "मराठा समाज देवगड तालुका यांच्यावतीने 2027 च्या दिनदर्शिकेचे अनावरण",
           "link": "https://kokansadlive.com/kokan/maratha-samaj-devgad-taluka-unveils-2027-calendar/37371",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37371_pic_20261219.1912.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "भटक्या कुत्र्यांच्या दहशतीने चिपळूणकरांचा संताप अनावर",
-          "link": "https://kokansadlive.com/kokan/chiplun-residents-anger-boils-over-due-to-the-menace-of-stray-dogs/37370",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37370_pic_20261219.1852.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "केंद्रीयस्तरीय क्रीडा स्पर्धेत विद्यामंदिर सोनाळी नं. १ शाळेचे घवघवीत यश",
+          "link": "https://kokansadlive.com/sports/vidyamandir-sonali-school-wins-championship-central-level-sports-competition-vaibhavwadi/37404",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37404_pic_20261220.1837.webp",
+          "date": "18:35"
+        },
+        {
           "title": "India U19 Women Asia Cup Final : बांगलादेशला धूळ चारत भारतीय महिला संघ १९ वर्षांखालील आशिया कपच्या अंतिम फेरीत",
           "link": "https://kokansadlive.com/sports/india-u19-women-reach-asia-cup-final-beat-bangladesh/37356",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37356_pic_20261219.1617.webp",
@@ -566,12 +572,6 @@
           "title": "9-Year-Old Manthan More : वय वर्षे ९, अंतर १७ किलोमीटर! चिपळूणच्या मंथन मोरेचा अरबी समुद्रात ऐतिहासिक पराक्रम",
           "link": "https://kokansadlive.com/sports/9-year-old-manthan-more-17-km-arabian-sea-swim/37136",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37136_pic_20261214.1607.webp",
-          "date": "Dec 14"
-        },
-        {
-          "title": "Shambhu Ratna badminton tournament Ratnagiri : ‘शंभु रत्न’ बॅडमिंटन स्पर्धेत छत्रपती संभाजीनगर संघ विजेता",
-          "link": "https://kokansadlive.com/sports/chhatrapati-sambhajinagar-team-emerges-winner-at-shambhu-ratna-badminton-tournament/37120",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37120_pic_20261214.1321.webp",
           "date": "Dec 14"
         }
       ]
@@ -644,6 +644,30 @@
   ],
   "youtube": [
     {
+      "title": "देवगडमध्ये थ्रिप्स औषधाच्या साठेबाजीचा आरोप",
+      "link": "https://www.youtube.com/watch?v=6VZhE7sx5N0",
+      "image": "https://i.ytimg.com/vi/6VZhE7sx5N0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "साखळी रवींद्र भवनात चित्रकलेचा सुंदर कलाविष्कार",
+      "link": "https://www.youtube.com/watch?v=ZmV1YDa29d4",
+      "image": "https://i.ytimg.com/vi/ZmV1YDa29d4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "नरडवे धरणाच्या घळभरणीला आजपासून सुरुवात",
+      "link": "https://www.youtube.com/watch?v=uVqmDSxPIfw",
+      "image": "https://i.ytimg.com/vi/uVqmDSxPIfw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "खासगी क्षेत्रातही उत्कृष्ट वेतनाच्या संधी",
+      "link": "https://www.youtube.com/watch?v=BRgIVfB5kTA",
+      "image": "https://i.ytimg.com/vi/BRgIVfB5kTA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "भारतीय संस्कृती जतनासाठी युवती शक्ती संवाद",
       "link": "https://www.youtube.com/watch?v=YDw9xwvWul8",
       "image": "https://i.ytimg.com/vi/YDw9xwvWul8/hqdefault.jpg",
@@ -707,30 +731,6 @@
       "title": "हळवल फाट्यावर कंटेनर पलटी होऊन भीषण अपघात | एक गंभीर जखमी | ACCIDENT",
       "link": "https://www.youtube.com/watch?v=-XbVmRhcbts",
       "image": "https://i.ytimg.com/vi/-XbVmRhcbts/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोव्याच्या मुक्तिदिनाचा मान पत्रादेवीला मिळणार का ?|मुक्तिसंग्रामाचा साक्षीदार न्यायाच्या प्रतीक्षेत",
-      "link": "https://www.youtube.com/watch?v=tJ8Nbb_xCzs",
-      "image": "https://i.ytimg.com/vi/tJ8Nbb_xCzs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खांबाळेत रंगणार हरिनाम सप्ताह - भजन महोत्सव | नामवंत भजनी बुवांची उपस्थिती",
-      "link": "https://www.youtube.com/watch?v=yi5-iCOuZQs",
-      "image": "https://i.ytimg.com/vi/yi5-iCOuZQs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "'ओंकार'ने पुन्हा केली गाडीची तोडफोड | वन विभागाच्या पथकाला धरलं धारेवर | Onkar Hatti",
-      "link": "https://www.youtube.com/watch?v=F-WTRifzCgc",
-      "image": "https://i.ytimg.com/vi/F-WTRifzCgc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पिंगुळी रस्त्यावर कचऱ्याचे ढिगारे | अस्वच्छतेमुळे पर्यटकांसह ग्रामस्थ त्रस्त Uncleanliness",
-      "link": "https://www.youtube.com/watch?v=szM6htxjIz8",
-      "image": "https://i.ytimg.com/vi/szM6htxjIz8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
