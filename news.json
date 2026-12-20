@@ -1,9 +1,15 @@
 {
-  "updated_at": "20 Dec 2026, 02:00 PM",
+  "updated_at": "20 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "बांधकरवाडी येथील श्री दत्तमंदिरात २३ डिसेंबरला श्री दत्तजयंती उत्सवाचे आयोजन",
+          "link": "https://kokansadlive.com/kokan/bandhkara-wada-shri-datt-mandir-23-december-shri-dattajayanti-utsav-aayojan/37410",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37410_pic_20261220.1942.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "सावर्डे विद्यालयात विज्ञान प्रदर्शन उत्साहात संपन्न",
           "link": "https://kokansadlive.com/kokan/sawarde-govindrao-nikam-school-two-day-science-exhibition-62-science-models-2026/37407",
@@ -176,12 +182,6 @@
           "title": "सिंधुदुर्गवासियांनी जनगणनेत डिजिटल साक्षरतेची अचूक नोंद घ्या",
           "link": "https://kokansadlive.com/kokan/sindhudurg-digital-literacy-census-awareness-collector-trupti-dhodmise/37375",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37375_pic_20261219.2009.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "वाघोटण येथे पोलीस पाटील दिन उत्साहात साजरा",
-          "link": "https://kokansadlive.com/kokan/police-patil-day-celebrated-with-enthusiasm-at-waghotan/37374",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37374_pic_20261219.2002.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात तीन कार व मोबाईल जप्त",
+          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-police-seize-three-cars-mobile-sawantwadi/37408",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37408_pic_20261220.1933.webp",
+          "date": "19:28"
+        },
+        {
           "title": "Beef seized : गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
           "link": "https://kokansadlive.com/crime/seven-booked-illegal-cow-slaughter-meat-sale-sawantwadi/37386",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37386_pic_20261220.1240.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack Case : ठरवून बनवलेली खोटी केस",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-sawantwadi-court-police-custody/37306",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37306_pic_20261218.1435.webp",
-          "date": "Dec 18"
-        },
-        {
-          "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात कोर्टात जोरदार युक्तिवाद",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-sawantwadi-court/37305",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37305_pic_20261218.1412.webp",
           "date": "Dec 18"
         }
       ]
