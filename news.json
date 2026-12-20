@@ -1,5 +1,5 @@
 {
-  "updated_at": "20 Dec 2026, 08:30 AM",
+  "updated_at": "20 Dec 2026, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "गोवा मुक्तिदिनानिमित्त अरविंद केजरीवाल आझाद मैदानावर",
+      "link": "https://www.youtube.com/watch?v=lRBlwE35dzg",
+      "image": "https://i.ytimg.com/vi/lRBlwE35dzg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "भारतीय संस्कृती जतनासाठी युवती शक्ती संवाद",
+      "link": "https://www.youtube.com/watch?v=cEzGt9Nci6M",
+      "image": "https://i.ytimg.com/vi/cEzGt9Nci6M/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "इन्सुलीत ओंकार हत्तीचा धुमाकूळ सुरूच",
       "link": "https://www.youtube.com/watch?v=yvtZzCUqfPM",
       "image": "https://i.ytimg.com/vi/yvtZzCUqfPM/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "आधुनिक फेरी बोट सिंधुदुर्गात दाखल | मालवण - तारकर्लीतील वाहतूक कोंडीवर जलवाहतुकीचा पर्याय Ferry boat",
       "link": "https://www.youtube.com/watch?v=PQ5HX82kusk",
       "image": "https://i.ytimg.com/vi/PQ5HX82kusk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पेडणे उपजिल्हाधिकारी कार्यालयात गोवा मुक्तिदिन उत्साहात | Goa Liberation Day",
-      "link": "https://www.youtube.com/watch?v=emFSqw7ae6c",
-      "image": "https://i.ytimg.com/vi/emFSqw7ae6c/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "माजी उपमुख्यमंत्री बाबू आजगांवकर यांनी घेतले श्री ब्राह्मणी देवीचे दर्शन | Babu Azgaonkar",
-      "link": "https://www.youtube.com/watch?v=09yvqURNfCM",
-      "image": "https://i.ytimg.com/vi/09yvqURNfCM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
