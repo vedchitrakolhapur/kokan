@@ -1,9 +1,15 @@
 {
-  "updated_at": "20 Dec 2026, 07:30 AM",
+  "updated_at": "20 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कोकणातील संस्कृती आणि कला आंतरराष्ट्रीय स्तरावर पोहोचविण्याचा ध्यास : अच्युत सावंत भोसले",
+          "link": "https://kokansadlive.com/kokan/yashwantrao-bhonsale-international-school-annual-gathering-sawantwadi/37390",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37390_pic_20261220.1303.webp",
+          "date": "December 20, 2026"
+        },
         {
           "title": "२१ ते २३ डिसेंबरदरम्यान श्री दत्त जन्मोत्सव सोहळा",
           "link": "https://kokansadlive.com/kokan/21-to-23-december-shri-datt-janmotsav-celebration/37389",
@@ -176,12 +182,6 @@
           "title": "Tarkarli Korjai Ferry Service : दोन तासांचा प्रवास होणार अवघ्या १० मिनिटांत",
           "link": "https://kokansadlive.com/kokan/tarkarli-korjai-ferry-service-malvan-vengurla/37353",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37353_pic_20261219.1359.webp",
-          "date": "December 19, 2026"
-        },
-        {
-          "title": "राजापूर नगरपरिषदेच्या १५० व्या वर्धापनदिनानिमित्त आधार सेवा शिबिराचा शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/rajapur-municipal-council-150th-anniversary-aadhaar-service-camp-inauguration/37352",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37352_pic_20261219.1348.webp",
           "date": "December 19, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
+      "link": "https://www.youtube.com/watch?v=J_BrjZKxrCI",
+      "image": "https://i.ytimg.com/vi/J_BrjZKxrCI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "जल्लोष ऐतिहासिक विजयाचा ,सोहळा कणकवलीचा",
+      "link": "https://www.youtube.com/watch?v=hz8xAQGF-do",
+      "image": "https://i.ytimg.com/vi/hz8xAQGF-do/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 20. 12. 2026 | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=INWPKHNL9u0",
       "image": "https://i.ytimg.com/vi/INWPKHNL9u0/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "कृषीचा कर्मचारी बनला ठेकेदार: देवानंद पालांडे",
       "link": "https://www.youtube.com/watch?v=4AD6SeByUrU",
       "image": "https://i.ytimg.com/vi/4AD6SeByUrU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "राष्ट्रीय महामार्ग प्राधिकरणाच्या ठेकेदाराचा मनमानीपणा",
-      "link": "https://www.youtube.com/watch?v=Xk_6z3jfTRo",
-      "image": "https://i.ytimg.com/vi/Xk_6z3jfTRo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विनोद राऊळसह २२ जणांना ५ दिवसांची पोलीस कोठडी",
-      "link": "https://www.youtube.com/watch?v=OONyMV8kzVw",
-      "image": "https://i.ytimg.com/vi/OONyMV8kzVw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
