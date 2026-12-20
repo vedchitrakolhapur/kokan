@@ -1,5 +1,5 @@
 {
-  "updated_at": "20 Dec 2026, 03:30 PM",
+  "updated_at": "20 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "२६ जानेवारी पर्यंत शेतकऱ्यांच्या नावावर जमिनी",
+      "link": "https://www.youtube.com/watch?v=VkKm78SJehM",
+      "image": "https://i.ytimg.com/vi/VkKm78SJehM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "देवगडमध्ये थ्रिप्स औषधाच्या साठेबाजीचा आरोप",
       "link": "https://www.youtube.com/watch?v=6VZhE7sx5N0",
       "image": "https://i.ytimg.com/vi/6VZhE7sx5N0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "महिलांसारखा पुरुषांमध्येही होतो मॅनोपोज ? | हार्मोन्सचं असंतुलन शरीरात करते गडबड |Hormonal imbalance",
       "link": "https://www.youtube.com/watch?v=igmWvpQqN_4",
       "image": "https://i.ytimg.com/vi/igmWvpQqN_4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "हळवल फाट्यावर कंटेनर पलटी होऊन भीषण अपघात | एक गंभीर जखमी | ACCIDENT",
-      "link": "https://www.youtube.com/watch?v=-XbVmRhcbts",
-      "image": "https://i.ytimg.com/vi/-XbVmRhcbts/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
