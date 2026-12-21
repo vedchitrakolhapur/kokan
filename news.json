@@ -1,9 +1,21 @@
 {
-  "updated_at": "21 Dec 2026, 08:00 AM",
+  "updated_at": "21 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Namo Garden Dodamarg : नमो उद्यानामुळे दोडामार्गच्या पर्यटनाला नवी ओळख मिळणार : पालकमंत्री नितेश राणे",
+          "link": "https://kokansadlive.com/kokan/nitesh-rane-inaugurates-namo-garden-dodamarg-sindhudurg/37425",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37425_pic_20261221.1340.webp",
+          "date": "December 21, 2026"
+        },
+        {
+          "title": "Kankavli News : २०० कोटींच्या घोषणेवरून संदेश पारकरांना समीर नलावडेंचे खुले आव्हान",
+          "link": "https://kokansadlive.com/kokan/kankavli-news-sameer-nalawade-s-open-challenge-to-sandesh-parkar-over-200-crore-announcement/37424",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37424_pic_20261221.1336.webp",
+          "date": "December 21, 2026"
+        },
         {
           "title": "देवगडमध्ये बनावट थ्रिप्सनाशक व बुरशीनाशकांच्या विक्रीचा संशय",
           "link": "https://kokansadlive.com/kokan/suspicion-of-the-sale-of-spurious-thrips-control-agents-and-fungicides-in-devgad/37423",
@@ -170,18 +182,6 @@
           "title": "कोकणातील संस्कृती आणि कला आंतरराष्ट्रीय स्तरावर पोहोचविण्याचा ध्यास : अच्युत सावंत भोसले",
           "link": "https://kokansadlive.com/kokan/yashwantrao-bhonsale-international-school-annual-gathering-sawantwadi/37390",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37390_pic_20261220.1303.webp",
-          "date": "December 20, 2026"
-        },
-        {
-          "title": "२१ ते २३ डिसेंबरदरम्यान श्री दत्त जन्मोत्सव सोहळा",
-          "link": "https://kokansadlive.com/kokan/21-to-23-december-shri-datt-janmotsav-celebration/37389",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37389_pic_20261220.1256.webp",
-          "date": "December 20, 2026"
-        },
-        {
-          "title": "Sanju Parab : संजू परब यांना रुग्णालयातून डिस्चार्ज",
-          "link": "https://kokansadlive.com/kokan/shiv-sena-leader-sanju-parab-discharged-sawantwadi-hospital/37388",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37388_pic_20261220.1633.webp",
           "date": "December 20, 2026"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "भ्रष्टाचार मुक्त कणकवली म्हणणारे सत्ताधारी भ्रष्टाचारी",
+      "link": "https://www.youtube.com/watch?v=L8IzwSxmQTI",
+      "image": "https://i.ytimg.com/vi/L8IzwSxmQTI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कणकवलीकरांसाठी ठरला अविस्मरणीय आनंदाचा सोहळा",
+      "link": "https://www.youtube.com/watch?v=BScx_1YSQ4A",
+      "image": "https://i.ytimg.com/vi/BScx_1YSQ4A/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "आंगणेवाडी भराडी मातेच्या जत्रोत्सवाची तारीख ठरली",
+      "link": "https://www.youtube.com/watch?v=ZKPxt0WVoDQ",
+      "image": "https://i.ytimg.com/vi/ZKPxt0WVoDQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गची किनारपट्टी जलमार्गाने जोडणार :  मंत्री नितेश राणे",
       "link": "https://www.youtube.com/watch?v=hiXYmmrqM18",
       "image": "https://i.ytimg.com/vi/hiXYmmrqM18/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "गोवा मुक्तिदिनानिमित्त अरविंद केजरीवाल आझाद मैदानावर",
       "link": "https://www.youtube.com/watch?v=lRBlwE35dzg",
       "image": "https://i.ytimg.com/vi/lRBlwE35dzg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जल्लोष ऐतिहासिक विजयाचा ,सोहळा कणकवलीचा",
-      "link": "https://www.youtube.com/watch?v=hz8xAQGF-do",
-      "image": "https://i.ytimg.com/vi/hz8xAQGF-do/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 20. 12. 2026 | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=INWPKHNL9u0",
-      "image": "https://i.ytimg.com/vi/INWPKHNL9u0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "थेट कार्यवाही | कोकणसाद LIVE चा मोठा IMPACT | स्मशानभूमी प्रश्नावर पालकमंत्र्यांनी घेतली दखल",
-      "link": "https://www.youtube.com/watch?v=M0mVWJyAhbs",
-      "image": "https://i.ytimg.com/vi/M0mVWJyAhbs/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
