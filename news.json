@@ -1,5 +1,5 @@
 {
-  "updated_at": "21 Dec 2026, 01:15 PM",
+  "updated_at": "21 Dec 2026, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Sakshi Gawandi Bronze Medal : पेडण्याच्या साक्षी गवंडीची राष्ट्रीय वेटलिफ्टिंग स्पर्धेत कांस्यपदकाला गवसणी",
+          "link": "https://kokansadlive.com/sports/pernem-sakshi-gawandi-bronze-medal-khelo-india-2026-weightlifting/37455",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37455_pic_20261221.1855.webp",
+          "date": "18:52"
+        },
+        {
           "title": "ज्येष्ठ गिर्यारोहक राजेश नेने करणार किलिमांजारोवर स्वारी",
           "link": "https://kokansadlive.com/sports/ratnagiri-mountaineer-rajesh-nene-mount-kilimanjaro-expedition-2027/37448",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37448_pic_20261221.1812.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/palak-kokate-national-sub-junior-netball-championship-silver-medal/37225",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37225_pic_20261216.1617.webp",
           "date": "Dec 16"
-        },
-        {
-          "title": "Devgad Coastal Cyclothon 2027 : देवगडमध्ये २४ जानेवारीला भव्य कोस्टल सायक्लोथॉन",
-          "link": "https://kokansadlive.com/sports/devgad-coastal-cyclothon-2027-sindhudurg-cycling-event/37179",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37179_pic_20261215.1144.webp",
-          "date": "Dec 15"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "कुडाळ एमआयडीसीच्या अधिकाऱ्यांना घेराव",
+      "link": "https://www.youtube.com/watch?v=RBz34vdEx3k",
+      "image": "https://i.ytimg.com/vi/RBz34vdEx3k/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "आकारीपड जमिनीच्या मुद्द्यावरून धनगर समाज चिंतेत",
       "link": "https://www.youtube.com/watch?v=xVxwQOmNOZg",
@@ -725,12 +731,6 @@
       "title": "नरडवे धरणाच्या घळभरणीला आजपासून सुरुवात",
       "link": "https://www.youtube.com/watch?v=uVqmDSxPIfw",
       "image": "https://i.ytimg.com/vi/uVqmDSxPIfw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खासगी क्षेत्रातही उत्कृष्ट वेतनाच्या संधी",
-      "link": "https://www.youtube.com/watch?v=BRgIVfB5kTA",
-      "image": "https://i.ytimg.com/vi/BRgIVfB5kTA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
