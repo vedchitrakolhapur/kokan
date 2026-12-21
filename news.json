@@ -1,9 +1,15 @@
 {
-  "updated_at": "21 Dec 2026, 11:45 AM",
+  "updated_at": "21 Dec 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kudal Talathi Strike : कुडाळ तहसील कार्यालयासमोर तलाठी-मंडळ अधिकाऱ्यांचे एक दिवसीय धरणे आंदोलन",
+          "link": "https://kokansadlive.com/kokan/kudal-talathi-strike-revenue-employees-protest-demands/37442",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37442_pic_20261221.1724.webp",
+          "date": "December 21, 2026"
+        },
         {
           "title": "Sawantwadi Marathi Literary Meet : सावंतवाडीत 3 जानेवारीला रंगणार नांदी संमेलन",
           "link": "https://kokansadlive.com/kokan/sawantwadi-marathi-literary-meet-nandi-sammelan-on-january-3/37440",
@@ -176,12 +182,6 @@
           "title": "सावर्डे विद्यालयात विज्ञान प्रदर्शन उत्साहात संपन्न",
           "link": "https://kokansadlive.com/kokan/sawarde-govindrao-nikam-school-two-day-science-exhibition-62-science-models-2026/37407",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37407_pic_20261220.1850.webp",
-          "date": "December 20, 2026"
-        },
-        {
-          "title": "ॲड. तु. ल. डफळे खऱ्या अर्थाने शिक्षणाचे कर्मयोगी",
-          "link": "https://kokansadlive.com/kokan/sunil-tatkare-praises-adv-t-l-daphale-knowledge-messenger-book-launch-khed-kunbi-education-society/37406",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37406_pic_20261220.1845.webp",
           "date": "December 20, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गातील सफाई कर्मचाऱ्यांना आता दरमहा ४०० रुपये घाणभत्ता",
+      "link": "https://www.youtube.com/watch?v=dXDA3f1GXYg",
+      "image": "https://i.ytimg.com/vi/dXDA3f1GXYg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "शिवसैनिक असता तर माझ्यावर हल्ला केला नसता : संजू परब",
       "link": "https://www.youtube.com/watch?v=6C_XSIEPCIA",
       "image": "https://i.ytimg.com/vi/6C_XSIEPCIA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "रेल्वेचा डबा रुळावरून घसरला",
       "link": "https://www.youtube.com/watch?v=PPnZT9UKhB8",
       "image": "https://i.ytimg.com/vi/PPnZT9UKhB8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "अधिक उपचारासाठी जाणार गोव्यातील खासगी रुग्णालयात",
-      "link": "https://www.youtube.com/watch?v=4UzMWWCuttw",
-      "image": "https://i.ytimg.com/vi/4UzMWWCuttw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
