@@ -1,9 +1,15 @@
 {
-  "updated_at": "21 Dec 2026, 02:30 PM",
+  "updated_at": "21 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्गात डॉक्टरांसाठी QR कोड बंधनकारक; एका स्कॅनमध्ये कळणार डॉक्टरांची संपूर्ण माहिती",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-doctors-qr-code-verification-know-your-doctor-initiative/37465",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37465_pic_20261221.2012.webp",
+          "date": "December 21, 2026"
+        },
         {
           "title": "सफाई कर्मचाऱ्यांच्या आरोग्य सुरक्षेसाठी गावडे मेडिकल व कणकवली मेडिकलचा पुढाकार",
           "link": "https://kokansadlive.com/kokan/kankavli-medical-stores-first-aid-kits-sanitation-workers/37462",
@@ -176,12 +182,6 @@
           "title": "हडपीड येथे दत्तजयंती उत्सवानिमित्त २३ डिसेंबरला रक्तदान शिबिर",
           "link": "https://kokansadlive.com/kokan/hadpid-dattajayanti-utsav-23-december-blood-donation-camp/37429",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37429_pic_20261221.1532.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "अक्कलकोटमध्ये श्री वटवृक्ष स्वामी महाराज मंदिरात दत्तजयंती उत्सवाची भक्तिमय पर्वणी",
-          "link": "https://kokansadlive.com/kokan/akkalkot-shri-vatavruksha-swami-maharaj-mandir-dattajayanti-utsv-bhaktimay-parvani/37428",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37428_pic_20261221.1529.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Ratnagiri Crime News : आंतरराज्य टोळीचा म्होरक्या रत्नागिरी ग्रामीण पोलिसांच्या जाळ्यात",
+          "link": "https://kokansadlive.com/crime/ratnagiri-police-arrest-interstate-theft-gang-suspect-alore-shirgaon/37464",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37464_pic_20261221.2002.webp",
+          "date": "19:59"
+        },
+        {
           "title": "Sanju Parab Attack Case : पोलीस कोठडीतील २२ संशयितांना मंगळवारी न्यायालयात हजर करणार",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-court-sawantwadi/37463",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37463_pic_20261221.1956.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणातील 22 संशयितांना ५ दिवसांची पोलीस कोठडी",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-5-day-police-custody/37317",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37317_pic_20261218.1640.webp",
-          "date": "Dec 18"
-        },
-        {
-          "title": "Sanju Parab Attack Case : बचाव पक्षाचा न्यायालयीन कोठडीसाठी आग्रह, सरकारी पक्षाचा विरोध",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-police-vs-judicial-custody/37308",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37308_pic_20261218.1509.webp",
           "date": "Dec 18"
         }
       ]
