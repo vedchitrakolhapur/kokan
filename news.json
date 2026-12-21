@@ -1,9 +1,15 @@
 {
-  "updated_at": "21 Dec 2026, 02:15 PM",
+  "updated_at": "21 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सफाई कर्मचाऱ्यांच्या आरोग्य सुरक्षेसाठी गावडे मेडिकल व कणकवली मेडिकलचा पुढाकार",
+          "link": "https://kokansadlive.com/kokan/kankavli-medical-stores-first-aid-kits-sanitation-workers/37462",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37462_pic_20261221.1947.webp",
+          "date": "December 21, 2026"
+        },
         {
           "title": "Bee Attack at Manohargad Fort : शिरशिंगेच्या मनोहरगडावर मधमाशांचा पर्यटकांवर हल्ला",
           "link": "https://kokansadlive.com/kokan/bee-attack-manohargad-fort-shirshinge-three-trekkers-injured/37461",
@@ -176,12 +182,6 @@
           "title": "अक्कलकोटमध्ये श्री वटवृक्ष स्वामी महाराज मंदिरात दत्तजयंती उत्सवाची भक्तिमय पर्वणी",
           "link": "https://kokansadlive.com/kokan/akkalkot-shri-vatavruksha-swami-maharaj-mandir-dattajayanti-utsv-bhaktimay-parvani/37428",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37428_pic_20261221.1529.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Sanju Parab Attack : चाकू हल्लेखोर आम्हाला ठार मारण्यासाठी आणला",
-          "link": "https://kokansadlive.com/kokan/sanju-parab-sawantwadi-attack-case-police-action-mandar-gawade/37427",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37427_pic_20261221.1447.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Attack Case : पोलीस कोठडीतील २२ संशयितांना मंगळवारी न्यायालयात हजर करणार",
+          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-court-sawantwadi/37463",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37463_pic_20261221.1956.webp",
+          "date": "19:49"
+        },
+        {
           "title": "Vengurla Illegal Fishing : वेंगुर्ला-मोचेमाड समुद्रात कर्नाटकच्या दोन हायस्पीड मलपे ट्रॉलर्स जप्त",
           "link": "https://kokansadlive.com/crime/vengurla-illegal-fishing-karnataka-trawlers-seized-sindhudurg/37437",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37437_pic_20261221.1634.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack Case : बचाव पक्षाचा न्यायालयीन कोठडीसाठी आग्रह, सरकारी पक्षाचा विरोध",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-police-vs-judicial-custody/37308",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37308_pic_20261218.1509.webp",
-          "date": "Dec 18"
-        },
-        {
-          "title": "Sanju Parab Attack Case : फिर्याद देताना रविंद्र चव्हाणांच्या नावाचा चार ते पाच वेळा उल्लेख का ?",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-anil-nirwadekar-court-argument/37307",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37307_pic_20261218.1457.webp",
           "date": "Dec 18"
         }
       ]
