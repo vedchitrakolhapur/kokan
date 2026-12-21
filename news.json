@@ -1,9 +1,15 @@
 {
-  "updated_at": "21 Dec 2026, 01:00 PM",
+  "updated_at": "21 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Khambale Bhajan Mahotsav : गावची एकजूट आणि भजन परंपरा कौतुकास्पद : पोलीस निरीक्षक मनोज सोनवलकर",
+          "link": "https://kokansadlive.com/kokan/khambale-vaibhavwadi-shri-devi-adishti-harinam-saptah-bhajan-mahotsav/37453",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37453_pic_20261221.1834.webp",
+          "date": "December 21, 2026"
+        },
         {
           "title": "सावंतवाडीत २५ डिसेंबर रोजी ज्ञानदीप पुरस्कार वितरण सोहळा",
           "link": "https://kokansadlive.com/kokan/dnyandeep-award-distribution-ceremony-to-be-held-in-sawantwadi-on-december-25/37452",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/food-festival-held-at-dr-vilasrao-desai-college/37421",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37421_pic_20261221.1302.webp",
           "date": "December 21, 2026"
-        },
-        {
-          "title": "Devgad Tourism Development : रोजगारासाठी देवगडच्या तरुणांना गाव सोडावे लागणार नाही : नितेश राणे",
-          "link": "https://kokansadlive.com/kokan/devgad-mithmumbari-kayaking-project-nitesh-rane-tourism/37420",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37420_pic_20261221.1248.webp",
-          "date": "December 21, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa AI Skills Training Programme : एआय ज्ञान आणि प्रशिक्षण काळाची गरज",
+          "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-ai-skills-training-employment-opportunities/37454",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37454_pic_20261221.1845.webp",
+          "date": "18:39"
+        },
+        {
           "title": "Samir Mandrekar : माजी आमदार दयानंद मांद्रेकर यांच्यानंतर पुत्र समीर मांद्रेकर यांचाही पक्षाला रामराम",
           "link": "https://kokansadlive.com/national-international/samir-mandrekar-resigns-bjp-dayanand-mandrekar-goa-politics/37441",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37441_pic_20261221.1711.webp",
@@ -306,12 +312,6 @@
           "title": "Goa BJP Election : विकासाचा अजेंडा मांडत काँग्रेस-आपवर सिद्धार्थ कुंकळयेकरांचा जोरदार हल्लाबोल",
           "link": "https://kokansadlive.com/national-international/goa-bjp-election-strategy-rajeev-chandrasekhar-development-agenda/37232",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37232_pic_20261216.1759.webp",
-          "date": "Dec 16"
-        },
-        {
-          "title": "Goa Assembly Elections : गोवा विधानसभा निवडणुकीसाठी भाजपने फुंकले रणशिंग",
-          "link": "https://kokansadlive.com/national-international/goa-assembly-election-preparations-bawankule-bjp-meeting/37231",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37231_pic_20261216.1739.webp",
           "date": "Dec 16"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "आकारीपड जमिनीच्या मुद्द्यावरून धनगर समाज चिंतेत",
+      "link": "https://www.youtube.com/watch?v=xVxwQOmNOZg",
+      "image": "https://i.ytimg.com/vi/xVxwQOmNOZg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सभापती निवडीसाठी उद्या न.प.त विशेष सभा",
+      "link": "https://www.youtube.com/watch?v=7CiHWQJ1e_A",
+      "image": "https://i.ytimg.com/vi/7CiHWQJ1e_A/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नगराध्यक्षांनी मांडला कामाचा लेखाजोखा",
       "link": "https://www.youtube.com/watch?v=FPsjPmJlOxg",
       "image": "https://i.ytimg.com/vi/FPsjPmJlOxg/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "खासगी क्षेत्रातही उत्कृष्ट वेतनाच्या संधी",
       "link": "https://www.youtube.com/watch?v=BRgIVfB5kTA",
       "image": "https://i.ytimg.com/vi/BRgIVfB5kTA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भारतीय संस्कृती जतनासाठी युवती शक्ती संवाद",
-      "link": "https://www.youtube.com/watch?v=YDw9xwvWul8",
-      "image": "https://i.ytimg.com/vi/YDw9xwvWul8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
-      "link": "https://www.youtube.com/watch?v=dK_WCiRBlew",
-      "image": "https://i.ytimg.com/vi/dK_WCiRBlew/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
