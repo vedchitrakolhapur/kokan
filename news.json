@@ -1,9 +1,27 @@
 {
-  "updated_at": "21 Dec 2026, 01:30 PM",
+  "updated_at": "21 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "१३ प्रलंबित मागण्यांसाठी कणकवलीत तलाठ्यांचे धरणे आंदोलन",
+          "link": "https://kokansadlive.com/kokan/kankavli-talathi-circle-officers-protest-pending-demands/37458",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37458_pic_20261221.1911.webp",
+          "date": "December 21, 2026"
+        },
+        {
+          "title": "सावंतवाडी  तहसील कार्यालयाच्या आवारात तलाठ्यांचे धरणे आंदोलन",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-talathi-circle-officers-protest-pending-demands/37457",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37457_pic_20261221.1905.webp",
+          "date": "December 21, 2026"
+        },
+        {
+          "title": "Devgad Talathi Protest : प्रलंबित मागण्यांसाठी देवगडमध्ये तलाठी संघाचे धरणे आंदोलन",
+          "link": "https://kokansadlive.com/kokan/devgad-talathi-circle-officers-protest-pending-demands/37456",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37456_pic_20261221.1901.webp",
+          "date": "December 21, 2026"
+        },
         {
           "title": "Khambale Bhajan Mahotsav : गावची एकजूट आणि भजन परंपरा कौतुकास्पद : पोलीस निरीक्षक मनोज सोनवलकर",
           "link": "https://kokansadlive.com/kokan/khambale-vaibhavwadi-shri-devi-adishti-harinam-saptah-bhajan-mahotsav/37453",
@@ -164,24 +182,6 @@
           "title": "Kankavli News : २०० कोटींच्या घोषणेवरून संदेश पारकरांना समीर नलावडेंचे खुले आव्हान",
           "link": "https://kokansadlive.com/kokan/kankavli-news-sameer-nalawade-s-open-challenge-to-sandesh-parkar-over-200-crore-announcement/37424",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37424_pic_20261221.1336.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "देवगडमध्ये बनावट थ्रिप्सनाशक व बुरशीनाशकांच्या विक्रीचा संशय",
-          "link": "https://kokansadlive.com/kokan/suspicion-of-the-sale-of-spurious-thrips-control-agents-and-fungicides-in-devgad/37423",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37423_pic_20261221.1315.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "आधुनिक तंत्रज्ञान प्रत्येक गावापर्यंत पोहोचवण्याचा पालकमंत्र्यांचा ध्यास : मिलिंद साटम",
-          "link": "https://kokansadlive.com/kokan/bhoomi-poojan-of-new-bsnl-towers-in-shirgaon-nimatwadi-and-torsole/37422",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37422_pic_20261221.1309.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "डॉ. विलासराव देसाई महाविद्यालयात रंगला खाद्य महोत्सव",
-          "link": "https://kokansadlive.com/kokan/food-festival-held-at-dr-vilasrao-desai-college/37421",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37421_pic_20261221.1302.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "खांबाळेत श्री देवी आदिष्टीचा जत्रोत्सव उत्साहात",
+      "link": "https://www.youtube.com/watch?v=z8uTCzb59iY",
+      "image": "https://i.ytimg.com/vi/z8uTCzb59iY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कुडाळ एमआयडीसीच्या अधिकाऱ्यांना घेराव",
       "link": "https://www.youtube.com/watch?v=RBz34vdEx3k",
       "image": "https://i.ytimg.com/vi/RBz34vdEx3k/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "साखळी रवींद्र भवनात चित्रकलेचा सुंदर कलाविष्कार",
       "link": "https://www.youtube.com/watch?v=ZmV1YDa29d4",
       "image": "https://i.ytimg.com/vi/ZmV1YDa29d4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नरडवे धरणाच्या घळभरणीला आजपासून सुरुवात",
-      "link": "https://www.youtube.com/watch?v=uVqmDSxPIfw",
-      "image": "https://i.ytimg.com/vi/uVqmDSxPIfw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
