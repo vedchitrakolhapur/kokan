@@ -1,9 +1,21 @@
 {
-  "updated_at": "21 Dec 2026, 02:00 PM",
+  "updated_at": "21 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Bee Attack at Manohargad Fort : शिरशिंगेच्या मनोहरगडावर मधमाशांचा पर्यटकांवर हल्ला",
+          "link": "https://kokansadlive.com/kokan/bee-attack-manohargad-fort-shirshinge-three-trekkers-injured/37461",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37461_pic_20261221.1937.webp",
+          "date": "December 21, 2026"
+        },
+        {
+          "title": "सप्तरंग महोत्सवात विद्यार्थ्यांच्या कवितांनी रंगविली काव्य मैफल",
+          "link": "https://kokansadlive.com/kokan/students-poems-enliven-the-poetry-session-at-the-saptarang-festival/37460",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37460_pic_20261221.1932.webp",
+          "date": "December 21, 2026"
+        },
         {
           "title": "भोसले इंटरनॅशनल व सैनिक स्कूलच्या स्नेहसंमेलनात मराठी संस्कृती आणि राष्ट्रभक्तीचा जागर",
           "link": "https://kokansadlive.com/kokan/sawantwadi-yashwantrao-bhonsale-school-annual-gathering-cultural-program/37459",
@@ -170,18 +182,6 @@
           "title": "Sanju Parab Attack : चाकू हल्लेखोर आम्हाला ठार मारण्यासाठी आणला",
           "link": "https://kokansadlive.com/kokan/sanju-parab-sawantwadi-attack-case-police-action-mandar-gawade/37427",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37427_pic_20261221.1447.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "नगराध्यक्षांनी मांडला १ वर्षांचा लेखाजोखा",
-          "link": "https://kokansadlive.com/kokan/nagaradhyakshani-mandla-1-varshancha-lekhajokha/37426",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37426_pic_20261221.1441.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Namo Garden Dodamarg : नमो उद्यानामुळे दोडामार्गच्या पर्यटनाला नवी ओळख मिळणार : पालकमंत्री नितेश राणे",
-          "link": "https://kokansadlive.com/kokan/nitesh-rane-inaugurates-namo-garden-dodamarg-sindhudurg/37425",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37425_pic_20261221.1340.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "भविष्यात एआय ज्ञानच आपले अस्तित्व राखणार",
+      "link": "https://www.youtube.com/watch?v=02Z9tS9IX84",
+      "image": "https://i.ytimg.com/vi/02Z9tS9IX84/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "खांबाळेत श्री देवी आदिष्टीचा जत्रोत्सव उत्साहात",
       "link": "https://www.youtube.com/watch?v=z8uTCzb59iY",
       "image": "https://i.ytimg.com/vi/z8uTCzb59iY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "देवगडमध्ये थ्रिप्स औषधाच्या साठेबाजीचा आरोप",
       "link": "https://www.youtube.com/watch?v=6VZhE7sx5N0",
       "image": "https://i.ytimg.com/vi/6VZhE7sx5N0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "साखळी रवींद्र भवनात चित्रकलेचा सुंदर कलाविष्कार",
-      "link": "https://www.youtube.com/watch?v=ZmV1YDa29d4",
-      "image": "https://i.ytimg.com/vi/ZmV1YDa29d4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
