@@ -1,5 +1,5 @@
 {
-  "updated_at": "21 Dec 2026, 11:30 AM",
+  "updated_at": "21 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Samir Mandrekar : माजी आमदार दयानंद मांद्रेकर यांच्यानंतर पुत्र समीर मांद्रेकर यांचाही पक्षाला रामराम",
+          "link": "https://kokansadlive.com/national-international/samir-mandrekar-resigns-bjp-dayanand-mandrekar-goa-politics/37441",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37441_pic_20261221.1711.webp",
+          "date": "17:01"
+        },
+        {
           "title": "Goa Job Fair in Sankhali : पारंपरिक शिक्षणापेक्षा कौशल्यपूर्ण शिक्षणावर अधिक भर द्या : सुलक्षणा सावंत",
           "link": "https://kokansadlive.com/national-international/goa-job-fair-sankhali-sulakshana-sawant-skill-based-education/37396",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37396_pic_20261220.1629.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/goa-assembly-election-preparations-bawankule-bjp-meeting/37231",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37231_pic_20261216.1739.webp",
           "date": "Dec 16"
-        },
-        {
-          "title": "Goa Congress Alliance 2026 : भाजपविरोधात काँग्रेस, गोवा फॉरवर्ड आणि आरजी एकत्र",
-          "link": "https://kokansadlive.com/national-international/goa-congress-goa-forward-rgp-alliance-announcement-december-2026/37203",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37203_pic_20261215.1840.webp",
-          "date": "Dec 15"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "शिवसैनिक असता तर माझ्यावर हल्ला केला नसता : संजू परब",
+      "link": "https://www.youtube.com/watch?v=6C_XSIEPCIA",
+      "image": "https://i.ytimg.com/vi/6C_XSIEPCIA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "भ्रष्टाचार मुक्त कणकवली म्हणणारे सत्ताधारी भ्रष्टाचारी",
       "link": "https://www.youtube.com/watch?v=L8IzwSxmQTI",
       "image": "https://i.ytimg.com/vi/L8IzwSxmQTI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "अधिक उपचारासाठी जाणार गोव्यातील खासगी रुग्णालयात",
       "link": "https://www.youtube.com/watch?v=4UzMWWCuttw",
       "image": "https://i.ytimg.com/vi/4UzMWWCuttw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गोवा मुक्तिदिनानिमित्त अरविंद केजरीवाल आझाद मैदानावर",
-      "link": "https://www.youtube.com/watch?v=lRBlwE35dzg",
-      "image": "https://i.ytimg.com/vi/lRBlwE35dzg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
