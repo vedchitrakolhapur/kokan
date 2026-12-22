@@ -1,5 +1,5 @@
 {
-  "updated_at": "22 Dec 2026, 01:00 PM",
+  "updated_at": "22 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "वाळवंटी नदीचा श्वास घुसमटतोय",
+      "link": "https://www.youtube.com/watch?v=FL3MRkGM0nY",
+      "image": "https://i.ytimg.com/vi/FL3MRkGM0nY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "वयाने थकले तरी मनाने आजही तरुण कवी",
+      "link": "https://www.youtube.com/watch?v=BxsLaJeI_fk",
+      "image": "https://i.ytimg.com/vi/BxsLaJeI_fk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "बाबू आजगावकर यांच्या कॉर्नर बैठका",
       "link": "https://www.youtube.com/watch?v=pYN7qARHjNw",
       "image": "https://i.ytimg.com/vi/pYN7qARHjNw/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "नगराध्यक्षांनी मांडला कामाचा लेखाजोखा",
       "link": "https://www.youtube.com/watch?v=FPsjPmJlOxg",
       "image": "https://i.ytimg.com/vi/FPsjPmJlOxg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "‘ कोकणसाद LIVE च्या विशेष वृत्ताची दखल | नाईक मराठा मंडळाकडून गौरव",
-      "link": "https://www.youtube.com/watch?v=NgQQ1l_7W7U",
-      "image": "https://i.ytimg.com/vi/NgQQ1l_7W7U/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गातील सफाई कर्मचाऱ्यांना आता दरमहा ४०० रुपये घाणभत्ता",
-      "link": "https://www.youtube.com/watch?v=dXDA3f1GXYg",
-      "image": "https://i.ytimg.com/vi/dXDA3f1GXYg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
