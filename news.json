@@ -1,9 +1,21 @@
 {
-  "updated_at": "22 Dec 2026, 02:15 PM",
+  "updated_at": "22 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "तपासी अधिकाऱ्यांची भूमिका संशयास्पद",
+          "link": "https://kokansadlive.com/kokan/the-role-of-the-investigating-officers-is-suspicious/37492",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37492_pic_20261222.1950.webp",
+          "date": "December 22, 2026"
+        },
+        {
+          "title": "तपासी अधिकाऱ्यांची भूमिका संशयास्पद",
+          "link": "https://kokansadlive.com/kokan/the-role-of-the-investigating-officers-is-suspicious-2/37493",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37493_pic_20261222.1950.webp",
+          "date": "December 22, 2026"
+        },
         {
           "title": "पोंभुर्ले-पाटगाव दत्त मंदिरात दत्तजन्मोत्सव सोहळा",
           "link": "https://kokansadlive.com/kokan/dattajanmotsav-celebration-at-the-dattatreya-temple-in-pombhurle-patgaon/37489",
@@ -170,18 +182,6 @@
           "title": "सावंतवाडी  तहसील कार्यालयाच्या आवारात तलाठ्यांचे धरणे आंदोलन",
           "link": "https://kokansadlive.com/kokan/sawantwadi-talathi-circle-officers-protest-pending-demands/37457",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37457_pic_20261221.1905.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Devgad Talathi Protest : प्रलंबित मागण्यांसाठी देवगडमध्ये तलाठी संघाचे धरणे आंदोलन",
-          "link": "https://kokansadlive.com/kokan/devgad-talathi-circle-officers-protest-pending-demands/37456",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37456_pic_20261221.1901.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Khambale Bhajan Mahotsav : गावची एकजूट आणि भजन परंपरा कौतुकास्पद : पोलीस निरीक्षक मनोज सोनवलकर",
-          "link": "https://kokansadlive.com/kokan/khambale-vaibhavwadi-shri-devi-adishti-harinam-saptah-bhajan-mahotsav/37453",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37453_pic_20261221.1834.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -385,8 +385,8 @@
       "name": "क्राईम",
       "items": [
         {
-          "title": "२२ संशयित आरोपींना न्यायालयीन कोठडी",
-          "link": "https://kokansadlive.com/crime/22-suspects-remanded-in-judicial-custody/37491",
+          "title": "पाच जणांचा जिल्हा न्यायालयात जामिनासाठी अर्ज",
+          "link": "https://kokansadlive.com/crime/bail-application-filed-in-district-court-for-five-individuals/37491",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37491_pic_20261222.1941.webp",
           "date": "19:37"
         },
