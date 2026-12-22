@@ -1,5 +1,5 @@
 {
-  "updated_at": "22 Dec 2026, 02:00 PM",
+  "updated_at": "22 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,18 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "२२ संशयित आरोपींना न्यायालयीन कोठडी",
+          "link": "https://kokansadlive.com/crime/22-suspects-remanded-in-judicial-custody/37491",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37491_pic_20261222.1941.webp",
+          "date": "19:37"
+        },
+        {
+          "title": "चुलतभावाकडूनच अल्पवयीन मुलीवर अत्याचार",
+          "link": "https://kokansadlive.com/crime/cousin-sexually/37490",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37490_pic_20261222.1932.webp",
+          "date": "19:31"
+        },
+        {
           "title": "लघुउद्योगाचे आमिष दाखवून महिलांची आर्थिक फसवणूक केल्याचा आरोप",
           "link": "https://kokansadlive.com/crime/women-defrauded-of-money-lured-by-small-business-opportunity/37477",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37477_pic_20261221.2109.webp",
@@ -431,18 +443,6 @@
           "link": "https://kokansadlive.com/crime/kankavli-halwal-phata-container-accident-mumbai-goa-highway/37357",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37357_pic_20261219.1633.webp",
           "date": "Dec 19"
-        },
-        {
-          "title": "विवाहित महिलेला धमकावून लैंगिक अत्याचार",
-          "link": "https://kokansadlive.com/crime/kankavli-married-woman-threatened-repeated-sexual-assault-case-accused-arrested/37337",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37337_pic_20261218.2038.webp",
-          "date": "Dec 18"
-        },
-        {
-          "title": "हॉटेलनजीक लावलेली दुचाकी चोरीस",
-          "link": "https://kokansadlive.com/crime/kankavli-janavali-hotel-near-bike-stolen/37332",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37332_pic_20261218.2017.webp",
-          "date": "Dec 18"
         }
       ]
     },
