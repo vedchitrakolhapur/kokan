@@ -1,9 +1,15 @@
 {
-  "updated_at": "22 Dec 2026, 05:00 AM",
+  "updated_at": "22 Dec 2026, 05:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Tarkarli Korjai Ro-Ro Ferry : रो-रो फेरीबोट सेवेला पहिल्याच दिवशी पसंतीची पावती",
+          "link": "https://kokansadlive.com/kokan/ro-ro-ferry-service-receives-a-positive-response-on-its-very-first-day/37479",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37479_pic_20261222.1038.webp",
+          "date": "December 22, 2026"
+        },
         {
           "title": "अवघ्या २० रुपयांच्या वार्षिक हप्त्यातून दोन लाखांचा विमा लाभ",
           "link": "https://kokansadlive.com/kokan/rajapur-family-receives-25-84-lakh-insurance-claim-pm-suraksha-bima-yojana/37476",
@@ -176,12 +182,6 @@
           "title": "Kudal Talathi Strike : कुडाळ तहसील कार्यालयासमोर तलाठी-मंडळ अधिकाऱ्यांचे एक दिवसीय धरणे आंदोलन",
           "link": "https://kokansadlive.com/kokan/kudal-talathi-strike-revenue-employees-protest-demands/37442",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37442_pic_20261221.1724.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Sawantwadi Marathi Literary Meet : सावंतवाडीत 3 जानेवारीला रंगणार नांदी संमेलन",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-marathi-literary-meet-nandi-sammelan-on-january-3/37440",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37440_pic_20261221.1653.webp",
           "date": "December 21, 2026"
         }
       ]
