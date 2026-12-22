@@ -1,9 +1,15 @@
 {
-  "updated_at": "22 Dec 2026, 06:30 AM",
+  "updated_at": "22 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kudal News : मनाई आदेशात आंदोलन करणाऱ्या तलाठ्यांवर कारवाई करणार का ?",
+          "link": "https://kokansadlive.com/kokan/mns-deputy-district-president-kunal-kinlekar-questions-the-administration/37484",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37484_pic_20261222.1211.webp",
+          "date": "December 22, 2026"
+        },
         {
           "title": "Babu Ajgaonkar’s Street-Corner Meeting : तळर्ण येथे बाबू आजगावकर यांची कॉर्नर सभा",
           "link": "https://kokansadlive.com/kokan/corner-meeting-by-babu-azgaonkar-at-talarna/37483",
@@ -176,12 +182,6 @@
           "title": "Sindhudurg Sanitation Workers : सफाई कर्मचाऱ्यांचे प्रलंबित प्रश्न १५ दिवसांत सोडवा",
           "link": "https://kokansadlive.com/kokan/sindhudurg-sanitation-workers-pending-issues-resolve-within-15-days/37447",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37447_pic_20261221.1755.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Sawantwadi News : पाणी पुरवठा सभापतीची उद्या निवड ; जिल्हाधिकाऱ्यांचे निर्देश",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-water-supply-committee-chairman-election-pratik-bandekar-resignation/37446",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37446_pic_20261221.1749.webp",
           "date": "December 21, 2026"
         }
       ]
