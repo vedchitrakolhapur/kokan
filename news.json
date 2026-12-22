@@ -1,9 +1,15 @@
 {
-  "updated_at": "22 Dec 2026, 11:30 AM",
+  "updated_at": "22 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "पोलिसांवर कोणाचा दबाव ?",
+          "link": "https://kokansadlive.com/kokan/who-is-pressuring-the-police/37486",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37486_pic_20261222.1712.webp",
+          "date": "December 22, 2026"
+        },
         {
           "title": "Marathi movie Audition : सिंधुदुर्गातील कलाकारांना मोठी संधी",
           "link": "https://kokansadlive.com/kokan/a-major-opportunity-for-artists-in-sindhudurg/37485",
@@ -176,12 +182,6 @@
           "title": "एमआयडीसीमध्ये तेली समाज भवनाचे भूमिपूजन",
           "link": "https://kokansadlive.com/kokan/groundbreaking-ceremony-for-teli-samaj-bhavan-in-midc/37450",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37450_pic_20261221.1819.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "चाफवली-आडवी पेणीवाडीला आजही डोलीचाच आधार",
-          "link": "https://kokansadlive.com/kokan/sangameshwar-chaphawali-dhangarwadi-no-road-patients-carried-doli/37449",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37449_pic_20261221.1815.webp",
           "date": "December 21, 2026"
         }
       ]
