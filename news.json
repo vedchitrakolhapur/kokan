@@ -1,5 +1,5 @@
 {
-  "updated_at": "23 Dec 2026, 01:15 PM",
+  "updated_at": "23 Dec 2026, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "महाराष्ट्रात दशकभरात ९२ जणांना फाशीची शिक्षा; मात्र प्रत्यक्ष अंमलबजावणी एकदाही नाही!",
+          "link": "https://kokansadlive.com/maharashtra/maharashtra-92-death-sentences-no-executions-in-10-years/37542",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37542_pic_20261223.1858.webp",
+          "date": "18:50"
+        },
+        {
           "title": "महाराष्ट्र पत्रकार कल्याण निधीचे राज्यस्तरीय ‘दर्पण’ पुरस्कार जाहीर",
           "link": "https://kokansadlive.com/maharashtra/maharashtra-journalist-welfare-fund-state-level-darpan-awards-announced/37417",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37417_pic_20261220.2037.webp",
@@ -372,18 +378,18 @@
           "link": "https://kokansadlive.com/maharashtra/nitesh-rane-anil-parab-big-fish-remark-legislative-council/37022",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37022_pic_20261211.1542.webp",
           "date": "Dec 11"
-        },
-        {
-          "title": "Rajmata Jijau Scholarship Scheme : राज्य सरकारची नवी योजना; मराठा समाजातील विद्यार्थिनींना दरवर्षी ३ हजार रुपयांपर्यंत शिष्यवृत्ती",
-          "link": "https://kokansadlive.com/maharashtra/rajmata-jijau-scholarship-scheme-maratha-girl-students-maharashtra/37003",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37003_pic_20261210.2013.webp",
-          "date": "Dec 10"
         }
       ]
     },
     {
       "name": "क्राईम",
       "items": [
+        {
+          "title": "Sanju Parab Attack : संजू परब मारहाण प्रकरणी ११ संशयितांचे जामिनासाठी अर्ज",
+          "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-11-accused-bail-applications-hearing-december-24/37541",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37541_pic_20261223.1846.webp",
+          "date": "18:39"
+        },
         {
           "title": "Sawantwadi Investment Fraud : कंपनीमार्फत गुंतवणुकीच्या नावाखाली ३६.९० लाखांची फसवणूक",
           "link": "https://kokansadlive.com/crime/sawantwadi-investment-fraud-36-lakh-couple-cheated/37499",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/seven-booked-illegal-cow-slaughter-meat-sale-sawantwadi/37386",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37386_pic_20261220.1240.webp",
           "date": "Dec 20"
-        },
-        {
-          "title": "Guhagar Illegal Gun Case : गुहागरमध्ये विनापरवाना बंदूक अन् दोन जिवंत काडतुसे जप्त",
-          "link": "https://kokansadlive.com/crime/guhagar-illegal-gun-case-three-booked-unlicensed-firearm/37365",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37365_pic_20261219.1747.webp",
-          "date": "Dec 19"
         }
       ]
     },
