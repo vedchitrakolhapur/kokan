@@ -1,9 +1,21 @@
 {
-  "updated_at": "23 Dec 2026, 02:45 PM",
+  "updated_at": "23 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "गणपतीपुळे येथे २४ ते २८ डिसेंबर जिल्हास्तरीय सरस प्रदर्शन",
+          "link": "https://kokansadlive.com/kokan/district-level-saras-exhibition-held-in-ganpatipule-from-december-24-to-28/37554",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37554_pic_20261223.2027.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "पालकमंत्री डॉ. उदय सामंत यांच्या हस्ते शनिवारी ‘विभागीय सरस २०२६’चे उद्घाटन",
+          "link": "https://kokansadlive.com/kokan/guardian-minister-dr-uday-samant-inaugurates-divisional-saras-2026-on-saturday/37553",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37553_pic_20261223.2021.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "सावंतवाडीत ख्रिसमस आणि नववर्ष स्वागतासाठी भव्य फ्लोट शोभायात्रा",
           "link": "https://kokansadlive.com/kokan/sawantwadi-christmas-new-year-2027-float-procession-interfaith-harmony/37551",
@@ -170,18 +182,6 @@
           "title": "सावंतवाडीत पर्यावरण विज्ञान भाषण स्पर्धा उत्साहात",
           "link": "https://kokansadlive.com/kokan/sawantwadi-environmental-science-speech-competition-held-with-enthusiasm/37510",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37510_pic_20261223.1319.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "Sawantwadi Heritage Walk 2026 : गंजीफा पत्ते, लाकडी खेळण्यांचा वारसा उलगडणार",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-handicraft-heritage-walk-december-28-2026/37509",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37509_pic_20261223.1312.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "तहसीलदारांच्या चालकाकडून वाळू वाहतूक करणाऱ्या डंपरवर कारवाई",
-          "link": "https://kokansadlive.com/kokan/kudal-sand-businessmen-question-tehsildar-driver-action-on-dumper/37507",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37507_pic_20261223.1302.webp",
           "date": "December 23, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "गोवा बनावटीची दारू बाळगल्याप्रकरणी एकावर गुन्हा दाखल",
+          "link": "https://kokansadlive.com/crime/goa-made-liquor-possession-case-filed-against-one/37552",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37552_pic_20261223.2016.webp",
+          "date": "20:14"
+        },
+        {
           "title": "कुडाळमध्ये प्लास्टिक बंदी मोहिमेदरम्यान नगरपंचायत कर्मचाऱ्यांना धक्काबुक्की",
           "link": "https://kokansadlive.com/crime/kudal-plastic-ban-drive-vegetable-vendor-case-filed/37549",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37549_pic_20261223.2000.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack Case : पोलीस कोठडीतील २२ संशयितांना मंगळवारी न्यायालयात हजर करणार",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-court-sawantwadi/37463",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37463_pic_20261221.1956.webp",
-          "date": "Dec 21"
-        },
-        {
-          "title": "Vengurla Illegal Fishing : वेंगुर्ला-मोचेमाड समुद्रात कर्नाटकच्या दोन हायस्पीड मलपे ट्रॉलर्स जप्त",
-          "link": "https://kokansadlive.com/crime/vengurla-illegal-fishing-karnataka-trawlers-seized-sindhudurg/37437",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37437_pic_20261221.1634.webp",
           "date": "Dec 21"
         }
       ]
