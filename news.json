@@ -1,11 +1,17 @@
 {
-  "updated_at": "23 Dec 2026, 08:00 AM",
+  "updated_at": "23 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
         {
-          "title": "देवगड येथील श्री दत्त मंदिरात दत्त जन्मोत्सव सोहळा भक्तिमय वातावरणात",
+          "title": "रामकृष्ण लब्दे यांचे अल्पशा आजाराने दुःखद निधन",
+          "link": "https://kokansadlive.com/kokan/ramkrishna-labde-passes-away-following-a-brief-illness/37514",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37514_pic_20261223.1333.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "श्री दत्त मंदिरात दत्त जन्मोत्सव सोहळा भक्तिमय वातावरणात",
           "link": "https://kokansadlive.com/kokan/devgad-shri-datta-mandir-datta-janmotsav-sohala-bhaktimay-vatavaranat/37513",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37513_pic_20261223.1328.webp",
           "date": "December 23, 2026"
@@ -13,7 +19,7 @@
         {
           "title": "दोडामार्गमध्ये सत्ताधारी नगरसेवकांचे उपोषण सुरू",
           "link": "https://kokansadlive.com/kokan/ruling-councilors-begin-a-hunger-strike-in-dodamarg/37512",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37512_pic_20261223.1325.webp",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37512_pic_20261223.1336.webp",
           "date": "December 23, 2026"
         },
         {
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/ro-ro-ferry-service-receives-a-positive-response-on-its-very-first-day/37479",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37479_pic_20261222.1038.webp",
           "date": "December 22, 2026"
-        },
-        {
-          "title": "अवघ्या २० रुपयांच्या वार्षिक हप्त्यातून दोन लाखांचा विमा लाभ",
-          "link": "https://kokansadlive.com/kokan/rajapur-family-receives-25-84-lakh-insurance-claim-pm-suraksha-bima-yojana/37476",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37476_pic_20261221.2105.webp",
-          "date": "December 21, 2026"
         }
       ]
     },
