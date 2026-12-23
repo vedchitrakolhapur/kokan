@@ -1,9 +1,15 @@
 {
-  "updated_at": "23 Dec 2026, 01:45 PM",
+  "updated_at": "23 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "बँकांच्या सीएसआर निधीतून चौथीच्या विद्यार्थ्यांना ६०० स्कॉलरशिप पुस्तकांचे वितरण",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-banks-csr-600-scholarship-books-distribution-fourth-standard-students/37545",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37545_pic_20261223.1930.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "विकासकामांतून वेंगुर्ल्याने निर्माण केला नवा आदर्श",
           "link": "https://kokansadlive.com/kokan/vengurla-municipality-development-work-ideal-for-other-municipalities-vishal-parab/37540",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/shri-dattajayanti-celebrations-in-karul-vaibhavvadi/37502",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37502_pic_20261223.1240.webp",
           "date": "December 23, 2026"
-        },
-        {
-          "title": "देवगड एसटी आगारातील धोकादायक झाड अखेर जमीनदोस्त",
-          "link": "https://kokansadlive.com/kokan/devgad-st-depot-dangerous-tree-finally-felled/37501",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37501_pic_20261223.1235.webp",
-          "date": "December 23, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Women Empowerment in Goa : महिलांमध्ये खरी ‘नारीशक्ती’ भाजप सरकारने जागृत केली : मुख्यमंत्री डॉ. प्रमोद सावंत",
+          "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-women-empowerment-bjp-government-schemes/37544",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37544_pic_20261223.1922.webp",
+          "date": "19:20"
+        },
+        {
           "title": "Mayem Mega Job Fair : मये मतदारसंघात रविवारी महा रोजगार मेळावा",
           "link": "https://kokansadlive.com/national-international/mayem-mega-job-fair-400-job-opportunities-40-companies-december-27/37543",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37543_pic_20261223.1909.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/babu-ajgaonkar-brahmani-devi-jatra-tamboshe-pernem/37347",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37347_pic_20261219.1237.webp",
           "date": "Dec 19"
-        },
-        {
-          "title": "Rahul Gandhi Goa : राहुल गांधींच्या म्हापसा येथील ‘छात्रों की गूंज’ कार्यक्रमाला अखेर पालिकेची परवानगी",
-          "link": "https://kokansadlive.com/national-international/rahul-gandhi-mapusa-chhatron-ki-goonj-event-permission/37309",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37309_pic_20261218.1529.webp",
-          "date": "Dec 18"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गच्या कलावंतांकडून होणार 'विश्वविक्रम' !",
+      "link": "https://www.youtube.com/watch?v=vohWMhVYqm8",
+      "image": "https://i.ytimg.com/vi/vohWMhVYqm8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कलाकारांना रुपेरी पडद्यावर झळकण्याची संधी",
       "link": "https://www.youtube.com/watch?v=oT0i9fowtkI",
       "image": "https://i.ytimg.com/vi/oT0i9fowtkI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "आंबा कलम बागांना भरदुपारी भीषण आग",
       "link": "https://www.youtube.com/watch?v=e4TDZkhz9Qs",
       "image": "https://i.ytimg.com/vi/e4TDZkhz9Qs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भविष्यात एआय ज्ञानच आपले अस्तित्व राखणार",
-      "link": "https://www.youtube.com/watch?v=02Z9tS9IX84",
-      "image": "https://i.ytimg.com/vi/02Z9tS9IX84/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
