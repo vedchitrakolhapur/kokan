@@ -1,9 +1,21 @@
 {
-  "updated_at": "23 Dec 2026, 07:30 AM",
+  "updated_at": "23 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi Heritage Walk 2026 : गंजीफा पत्ते, लाकडी खेळण्यांचा वारसा उलगडणार",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-handicraft-heritage-walk-december-28-2026/37509",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37509_pic_20261223.1312.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "तहसीलदारांच्या चालकाकडून वाळू वाहतूक करणाऱ्या डंपरवर कारवाई",
+          "link": "https://kokansadlive.com/kokan/kudal-sand-businessmen-question-tehsildar-driver-action-on-dumper/37507",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37507_pic_20261223.1302.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "अणसूर येथे भाजपच्या सेवा दूत अभियानांतर्गत आरोग्य शिबिर संपन्न",
           "link": "https://kokansadlive.com/kokan/ansur-bjp-seva-doot-abhiyan-health-camp-concluded/37506",
@@ -170,18 +182,6 @@
           "title": "कामावरील निष्ठा आणि विवेकबुद्धीमुळेच सर्वोत्कृष्ट यश : प्रा. अंजली बर्वे",
           "link": "https://kokansadlive.com/kokan/dedication-and-discretion-at-work-lead-to-best-success-prof-anjali-barve/37472",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37472_pic_20261221.2050.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "मोरवणेचे ग्रंथपाल मनोज जंगम यांना जिल्हास्तरीय ‘आदर्श ग्रंथपाल पुरस्कार’ प्रदान",
-          "link": "https://kokansadlive.com/kokan/moravaneche-granthpal-manoj-jangam-district-level-adarsh-granthpal-award/37471",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37471_pic_20261221.2046.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "आचरा-नारिंग्रे मार्गावर दुचाकीचा भीषण अपघात",
-          "link": "https://kokansadlive.com/kokan/devgad-achara-naringre-bike-accident-avinash-gurav-seriously-injured/37470",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37470_pic_20261221.2042.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "माणगाव दत्त मंदिरात भाविकांची मांदियाळी",
+      "link": "https://www.youtube.com/watch?v=aCXIxnSVqrw",
+      "image": "https://i.ytimg.com/vi/aCXIxnSVqrw/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "प्लास्टिक कचरा, मैला गाळ प्रकल्प जागेअभावी रखडले",
       "link": "https://www.youtube.com/watch?v=Y9bW9YA9Roo",
       "image": "https://i.ytimg.com/vi/Y9bW9YA9Roo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कुडाळ एमआयडीसीच्या अधिकाऱ्यांना घेराव",
       "link": "https://www.youtube.com/watch?v=RBz34vdEx3k",
       "image": "https://i.ytimg.com/vi/RBz34vdEx3k/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आकारीपड जमिनीच्या मुद्द्यावरून धनगर समाज चिंतेत",
-      "link": "https://www.youtube.com/watch?v=xVxwQOmNOZg",
-      "image": "https://i.ytimg.com/vi/xVxwQOmNOZg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
