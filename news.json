@@ -1,9 +1,33 @@
 {
-  "updated_at": "23 Dec 2026, 07:45 AM",
+  "updated_at": "23 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवगड येथील श्री दत्त मंदिरात दत्त जन्मोत्सव सोहळा भक्तिमय वातावरणात",
+          "link": "https://kokansadlive.com/kokan/devgad-shri-datta-mandir-datta-janmotsav-sohala-bhaktimay-vatavaranat/37513",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37513_pic_20261223.1328.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "दोडामार्गमध्ये सत्ताधारी नगरसेवकांचे उपोषण सुरू",
+          "link": "https://kokansadlive.com/kokan/ruling-councilors-begin-a-hunger-strike-in-dodamarg/37512",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37512_pic_20261223.1325.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "वैभववाडी नगरपंचायतीच्या सेवेत नवी सक्शन व्हॅन दाखल",
+          "link": "https://kokansadlive.com/kokan/vaibhavwadi-nagarpanchayat-gets-new-suction-van/37511",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37511_pic_20261223.1322.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "सावंतवाडीत पर्यावरण विज्ञान भाषण स्पर्धा उत्साहात",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-environmental-science-speech-competition-held-with-enthusiasm/37510",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37510_pic_20261223.1319.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "Sawantwadi Heritage Walk 2026 : गंजीफा पत्ते, लाकडी खेळण्यांचा वारसा उलगडणार",
           "link": "https://kokansadlive.com/kokan/sawantwadi-handicraft-heritage-walk-december-28-2026/37509",
@@ -158,30 +182,6 @@
           "title": "अवघ्या २० रुपयांच्या वार्षिक हप्त्यातून दोन लाखांचा विमा लाभ",
           "link": "https://kokansadlive.com/kokan/rajapur-family-receives-25-84-lakh-insurance-claim-pm-suraksha-bima-yojana/37476",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37476_pic_20261221.2105.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "विश्वकोश ज्ञानवर्धन स्पर्धेत सावर्डे विद्यालयाचे घवघवीत यश",
-          "link": "https://kokansadlive.com/kokan/success-savarde-vidyalaya-in-vishwakosh-knowledge-enhancement-competition/37475",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37475_pic_20261221.2059.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "रत्नागिरीत ग्राम महसूल अधिकाऱ्यांचे धरणे आंदोलन",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-talathi-circle-officers-protest-pending-demands/37474",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37474_pic_20261221.2055.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "तलाठी संवर्गाच्या न्याय्य मागण्यांसाठी राजापुरात एकदिवसीय धरणे आंदोलन",
-          "link": "https://kokansadlive.com/kokan/rajapur-talathi-circle-officers-protest-pending-demands/37473",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37473_pic_20261221.2053.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "कामावरील निष्ठा आणि विवेकबुद्धीमुळेच सर्वोत्कृष्ट यश : प्रा. अंजली बर्वे",
-          "link": "https://kokansadlive.com/kokan/dedication-and-discretion-at-work-lead-to-best-success-prof-anjali-barve/37472",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37472_pic_20261221.2050.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "आरोप करणं सोप्पं, सिद्ध करताना अंगलट येतं |  ॲड. अनिल निरवडेकर यांचा सल्ला",
+      "link": "https://www.youtube.com/watch?v=a6BBdg7dBAE",
+      "image": "https://i.ytimg.com/vi/a6BBdg7dBAE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "माणगाव दत्त मंदिरात भाविकांची मांदियाळी",
       "link": "https://www.youtube.com/watch?v=aCXIxnSVqrw",
       "image": "https://i.ytimg.com/vi/aCXIxnSVqrw/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "खांबाळेत श्री देवी आदिष्टीचा जत्रोत्सव उत्साहात",
       "link": "https://www.youtube.com/watch?v=z8uTCzb59iY",
       "image": "https://i.ytimg.com/vi/z8uTCzb59iY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कुडाळ एमआयडीसीच्या अधिकाऱ्यांना घेराव",
-      "link": "https://www.youtube.com/watch?v=RBz34vdEx3k",
-      "image": "https://i.ytimg.com/vi/RBz34vdEx3k/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
