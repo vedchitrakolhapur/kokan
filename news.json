@@ -1,9 +1,15 @@
 {
-  "updated_at": "23 Dec 2026, 10:15 AM",
+  "updated_at": "23 Dec 2026, 10:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "वेंगुर्ला नगरपरिषदेच्या कौन्सिलला वर्षपूर्ती",
+          "link": "https://kokansadlive.com/kokan/vengurla-nagarparishad-council-completes-one-year/37523",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37523_pic_20261223.1548.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "सिंधुदुर्गातील कावी कलेच्या पुनरुज्जीवनासाठी प्रयत्न करू",
           "link": "https://kokansadlive.com/kokan/we-will-make-efforts-revive-the-kavi-art-form-in-sindhudurg/37522",
@@ -176,12 +182,6 @@
           "title": "माणगाव दत्त मंदिरात २५ डिसेंबरला ‘कीर्तन स्पर्धा'",
           "link": "https://kokansadlive.com/kokan/mangaon-datta-mandir-25-december-kirtan-spardha/37487",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37487_pic_20261222.1913.webp",
-          "date": "December 22, 2026"
-        },
-        {
-          "title": "पोलिसांवर कोणाचा दबाव ?",
-          "link": "https://kokansadlive.com/kokan/who-is-pressuring-the-police/37486",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37486_pic_20261222.1712.webp",
           "date": "December 22, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "भोसले इन्स्टिट्यूटच्या ‘स्पोर्ट्स फिएस्टा २०२६-२७’ ला दिमाखात प्रारंभ",
+          "link": "https://kokansadlive.com/sports/bhonsale-institute-sawantwadi-sports-fiesta-2026-27-inauguration/37524",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37524_pic_20261223.1553.webp",
+          "date": "15:50"
+        },
+        {
           "title": "कुडाळच्या मनीष भोगटे यांची शरीरसौष्ठव स्पर्धेत सुवर्ण कामगिरी",
           "link": "https://kokansadlive.com/sports/kudal-manish-bhogate-gold-performance-bodybuilding-competition/37505",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37505_pic_20261223.1253.webp",
@@ -566,12 +572,6 @@
           "title": "रत्नागिरीची सौम्या मुकादम आंतरराष्ट्रीय योग प्रशिक्षक",
           "link": "https://kokansadlive.com/sports/soumya-mukadam-from-ratnagiri-is-an-international-yoga-instructor/37294",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37294_pic_20261217.2147.webp",
-          "date": "Dec 17"
-        },
-        {
-          "title": "Maharashtra State Sub-Junior Badminton Championship : राज्यस्तरीय बॅडमिंटन स्पर्धेला सिंधुदुर्गात प्रारंभ",
-          "link": "https://kokansadlive.com/sports/maharashtra-state-sub-junior-badminton-championship-begins-in-sindhudurg/37287",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37287_pic_20261217.2127.webp",
           "date": "Dec 17"
         }
       ]
