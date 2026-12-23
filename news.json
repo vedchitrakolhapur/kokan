@@ -1,9 +1,21 @@
 {
-  "updated_at": "23 Dec 2026, 11:45 AM",
+  "updated_at": "23 Dec 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "हायलँड सरोवर पोर्टिको हॉटेलचा राष्ट्रीय स्तरावर गौरव",
+          "link": "https://kokansadlive.com/kokan/highland-sarovar-portico-top-5-hidden-gems-hospitality-award-2026-sindhudurg/37534",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37534_pic_20261223.1722.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "आरपीडीच्या स्नेहसंमेलनात विद्यार्थ्यांच्या कलागुणांना वाव",
+          "link": "https://kokansadlive.com/kokan/students-talents-showcased-at-rpd-reunion/37533",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37533_pic_20261223.1716.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "श्री पंचम खेमराज महाविद्यालयात महिला सबलीकरण कार्यशाळा",
           "link": "https://kokansadlive.com/kokan/shri-pancham-khemraj-college-women-empowerment-workshop/37531",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/bandeshwar-bhumika-devasthan-jatrotsav-fair-festival-to-be-held-on-december-24/37497",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37497_pic_20261222.2011.webp",
           "date": "December 22, 2026"
-        },
-        {
-          "title": "देवगड-जामसंडेत अतिक्रमणांवर नगरपंचायतीचा हातोडा",
-          "link": "https://kokansadlive.com/kokan/devgad-jamsandet-encroachments-nagarpanchayat-hammer-2/37496",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37496_pic_20261222.2008.webp",
-          "date": "December 22, 2026"
-        },
-        {
-          "title": "सावंतवाडी उपजिल्हा रुग्णालयाला मिळाले नव्याने अस्थिरोग तज्ज्ञ",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-sub-district-hospital-gets-a-new-orthopaedic-specialist/37494",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37494_pic_20261222.2002.webp",
-          "date": "December 22, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "स्थानिक खाद्यपदार्थांना जागतिक ओळख देण्यासाठी ‘फ्लेवर्स ऑफ गोवा’चा पुढाकार",
+          "link": "https://kokansadlive.com/national-international/flavours-of-goa-women-entrepreneurship-training-program-concludes-panaji-2026/37535",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37535_pic_20261223.1730.webp",
+          "date": "17:24"
+        },
+        {
           "title": "Goa AI Skills Training Programme : एआय ज्ञान आणि प्रशिक्षण काळाची गरज",
           "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-ai-skills-training-employment-opportunities/37454",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37454_pic_20261221.1845.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/narishakti-event-korgao-december-20-women-empowerment/37265",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37265_pic_20261217.1400.webp",
           "date": "Dec 17"
-        },
-        {
-          "title": "Goa BJP Election : विकासाचा अजेंडा मांडत काँग्रेस-आपवर सिद्धार्थ कुंकळयेकरांचा जोरदार हल्लाबोल",
-          "link": "https://kokansadlive.com/national-international/goa-bjp-election-strategy-rajeev-chandrasekhar-development-agenda/37232",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37232_pic_20261216.1759.webp",
-          "date": "Dec 16"
         }
       ]
     },
