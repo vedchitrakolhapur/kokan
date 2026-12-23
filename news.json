@@ -1,9 +1,15 @@
 {
-  "updated_at": "23 Dec 2026, 11:15 AM",
+  "updated_at": "23 Dec 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कळसुलकर इंग्लिश स्कूलच्या दोन विद्यार्थ्यांची राष्ट्रीय केरळ ट्रेक शिबिरासाठी निवड",
+          "link": "https://kokansadlive.com/kokan/kalasulkar-english-school-two-students-selected-national-kerala-trek-camp/37530",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37530_pic_20261223.1658.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "बांद्याचे पत्रकार नीलेश मोरजकर यांना समाजरत्न पुरस्कार जाहीर",
           "link": "https://kokansadlive.com/kokan/samajratna-puraskar-announced-for-journalist-nilesh-morajkar-from-banda/37527",
@@ -176,12 +182,6 @@
           "title": "तपासी अधिकाऱ्यांची भूमिका संशयास्पद",
           "link": "https://kokansadlive.com/kokan/the-role-of-the-investigating-officers-is-suspicious/37492",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37492_pic_20261222.1950.webp",
-          "date": "December 22, 2026"
-        },
-        {
-          "title": "तपासी अधिकाऱ्यांची भूमिका संशयास्पद",
-          "link": "https://kokansadlive.com/kokan/the-role-of-the-investigating-officers-is-suspicious-2/37493",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37493_pic_20261222.1950.webp",
           "date": "December 22, 2026"
         }
       ]
@@ -515,6 +515,18 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "जिल्हास्तरीय बुद्धिबळ स्पर्धेत स्टेपिंग स्टोनच्या दिपांशू दळवीचे उल्लेखनीय यश",
+          "link": "https://kokansadlive.com/sports/success-for-stepping-stone-dipanshu-dalvi-in-the-district-level-chess-tournament/37529",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37529_pic_20261223.1653.webp",
+          "date": "16:52"
+        },
+        {
+          "title": "राष्ट्रीय कराटे स्पर्धेत मदर क्वीन्स स्कूलची पदकांची कमाई",
+          "link": "https://kokansadlive.com/sports/national-karate-championship-mother-queens-school-wins-medals/37528",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37528_pic_20261223.1648.webp",
+          "date": "16:44"
+        },
+        {
           "title": "भोसले इन्स्टिट्यूटच्या ‘स्पोर्ट्स फिएस्टा २०२६-२७’ ला दिमाखात प्रारंभ",
           "link": "https://kokansadlive.com/sports/bhonsale-institute-sawantwadi-sports-fiesta-2026-27-inauguration/37524",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37524_pic_20261223.1553.webp",
@@ -561,18 +573,6 @@
           "link": "https://kokansadlive.com/sports/india-u19-women-reach-asia-cup-final-beat-bangladesh/37356",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37356_pic_20261219.1617.webp",
           "date": "Dec 19"
-        },
-        {
-          "title": "चिपळूणमध्ये १९ व २० डिसेंबरला रंगणार ‘संविधान चषक २०२६’ क्रिकेट स्पर्धेचा थरार",
-          "link": "https://kokansadlive.com/sports/samvidhan-chashak-2026-overarm-tennis-cricket-tournament-chiplun/37295",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37295_pic_20261217.2151.webp",
-          "date": "Dec 17"
-        },
-        {
-          "title": "रत्नागिरीची सौम्या मुकादम आंतरराष्ट्रीय योग प्रशिक्षक",
-          "link": "https://kokansadlive.com/sports/soumya-mukadam-from-ratnagiri-is-an-international-yoga-instructor/37294",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37294_pic_20261217.2147.webp",
-          "date": "Dec 17"
         }
       ]
     },
