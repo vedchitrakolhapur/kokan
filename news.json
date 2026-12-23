@@ -1,9 +1,27 @@
 {
-  "updated_at": "23 Dec 2026, 07:15 AM",
+  "updated_at": "23 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "अणसूर येथे भाजपच्या सेवा दूत अभियानांतर्गत आरोग्य शिबिर संपन्न",
+          "link": "https://kokansadlive.com/kokan/ansur-bjp-seva-doot-abhiyan-health-camp-concluded/37506",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37506_pic_20261223.1259.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "दीक्षित फाउंडेशनचा अनोखा उपक्रम",
+          "link": "https://kokansadlive.com/kokan/dikshit-foundation-unique-initiative/37504",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37504_pic_20261223.1250.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "आधी कथित बेकायदेशीर कामे हटवा, मगच निविदा काढा",
+          "link": "https://kokansadlive.com/kokan/remove-alleged-illegal-activities-first-then-issue-tender/37503",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37503_pic_20261223.1245.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "करुळमध्ये श्री दत्तजयंतीचा सोहळा",
           "link": "https://kokansadlive.com/kokan/shri-dattajayanti-celebrations-in-karul-vaibhavvadi/37502",
@@ -164,24 +182,6 @@
           "title": "आचरा-नारिंग्रे मार्गावर दुचाकीचा भीषण अपघात",
           "link": "https://kokansadlive.com/kokan/devgad-achara-naringre-bike-accident-avinash-gurav-seriously-injured/37470",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37470_pic_20261221.2042.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "दुष्काळाच्या पार्श्वभूमीवर पालकमंत्री डॉ. सामंत यांचा संवेदनशील निर्णय",
-          "link": "https://kokansadlive.com/kokan/uday-samant-birthday-welfare-initiatives-ratnagiri-37000-families/37468",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37468_pic_20261221.2033.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Sardine Fish Arrival in Ratnagiri : स्थलांतरामुळे जयगड किनारी तारलीचे थवे",
-          "link": "https://kokansadlive.com/kokan/massive-sardine-fish-arrival-jaigad-ratnagiri-coast/37467",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37467_pic_20261221.2029.webp",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "घावनळेच्या श्री देव रामेश्वर मंदिरातील हरिनाम सप्ताहाची भक्तिमय वातावरणात सांगता",
-          "link": "https://kokansadlive.com/kokan/harinam-saptah-shri-dev-rameshwar-temple-ghavanale-concludes-atmosphere-of-devotion/37466",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37466_pic_20261221.2020.webp",
           "date": "December 21, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "कुडाळच्या मनीष भोगटे यांची शरीरसौष्ठव स्पर्धेत सुवर्ण कामगिरी",
+          "link": "https://kokansadlive.com/sports/kudal-manish-bhogate-gold-performance-bodybuilding-competition/37505",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37505_pic_20261223.1253.webp",
+          "date": "12:51"
+        },
+        {
           "title": "राज्यस्तरीय शालेय मैदानी स्पर्धेत ३७० खेळाडूंचा सहभाग",
           "link": "https://kokansadlive.com/sports/state-level-school-athletics-championship-dervan-chiplun-ratnagiri/37469",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37469_pic_20261221.2038.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/maharashtra-state-sub-junior-badminton-championship-begins-in-sindhudurg/37287",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37287_pic_20261217.2127.webp",
           "date": "Dec 17"
-        },
-        {
-          "title": "आयपीएल लिलावातील ५ सर्वात महागडे खेळाडू; मथीशा पथिराना २८ कोटींसह अव्वल, ऋषभ पंतचा मोडला विक्रम",
-          "link": "https://kokansadlive.com/sports/ipl-auction-2027-top-5-most-expensive-players-matheesha-pathirana/37233",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37233_pic_20261216.1827.webp",
-          "date": "Dec 16"
         }
       ]
     },
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "प्लास्टिक कचरा, मैला गाळ प्रकल्प जागेअभावी रखडले",
+      "link": "https://www.youtube.com/watch?v=Y9bW9YA9Roo",
+      "image": "https://i.ytimg.com/vi/Y9bW9YA9Roo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "देवगड-जामसंडेत अतिक्रमणावर नगरपंचायतीचा हातोडा",
+      "link": "https://www.youtube.com/watch?v=9fJTKfWELyM",
+      "image": "https://i.ytimg.com/vi/9fJTKfWELyM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "नवीन उद्यानांचा थाट, जुन्या उद्यानांची वाट ?",
+      "link": "https://www.youtube.com/watch?v=MdMiSWE--Ig",
+      "image": "https://i.ytimg.com/vi/MdMiSWE--Ig/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "वाळवंटी नदीचा श्वास घुसमटतोय",
       "link": "https://www.youtube.com/watch?v=FL3MRkGM0nY",
       "image": "https://i.ytimg.com/vi/FL3MRkGM0nY/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "आकारीपड जमिनीच्या मुद्द्यावरून धनगर समाज चिंतेत",
       "link": "https://www.youtube.com/watch?v=xVxwQOmNOZg",
       "image": "https://i.ytimg.com/vi/xVxwQOmNOZg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सभापती निवडीसाठी उद्या न.प.त विशेष सभा",
-      "link": "https://www.youtube.com/watch?v=7CiHWQJ1e_A",
-      "image": "https://i.ytimg.com/vi/7CiHWQJ1e_A/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नगराध्यक्षांनी मांडला कामाचा लेखाजोखा",
-      "link": "https://www.youtube.com/watch?v=FPsjPmJlOxg",
-      "image": "https://i.ytimg.com/vi/FPsjPmJlOxg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "‘ कोकणसाद LIVE च्या विशेष वृत्ताची दखल | नाईक मराठा मंडळाकडून गौरव",
-      "link": "https://www.youtube.com/watch?v=NgQQ1l_7W7U",
-      "image": "https://i.ytimg.com/vi/NgQQ1l_7W7U/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
