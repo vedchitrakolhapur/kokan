@@ -1,9 +1,15 @@
 {
-  "updated_at": "23 Dec 2026, 12:15 PM",
+  "updated_at": "23 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "ई-चलन अभय योजनेंतर्गत वेंगुर्ल्यात २२ दिवसांत १.८० लाखांहून अधिक दंड वसूल",
+          "link": "https://kokansadlive.com/kokan/vengurla-traffic-police-special-drive-288-vehicles-fined-road-safety-sindhudurg-2026/37537",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37537_pic_20261223.1800.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "हायलँड सरोवर पोर्टिको हॉटेलचा राष्ट्रीय स्तरावर गौरव",
           "link": "https://kokansadlive.com/kokan/highland-sarovar-portico-top-5-hidden-gems-hospitality-award-2026-sindhudurg/37534",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/honesty-of-kayak-operators-at-khawne-is-commendable/37498",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37498_pic_20261223.1150.webp",
           "date": "December 23, 2026"
-        },
-        {
-          "title": "बांदेश्वर भुमिका देवस्थानचा जत्रोत्सव २४ डिसेंबरला",
-          "link": "https://kokansadlive.com/kokan/bandeshwar-bhumika-devasthan-jatrotsav-fair-festival-to-be-held-on-december-24/37497",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37497_pic_20261222.2011.webp",
-          "date": "December 22, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "दत्त महाराजांच्या कृपेने गोव्यात सुख-शांती नांदो!",
+          "link": "https://kokansadlive.com/national-international/cm-pramod-sawant-datt-jayanti-wishes-dattatreya-temple-sankhali-goa-2026/37536",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37536_pic_20261223.1749.webp",
+          "date": "17:38"
+        },
+        {
           "title": "स्थानिक खाद्यपदार्थांना जागतिक ओळख देण्यासाठी ‘फ्लेवर्स ऑफ गोवा’चा पुढाकार",
           "link": "https://kokansadlive.com/national-international/flavours-of-goa-women-entrepreneurship-training-program-concludes-panaji-2026/37535",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37535_pic_20261223.1730.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/goa-assembly-election-bjp-mgp-congress-alliance-talks/37300",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37300_pic_20261218.1150.webp",
           "date": "Dec 18"
-        },
-        {
-          "title": "Narishakti Event in Korgao : कोरगावमध्ये २० डिसेंबरला ‘नारीशक्ती’ मेळाव्याचे आयोजन",
-          "link": "https://kokansadlive.com/national-international/narishakti-event-korgao-december-20-women-empowerment/37265",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37265_pic_20261217.1400.webp",
-          "date": "Dec 17"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कलाकारांना रुपेरी पडद्यावर झळकण्याची संधी",
+      "link": "https://www.youtube.com/watch?v=oT0i9fowtkI",
+      "image": "https://i.ytimg.com/vi/oT0i9fowtkI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "आरोप करणं सोप्पं, सिद्ध करताना अंगलट येतं |  ॲड. अनिल निरवडेकर यांचा सल्ला",
       "link": "https://www.youtube.com/watch?v=a6BBdg7dBAE",
       "image": "https://i.ytimg.com/vi/a6BBdg7dBAE/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "भविष्यात एआय ज्ञानच आपले अस्तित्व राखणार",
       "link": "https://www.youtube.com/watch?v=02Z9tS9IX84",
       "image": "https://i.ytimg.com/vi/02Z9tS9IX84/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खांबाळेत श्री देवी आदिष्टीचा जत्रोत्सव उत्साहात",
-      "link": "https://www.youtube.com/watch?v=z8uTCzb59iY",
-      "image": "https://i.ytimg.com/vi/z8uTCzb59iY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
