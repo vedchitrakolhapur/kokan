@@ -1,9 +1,21 @@
 {
-  "updated_at": "23 Dec 2026, 02:30 PM",
+  "updated_at": "23 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सावंतवाडीत ख्रिसमस आणि नववर्ष स्वागतासाठी भव्य फ्लोट शोभायात्रा",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-christmas-new-year-2027-float-procession-interfaith-harmony/37551",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37551_pic_20261223.2012.webp",
+          "date": "December 23, 2026"
+        },
+        {
+          "title": "रघुनाथ पुरळकर यांना आरोग्य सेवा गौरव सन्मान पुरस्कार",
+          "link": "https://kokansadlive.com/kokan/raghunath-puralkar-aarogya-seva-gaurav-sanman-puraskar/37550",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37550_pic_20261223.2005.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "तरुणाची गळफास घेत आत्महत्या",
           "link": "https://kokansadlive.com/kokan/youth-commits-suicide-by-hanging-2/37547",
@@ -170,18 +182,6 @@
           "title": "तहसीलदारांच्या चालकाकडून वाळू वाहतूक करणाऱ्या डंपरवर कारवाई",
           "link": "https://kokansadlive.com/kokan/kudal-sand-businessmen-question-tehsildar-driver-action-on-dumper/37507",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37507_pic_20261223.1302.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "अणसूर येथे भाजपच्या सेवा दूत अभियानांतर्गत आरोग्य शिबिर संपन्न",
-          "link": "https://kokansadlive.com/kokan/ansur-bjp-seva-doot-abhiyan-health-camp-concluded/37506",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37506_pic_20261223.1259.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "दीक्षित फाउंडेशनचा अनोखा उपक्रम",
-          "link": "https://kokansadlive.com/kokan/dikshit-foundation-unique-initiative/37504",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37504_pic_20261223.1250.webp",
           "date": "December 23, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "कुडाळमध्ये प्लास्टिक बंदी मोहिमेदरम्यान नगरपंचायत कर्मचाऱ्यांना धक्काबुक्की",
+          "link": "https://kokansadlive.com/crime/kudal-plastic-ban-drive-vegetable-vendor-case-filed/37549",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37549_pic_20261223.2000.webp",
+          "date": "19:54"
+        },
+        {
           "title": "झाराप येथे मुंबई-गोवा महामार्गावर कारची दुचाकीला धडक",
           "link": "https://kokansadlive.com/crime/car-hits-two-wheeler-on-mumbai-goa-highway-in-zarap/37548",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37548_pic_20261223.1953.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/vengurla-illegal-fishing-karnataka-trawlers-seized-sindhudurg/37437",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37437_pic_20261221.1634.webp",
           "date": "Dec 21"
-        },
-        {
-          "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात तीन कार व मोबाईल जप्त",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-police-seize-three-cars-mobile-sawantwadi/37408",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37408_pic_20261220.1933.webp",
-          "date": "Dec 20"
         }
       ]
     },
