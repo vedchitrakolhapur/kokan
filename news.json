@@ -1,9 +1,15 @@
 {
-  "updated_at": "23 Dec 2026, 02:15 PM",
+  "updated_at": "23 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "तरुणाची गळफास घेत आत्महत्या",
+          "link": "https://kokansadlive.com/kokan/youth-commits-suicide-by-hanging-2/37547",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37547_pic_20261223.1946.webp",
+          "date": "December 23, 2026"
+        },
         {
           "title": "चुनवरे महोत्सवात तीन दिवस मनोरंजनाची धमाल",
           "link": "https://kokansadlive.com/kokan/chunavare-festival-masure-siddharth-jadhav-animal-marathi-play-december-2026/37546",
@@ -176,12 +182,6 @@
           "title": "दीक्षित फाउंडेशनचा अनोखा उपक्रम",
           "link": "https://kokansadlive.com/kokan/dikshit-foundation-unique-initiative/37504",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37504_pic_20261223.1250.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "आधी कथित बेकायदेशीर कामे हटवा, मगच निविदा काढा",
-          "link": "https://kokansadlive.com/kokan/remove-alleged-illegal-activities-first-then-issue-tender/37503",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37503_pic_20261223.1245.webp",
           "date": "December 23, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "झाराप येथे मुंबई-गोवा महामार्गावर कारची दुचाकीला धडक",
+          "link": "https://kokansadlive.com/crime/car-hits-two-wheeler-on-mumbai-goa-highway-in-zarap/37548",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37548_pic_20261223.1953.webp",
+          "date": "19:47"
+        },
+        {
           "title": "Sanju Parab Attack : संजू परब मारहाण प्रकरणी ११ संशयितांचे जामिनासाठी अर्ज",
           "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-11-accused-bail-applications-hearing-december-24/37541",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37541_pic_20261223.1846.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack Case : संजू परब हल्ला प्रकरणात तीन कार व मोबाईल जप्त",
           "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-police-seize-three-cars-mobile-sawantwadi/37408",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37408_pic_20261220.1933.webp",
-          "date": "Dec 20"
-        },
-        {
-          "title": "Beef seized : गोमांसविक्री प्रकरणी सात जणांवर गुन्हा",
-          "link": "https://kokansadlive.com/crime/seven-booked-illegal-cow-slaughter-meat-sale-sawantwadi/37386",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37386_pic_20261220.1240.webp",
           "date": "Dec 20"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "शहर स्वच्छ करणाऱ्यांच्याच आयुष्याला असुरक्षिततेची झळ",
+      "link": "https://www.youtube.com/watch?v=bObhlu8FkXQ",
+      "image": "https://i.ytimg.com/vi/bObhlu8FkXQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गच्या कलावंतांकडून होणार 'विश्वविक्रम' !",
       "link": "https://www.youtube.com/watch?v=vohWMhVYqm8",
       "image": "https://i.ytimg.com/vi/vohWMhVYqm8/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "घावनळेच्या रामेश्वर मंदिरातील हरिनाम सप्ताहाची सांगता",
       "link": "https://www.youtube.com/watch?v=i7CgZNBaw3M",
       "image": "https://i.ytimg.com/vi/i7CgZNBaw3M/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आंबा कलम बागांना भरदुपारी भीषण आग",
-      "link": "https://www.youtube.com/watch?v=e4TDZkhz9Qs",
-      "image": "https://i.ytimg.com/vi/e4TDZkhz9Qs/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
