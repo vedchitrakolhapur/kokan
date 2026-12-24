@@ -1,9 +1,15 @@
 {
-  "updated_at": "24 Dec 2026, 12:00 PM",
+  "updated_at": "24 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Khatu Masale Golden Jubilee : कोकणची चव आता ग्लोबल!",
+          "link": "https://kokansadlive.com/kokan/khatu-masale-golden-jubilee-50-years-guhagar-ratnagiri/37586",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37586_pic_20261224.1741.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "मुख्याध्यापिका संध्या शेळके यांचा तीन पुरस्कारांनी गौरव",
           "link": "https://kokansadlive.com/kokan/headmistress-sandhya-shelke-honored-with-three-awards/37585",
@@ -176,12 +182,6 @@
           "title": "सावंतवाडीत ख्रिसमस आणि नववर्ष स्वागतासाठी भव्य फ्लोट शोभायात्रा",
           "link": "https://kokansadlive.com/kokan/sawantwadi-christmas-new-year-2027-float-procession-interfaith-harmony/37551",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37551_pic_20261223.2012.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "रघुनाथ पुरळकर यांना आरोग्य सेवा गौरव सन्मान पुरस्कार",
-          "link": "https://kokansadlive.com/kokan/raghunath-puralkar-aarogya-seva-gaurav-sanman-puraskar/37550",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37550_pic_20261223.2005.webp",
           "date": "December 23, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "उत्कृष्ट दिवाळी अंकाच्या पुरस्काराची 'कोकणसाद'ने केली हॅट्रिक",
+      "link": "https://www.youtube.com/watch?v=t9NxbiY769o",
+      "image": "https://i.ytimg.com/vi/t9NxbiY769o/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कुणकेरीत दत्तजयंती उत्साहात",
       "link": "https://www.youtube.com/watch?v=CcTaleXC8-8",
       "image": "https://i.ytimg.com/vi/CcTaleXC8-8/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "वयाने थकले तरी मनाने आजही तरुण कवी",
       "link": "https://www.youtube.com/watch?v=BxsLaJeI_fk",
       "image": "https://i.ytimg.com/vi/BxsLaJeI_fk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "बाबू आजगावकर यांच्या कॉर्नर बैठका",
-      "link": "https://www.youtube.com/watch?v=pYN7qARHjNw",
-      "image": "https://i.ytimg.com/vi/pYN7qARHjNw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
