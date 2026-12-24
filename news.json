@@ -1,9 +1,33 @@
 {
-  "updated_at": "24 Dec 2026, 07:15 AM",
+  "updated_at": "24 Dec 2026, 07:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "‘इथे ओशाळला मृत्यू’ महानाट्याचे २५ डिसेंबरला सलग आठ प्रयोग",
+          "link": "https://kokansadlive.com/kokan/eight-consecutive-performances-grand-play-ithe-oshalala-mrityu-on-december-25th/37561",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37561_pic_20261224.1259.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "पशुआरोग्य सुधार समितीच्या अध्यक्षपदी सुजाता पडवळ",
+          "link": "https://kokansadlive.com/kokan/sujata-padwal-appointed-chairperson-of-animal-health-improvement-committee/37560",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37560_pic_20261224.1255.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "गोपुरीत 27 डिसेंबरला घडणार अंतराळाची सफर",
+          "link": "https://kokansadlive.com/kokan/a-journey-into-space-to-take-place-in-gopuri-on-december-27/37559",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37559_pic_20261224.1252.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "लेखी आश्वासनानंतर संतोष नानचे, रामचंद्र ठाकूर यांचे आमरण उपोषण स्थगित",
+          "link": "https://kokansadlive.com/kokan/santosh-nanche-and-ramchandra-thakur-call-off-indefinite-hunger-strike-following-a-written-assurance/37558",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37558_pic_20261224.1248.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "दोडामार्ग बाजारपेठेतील बेकरीवर अन्न व औषध प्रशासनाची अचानक तपासणी",
           "link": "https://kokansadlive.com/kokan/dodamarg-market-bakery-fda-checking/37557",
@@ -158,30 +182,6 @@
           "title": "चार सभांनंतरही प्लास्टिक कचरा, मैला गाळ प्रकल्प जागेअभावी रखडले",
           "link": "https://kokansadlive.com/kokan/sindhudurg-zp-plastic-waste-sewage-sludge-management-projects-approved-free-land/37517",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37517_pic_20261223.1410.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "कर्मचाऱ्यांच्या चौकशा रोखण्यासाठी मंत्रालयातून पत्रे येतात?",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-zp-standing-committee-meeting-employee-inquiry-ministry-interference-mineral-transport-controversy/37516",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37516_pic_20261223.1402.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "रामकृष्ण लब्दे यांचे अल्पशा आजाराने दुःखद निधन",
-          "link": "https://kokansadlive.com/kokan/ramkrishna-labde-passes-away-following-a-brief-illness/37514",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37514_pic_20261223.1333.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "श्री दत्त मंदिरात दत्त जन्मोत्सव सोहळा भक्तिमय वातावरणात",
-          "link": "https://kokansadlive.com/kokan/devgad-shri-datta-mandir-datta-janmotsav-sohala-bhaktimay-vatavaranat/37513",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37513_pic_20261223.1328.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "दोडामार्गमध्ये सत्ताधारी नगरसेवकांचे उपोषण सुरू",
-          "link": "https://kokansadlive.com/kokan/ruling-councilors-begin-a-hunger-strike-in-dodamarg/37512",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37512_pic_20261223.1336.webp",
           "date": "December 23, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "महिलांच्या स्वावलंबनाला सरकारी योजनांचे बळ",
+      "link": "https://www.youtube.com/watch?v=BWL-BNwadlc",
+      "image": "https://i.ytimg.com/vi/BWL-BNwadlc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मये मतदारसंघात २७ डिसेंबरला महा रोजगार मेळावा",
       "link": "https://www.youtube.com/watch?v=KHpF1uVCao0",
       "image": "https://i.ytimg.com/vi/KHpF1uVCao0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मनाई आदेशांवरून सिंधुदुर्गात राजकारण तापलं",
       "link": "https://www.youtube.com/watch?v=p76EjCkSZZ8",
       "image": "https://i.ytimg.com/vi/p76EjCkSZZ8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "देवगड एसटी आगारातील धोकादायक झाड हटविले",
-      "link": "https://www.youtube.com/watch?v=yobelkISUD4",
-      "image": "https://i.ytimg.com/vi/yobelkISUD4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
