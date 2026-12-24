@@ -1,9 +1,15 @@
 {
-  "updated_at": "24 Dec 2026, 10:15 AM",
+  "updated_at": "24 Dec 2026, 10:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "चिपळुणात २५ डिसेंबरला भाजपच्या अटल सेवा केंद्राचे उद्घाटन",
+          "link": "https://kokansadlive.com/kokan/bjp-atal-seva-kendra-inaugurated-in-chiplun-on-december-25/37576",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37576_pic_20261224.1547.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "सावर्डे विद्यालयाच्या स्नेहसंमेलनात रंगली रांगोळी स्पर्धा",
           "link": "https://kokansadlive.com/kokan/savarde-vidyalay-annual-gathering-rangoli-competition/37575",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/vengurla-traffic-police-special-drive-288-vehicles-fined-road-safety-sindhudurg-2026/37537",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37537_pic_20261223.1800.webp",
           "date": "December 23, 2026"
-        },
-        {
-          "title": "हायलँड सरोवर पोर्टिको हॉटेलचा राष्ट्रीय स्तरावर गौरव",
-          "link": "https://kokansadlive.com/kokan/highland-sarovar-portico-top-5-hidden-gems-hospitality-award-2026-sindhudurg/37534",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37534_pic_20261223.1722.webp",
-          "date": "December 23, 2026"
         }
       ]
     },
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "उत्कृष्ट दिवाळी अंकाच्या पुरस्काराची 'कोकणसाद'ने केली हॅट्ट्रिक",
+          "link": "https://kokansadlive.com/maharashtra/kokansad-diwali-ank-wins-best-diwali-magazine-award-2026/37577",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37577_pic_20261224.1556.webp",
+          "date": "15:56"
+        },
+        {
           "title": "महाराष्ट्रात दशकभरात ९२ जणांना फाशीची शिक्षा; मात्र प्रत्यक्ष अंमलबजावणी एकदाही नाही!",
           "link": "https://kokansadlive.com/maharashtra/maharashtra-92-death-sentences-no-executions-in-10-years/37542",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37542_pic_20261223.1858.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/indigo-hit-by-microsoft-technical-glitch/37123",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37123_pic_20261214.1349.webp",
           "date": "Dec 14"
-        },
-        {
-          "title": "Nitesh Rane : मोठ्या माशां’चा विषय निघताच मंत्री नितेश राणेंची आमदार परबांना गुगली",
-          "link": "https://kokansadlive.com/maharashtra/nitesh-rane-anil-parab-big-fish-remark-legislative-council/37022",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37022_pic_20261211.1542.webp",
-          "date": "Dec 11"
         }
       ]
     },
