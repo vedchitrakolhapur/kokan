@@ -1,9 +1,21 @@
 {
-  "updated_at": "24 Dec 2026, 07:45 AM",
+  "updated_at": "24 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kankavli News : सूचना देऊनही सार्वजनिक ठिकाणी कचरा टाकणे पडले महागात",
+          "link": "https://kokansadlive.com/kokan/kankavli-nagar-panchayat-fines-dairy-owner-rs-4000-garbage-dumping/37566",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37566_pic_20261224.1326.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "नाधवडेचा कार्पेट उखडला, आता एडगावचा फुटपाथ",
+          "link": "https://kokansadlive.com/kokan/talere-kolhapur-highway-poor-quality-work-edgaon-vaibhavwadi/37565",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37565_pic_20261224.1320.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "४९ व्या नाथ पै एकांकिका स्पर्धेचा नाट्यमय पडदा आज उघडणार",
           "link": "https://kokansadlive.com/kokan/kankavli-49th-nath-pai-one-act-play-competition-2026/37564",
@@ -170,18 +182,6 @@
           "title": "सिंधुदुर्गातील कावी कलेच्या पुनरुज्जीवनासाठी प्रयत्न करू",
           "link": "https://kokansadlive.com/kokan/we-will-make-efforts-revive-the-kavi-art-form-in-sindhudurg/37522",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37522_pic_20261223.1544.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "रत्नागिरीत डिजिटल मीडिया संपादक पत्रकार संघटनेचे चौथे अधिवेशन",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-digital-media-editor-journalist-association-fourth-convention/37521",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37521_pic_20261223.1540.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "‘वाचू... लिहू... संवाद साधू नेटके’",
-          "link": "https://kokansadlive.com/kokan/vachu-l-h-samv-d-s-dh-ne-ake/37520",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37520_pic_20261223.1534.webp",
           "date": "December 23, 2026"
         }
       ]
