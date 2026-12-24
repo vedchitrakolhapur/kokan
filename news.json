@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 12:15 PM",
+  "updated_at": "24 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "निकृष्ट कामांचा ठेकेदाराचा सिलसिला सुरूच",
+      "link": "https://www.youtube.com/watch?v=vX8QuFoKDTY",
+      "image": "https://i.ytimg.com/vi/vX8QuFoKDTY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "उत्कृष्ट दिवाळी अंकाच्या पुरस्काराची 'कोकणसाद'ने केली हॅट्रिक",
       "link": "https://www.youtube.com/watch?v=t9NxbiY769o",
       "image": "https://i.ytimg.com/vi/t9NxbiY769o/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "वाळवंटी नदीचा श्वास घुसमटतोय",
       "link": "https://www.youtube.com/watch?v=FL3MRkGM0nY",
       "image": "https://i.ytimg.com/vi/FL3MRkGM0nY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वयाने थकले तरी मनाने आजही तरुण कवी",
-      "link": "https://www.youtube.com/watch?v=BxsLaJeI_fk",
-      "image": "https://i.ytimg.com/vi/BxsLaJeI_fk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
