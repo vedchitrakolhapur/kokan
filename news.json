@@ -1,9 +1,21 @@
 {
-  "updated_at": "24 Dec 2026, 02:30 PM",
+  "updated_at": "24 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Mumbai Goa Highway Accident : मदतीसाठी गेले अन् काळाचा घाला",
+          "link": "https://kokansadlive.com/kokan/kudal-mumbai-goa-highway-truck-accident-nilesh-bambardekar-death/37601",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37601_pic_20261224.2012.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "Chiplun Swachh Survekshan 2025-26 : चिपळूण नगरपालिका सलग तिसऱ्यांदा कोकणात अव्वल",
+          "link": "https://kokansadlive.com/kokan/chiplun-swachh-survekshan-2025-26-chipuln-municipality-tops-konkan-for-third-consecutive-time/37600",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37600_pic_20261224.2002.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "Kunkeshwar 5 Star Hotel Project : कुणकेश्वरच्या किनाऱ्यावर आता पंचतारांकित पर्यटनाचा ‘शाही थाट’",
           "link": "https://kokansadlive.com/kokan/kunkeshwar-tree-of-life-five-star-hotel-project-nitesh-rane/37599",
@@ -170,18 +182,6 @@
           "title": "भाजप युवा मोर्चाचे देवगड तालुकाध्यक्ष अमित साटम यांना मातृशोक",
           "link": "https://kokansadlive.com/kokan/bjp-yuva-morcha-devgad-taluka-president-amit-satam-mourns-mother-death/37567",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37567_pic_20261224.1346.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "Kankavli News : सूचना देऊनही सार्वजनिक ठिकाणी कचरा टाकणे पडले महागात",
-          "link": "https://kokansadlive.com/kokan/kankavli-nagar-panchayat-fines-dairy-owner-rs-4000-garbage-dumping/37566",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37566_pic_20261224.1326.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "नाधवडेचा कार्पेट उखडला, आता एडगावचा फुटपाथ",
-          "link": "https://kokansadlive.com/kokan/talere-kolhapur-highway-poor-quality-work-edgaon-vaibhavwadi/37565",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37565_pic_20261224.1320.webp",
           "date": "December 24, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "'कोकणसाद’च्या ख्रिसमस विशेषांकाचे दिमाखात प्रकाशन",
+      "link": "https://www.youtube.com/watch?v=WF5mo2CxYuc",
+      "image": "https://i.ytimg.com/vi/WF5mo2CxYuc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "गुहागरच्या ‘खातू मसाले उद्योग’ला ५० वर्षांची सोनेरी झळाळी",
+      "link": "https://www.youtube.com/watch?v=g-5ies-3oEU",
+      "image": "https://i.ytimg.com/vi/g-5ies-3oEU/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "निकृष्ट कामांचा ठेकेदाराचा सिलसिला सुरूच",
       "link": "https://www.youtube.com/watch?v=vX8QuFoKDTY",
       "image": "https://i.ytimg.com/vi/vX8QuFoKDTY/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "देवगड-जामसंडेत अतिक्रमणावर नगरपंचायतीचा हातोडा",
       "link": "https://www.youtube.com/watch?v=9fJTKfWELyM",
       "image": "https://i.ytimg.com/vi/9fJTKfWELyM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नवीन उद्यानांचा थाट, जुन्या उद्यानांची वाट ?",
-      "link": "https://www.youtube.com/watch?v=MdMiSWE--Ig",
-      "image": "https://i.ytimg.com/vi/MdMiSWE--Ig/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वाळवंटी नदीचा श्वास घुसमटतोय",
-      "link": "https://www.youtube.com/watch?v=FL3MRkGM0nY",
-      "image": "https://i.ytimg.com/vi/FL3MRkGM0nY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
