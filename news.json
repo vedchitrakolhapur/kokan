@@ -1,9 +1,27 @@
 {
-  "updated_at": "24 Dec 2026, 08:15 AM",
+  "updated_at": "24 Dec 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कुडाळमध्ये २९ ते ३१ डिसेंबरदरम्यान ‘लायन्स फेस्टिव्हल सिंधुदुर्ग २०२६’चा जल्लोष",
+          "link": "https://kokansadlive.com/kokan/lions-festival-sindhudurg-2026-celebrated-in-kudal-from-december-29-to-31/37569",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37569_pic_20261224.1357.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "संतप्त पालकांनी केले शाळा बंद आंदोलन",
+          "link": "https://kokansadlive.com/kokan/angry-parents-school-shut-protest/37568",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37568_pic_20261224.1351.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "भाजप युवा मोर्चाचे देवगड तालुकाध्यक्ष अमित साटम यांना मातृशोक",
+          "link": "https://kokansadlive.com/kokan/bjp-yuva-morcha-devgad-taluka-president-amit-satam-mourns-mother-death/37567",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37567_pic_20261224.1346.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "Kankavli News : सूचना देऊनही सार्वजनिक ठिकाणी कचरा टाकणे पडले महागात",
           "link": "https://kokansadlive.com/kokan/kankavli-nagar-panchayat-fines-dairy-owner-rs-4000-garbage-dumping/37566",
@@ -164,24 +182,6 @@
           "title": "दुर्मिळ रक्तगटाच्या रुग्णांसाठी प्रसाद परब, सूर्यकांत आडेलकर यांचे रक्तदान",
           "link": "https://kokansadlive.com/kokan/rare-blood-group-patients-receive-blood-donation-from-prasad-parab-suryakant-adelkar/37526",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37526_pic_20261223.1622.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "Ratnagiri Devgad Hapus Mango GI Tag : रत्नागिरी-देवगड हापूसचा जीआय टॅग सुरक्षित ठेवा",
-          "link": "https://kokansadlive.com/kokan/narayan-rane-piyush-goyal-konkan-hapus-mango-gi-tag-protection/37525",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37525_pic_20261223.1608.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "वेंगुर्ला नगरपरिषदेच्या कौन्सिलला वर्षपूर्ती",
-          "link": "https://kokansadlive.com/kokan/vengurla-nagarparishad-council-completes-one-year/37523",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37523_pic_20261223.1548.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "सिंधुदुर्गातील कावी कलेच्या पुनरुज्जीवनासाठी प्रयत्न करू",
-          "link": "https://kokansadlive.com/kokan/we-will-make-efforts-revive-the-kavi-art-form-in-sindhudurg/37522",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37522_pic_20261223.1544.webp",
           "date": "December 23, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कुणकेरीत दत्तजयंती उत्साहात",
+      "link": "https://www.youtube.com/watch?v=CcTaleXC8-8",
+      "image": "https://i.ytimg.com/vi/CcTaleXC8-8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "महिलांच्या स्वावलंबनाला सरकारी योजनांचे बळ",
       "link": "https://www.youtube.com/watch?v=BWL-BNwadlc",
       "image": "https://i.ytimg.com/vi/BWL-BNwadlc/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "बाबू आजगावकर यांच्या कॉर्नर बैठका",
       "link": "https://www.youtube.com/watch?v=pYN7qARHjNw",
       "image": "https://i.ytimg.com/vi/pYN7qARHjNw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मनाई आदेशांवरून सिंधुदुर्गात राजकारण तापलं",
-      "link": "https://www.youtube.com/watch?v=p76EjCkSZZ8",
-      "image": "https://i.ytimg.com/vi/p76EjCkSZZ8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
