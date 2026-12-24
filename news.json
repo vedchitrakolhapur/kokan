@@ -1,9 +1,15 @@
 {
-  "updated_at": "24 Dec 2026, 03:00 PM",
+  "updated_at": "24 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ratnagiri News : शहरातील ८० टक्के सीसीटीव्ही बंद",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-news-80-percent-city-cctv-cameras-offline/37604",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37604_pic_20261224.2030.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "सावर्डे विद्यालयात कचरा व्यवस्थापनावर मार्गदर्शन शिबिर",
           "link": "https://kokansadlive.com/kokan/organic-farming-vermicompost-compost-awareness-workshop-savarde/37602",
@@ -176,12 +182,6 @@
           "title": "कुडाळमध्ये २९ ते ३१ डिसेंबरदरम्यान ‘लायन्स फेस्टिव्हल सिंधुदुर्ग २०२६’चा जल्लोष",
           "link": "https://kokansadlive.com/kokan/lions-festival-sindhudurg-2026-celebrated-in-kudal-from-december-29-to-31/37569",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37569_pic_20261224.1357.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "संतप्त पालकांनी केले शाळा बंद आंदोलन",
-          "link": "https://kokansadlive.com/kokan/angry-parents-school-shut-protest/37568",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37568_pic_20261224.1351.webp",
           "date": "December 24, 2026"
         }
       ]
