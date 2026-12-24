@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 07:00 AM",
+  "updated_at": "24 Dec 2026, 07:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मये मतदारसंघात २७ डिसेंबरला महा रोजगार मेळावा",
+      "link": "https://www.youtube.com/watch?v=KHpF1uVCao0",
+      "image": "https://i.ytimg.com/vi/KHpF1uVCao0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सावंतवाडीत ख्रिसमसचा जल्लोष",
       "link": "https://www.youtube.com/watch?v=quaNEebc-1Q",
       "image": "https://i.ytimg.com/vi/quaNEebc-1Q/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "देवगड एसटी आगारातील धोकादायक झाड हटविले",
       "link": "https://www.youtube.com/watch?v=yobelkISUD4",
       "image": "https://i.ytimg.com/vi/yobelkISUD4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पोलिसांवर कोणाचा दबाव ? संजू परब यांचा सवाल",
-      "link": "https://www.youtube.com/watch?v=vWZxn5xhlfY",
-      "image": "https://i.ytimg.com/vi/vWZxn5xhlfY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
