@@ -1,9 +1,15 @@
 {
-  "updated_at": "24 Dec 2026, 03:15 PM",
+  "updated_at": "24 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "BJP Maharashtra : प्रदेशाध्यक्ष चव्हाण यांच्या नेतृत्वात भाजप संघटनात्मक बांधणीला नवी गती",
+          "link": "https://kokansadlive.com/kokan/bjp-maharashtra-morcha-meetings-ravindra-chavan-mumbai/37605",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37605_pic_20261224.2049.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "Ratnagiri News : शहरातील ८० टक्के सीसीटीव्ही बंद",
           "link": "https://kokansadlive.com/kokan/ratnagiri-news-80-percent-city-cctv-cameras-offline/37604",
@@ -176,12 +182,6 @@
           "title": "गुरव समाजातील जात प्रमाणपत्रांबाबत पंधरा दिवसांत माहिती सादर करावी",
           "link": "https://kokansadlive.com/kokan/sindhudurg-backward-classes-commission-gurav-caste-certificate-review/37570",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37570_pic_20261224.1401.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "कुडाळमध्ये २९ ते ३१ डिसेंबरदरम्यान ‘लायन्स फेस्टिव्हल सिंधुदुर्ग २०२६’चा जल्लोष",
-          "link": "https://kokansadlive.com/kokan/lions-festival-sindhudurg-2026-celebrated-in-kudal-from-december-29-to-31/37569",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37569_pic_20261224.1357.webp",
           "date": "December 24, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "चिपळुणात चोरट्यांनी फोडली ७ घरे",
+          "link": "https://kokansadlive.com/crime/thieves-break-into-7-houses-in-chiplun/37606",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37606_pic_20261224.2054.webp",
+          "date": "20:50"
+        },
+        {
           "title": "Sanju Parab Assault Case : संजू परब मारहाण प्रकरणातील ११ संशयितांच्या जामीन अर्जांवरील सुनावणी ३१ डिसेंबरला",
           "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-11-accused-bail-hearing-december-31/37587",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37587_pic_20261224.1801.webp",
@@ -436,12 +442,6 @@
           "title": "पाच जणांचा जिल्हा न्यायालयात जामिनासाठी अर्ज",
           "link": "https://kokansadlive.com/crime/bail-application-filed-in-district-court-for-five-individuals/37491",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37491_pic_20261222.1941.webp",
-          "date": "Dec 22"
-        },
-        {
-          "title": "चुलतभावाकडूनच अल्पवयीन मुलीवर अत्याचार",
-          "link": "https://kokansadlive.com/crime/cousin-sexually/37490",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37490_pic_20261222.1932.webp",
           "date": "Dec 22"
         }
       ]
