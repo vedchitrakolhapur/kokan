@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 06:30 AM",
+  "updated_at": "24 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सावंतवाडीत ख्रिसमसचा जल्लोष",
+      "link": "https://www.youtube.com/watch?v=quaNEebc-1Q",
+      "image": "https://i.ytimg.com/vi/quaNEebc-1Q/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "शहर स्वच्छ करणाऱ्यांच्याच आयुष्याला असुरक्षिततेची झळ",
       "link": "https://www.youtube.com/watch?v=bObhlu8FkXQ",
       "image": "https://i.ytimg.com/vi/bObhlu8FkXQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पोलिसांवर कोणाचा दबाव ? संजू परब यांचा सवाल",
       "link": "https://www.youtube.com/watch?v=vWZxn5xhlfY",
       "image": "https://i.ytimg.com/vi/vWZxn5xhlfY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "घावनळेच्या रामेश्वर मंदिरातील हरिनाम सप्ताहाची सांगता",
-      "link": "https://www.youtube.com/watch?v=i7CgZNBaw3M",
-      "image": "https://i.ytimg.com/vi/i7CgZNBaw3M/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
