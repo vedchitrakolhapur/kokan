@@ -1,9 +1,21 @@
 {
-  "updated_at": "24 Dec 2026, 01:00 PM",
+  "updated_at": "24 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News : पशुवैद्यकीय दवाखान्यांतील औषधटंचाईचा मुद्दा ऐरणीवर",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-veterinary-medicine-vaccine-shortage/37590",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37590_pic_20261224.1842.webp",
+          "date": "December 24, 2026"
+        },
+        {
+          "title": "'कोकणसाद’च्या ख्रिसमस विशेषांकाचे दिमाखात प्रकाशन",
+          "link": "https://kokansadlive.com/kokan/kokansad-christmas-special-edition-launch-sawantwadi-sindhudurg/37589",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37589_pic_20261224.1838.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "माणगावच्या श्री वासुदेवानंद सरस्वती विद्यालयाचे २८ व २९ डिसेंबरला वार्षिक स्नेहसंमेलन",
           "link": "https://kokansadlive.com/kokan/vasudevanand-saraswati-vidyalaya-mangaon-annual-gathering-2026-27/37588",
@@ -170,18 +182,6 @@
           "title": "झारापच्या सुपुत्राची पोलीस उपनिरीक्षकपदी झेप",
           "link": "https://kokansadlive.com/kokan/janardan-zharapkar-promoted-to-psi-after-33-years-of-police-service/37555",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37555_pic_20261223.2043.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "गणपतीपुळे येथे २४ ते २८ डिसेंबर जिल्हास्तरीय सरस प्रदर्शन",
-          "link": "https://kokansadlive.com/kokan/district-level-saras-exhibition-held-in-ganpatipule-from-december-24-to-28/37554",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37554_pic_20261223.2027.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "पालकमंत्री डॉ. उदय सामंत यांच्या हस्ते शनिवारी ‘विभागीय सरस २०२६’चे उद्घाटन",
-          "link": "https://kokansadlive.com/kokan/guardian-minister-dr-uday-samant-inaugurates-divisional-saras-2026-on-saturday/37553",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37553_pic_20261223.2021.webp",
           "date": "December 23, 2026"
         }
       ]
