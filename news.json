@@ -1,9 +1,15 @@
 {
-  "updated_at": "24 Dec 2026, 06:45 AM",
+  "updated_at": "24 Dec 2026, 07:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "दोडामार्ग बाजारपेठेतील बेकरीवर अन्न व औषध प्रशासनाची अचानक तपासणी",
+          "link": "https://kokansadlive.com/kokan/dodamarg-market-bakery-fda-checking/37557",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37557_pic_20261224.1226.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "झारापच्या सुपुत्राची पोलीस उपनिरीक्षकपदी झेप",
           "link": "https://kokansadlive.com/kokan/janardan-zharapkar-promoted-to-psi-after-33-years-of-police-service/37555",
@@ -176,12 +182,6 @@
           "title": "दोडामार्गमध्ये सत्ताधारी नगरसेवकांचे उपोषण सुरू",
           "link": "https://kokansadlive.com/kokan/ruling-councilors-begin-a-hunger-strike-in-dodamarg/37512",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37512_pic_20261223.1336.webp",
-          "date": "December 23, 2026"
-        },
-        {
-          "title": "वैभववाडी नगरपंचायतीच्या सेवेत नवी सक्शन व्हॅन दाखल",
-          "link": "https://kokansadlive.com/kokan/vaibhavwadi-nagarpanchayat-gets-new-suction-van/37511",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37511_pic_20261223.1322.webp",
           "date": "December 23, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "डायल ११२ वर खोटी माहिती देत पोलिसांची दिशाभूल",
+          "link": "https://kokansadlive.com/crime/police-mislead-by-giving-false-information-on-dial-112/37556",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37556_pic_20261224.1222.webp",
+          "date": "12:18"
+        },
+        {
           "title": "गोवा बनावटीची दारू बाळगल्याप्रकरणी एकावर गुन्हा दाखल",
           "link": "https://kokansadlive.com/crime/goa-made-liquor-possession-case-filed-against-one/37552",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37552_pic_20261223.2016.webp",
@@ -436,12 +442,6 @@
           "title": "Ratnagiri Crime News : आंतरराज्य टोळीचा म्होरक्या रत्नागिरी ग्रामीण पोलिसांच्या जाळ्यात",
           "link": "https://kokansadlive.com/crime/ratnagiri-police-arrest-interstate-theft-gang-suspect-alore-shirgaon/37464",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37464_pic_20261221.2002.webp",
-          "date": "Dec 21"
-        },
-        {
-          "title": "Sanju Parab Attack Case : पोलीस कोठडीतील २२ संशयितांना मंगळवारी न्यायालयात हजर करणार",
-          "link": "https://kokansadlive.com/crime/sanju-parab-attack-case-22-accused-court-sawantwadi/37463",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37463_pic_20261221.1956.webp",
           "date": "Dec 21"
         }
       ]
