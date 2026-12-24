@@ -1,9 +1,15 @@
 {
-  "updated_at": "24 Dec 2026, 02:45 PM",
+  "updated_at": "24 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सावर्डे विद्यालयात कचरा व्यवस्थापनावर मार्गदर्शन शिबिर",
+          "link": "https://kokansadlive.com/kokan/organic-farming-vermicompost-compost-awareness-workshop-savarde/37602",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37602_pic_20261224.2019.webp",
+          "date": "December 24, 2026"
+        },
         {
           "title": "Mumbai Goa Highway Accident : मदतीसाठी गेले अन् काळाचा घाला",
           "link": "https://kokansadlive.com/kokan/kudal-mumbai-goa-highway-truck-accident-nilesh-bambardekar-death/37601",
@@ -176,12 +182,6 @@
           "title": "संतप्त पालकांनी केले शाळा बंद आंदोलन",
           "link": "https://kokansadlive.com/kokan/angry-parents-school-shut-protest/37568",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37568_pic_20261224.1351.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "भाजप युवा मोर्चाचे देवगड तालुकाध्यक्ष अमित साटम यांना मातृशोक",
-          "link": "https://kokansadlive.com/kokan/bjp-yuva-morcha-devgad-taluka-president-amit-satam-mourns-mother-death/37567",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37567_pic_20261224.1346.webp",
           "date": "December 24, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "चिपळूणच्या डी. बी. जे. महाविद्यालयाची माहेनूर रफिक खानची राष्ट्रीय बॉल बॅडमिंटन स्पर्धेसाठी निवड",
+          "link": "https://kokansadlive.com/sports/mahenoor-rafik-khan-selected-mumbai-university-womens-ball-badminton-team-2026-27/37603",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37603_pic_20261224.2026.webp",
+          "date": "20:22"
+        },
+        {
           "title": "राज्यस्तरीय युवा कराटे स्पर्धेत प्रज्ञा राणेला सुवर्णपदक",
           "link": "https://kokansadlive.com/sports/pradnya-vinayak-rane-wins-gold-medal-in-state-level-youth-karate-competition/37582",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37582_pic_20261224.1654.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/ratnagiri-mountaineer-rajesh-nene-mount-kilimanjaro-expedition-2027/37448",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37448_pic_20261221.1812.webp",
           "date": "Dec 21"
-        },
-        {
-          "title": "भारताच्या युवा महिला क्रिकेट संघाचा आशिया कपवर कब्जा; अंतिम सामन्यात श्रीलंकेचा ६५ धावांनी धुव्वा",
-          "link": "https://kokansadlive.com/sports/india-u19-women-win-asia-cup-2026-defeat-sri-lanka/37411",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37411_pic_20261220.1955.webp",
-          "date": "Dec 20"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "कामगार कल्याण केंद्राचा स्लॅब कोसळला",
+      "link": "https://www.youtube.com/watch?v=imA-YF5v_eA",
+      "image": "https://i.ytimg.com/vi/imA-YF5v_eA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "'कोकणसाद’च्या ख्रिसमस विशेषांकाचे दिमाखात प्रकाशन",
       "link": "https://www.youtube.com/watch?v=WF5mo2CxYuc",
@@ -725,12 +731,6 @@
       "title": "प्लास्टिक कचरा, मैला गाळ प्रकल्प जागेअभावी रखडले",
       "link": "https://www.youtube.com/watch?v=Y9bW9YA9Roo",
       "image": "https://i.ytimg.com/vi/Y9bW9YA9Roo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "देवगड-जामसंडेत अतिक्रमणावर नगरपंचायतीचा हातोडा",
-      "link": "https://www.youtube.com/watch?v=9fJTKfWELyM",
-      "image": "https://i.ytimg.com/vi/9fJTKfWELyM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
