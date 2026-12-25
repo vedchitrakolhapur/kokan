@@ -1,9 +1,15 @@
 {
-  "updated_at": "25 Dec 2026, 01:15 PM",
+  "updated_at": "25 Dec 2026, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "अटल बिहारी वाजपेयी यांच्या जयंतीनिमित्त जिल्हाधिकारी तृप्ती धोडमिसे यांच्याकडून अभिवादन",
+          "link": "https://kokansadlive.com/kokan/atal-bihari-vajpayee-jayanti-celebration-sindhudurg-collector-office/37640",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37640_pic_20261225.1846.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "Dodamarg Dialysis Service : औषधे व इंजेक्शनच्या तुटवड्याने दोडामार्गची डायलिसिस सेवा संकटात",
           "link": "https://kokansadlive.com/kokan/dodamarg-dialysis-service-medicine-injection-shortage-kidney-patients/37639",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/technical-approval-for-devgad-jamsande-independent-water-supply-scheme/37607",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37607_pic_20261224.2103.webp",
           "date": "December 24, 2026"
-        },
-        {
-          "title": "BJP Maharashtra : प्रदेशाध्यक्ष चव्हाण यांच्या नेतृत्वात भाजप संघटनात्मक बांधणीला नवी गती",
-          "link": "https://kokansadlive.com/kokan/bjp-maharashtra-morcha-meetings-ravindra-chavan-mumbai/37605",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37605_pic_20261224.2049.webp",
-          "date": "December 24, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Shri Mahalaxmi Temple Panaji : पोर्तुगीज राजवटीनंतर पणजीत उभारलेले पहिले हिंदू मंदिर! जाणून घ्या 'या' ऐतिहासिक मंदिराचा रंजक इतिहास",
+          "link": "https://kokansadlive.com/national-international/shri-mahalaxmi-temple-panaji-goa-history-portuguese-rule/37641",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37641_pic_20261225.1858.webp",
+          "date": "18:54"
+        },
+        {
           "title": "Jit Arolkar : हरमल पंचायत क्षेत्रातील अंतर्गत रस्त्यांचे हॉटमिक्स डांबरीकरण सुरू",
           "link": "https://kokansadlive.com/national-international/arambol-road-hotmixing-work-4-crore-jit-arolkar/37623",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37623_pic_20261225.1520.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/samir-mandrekar-resigns-bjp-dayanand-mandrekar-goa-politics/37441",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37441_pic_20261221.1711.webp",
           "date": "Dec 21"
-        },
-        {
-          "title": "Goa Job Fair in Sankhali : पारंपरिक शिक्षणापेक्षा कौशल्यपूर्ण शिक्षणावर अधिक भर द्या : सुलक्षणा सावंत",
-          "link": "https://kokansadlive.com/national-international/goa-job-fair-sankhali-sulakshana-sawant-skill-based-education/37396",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37396_pic_20261220.1629.webp",
-          "date": "Dec 20"
         }
       ]
     },
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "कुणकेश्वरमध्ये पंचतारांकित ‘ट्री ऑफ लाईफ’ प्रकल्पाचे भूमिपूजन | Tree of Life",
+      "link": "https://www.youtube.com/watch?v=tNcdGKl8OHA",
+      "image": "https://i.ytimg.com/vi/tNcdGKl8OHA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "49 वर्षांनंतर मिलाग्रीस चर्चमध्ये नाताळचा सोहळा | Christmas",
+      "link": "https://www.youtube.com/watch?v=Tq2dMFYjSRs",
+      "image": "https://i.ytimg.com/vi/Tq2dMFYjSRs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "चव कोकणची, ओळख सातासमुद्रापार ! | 'खातू मसाले' सुवर्णमहोत्सवी वर्षात देणार ग्राहकांना खास भेट",
       "link": "https://www.youtube.com/watch?v=IqetsJwTvOo",
       "image": "https://i.ytimg.com/vi/IqetsJwTvOo/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "कुणकेरीत दत्तजयंती उत्साहात",
       "link": "https://www.youtube.com/watch?v=CcTaleXC8-8",
       "image": "https://i.ytimg.com/vi/CcTaleXC8-8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "महिलांच्या स्वावलंबनाला सरकारी योजनांचे बळ",
-      "link": "https://www.youtube.com/watch?v=BWL-BNwadlc",
-      "image": "https://i.ytimg.com/vi/BWL-BNwadlc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मये मतदारसंघात २७ डिसेंबरला महा रोजगार मेळावा",
-      "link": "https://www.youtube.com/watch?v=KHpF1uVCao0",
-      "image": "https://i.ytimg.com/vi/KHpF1uVCao0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
