@@ -1,5 +1,5 @@
 {
-  "updated_at": "25 Dec 2026, 02:30 PM",
+  "updated_at": "25 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "पंतप्रधान मोदी पुढच्यावर्षी गोव्यात",
+          "link": "https://kokansadlive.com/national-international/pm-narendra-modi-goa-visit-january-12-damu-naik-announcement/37654",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37654_pic_20261225.2009.webp",
+          "date": "20:07"
+        },
+        {
           "title": "Shri Mahalaxmi Temple Panaji : पोर्तुगीज राजवटीनंतर पणजीत उभारलेले पहिले हिंदू मंदिर! जाणून घ्या 'या' ऐतिहासिक मंदिराचा रंजक इतिहास",
           "link": "https://kokansadlive.com/national-international/shri-mahalaxmi-temple-panaji-goa-history-portuguese-rule/37641",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37641_pic_20261225.1858.webp",
@@ -306,12 +312,6 @@
           "title": "Goa AI Skills Training Programme : एआय ज्ञान आणि प्रशिक्षण काळाची गरज",
           "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-ai-skills-training-employment-opportunities/37454",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37454_pic_20261221.1845.webp",
-          "date": "Dec 21"
-        },
-        {
-          "title": "Samir Mandrekar : माजी आमदार दयानंद मांद्रेकर यांच्यानंतर पुत्र समीर मांद्रेकर यांचाही पक्षाला रामराम",
-          "link": "https://kokansadlive.com/national-international/samir-mandrekar-resigns-bjp-dayanand-mandrekar-goa-politics/37441",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37441_pic_20261221.1711.webp",
           "date": "Dec 21"
         }
       ]
