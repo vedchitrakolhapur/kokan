@@ -1,9 +1,15 @@
 {
-  "updated_at": "25 Dec 2026, 12:00 PM",
+  "updated_at": "25 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "डेरवण येथे राज्यस्तरीय शालेय जिम्नॅस्टिक्स स्पर्धेचा उत्साहात समारोप",
+          "link": "https://kokansadlive.com/kokan/state-level-school-gymnastics-competition-concludes-with-great-enthusiasm-at-dervan/37636",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37636_pic_20261225.1743.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "‘मन की बात’ कार्यक्रमाच्या वैभववाडी तालुका संयोजकपदी राजेंद्र राणे यांची नियुक्ती",
           "link": "https://kokansadlive.com/kokan/rajendra-rane-appointed-vaibhavwadi-taluka-coordinator-for-man-ki-baat-program/37635",
@@ -176,12 +182,6 @@
           "title": "Mumbai Goa Highway Accident : मदतीसाठी गेले अन् काळाचा घाला",
           "link": "https://kokansadlive.com/kokan/kudal-mumbai-goa-highway-truck-accident-nilesh-bambardekar-death/37601",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37601_pic_20261224.2012.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "Chiplun Swachh Survekshan 2025-26 : चिपळूण नगरपालिका सलग तिसऱ्यांदा कोकणात अव्वल",
-          "link": "https://kokansadlive.com/kokan/chiplun-swachh-survekshan-2025-26-chipuln-municipality-tops-konkan-for-third-consecutive-time/37600",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37600_pic_20261224.2002.webp",
           "date": "December 24, 2026"
         }
       ]
