@@ -1,9 +1,15 @@
 {
-  "updated_at": "25 Dec 2026, 07:45 AM",
+  "updated_at": "25 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "चिपळूणच्या विक्रांत पाटील यांची जैसलमेरमध्ये कमाल",
+          "link": "https://kokansadlive.com/kokan/chiplun-vikrant-patil-160km-border-ultra-marathon-jaisalmer/37615",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37615_pic_20261225.1326.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "Ratnagiri Bus Accident : शिक्षकांची खासगी बस पलटी",
           "link": "https://kokansadlive.com/kokan/ratnagiri-bus-accident-tarwal-woman-killed-injured/37614",
@@ -176,12 +182,6 @@
           "title": "गणेशोत्सव मंडळ स्पर्धेत कसबा आचरे आणि आयीच्या मंडळांची बाजी",
           "link": "https://kokansadlive.com/kokan/sindhudurg-best-public-ganeshotsav-mandal-competition-2026-award-winners/37583",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37583_pic_20261224.1705.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "परुळे विकास सेवा सोसायटीतर्फे एनसीएमसी कार्ड शिबिराचा शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/launch-of-ncmc-card-camp-by-parule-vikas-seva-society/37581",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37581_pic_20261224.1637.webp",
           "date": "December 24, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "शेडमध्ये उभ्या दुचाकींनी घेतला पेट | एक दुचाकी जळून खाक, तिघांचं नुकसान टळलं | FIRE",
+      "link": "https://www.youtube.com/watch?v=qjcba2AvIPs",
+      "image": "https://i.ytimg.com/vi/qjcba2AvIPs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कामगार कल्याण केंद्राचा स्लॅब कोसळला",
       "link": "https://www.youtube.com/watch?v=imA-YF5v_eA",
       "image": "https://i.ytimg.com/vi/imA-YF5v_eA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "माणगाव दत्त मंदिरात भाविकांची मांदियाळी",
       "link": "https://www.youtube.com/watch?v=aCXIxnSVqrw",
       "image": "https://i.ytimg.com/vi/aCXIxnSVqrw/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "प्लास्टिक कचरा, मैला गाळ प्रकल्प जागेअभावी रखडले",
-      "link": "https://www.youtube.com/watch?v=Y9bW9YA9Roo",
-      "image": "https://i.ytimg.com/vi/Y9bW9YA9Roo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
