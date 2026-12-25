@@ -1,9 +1,15 @@
 {
-  "updated_at": "25 Dec 2026, 03:45 PM",
+  "updated_at": "25 Dec 2026, 04:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "चिवला बीचवर समुद्रात बुडून १७ वर्षीय पर्यटकाचा मृत्यू",
+          "link": "https://kokansadlive.com/kokan/17-year-old-tourist-drowns-in-sea-at-chivala-beach/37657",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37657_pic_20261225.2117.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "नाताळ व नववर्षाच्या पार्श्वभूमीवर देवगड पोलिसांची कडेकोट नजर",
           "link": "https://kokansadlive.com/kokan/devgad-police-maintain-strict-vigil-ahead-of-christmas-and-the-new-year/37656",
@@ -176,12 +182,6 @@
           "title": "तेंडोलीच्या श्री रामकृष्ण हरी महिला भजन मंडळाचा प्रथम क्रमांक",
           "link": "https://kokansadlive.com/kokan/shri-ramkrishna-hari-mahila-bhajan-mandal-tendoli-secures-first-place/37624",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37624_pic_20261225.1530.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "आंगणेवाडी भराडी देवी यात्रेपूर्वी मालवण तालुक्यातील ५ प्रमुख रस्त्यांची विशेष दुरुस्ती होणार",
-          "link": "https://kokansadlive.com/kokan/anganewadi-bharadi-devi-yatra-malvan-five-roads-special-repair-work/37622",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37622_pic_20261225.1511.webp",
           "date": "December 25, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "'मास्टरमाईंड'...| मंत्री उदय सामंत वाढदिवस विशेष | Minister Uday Samant",
+      "link": "https://www.youtube.com/watch?v=ogeKzJwRNnk",
+      "image": "https://i.ytimg.com/vi/ogeKzJwRNnk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "55 कामगारांच्या हक्कांसाठी आता आरपारची लढाई | राजेश सावळांचा सरकारला थेट इशारा | Rajesh Saval",
       "link": "https://www.youtube.com/watch?v=8T76cCC3ayA",
       "image": "https://i.ytimg.com/vi/8T76cCC3ayA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "'कोकणसाद’च्या ख्रिसमस विशेषांकाचे दिमाखात प्रकाशन",
       "link": "https://www.youtube.com/watch?v=WF5mo2CxYuc",
       "image": "https://i.ytimg.com/vi/WF5mo2CxYuc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "गुहागरच्या ‘खातू मसाले उद्योग’ला ५० वर्षांची सोनेरी झळाळी",
-      "link": "https://www.youtube.com/watch?v=g-5ies-3oEU",
-      "image": "https://i.ytimg.com/vi/g-5ies-3oEU/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
