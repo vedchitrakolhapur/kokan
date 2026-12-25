@@ -1,9 +1,33 @@
 {
-  "updated_at": "25 Dec 2026, 01:30 PM",
+  "updated_at": "25 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "अटलजींचे नेतृत्व, कर्तृत्व आणि वक्तृत्व आजही प्रेरणादायी",
+          "link": "https://kokansadlive.com/kokan/atalji-leadership-achievements-oratory-remain-inspiring-even-today/37645",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37645_pic_20261225.1914.webp",
+          "date": "December 25, 2026"
+        },
+        {
+          "title": "कनेडी हायस्कूलचे स्नेहसंमेलन २७ डिसेंबरला",
+          "link": "https://kokansadlive.com/kokan/kenedi-high-school-s-annual-social-gathering-on-december-27/37644",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37644_pic_20261225.1910.webp",
+          "date": "December 25, 2026"
+        },
+        {
+          "title": "बसमधून चोरीला गेलेले १२ तोळे सोने महिलेला परत",
+          "link": "https://kokansadlive.com/kokan/12-tolas-of-gold-stolen-from-bus-returned-to-woman/37643",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37643_pic_20261225.1908.webp",
+          "date": "December 25, 2026"
+        },
+        {
+          "title": "ज्ञानदीप शिक्षण विकास मंडळाचा जिल्हास्तरीय पुरस्कार वितरण सोहळा उत्साहात",
+          "link": "https://kokansadlive.com/kokan/gyandeep-shikshan-vikas-mandal-district-level-award-ceremony-sawantwadi/37642",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37642_pic_20261225.1904.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "अटल बिहारी वाजपेयी यांच्या जयंतीनिमित्त जिल्हाधिकारी तृप्ती धोडमिसे यांच्याकडून अभिवादन",
           "link": "https://kokansadlive.com/kokan/atal-bihari-vajpayee-jayanti-celebration-sindhudurg-collector-office/37640",
@@ -159,30 +183,6 @@
           "link": "https://kokansadlive.com/kokan/sindhudurg-tourism-christmas-new-year-tourist-rush/37611",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37611_pic_20261225.1220.webp",
           "date": "December 25, 2026"
-        },
-        {
-          "title": "जामसंडे येथे १ जानेवारीपासून तीन दिवसीय ‘कीर्तनमाला’ महोत्सव",
-          "link": "https://kokansadlive.com/kokan/jamsande-three-day-kirtanmala-festival-from-january-1/37610",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37610_pic_20261225.1213.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "कणकवलीत शेडमध्ये उभ्या दुचाकींना आग",
-          "link": "https://kokansadlive.com/kokan/kankavli-motorcycles-in-shed-catch-fire/37609",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37609_pic_20261225.1047.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "सावंतवाडीतील समित पेडणेकर उपचारासाठी रत्नागिरी मनोरुग्णालयात दाखल",
-          "link": "https://kokansadlive.com/kokan/samantwadi-samit-pednekar-admitted-to-ratnagiri-mental-hospital-for-treatment/37608",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37608_pic_20261224.2107.webp",
-          "date": "December 24, 2026"
-        },
-        {
-          "title": "देवगड जामसंडे स्वतंत्र नळयाेजनेला तांत्रिक मंजूरी",
-          "link": "https://kokansadlive.com/kokan/technical-approval-for-devgad-jamsande-independent-water-supply-scheme/37607",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37607_pic_20261224.2103.webp",
-          "date": "December 24, 2026"
         }
       ]
     },
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "चव कोकणची ओळख सातासमुद्रापार| खातू मसाले सुवर्णमहोत्सवी वर्षात देणार ग्राहकांना खास भेट|Khatu Masale",
+      "link": "https://www.youtube.com/watch?v=3erGBdypA24",
+      "image": "https://i.ytimg.com/vi/3erGBdypA24/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "विनोद राऊळ यांना चुकीच्या पद्धतीने बदनाम केलं जात : बाळा भगत | Vinod Rawool",
+      "link": "https://www.youtube.com/watch?v=q7GJWgyIAKg",
+      "image": "https://i.ytimg.com/vi/q7GJWgyIAKg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कुणकेश्वरमध्ये पंचतारांकित ‘ट्री ऑफ लाईफ’ प्रकल्पाचे भूमिपूजन | Tree of Life",
       "link": "https://www.youtube.com/watch?v=tNcdGKl8OHA",
       "image": "https://i.ytimg.com/vi/tNcdGKl8OHA/hqdefault.jpg",
@@ -653,12 +665,6 @@
       "title": "49 वर्षांनंतर मिलाग्रीस चर्चमध्ये नाताळचा सोहळा | Christmas",
       "link": "https://www.youtube.com/watch?v=Tq2dMFYjSRs",
       "image": "https://i.ytimg.com/vi/Tq2dMFYjSRs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "चव कोकणची, ओळख सातासमुद्रापार ! | 'खातू मसाले' सुवर्णमहोत्सवी वर्षात देणार ग्राहकांना खास भेट",
-      "link": "https://www.youtube.com/watch?v=IqetsJwTvOo",
-      "image": "https://i.ytimg.com/vi/IqetsJwTvOo/hqdefault.jpg",
       "date": "YouTube Video"
     },
     {
@@ -725,12 +731,6 @@
       "title": "उत्कृष्ट दिवाळी अंकाच्या पुरस्काराची 'कोकणसाद'ने केली हॅट्रिक",
       "link": "https://www.youtube.com/watch?v=t9NxbiY769o",
       "image": "https://i.ytimg.com/vi/t9NxbiY769o/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कुणकेरीत दत्तजयंती उत्साहात",
-      "link": "https://www.youtube.com/watch?v=CcTaleXC8-8",
-      "image": "https://i.ytimg.com/vi/CcTaleXC8-8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
