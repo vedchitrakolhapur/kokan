@@ -1,9 +1,15 @@
 {
-  "updated_at": "25 Dec 2026, 08:00 AM",
+  "updated_at": "25 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कणकवली पंचायत समितीच्या गावठी बाजाराला उतरती कळा",
+          "link": "https://kokansadlive.com/kokan/kankavli-gavthi-bazaar-declining-customer-response-only-four-vendors/37616",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37616_pic_20261225.1330.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "चिपळूणच्या विक्रांत पाटील यांची जैसलमेरमध्ये कमाल",
           "link": "https://kokansadlive.com/kokan/chiplun-vikrant-patil-160km-border-ultra-marathon-jaisalmer/37615",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/kankavli-christmas-procession-celebration-jesus-christ-natal-2026/37584",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37584_pic_20261224.1721.webp",
           "date": "December 24, 2026"
-        },
-        {
-          "title": "गणेशोत्सव मंडळ स्पर्धेत कसबा आचरे आणि आयीच्या मंडळांची बाजी",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-best-public-ganeshotsav-mandal-competition-2026-award-winners/37583",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37583_pic_20261224.1705.webp",
-          "date": "December 24, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "...अन्यथा कामगारांच्या हक्कांसाठी न्यायालयात जाणार",
+          "link": "https://kokansadlive.com/national-international/sankhali-municipality-55-contract-workers-permanent-jobs-rajesh-sawal/37617",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37617_pic_20261225.1342.webp",
+          "date": "13:39"
+        },
+        {
           "title": "Women Empowerment in Goa : महिलांमध्ये खरी ‘नारीशक्ती’ भाजप सरकारने जागृत केली : मुख्यमंत्री डॉ. प्रमोद सावंत",
           "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-women-empowerment-bjp-government-schemes/37544",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37544_pic_20261223.1922.webp",
@@ -306,12 +312,6 @@
           "title": "Goa Liberation Day 2026 : पेडणे उपजिल्हाधिकारी कार्यालयात गोवा मुक्तिदिन उत्साहात",
           "link": "https://kokansadlive.com/national-international/goa-liberation-day-celebration-pernem-nilkanth-halarnkar/37348",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37348_pic_20261219.1253.webp",
-          "date": "Dec 19"
-        },
-        {
-          "title": "Babu Ajgaonkar : माजी उपमुख्यमंत्री बाबू आजगांवकर यांची तांबोशे येथील ब्राह्मणी देवीच्या जत्रोत्सवाला उपस्थिती",
-          "link": "https://kokansadlive.com/national-international/babu-ajgaonkar-brahmani-devi-jatra-tamboshe-pernem/37347",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37347_pic_20261219.1237.webp",
           "date": "Dec 19"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "निलेश राणेंना अपेक्षित ते कार्य राकेश परब करतायत | अनिल कांदळकर यांचं प्रतिपादन | Chunavare",
+      "link": "https://www.youtube.com/watch?v=k-4imgHSWvo",
+      "image": "https://i.ytimg.com/vi/k-4imgHSWvo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "मोठ्या दिमाखात सांस्कृतिक कार्यक्रम करणे सोपे नाही | अशोक सावंतांनी केलं कौतुक",
+      "link": "https://www.youtube.com/watch?v=sQ8z7bQ1tio",
+      "image": "https://i.ytimg.com/vi/sQ8z7bQ1tio/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "देवगडात अतिक्रमण हटाव मोहीम जोरदार | मुख्याधिकारी स्वतः उतरले मैदानात | Removal Encroachments",
+      "link": "https://www.youtube.com/watch?v=4Vq4IjVjKZ4",
+      "image": "https://i.ytimg.com/vi/4Vq4IjVjKZ4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "शेडमध्ये उभ्या दुचाकींनी घेतला पेट | एक दुचाकी जळून खाक, तिघांचं नुकसान टळलं | FIRE",
       "link": "https://www.youtube.com/watch?v=qjcba2AvIPs",
       "image": "https://i.ytimg.com/vi/qjcba2AvIPs/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "सिंधुदुर्गच्या कलावंतांकडून होणार 'विश्वविक्रम' !",
       "link": "https://www.youtube.com/watch?v=vohWMhVYqm8",
       "image": "https://i.ytimg.com/vi/vohWMhVYqm8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कलाकारांना रुपेरी पडद्यावर झळकण्याची संधी",
-      "link": "https://www.youtube.com/watch?v=oT0i9fowtkI",
-      "image": "https://i.ytimg.com/vi/oT0i9fowtkI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आरोप करणं सोप्पं, सिद्ध करताना अंगलट येतं |  ॲड. अनिल निरवडेकर यांचा सल्ला",
-      "link": "https://www.youtube.com/watch?v=a6BBdg7dBAE",
-      "image": "https://i.ytimg.com/vi/a6BBdg7dBAE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "माणगाव दत्त मंदिरात भाविकांची मांदियाळी",
-      "link": "https://www.youtube.com/watch?v=aCXIxnSVqrw",
-      "image": "https://i.ytimg.com/vi/aCXIxnSVqrw/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
