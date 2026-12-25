@@ -1,9 +1,15 @@
 {
-  "updated_at": "25 Dec 2026, 09:45 AM",
+  "updated_at": "25 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "तेंडोलीच्या श्री रामकृष्ण हरी महिला भजन मंडळाचा प्रथम क्रमांक",
+          "link": "https://kokansadlive.com/kokan/shri-ramkrishna-hari-mahila-bhajan-mandal-tendoli-secures-first-place/37624",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37624_pic_20261225.1530.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "आंगणेवाडी भराडी देवी यात्रेपूर्वी मालवण तालुक्यातील ५ प्रमुख रस्त्यांची विशेष दुरुस्ती होणार",
           "link": "https://kokansadlive.com/kokan/anganewadi-bharadi-devi-yatra-malvan-five-roads-special-repair-work/37622",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/sindhudurg-veterinary-medicine-vaccine-shortage/37590",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37590_pic_20261224.1842.webp",
           "date": "December 24, 2026"
-        },
-        {
-          "title": "'कोकणसाद’च्या ख्रिसमस विशेषांकाचे दिमाखात प्रकाशन",
-          "link": "https://kokansadlive.com/kokan/kokansad-christmas-special-edition-launch-sawantwadi-sindhudurg/37589",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37589_pic_20261224.1838.webp",
-          "date": "December 24, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Jit Arolkar : हरमल पंचायत क्षेत्रातील अंतर्गत रस्त्यांचे हॉटमिक्स डांबरीकरण सुरू",
+          "link": "https://kokansadlive.com/national-international/arambol-road-hotmixing-work-4-crore-jit-arolkar/37623",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37623_pic_20261225.1520.webp",
+          "date": "15:14"
+        },
+        {
           "title": "हलर्ण-तळणं खुटवळ येथे गणेश विसर्जन प्लॅटफॉर्मच्या कामाचा शुभारंभ",
           "link": "https://kokansadlive.com/national-international/ganesh-visarjan-platform-foundation-stone-at-halarna-pernem/37618",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37618_pic_20261225.1351.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/goa-job-fair-sankhali-sulakshana-sawant-skill-based-education/37396",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37396_pic_20261220.1629.webp",
           "date": "Dec 20"
-        },
-        {
-          "title": "CM Pramod Sawant : गोव्यात खासगी कर्मचाऱ्यांसाठी नोकरी सुरक्षेचा कायदा आणणार",
-          "link": "https://kokansadlive.com/national-international/goa-private-sector-job-security-cm-pramod-sawant-announcement/37355",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37355_pic_20261219.1539.webp",
-          "date": "Dec 19"
         }
       ]
     },
