@@ -1,9 +1,21 @@
 {
-  "updated_at": "25 Dec 2026, 02:15 PM",
+  "updated_at": "25 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "पुढच्यावर्षी पर्यटन महोत्सव व्हावा",
+          "link": "https://kokansadlive.com/kokan/deepak-kesarkar-demands-revival-of-sawantwadi-tourism-festival-next-year/37653",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37653_pic_20261225.1953.webp",
+          "date": "December 25, 2026"
+        },
+        {
+          "title": "नगरपरिषदेच्या खाद्य महोत्सवाकडे नागरिकांची पाठ",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-food-festival-poor-response-tourism-festival-cancelled/37652",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37652_pic_20261225.1946.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "Sindhudurg Tourist Safety Guidelines : नाताळ व नववर्ष स्वागतासाठी जिल्हा प्रशासन सज्ज",
           "link": "https://kokansadlive.com/kokan/sindhudurg-tourist-safety-guidelines-christmas-new-year-2027/37651",
@@ -170,18 +182,6 @@
           "title": "Sawantwadi Christmas Celebration : तब्बल 49 वर्षांनंतर मिलाग्रीस चर्चमध्ये ख्रिसमसचा उत्साह",
           "link": "https://kokansadlive.com/kokan/sawantwadi-christmas-celebration-milagris-church-after-49-years/37620",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37620_pic_20261225.1458.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "महानाट्याचा प्रवास विश्वविक्रमाच्या दिशेने",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-artists-ithe-oshalla-mrityu-8-consecutive-shows-world-record-mumbai/37619",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37619_pic_20261225.1453.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "कणकवली पंचायत समितीच्या गावठी बाजाराला उतरती कळा",
-          "link": "https://kokansadlive.com/kokan/kankavli-gavthi-bazaar-declining-customer-response-only-four-vendors/37616",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37616_pic_20261225.1330.webp",
           "date": "December 25, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "55 कामगारांच्या हक्कांसाठी आता आरपारची लढाई | राजेश सावळांचा सरकारला थेट इशारा | Rajesh Saval",
+      "link": "https://www.youtube.com/watch?v=8T76cCC3ayA",
+      "image": "https://i.ytimg.com/vi/8T76cCC3ayA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "माय - लेकाला सामाजिक बांधिलकीचा आधार | जपली 'बांधिलकी' | Samajik Bandhilaki",
       "link": "https://www.youtube.com/watch?v=Hi37w6MsMEo",
       "image": "https://i.ytimg.com/vi/Hi37w6MsMEo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "गुहागरच्या ‘खातू मसाले उद्योग’ला ५० वर्षांची सोनेरी झळाळी",
       "link": "https://www.youtube.com/watch?v=g-5ies-3oEU",
       "image": "https://i.ytimg.com/vi/g-5ies-3oEU/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "निकृष्ट कामांचा ठेकेदाराचा सिलसिला सुरूच",
-      "link": "https://www.youtube.com/watch?v=vX8QuFoKDTY",
-      "image": "https://i.ytimg.com/vi/vX8QuFoKDTY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
