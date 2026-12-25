@@ -1,9 +1,15 @@
 {
-  "updated_at": "25 Dec 2026, 03:30 PM",
+  "updated_at": "25 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नाताळ व नववर्षाच्या पार्श्वभूमीवर देवगड पोलिसांची कडेकोट नजर",
+          "link": "https://kokansadlive.com/kokan/devgad-police-maintain-strict-vigil-ahead-of-christmas-and-the-new-year/37656",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37656_pic_20261225.2104.webp",
+          "date": "December 25, 2026"
+        },
         {
           "title": "कोकण रेल्वेसाठी केंद्राकडून ३,५०० कोटींचा निधी मंजूर",
           "link": "https://kokansadlive.com/kokan/konkan-railway-3500-crore-fund-approved-narayan-rane-follow-up/37655",
@@ -176,12 +182,6 @@
           "title": "आंगणेवाडी भराडी देवी यात्रेपूर्वी मालवण तालुक्यातील ५ प्रमुख रस्त्यांची विशेष दुरुस्ती होणार",
           "link": "https://kokansadlive.com/kokan/anganewadi-bharadi-devi-yatra-malvan-five-roads-special-repair-work/37622",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37622_pic_20261225.1511.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "Sindhudurg Zilla Parishad : सिंधुदुर्ग जिल्हा परिषदेत मोठी खळबळ",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-zilla-parishad-5-officers-suspended-5-employees-terminated-lad-page-case/37621",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37621_pic_20261225.1503.webp",
           "date": "December 25, 2026"
         }
       ]
