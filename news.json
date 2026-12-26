@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 12:15 PM",
+  "updated_at": "26 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "संदीप मेस्त्री यांच्या वाढदिवसानिमित्त रक्तदान शिबिराचे आयोजन",
+          "link": "https://kokansadlive.com/health/blood-donation-camp-organized-on-the-occasion-of-sandeep-mestri-s-birthday/37682",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37682_pic_20261226.1748.webp",
+          "date": "17:45"
+        },
+        {
           "title": "चिपळूण गणेशखिंड येथे 15 डिसेंबर रोजी भव्य मोफत महाआरोग्य शिबिराचे आयोजन",
           "link": "https://kokansadlive.com/health/chipalun-ganeshkhind-grand-free-health-camp-on-december-15/37166",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37166_pic_20261214.2018.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/dhargal-free-health-checkup-camp-receives-citizen-response/36467",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36467_pic_20261129.1159.webp",
           "date": "Nov 29"
-        },
-        {
-          "title": "तिरोडा येथे रविवारी भव्य रक्तदान शिबिर",
-          "link": "https://kokansadlive.com/health/tiroda-blood-donation-camp-on-sunday/36442",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36442_pic_20261128.1742.webp",
-          "date": "Nov 28"
         }
       ]
     }
