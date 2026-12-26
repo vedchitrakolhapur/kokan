@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 12:45 PM",
+  "updated_at": "26 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "थंडीत जास्त भूक का लागते ? | Doctor Live",
+      "link": "https://www.youtube.com/watch?v=rxhmejiIHg8",
+      "image": "https://i.ytimg.com/vi/rxhmejiIHg8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गच्या कलावंतांचा रेकॉर्ड | एकाच नाटकाचे सलग ८ प्रयोग",
       "link": "https://www.youtube.com/watch?v=7itcS1dPxOM",
       "image": "https://i.ytimg.com/vi/7itcS1dPxOM/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मोठ्या दिमाखात सांस्कृतिक कार्यक्रम करणे सोपे नाही | अशोक सावंतांनी केलं कौतुक",
       "link": "https://www.youtube.com/watch?v=sQ8z7bQ1tio",
       "image": "https://i.ytimg.com/vi/sQ8z7bQ1tio/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "देवगडात अतिक्रमण हटाव मोहीम जोरदार | मुख्याधिकारी स्वतः उतरले मैदानात | Removal Encroachments",
-      "link": "https://www.youtube.com/watch?v=4Vq4IjVjKZ4",
-      "image": "https://i.ytimg.com/vi/4Vq4IjVjKZ4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
