@@ -1,9 +1,15 @@
 {
-  "updated_at": "26 Dec 2026, 06:45 AM",
+  "updated_at": "26 Dec 2026, 07:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नांदी संमेलनात ३ जानेवारीला पत्रकार विजय पालकर यांचा सत्कार",
+          "link": "https://kokansadlive.com/kokan/journalist-vijay-palkar-felicitated-at-the-nandi-sammelan-on-january-3rd/37661",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37661_pic_20261226.1222.webp",
+          "date": "December 26, 2026"
+        },
         {
           "title": "ग्रामीण एसटी प्रवासालाही आता डिजिटल टच",
           "link": "https://kokansadlive.com/kokan/free-smart-cards-for-66-individuals-in-the-phanasgaon-constituency/37660",
@@ -176,12 +182,6 @@
           "title": "राकेश परब यांच्या सामाजिक कार्याचे पालकमंत्री नितेश राणे यांच्याकडून कौतुक",
           "link": "https://kokansadlive.com/kokan/chunavare-mahotsav-rakesh-parab-nitesh-rane-nilesh-rane-sindhudurg/37628",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37628_pic_20261225.1559.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "सम्राट क्लब सावंतवाडी टाऊनचा जलसंधारणासाठी पुढाकार",
-          "link": "https://kokansadlive.com/kokan/samrat-club-sawantwadi-town-initiative-for-water-conservation/37627",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37627_pic_20261225.1550.webp",
           "date": "December 25, 2026"
         }
       ]
