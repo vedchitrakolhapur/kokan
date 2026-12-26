@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 01:45 PM",
+  "updated_at": "26 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "मुक्ताई ॲकेडमीच्या साक्षी रामदूरकरची राज्य स्तरावर विक्रमी पाचव्यांदा निवड",
+          "link": "https://kokansadlive.com/sports/sakshi-ramdurkar-muktai-academy-selected-state-level-for-a-record-fifth-time/37686",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37686_pic_20261226.1923.webp",
+          "date": "19:17"
+        },
+        {
           "title": "मदर क्वीन्स इंग्लिश स्कूलच्या १७ वर्षांखालील मुलींचा डॉजबॉलमध्ये विभागीय विजेतेपदावर कब्जा",
           "link": "https://kokansadlive.com/sports/mother-queens-english-school-u17-girls-win-divisional-dodgeball-championship/37646",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37646_pic_20261225.1917.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/kudal-manish-bhogate-gold-performance-bodybuilding-competition/37505",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37505_pic_20261223.1253.webp",
           "date": "Dec 23"
-        },
-        {
-          "title": "राज्यस्तरीय शालेय मैदानी स्पर्धेत ३७० खेळाडूंचा सहभाग",
-          "link": "https://kokansadlive.com/sports/state-level-school-athletics-championship-dervan-chiplun-ratnagiri/37469",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37469_pic_20261221.2038.webp",
-          "date": "Dec 21"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "140 कोटीच्या स्वतंत्र नळ योजनेची मंजुरी",
+      "link": "https://www.youtube.com/watch?v=bnTFPGwLZls",
+      "image": "https://i.ytimg.com/vi/bnTFPGwLZls/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "भास्कर जाधवांचं कोण ऐकणार नाहीत : नितेश राणे",
       "link": "https://www.youtube.com/watch?v=vr915NSxdRI",
@@ -725,12 +731,6 @@
       "title": "49 वर्षांनंतर मिलाग्रीस चर्चमध्ये नाताळचा सोहळा | Christmas",
       "link": "https://www.youtube.com/watch?v=Tq2dMFYjSRs",
       "image": "https://i.ytimg.com/vi/Tq2dMFYjSRs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "चुनवरेला महाराष्ट्राच्या नकाशावर आणण्याचे काम राकेश परब करताहेत | Minister Nitesh Rane",
-      "link": "https://www.youtube.com/watch?v=W7du5qm_S1Q",
-      "image": "https://i.ytimg.com/vi/W7du5qm_S1Q/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
