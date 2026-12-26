@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 01:30 PM",
+  "updated_at": "26 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "BJP MGP Alliance Goa 2027 : भाजप-मगो युतीचा निर्णय जानेवारी २०२७ मध्येच",
+          "link": "https://kokansadlive.com/national-international/bjp-mgp-alliance-goa-decision-january-2027-damu-naik/37684",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37684_pic_20261226.1902.webp",
+          "date": "18:43"
+        },
+        {
           "title": "CM Pramod Sawant : त्र्यंबकेश्वर येथील स्वामी समर्थ मठाला मुख्यमंत्री डॉ. प्रमोद सावंत यांची भेट",
           "link": "https://kokansadlive.com/national-international/pramod-sawant-visits-swami-samarth-math-trimbakeshwar/37672",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37672_pic_20261226.1558.webp",
@@ -306,12 +312,6 @@
           "title": "दत्त महाराजांच्या कृपेने गोव्यात सुख-शांती नांदो!",
           "link": "https://kokansadlive.com/national-international/cm-pramod-sawant-datt-jayanti-wishes-dattatreya-temple-sankhali-goa-2026/37536",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37536_pic_20261223.1749.webp",
-          "date": "Dec 23"
-        },
-        {
-          "title": "स्थानिक खाद्यपदार्थांना जागतिक ओळख देण्यासाठी ‘फ्लेवर्स ऑफ गोवा’चा पुढाकार",
-          "link": "https://kokansadlive.com/national-international/flavours-of-goa-women-entrepreneurship-training-program-concludes-panaji-2026/37535",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37535_pic_20261223.1730.webp",
           "date": "Dec 23"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sawantwadi Crime News : मालिशच्या बहाण्याने वृद्धाची सोन्याची चैन चोरणाऱ्यांना २४ तासांत अटक",
+          "link": "https://kokansadlive.com/crime/sawantwadi-police-recover-stolen-gold-chain-arrest-two-accused-within-24-hours/37685",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37685_pic_20261226.1915.webp",
+          "date": "19:07"
+        },
+        {
           "title": "चिपळुणात चोरट्यांनी फोडली ७ घरे",
           "link": "https://kokansadlive.com/crime/thieves-break-into-7-houses-in-chiplun/37606",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37606_pic_20261224.2054.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/sawantwadi-investment-fraud-36-lakh-couple-cheated/37499",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37499_pic_20261223.1206.webp",
           "date": "Dec 23"
-        },
-        {
-          "title": "पाच जणांचा जिल्हा न्यायालयात जामिनासाठी अर्ज",
-          "link": "https://kokansadlive.com/crime/bail-application-filed-in-district-court-for-five-individuals/37491",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37491_pic_20261222.1941.webp",
-          "date": "Dec 22"
         }
       ]
     },
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "भास्कर जाधवांचं कोण ऐकणार नाहीत : नितेश राणे",
+      "link": "https://www.youtube.com/watch?v=vr915NSxdRI",
+      "image": "https://i.ytimg.com/vi/vr915NSxdRI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "समाजोपयोगी उपक्रमांद्वारे साजरा होणार दत्ता सामंतांचा वाढदिवस",
+      "link": "https://www.youtube.com/watch?v=rdzqSv2pn7I",
+      "image": "https://i.ytimg.com/vi/rdzqSv2pn7I/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "..तर आमच्याकडे दगड फोडायची फॅक्टरी : नितेश राणे",
+      "link": "https://www.youtube.com/watch?v=Dfc-rXQ9p9s",
+      "image": "https://i.ytimg.com/vi/Dfc-rXQ9p9s/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "थंडीत जास्त भूक का लागते ? | Doctor Live",
       "link": "https://www.youtube.com/watch?v=rxhmejiIHg8",
       "image": "https://i.ytimg.com/vi/rxhmejiIHg8/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "चुनवरेला महाराष्ट्राच्या नकाशावर आणण्याचे काम राकेश परब करताहेत | Minister Nitesh Rane",
       "link": "https://www.youtube.com/watch?v=W7du5qm_S1Q",
       "image": "https://i.ytimg.com/vi/W7du5qm_S1Q/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "राकेश परब मित्र मंडळाचा चुनवरे महोत्सव भव्य दिव्य | आमदार निलेश राणेंनी केलं कौतुक | Nilesh Rane",
-      "link": "https://www.youtube.com/watch?v=37kXIkBIx0w",
-      "image": "https://i.ytimg.com/vi/37kXIkBIx0w/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "निलेश राणेंना अपेक्षित ते कार्य राकेश परब करतायत | अनिल कांदळकर यांचं प्रतिपादन | Chunavare",
-      "link": "https://www.youtube.com/watch?v=k-4imgHSWvo",
-      "image": "https://i.ytimg.com/vi/k-4imgHSWvo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मोठ्या दिमाखात सांस्कृतिक कार्यक्रम करणे सोपे नाही | अशोक सावंतांनी केलं कौतुक",
-      "link": "https://www.youtube.com/watch?v=sQ8z7bQ1tio",
-      "image": "https://i.ytimg.com/vi/sQ8z7bQ1tio/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
