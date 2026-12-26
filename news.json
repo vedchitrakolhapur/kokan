@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 02:45 PM",
+  "updated_at": "26 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "चिंदर खरयेवाडीत बंद घर फोडले",
+          "link": "https://kokansadlive.com/crime/achara-chindar-kharyewadi-house-burglary-theft-malvan-sindhudurg-2026/37691",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37691_pic_20261226.2021.webp",
+          "date": "20:18"
+        },
+        {
           "title": "Sawantwadi Crime News : मालिशच्या बहाण्याने वृद्धाची सोन्याची चैन चोरणाऱ्यांना २४ तासांत अटक",
           "link": "https://kokansadlive.com/crime/sawantwadi-police-recover-stolen-gold-chain-arrest-two-accused-within-24-hours/37685",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37685_pic_20261226.1915.webp",
@@ -436,12 +442,6 @@
           "title": "Sanju Parab Attack : संजू परब मारहाण प्रकरणी ११ संशयितांचे जामिनासाठी अर्ज",
           "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-11-accused-bail-applications-hearing-december-24/37541",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37541_pic_20261223.1846.webp",
-          "date": "Dec 23"
-        },
-        {
-          "title": "Sawantwadi Investment Fraud : कंपनीमार्फत गुंतवणुकीच्या नावाखाली ३६.९० लाखांची फसवणूक",
-          "link": "https://kokansadlive.com/crime/sawantwadi-investment-fraud-36-lakh-couple-cheated/37499",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37499_pic_20261223.1206.webp",
           "date": "Dec 23"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 27. 12. 2026 | Kokansad Live",
+      "link": "https://www.youtube.com/watch?v=8NDXJorhR6o",
+      "image": "https://i.ytimg.com/vi/8NDXJorhR6o/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "140 कोटीच्या स्वतंत्र नळ योजनेची मंजुरी",
       "link": "https://www.youtube.com/watch?v=bnTFPGwLZls",
       "image": "https://i.ytimg.com/vi/bnTFPGwLZls/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कुणकेश्वरमध्ये पंचतारांकित ‘ट्री ऑफ लाईफ’ प्रकल्पाचे भूमिपूजन | Tree of Life",
       "link": "https://www.youtube.com/watch?v=tNcdGKl8OHA",
       "image": "https://i.ytimg.com/vi/tNcdGKl8OHA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "49 वर्षांनंतर मिलाग्रीस चर्चमध्ये नाताळचा सोहळा | Christmas",
-      "link": "https://www.youtube.com/watch?v=Tq2dMFYjSRs",
-      "image": "https://i.ytimg.com/vi/Tq2dMFYjSRs/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
