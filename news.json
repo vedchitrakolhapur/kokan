@@ -1,9 +1,21 @@
 {
-  "updated_at": "26 Dec 2026, 11:00 AM",
+  "updated_at": "26 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ravindra Chavan : प्रजनन दरातील घसरणीकडे दुर्लक्ष करणे धोक्याची घंटा",
+          "link": "https://kokansadlive.com/kokan/ravindra-chavan-backs-mohan-bhagwat-three-children-remark/37678",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37678_pic_20261226.1642.webp",
+          "date": "December 26, 2026"
+        },
+        {
+          "title": "Traditional Aavasa in Konkan : कोकणच्या गावगाड्यातील गुरांचा ‘आवसा’ हरवतोय",
+          "link": "https://kokansadlive.com/kokan/konkan-traditional-aavasa-cattle-shelter-disappearing-rural-culture/37677",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37677_pic_20261226.1633.webp",
+          "date": "December 26, 2026"
+        },
         {
           "title": "उदय सामंत यांच्या वाढदिवसानिमित्त खर्च टाळून दुष्काळग्रस्तांना मदतीचा संदेश",
           "link": "https://kokansadlive.com/kokan/chiplun-shivsena-anandacha-shidha-distribution-antyodaya-beneficiaries-uday-samant/37676",
@@ -170,18 +182,6 @@
           "title": "अटलजींचे नेतृत्व, कर्तृत्व आणि वक्तृत्व आजही प्रेरणादायी",
           "link": "https://kokansadlive.com/kokan/atalji-leadership-achievements-oratory-remain-inspiring-even-today/37645",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37645_pic_20261225.1914.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "कनेडी हायस्कूलचे स्नेहसंमेलन २७ डिसेंबरला",
-          "link": "https://kokansadlive.com/kokan/kenedi-high-school-s-annual-social-gathering-on-december-27/37644",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37644_pic_20261225.1910.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "बसमधून चोरीला गेलेले १२ तोळे सोने महिलेला परत",
-          "link": "https://kokansadlive.com/kokan/12-tolas-of-gold-stolen-from-bus-returned-to-woman/37643",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37643_pic_20261225.1908.webp",
           "date": "December 25, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गच्या कलावंतांचा रेकॉर्ड | एकाच नाटकाचे सलग ८ प्रयोग",
+      "link": "https://www.youtube.com/watch?v=7itcS1dPxOM",
+      "image": "https://i.ytimg.com/vi/7itcS1dPxOM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कणकवली पं. स. च्या गावठी बाजाराला ग्राहकांचा प्रतिसाद घटला..?",
       "link": "https://www.youtube.com/watch?v=qf6BGAGbc0w",
       "image": "https://i.ytimg.com/vi/qf6BGAGbc0w/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "देवगडात अतिक्रमण हटाव मोहीम जोरदार | मुख्याधिकारी स्वतः उतरले मैदानात | Removal Encroachments",
       "link": "https://www.youtube.com/watch?v=4Vq4IjVjKZ4",
       "image": "https://i.ytimg.com/vi/4Vq4IjVjKZ4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "शेडमध्ये उभ्या दुचाकींनी घेतला पेट | एक दुचाकी जळून खाक, तिघांचं नुकसान टळलं | FIRE",
-      "link": "https://www.youtube.com/watch?v=qjcba2AvIPs",
-      "image": "https://i.ytimg.com/vi/qjcba2AvIPs/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
