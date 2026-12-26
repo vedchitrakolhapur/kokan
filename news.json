@@ -1,9 +1,15 @@
 {
-  "updated_at": "26 Dec 2026, 08:15 AM",
+  "updated_at": "26 Dec 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कुडाळ-मालवण मुख्य मार्ग बनला खड्डेमय",
+          "link": "https://kokansadlive.com/kokan/kudal-malvan-main-road-becomes-riddled-with-potholes/37667",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37667_pic_20261226.1346.webp",
+          "date": "December 26, 2026"
+        },
         {
           "title": "सिकंदर करंगुटकर यांची भाजप कामगार मोर्चा दक्षिण रत्नागिरी जिल्हा उपाध्यक्षपदी नियुक्ती",
           "link": "https://kokansadlive.com/kokan/sikandar-karangutkar-appointed-bjp-labour-front-south-ratnagiri-district-vice-president/37666",
@@ -176,12 +182,6 @@
           "title": "स्वच्छ सर्वेक्षण २०२५-२६ मध्ये देवरूख नगरपंचायतीची राज्यात २५ वी",
           "link": "https://kokansadlive.com/kokan/devrukh-nagar-panchayat-ranks-25th-in-state-in-swachh-survekshan-2025-26/37634",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37634_pic_20261225.1646.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "सावर्डे विद्यालयात संत गाडगे महाराजांचे स्मरण",
-          "link": "https://kokansadlive.com/kokan/sawarde-vidyalayat-sant-gadge-maharajanche-smaran/37633",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37633_pic_20261225.1637.webp",
           "date": "December 25, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कणकवली पं. स. च्या गावठी बाजाराला ग्राहकांचा प्रतिसाद घटला..?",
+      "link": "https://www.youtube.com/watch?v=qf6BGAGbc0w",
+      "image": "https://i.ytimg.com/vi/qf6BGAGbc0w/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "ADVT | ब्रँड विश्वासाचा | 'खातू मसाले' चव कोकणची | Khatu Masale उद्योगाची ५० वर्षांची परंपरा |",
       "link": "https://www.youtube.com/watch?v=vtU48B0lB5I",
       "image": "https://i.ytimg.com/vi/vtU48B0lB5I/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "शेडमध्ये उभ्या दुचाकींनी घेतला पेट | एक दुचाकी जळून खाक, तिघांचं नुकसान टळलं | FIRE",
       "link": "https://www.youtube.com/watch?v=qjcba2AvIPs",
       "image": "https://i.ytimg.com/vi/qjcba2AvIPs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कामगार कल्याण केंद्राचा स्लॅब कोसळला",
-      "link": "https://www.youtube.com/watch?v=imA-YF5v_eA",
-      "image": "https://i.ytimg.com/vi/imA-YF5v_eA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
