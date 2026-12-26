@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 03:15 PM",
+  "updated_at": "26 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "खालच्या पातळीवर बोलणं अपेक्षित नाही : नितेश राणे",
+      "link": "https://www.youtube.com/watch?v=hKOxrKittmA",
+      "image": "https://i.ytimg.com/vi/hKOxrKittmA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 27. 12. 2026 | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=8NDXJorhR6o",
       "image": "https://i.ytimg.com/vi/8NDXJorhR6o/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "विनोद राऊळ यांना चुकीच्या पद्धतीने बदनाम केलं जात : बाळा भगत | Vinod Rawool",
       "link": "https://www.youtube.com/watch?v=q7GJWgyIAKg",
       "image": "https://i.ytimg.com/vi/q7GJWgyIAKg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कुणकेश्वरमध्ये पंचतारांकित ‘ट्री ऑफ लाईफ’ प्रकल्पाचे भूमिपूजन | Tree of Life",
-      "link": "https://www.youtube.com/watch?v=tNcdGKl8OHA",
-      "image": "https://i.ytimg.com/vi/tNcdGKl8OHA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
