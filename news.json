@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 04:00 PM",
+  "updated_at": "26 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "आपुलकी आणि विश्वास हीच खातू उद्योगसमूहाच्या यशाची गुरुकिल्ली : मंदार ओक",
+      "link": "https://www.youtube.com/watch?v=qYgbJjdaS1k",
+      "image": "https://i.ytimg.com/vi/qYgbJjdaS1k/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सावंतवाडी विधानसभेत भाजपचे सेवा दूत अभियान यशस्वी",
       "link": "https://www.youtube.com/watch?v=ErZdppC6p-U",
       "image": "https://i.ytimg.com/vi/ErZdppC6p-U/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "माय - लेकाला सामाजिक बांधिलकीचा आधार | जपली 'बांधिलकी' | Samajik Bandhilaki",
       "link": "https://www.youtube.com/watch?v=Hi37w6MsMEo",
       "image": "https://i.ytimg.com/vi/Hi37w6MsMEo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "चव कोकणची ओळख सातासमुद्रापार| खातू मसाले सुवर्णमहोत्सवी वर्षात देणार ग्राहकांना खास भेट|Khatu Masale",
-      "link": "https://www.youtube.com/watch?v=3erGBdypA24",
-      "image": "https://i.ytimg.com/vi/3erGBdypA24/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
