@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 06:15 AM",
+  "updated_at": "26 Dec 2026, 06:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "ADVT | ब्रँड विश्वासाचा | 'खातू मसाले' चव कोकणची | Khatu Masale उद्योगाची ५० वर्षांची परंपरा |",
+      "link": "https://www.youtube.com/watch?v=vtU48B0lB5I",
+      "image": "https://i.ytimg.com/vi/vtU48B0lB5I/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "'मास्टरमाईंड'...| मंत्री उदय सामंत वाढदिवस विशेष | Minister Uday Samant",
       "link": "https://www.youtube.com/watch?v=ogeKzJwRNnk",
       "image": "https://i.ytimg.com/vi/ogeKzJwRNnk/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कामगार कल्याण केंद्राचा स्लॅब कोसळला",
       "link": "https://www.youtube.com/watch?v=imA-YF5v_eA",
       "image": "https://i.ytimg.com/vi/imA-YF5v_eA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "'कोकणसाद’च्या ख्रिसमस विशेषांकाचे दिमाखात प्रकाशन",
-      "link": "https://www.youtube.com/watch?v=WF5mo2CxYuc",
-      "image": "https://i.ytimg.com/vi/WF5mo2CxYuc/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
