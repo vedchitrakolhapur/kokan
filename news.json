@@ -1,9 +1,15 @@
 {
-  "updated_at": "27 Dec 2026, 02:30 PM",
+  "updated_at": "27 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "बाव इथं विहिरीत पडून चार वर्षीय बालकाचा मृत्यू",
+          "link": "https://kokansadlive.com/kokan/four-year-old-child-dies-after-falling-into-well-in-bav/37708",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37708_pic_20261227.2011.webp",
+          "date": "December 27, 2026"
+        },
         {
           "title": "सेवानिवृत्त शिक्षक, शिक्षकेतर कर्मचाऱ्यांचे राज्यस्तरीय अधिवेशन २८ डिसेंबरला आळंदीत",
           "link": "https://kokansadlive.com/kokan/state-level-conference-of-retired-teachers-and-non-teaching-staff-on-december-28-in-alandi/37706",
@@ -176,12 +182,6 @@
           "title": "गोव्यातील ५४ वर्षीय प्रशांत गावस बेपत्ता",
           "link": "https://kokansadlive.com/kokan/54-year-old-prashant-gawas-missing-in-goa/37669",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37669_pic_20261226.1530.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "Karul Ghat Container Accident : काळ आला होता, पण वेळ आली नव्हती",
-          "link": "https://kokansadlive.com/kokan/karul-ghat-container-truck-accident-vaibhavwadi/37668",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37668_pic_20261226.1526.webp",
           "date": "December 26, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पश्चिम घाटात १०० वर्षांनंतर दोन दुर्मिळ चतुरांचा पुनर्शोध",
+      "link": "https://www.youtube.com/watch?v=kvw9_ZuWZqQ",
+      "image": "https://i.ytimg.com/vi/kvw9_ZuWZqQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "हळदीच्या कार्यक्रमावरून परतताना काळाचा घाला",
       "link": "https://www.youtube.com/watch?v=0v6ozVQbaw4",
       "image": "https://i.ytimg.com/vi/0v6ozVQbaw4/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "समाजोपयोगी उपक्रमांद्वारे साजरा होणार दत्ता सामंतांचा वाढदिवस",
       "link": "https://www.youtube.com/watch?v=rdzqSv2pn7I",
       "image": "https://i.ytimg.com/vi/rdzqSv2pn7I/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "..तर आमच्याकडे दगड फोडायची फॅक्टरी : नितेश राणे",
-      "link": "https://www.youtube.com/watch?v=Dfc-rXQ9p9s",
-      "image": "https://i.ytimg.com/vi/Dfc-rXQ9p9s/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
