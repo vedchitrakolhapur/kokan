@@ -1,5 +1,5 @@
 {
-  "updated_at": "27 Dec 2026, 08:00 AM",
+  "updated_at": "27 Dec 2026, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "गोव्यात क्रिकेट अकॅडमी ,स्कूल सुरू करण्याची गरज",
+      "link": "https://www.youtube.com/watch?v=osOS5qeMLCc",
+      "image": "https://i.ytimg.com/vi/osOS5qeMLCc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "दाभोळे पोखरबाव पर्यटनस्थळी पथदिव्यांची मागणी",
+      "link": "https://www.youtube.com/watch?v=kFyGllzvusM",
+      "image": "https://i.ytimg.com/vi/kFyGllzvusM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 27. 12. 2026 | Kokansad Live",
       "link": "https://www.youtube.com/watch?v=8NDXJorhR6o",
       "image": "https://i.ytimg.com/vi/8NDXJorhR6o/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "'मास्टरमाईंड'...| मंत्री उदय सामंत वाढदिवस विशेष | Minister Uday Samant",
       "link": "https://www.youtube.com/watch?v=ogeKzJwRNnk",
       "image": "https://i.ytimg.com/vi/ogeKzJwRNnk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "55 कामगारांच्या हक्कांसाठी आता आरपारची लढाई | राजेश सावळांचा सरकारला थेट इशारा | Rajesh Saval",
-      "link": "https://www.youtube.com/watch?v=8T76cCC3ayA",
-      "image": "https://i.ytimg.com/vi/8T76cCC3ayA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "माय - लेकाला सामाजिक बांधिलकीचा आधार | जपली 'बांधिलकी' | Samajik Bandhilaki",
-      "link": "https://www.youtube.com/watch?v=Hi37w6MsMEo",
-      "image": "https://i.ytimg.com/vi/Hi37w6MsMEo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
