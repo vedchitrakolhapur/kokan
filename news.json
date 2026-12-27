@@ -1,5 +1,5 @@
 {
-  "updated_at": "27 Dec 2026, 02:15 PM",
+  "updated_at": "27 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "हळदीच्या कार्यक्रमावरून परतताना काळाचा घाला",
+      "link": "https://www.youtube.com/watch?v=0v6ozVQbaw4",
+      "image": "https://i.ytimg.com/vi/0v6ozVQbaw4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "चंकी पांडे मालवणच्या प्रेमात",
       "link": "https://www.youtube.com/watch?v=Qc6J1KYT_zI",
       "image": "https://i.ytimg.com/vi/Qc6J1KYT_zI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "..तर आमच्याकडे दगड फोडायची फॅक्टरी : नितेश राणे",
       "link": "https://www.youtube.com/watch?v=Dfc-rXQ9p9s",
       "image": "https://i.ytimg.com/vi/Dfc-rXQ9p9s/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "थंडीत जास्त भूक का लागते ? | Doctor Live",
-      "link": "https://www.youtube.com/watch?v=rxhmejiIHg8",
-      "image": "https://i.ytimg.com/vi/rxhmejiIHg8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
