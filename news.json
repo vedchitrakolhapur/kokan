@@ -1,9 +1,15 @@
 {
-  "updated_at": "27 Dec 2026, 09:45 AM",
+  "updated_at": "27 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कुडाळमध्ये भव्य ऑटो-एक्सपोचं आयोजन",
+          "link": "https://kokansadlive.com/kokan/kudal-grand-auto-expo-organized/37697",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37697_pic_20261227.1525.webp",
+          "date": "December 27, 2026"
+        },
         {
           "title": "जैतापूर इथं हरिनाम सप्ताहाचं आयोजन",
           "link": "https://kokansadlive.com/kokan/jaitapur-harinam-saptah-aayojan/37696",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/world-record-of-grand-drama/37658",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37658_pic_20261226.1132.webp",
           "date": "December 26, 2026"
-        },
-        {
-          "title": "चिवला बीचवर समुद्रात बुडून १७ वर्षीय पर्यटकाचा मृत्यू",
-          "link": "https://kokansadlive.com/kokan/17-year-old-tourist-drowns-in-sea-at-chivala-beach/37657",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37657_pic_20261225.2117.webp",
-          "date": "December 25, 2026"
         }
       ]
     },
