@@ -1,9 +1,15 @@
 {
-  "updated_at": "27 Dec 2026, 11:15 AM",
+  "updated_at": "27 Dec 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "पश्चिम घाटातून १०० वर्षांनंतर दोन दुर्मिळ चतुरांचा पुनर्शोध",
+          "link": "https://kokansadlive.com/kokan/two-rare-chameleons-rediscovered-in-western-ghats-after-100-years/37700",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37700_pic_20261227.1655.webp",
+          "date": "December 27, 2026"
+        },
         {
           "title": "ओरोस श्री देव रवळनाथचा जत्रोत्सव उत्साहात सुरू",
           "link": "https://kokansadlive.com/kokan/oros-shri-dev-ravalnath-jatrotsav-starts-with-enthusiasm/37699",
@@ -176,12 +182,6 @@
           "title": "सह्याद्रीच्या वैष्णवी गावडेची विद्यापीठाच्या सुवर्णपदकाला गवसणी",
           "link": "https://kokansadlive.com/kokan/vaishnavi-gawade-wins-gold-medal-dy-patil-university/37662",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37662_pic_20261226.1247.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "नांदी संमेलनात ३ जानेवारीला पत्रकार विजय पालकर यांचा सत्कार",
-          "link": "https://kokansadlive.com/kokan/journalist-vijay-palkar-felicitated-at-the-nandi-sammelan-on-january-3rd/37661",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37661_pic_20261226.1222.webp",
           "date": "December 26, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "पुस्तकी ज्ञानाला व्यवहाराची जोड",
+      "link": "https://www.youtube.com/watch?v=N_RuWdVDmjI",
+      "image": "https://i.ytimg.com/vi/N_RuWdVDmjI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "ओरोस रवळनाथ मंदिरात जत्रोत्सवानिमित्त भाविकांची मांदियाळी",
+      "link": "https://www.youtube.com/watch?v=VPG5jymz6k0",
+      "image": "https://i.ytimg.com/vi/VPG5jymz6k0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नॉलेज एज्युकेशनच्या 'लाईव्ह एक्झाम'ला उदंड प्रतिसाद",
       "link": "https://www.youtube.com/watch?v=RwnxRDSIaMY",
       "image": "https://i.ytimg.com/vi/RwnxRDSIaMY/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "सिंधुदुर्गच्या कलावंतांचा रेकॉर्ड | एकाच नाटकाचे सलग ८ प्रयोग",
       "link": "https://www.youtube.com/watch?v=7itcS1dPxOM",
       "image": "https://i.ytimg.com/vi/7itcS1dPxOM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवली पं. स. च्या गावठी बाजाराला ग्राहकांचा प्रतिसाद घटला..?",
-      "link": "https://www.youtube.com/watch?v=qf6BGAGbc0w",
-      "image": "https://i.ytimg.com/vi/qf6BGAGbc0w/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ADVT | ब्रँड विश्वासाचा | 'खातू मसाले' चव कोकणची | Khatu Masale उद्योगाची ५० वर्षांची परंपरा |",
-      "link": "https://www.youtube.com/watch?v=vtU48B0lB5I",
-      "image": "https://i.ytimg.com/vi/vtU48B0lB5I/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
