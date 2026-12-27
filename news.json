@@ -1,9 +1,15 @@
 {
-  "updated_at": "27 Dec 2026, 09:30 AM",
+  "updated_at": "27 Dec 2026, 09:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "जैतापूर इथं हरिनाम सप्ताहाचं आयोजन",
+          "link": "https://kokansadlive.com/kokan/jaitapur-harinam-saptah-aayojan/37696",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37696_pic_20261227.1503.webp",
+          "date": "December 27, 2026"
+        },
         {
           "title": "Sindhudurg News : प्रकाश गवस यांची पोलीस उपनिरीक्षकपदी पदोन्नती",
           "link": "https://kokansadlive.com/kokan/prakash-gavas-promoted-to-the-rank-of-police-sub-inspector/37695",
@@ -176,12 +182,6 @@
           "title": "चिवला बीचवर समुद्रात बुडून १७ वर्षीय पर्यटकाचा मृत्यू",
           "link": "https://kokansadlive.com/kokan/17-year-old-tourist-drowns-in-sea-at-chivala-beach/37657",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37657_pic_20261225.2117.webp",
-          "date": "December 25, 2026"
-        },
-        {
-          "title": "नाताळ व नववर्षाच्या पार्श्वभूमीवर देवगड पोलिसांची कडेकोट नजर",
-          "link": "https://kokansadlive.com/kokan/devgad-police-maintain-strict-vigil-ahead-of-christmas-and-the-new-year/37656",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37656_pic_20261225.2104.webp",
           "date": "December 25, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "नॉलेज एज्युकेशनच्या 'लाईव्ह एक्झाम'ला उदंड प्रतिसाद",
+      "link": "https://www.youtube.com/watch?v=RwnxRDSIaMY",
+      "image": "https://i.ytimg.com/vi/RwnxRDSIaMY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "गोव्यात क्रिकेट अकॅडमी ,स्कूल सुरू करण्याची गरज",
       "link": "https://www.youtube.com/watch?v=osOS5qeMLCc",
       "image": "https://i.ytimg.com/vi/osOS5qeMLCc/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "ADVT | ब्रँड विश्वासाचा | 'खातू मसाले' चव कोकणची | Khatu Masale उद्योगाची ५० वर्षांची परंपरा |",
       "link": "https://www.youtube.com/watch?v=vtU48B0lB5I",
       "image": "https://i.ytimg.com/vi/vtU48B0lB5I/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "'मास्टरमाईंड'...| मंत्री उदय सामंत वाढदिवस विशेष | Minister Uday Samant",
-      "link": "https://www.youtube.com/watch?v=ogeKzJwRNnk",
-      "image": "https://i.ytimg.com/vi/ogeKzJwRNnk/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
