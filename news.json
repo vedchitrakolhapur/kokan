@@ -1,9 +1,15 @@
 {
-  "updated_at": "27 Dec 2026, 02:00 PM",
+  "updated_at": "27 Dec 2026, 02:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सेवानिवृत्त शिक्षक, शिक्षकेतर कर्मचाऱ्यांचे राज्यस्तरीय अधिवेशन २८ डिसेंबरला आळंदीत",
+          "link": "https://kokansadlive.com/kokan/state-level-conference-of-retired-teachers-and-non-teaching-staff-on-december-28-in-alandi/37706",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37706_pic_20261227.1933.webp",
+          "date": "December 27, 2026"
+        },
         {
           "title": "चंकी पांडे मालवणात",
           "link": "https://kokansadlive.com/kokan/chunky-pandey-malvan/37705",
@@ -176,12 +182,6 @@
           "title": "Karul Ghat Container Accident : काळ आला होता, पण वेळ आली नव्हती",
           "link": "https://kokansadlive.com/kokan/karul-ghat-container-truck-accident-vaibhavwadi/37668",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37668_pic_20261226.1526.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "कुडाळ-मालवण मुख्य मार्ग बनला खड्डेमय",
-          "link": "https://kokansadlive.com/kokan/kudal-malvan-main-road-becomes-riddled-with-potholes/37667",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37667_pic_20261226.1346.webp",
           "date": "December 26, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "सिंधुदुर्गच्या प्रसन्ना परबची पॉवरलिफ्टिंगमध्ये सुवर्णभरारी",
+          "link": "https://kokansadlive.com/sports/prasanna-parab-of-sindhudurg-soars-to-gold-in-powerlifting/37707",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37707_pic_20261227.1938.webp",
+          "date": "19:36"
+        },
+        {
           "title": "Border 100 Ultra Marathon 2026 : वाळवंटात मराठी जिद्दीचा एल्गार",
           "link": "https://kokansadlive.com/sports/a-clarion-call-of-marathi-determination-in-the-desert/37693",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37693_pic_20261227.1305.webp",
@@ -566,12 +572,6 @@
           "title": "राष्ट्रीय कराटे स्पर्धेत मदर क्वीन्स स्कूलची पदकांची कमाई",
           "link": "https://kokansadlive.com/sports/national-karate-championship-mother-queens-school-wins-medals/37528",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37528_pic_20261223.1648.webp",
-          "date": "Dec 23"
-        },
-        {
-          "title": "भोसले इन्स्टिट्यूटच्या ‘स्पोर्ट्स फिएस्टा २०२६-२७’ ला दिमाखात प्रारंभ",
-          "link": "https://kokansadlive.com/sports/bhonsale-institute-sawantwadi-sports-fiesta-2026-27-inauguration/37524",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37524_pic_20261223.1553.webp",
           "date": "Dec 23"
         }
       ]
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "चंकी पांडे मालवणच्या प्रेमात",
+      "link": "https://www.youtube.com/watch?v=Qc6J1KYT_zI",
+      "image": "https://i.ytimg.com/vi/Qc6J1KYT_zI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "पुस्तकी ज्ञानाला व्यवहाराची जोड",
       "link": "https://www.youtube.com/watch?v=N_RuWdVDmjI",
@@ -725,12 +731,6 @@
       "title": "थंडीत जास्त भूक का लागते ? | Doctor Live",
       "link": "https://www.youtube.com/watch?v=rxhmejiIHg8",
       "image": "https://i.ytimg.com/vi/rxhmejiIHg8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गच्या कलावंतांचा रेकॉर्ड | एकाच नाटकाचे सलग ८ प्रयोग",
-      "link": "https://www.youtube.com/watch?v=7itcS1dPxOM",
-      "image": "https://i.ytimg.com/vi/7itcS1dPxOM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
