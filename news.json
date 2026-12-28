@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 09:45 AM",
+  "updated_at": "28 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "आनासाहेब देसाई यांचे निधन",
+          "link": "https://kokansadlive.com/kokan/passing-of-annasaheb-desai/37736",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37736_pic_20261228.1522.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "वर्षा मोहिते यांना पोलीस उपनिरीक्षकपदी बढती",
           "link": "https://kokansadlive.com/kokan/varsha-mohite-promoted-to-the-rank-of-police-sub-inspector/37735",
@@ -176,12 +182,6 @@
           "title": "पश्चिम घाटातून १०० वर्षांनंतर दोन दुर्मिळ चतुरांचा पुनर्शोध",
           "link": "https://kokansadlive.com/kokan/two-rare-chameleons-rediscovered-in-western-ghats-after-100-years/37700",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37700_pic_20261227.1655.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "ओरोस श्री देव रवळनाथचा जत्रोत्सव उत्साहात सुरू",
-          "link": "https://kokansadlive.com/kokan/oros-shri-dev-ravalnath-jatrotsav-starts-with-enthusiasm/37699",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37699_pic_20261227.1621.webp",
           "date": "December 27, 2026"
         }
       ]
