@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 05:30 AM",
+  "updated_at": "28 Dec 2026, 05:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News : सिंधुदुर्ग कृषी अधीक्षक पदी मनोज वेताळ",
+          "link": "https://kokansadlive.com/kokan/manoj-vetal-appointed-as-agriculture-superintendent-for-sindhudurg/37717",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37717_pic_20261228.1105.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Aronda News : आरोंदा देवस्थान समितीच्यावतीने संजू परब यांचा सत्कार",
           "link": "https://kokansadlive.com/kokan/sanju-parab-felicitated-by-the-aronda-devasthan-committee/37716",
@@ -176,12 +182,6 @@
           "title": "Ravindra Chavan : प्रजनन दरातील घसरणीकडे दुर्लक्ष करणे धोक्याची घंटा",
           "link": "https://kokansadlive.com/kokan/ravindra-chavan-backs-mohan-bhagwat-three-children-remark/37678",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37678_pic_20261226.1642.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "Traditional Aavasa in Konkan : कोकणच्या गावगाड्यातील गुरांचा ‘आवसा’ हरवतोय",
-          "link": "https://kokansadlive.com/kokan/konkan-traditional-aavasa-cattle-shelter-disappearing-rural-culture/37677",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37677_pic_20261226.1633.webp",
           "date": "December 26, 2026"
         }
       ]
