@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 01:30 PM",
+  "updated_at": "28 Dec 2026, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "'सेवादूत’ अभियानात प्रसन्ना देसाईंची संघटनात्मक छाप",
+          "link": "https://kokansadlive.com/kokan/sevadut-abhiyan-prasanna-desai-organizational-imprint/37759",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37759_pic_20261228.1904.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "परुळेत राज्यस्तरीय एकांकिका स्पर्धेचा रंगमंच सजणार",
           "link": "https://kokansadlive.com/kokan/state-level-one-act-play-competition-to-be-staged-in-parule/37758",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/the-tightening-grip-of-jindal-s-fly-ash/37719",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37719_pic_20261228.1158.webp",
           "date": "December 28, 2026"
-        },
-        {
-          "title": "कृषी पदवीधर बदलतील शेतीची दशा आणि दिशा",
-          "link": "https://kokansadlive.com/kokan/agricultural-graduates-will-transform-the-state-and-direction-of-farming/37718",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37718_pic_20261228.1138.webp",
-          "date": "December 28, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Congress : गोव्यात काँग्रेसच्या दुसऱ्या यादीत कोणाला मिळणार संधी?",
+          "link": "https://kokansadlive.com/national-international/goa-congress-second-candidate-list-2027-seat-sharing-decision/37760",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37760_pic_20261228.1906.webp",
+          "date": "19:03"
+        },
+        {
           "title": "Elvis Gomes Resigns from Congress : गोव्यात काँग्रेसला मोठा धक्का! एल्विस गोम्स यांचा पक्षाला रामराम",
           "link": "https://kokansadlive.com/national-international/elvis-gomes-quits-congress-independent-candidate-cuncolim-goa-election-2027/37755",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37755_pic_20261228.1828.webp",
@@ -306,12 +312,6 @@
           "title": "Shri Mahalaxmi Temple Panaji : पोर्तुगीज राजवटीनंतर पणजीत उभारलेले पहिले हिंदू मंदिर! जाणून घ्या 'या' ऐतिहासिक मंदिराचा रंजक इतिहास",
           "link": "https://kokansadlive.com/national-international/shri-mahalaxmi-temple-panaji-goa-history-portuguese-rule/37641",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37641_pic_20261225.1858.webp",
-          "date": "Dec 25"
-        },
-        {
-          "title": "Jit Arolkar : हरमल पंचायत क्षेत्रातील अंतर्गत रस्त्यांचे हॉटमिक्स डांबरीकरण सुरू",
-          "link": "https://kokansadlive.com/national-international/arambol-road-hotmixing-work-4-crore-jit-arolkar/37623",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37623_pic_20261225.1520.webp",
           "date": "Dec 25"
         }
       ]
