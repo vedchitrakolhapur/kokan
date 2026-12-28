@@ -1,9 +1,27 @@
 {
-  "updated_at": "28 Dec 2026, 11:45 AM",
+  "updated_at": "28 Dec 2026, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg News : सिंधुदुर्ग जिल्हा पत्रकार संघाचे पत्रकार पुरस्कार जाहीर",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-district-journalist-association-journalist-awards-announced/37745",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37745_pic_20261228.1729.webp",
+          "date": "December 28, 2026"
+        },
+        {
+          "title": "Vengurla News : भाजपच्या २०२७ च्या दिनदर्शिकेचे वेंगुर्ल्यात प्रकाशन",
+          "link": "https://kokansadlive.com/kokan/bjp-s-2027-calendar-unveiled-in-vengurla/37744",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37744_pic_20261228.1724.webp",
+          "date": "December 28, 2026"
+        },
+        {
+          "title": "‘शून्य से शिखर तक’ पुस्तकाला २१ वा राष्ट्रीय पुरस्कार",
+          "link": "https://kokansadlive.com/kokan/21st-national-award-for-the-book-shunya-se-shikhar-tak/37743",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37743_pic_20261228.1717.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "रत्नागिरीतील महिला पत्रकारांना सहयोग सन्मान पुरस्कारांचे वितरण",
           "link": "https://kokansadlive.com/kokan/distribution-of-sahayog-sanman-awards-to-women-journalists-in-ratnagiri/37742",
@@ -164,24 +182,6 @@
           "title": "बाव इथं विहिरीत पडून चार वर्षीय बालकाचा मृत्यू",
           "link": "https://kokansadlive.com/kokan/four-year-old-child-dies-after-falling-into-well-in-bav/37708",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37708_pic_20261227.2011.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "सेवानिवृत्त शिक्षक, शिक्षकेतर कर्मचाऱ्यांचे राज्यस्तरीय अधिवेशन २८ डिसेंबरला आळंदीत",
-          "link": "https://kokansadlive.com/kokan/state-level-conference-of-retired-teachers-and-non-teaching-staff-on-december-28-in-alandi/37706",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37706_pic_20261227.1933.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "चंकी पांडे मालवणात",
-          "link": "https://kokansadlive.com/kokan/chunky-pandey-malvan/37705",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37705_pic_20261227.1924.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "शिर्डी - पुणे मार्गांवरून येणाऱ्या रेल्वे गाड्या कल्याणहून सावंतवाडीपर्यंत मंजूर कराव्यात",
-          "link": "https://kokansadlive.com/kokan/shirdi-pune-railway-trains-approved-to-sawantwadi-from-kalyan/37704",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37704_pic_20261227.1921.webp",
           "date": "December 27, 2026"
         }
       ]
