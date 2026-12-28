@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 02:30 PM",
+  "updated_at": "28 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "दादा साईल यांनी घेतलं देव रवळनाथाचं दर्शन",
+      "link": "https://www.youtube.com/watch?v=0D0fr1BOyCQ",
+      "image": "https://i.ytimg.com/vi/0D0fr1BOyCQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "जिल्हाधिकाऱ्यांनी घेतलं देव रवळनाथाचं दर्शन",
       "link": "https://www.youtube.com/watch?v=t4ZagrKHReo",
       "image": "https://i.ytimg.com/vi/t4ZagrKHReo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पुस्तकी ज्ञानाला व्यवहाराची जोड",
       "link": "https://www.youtube.com/watch?v=N_RuWdVDmjI",
       "image": "https://i.ytimg.com/vi/N_RuWdVDmjI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "ओरोस रवळनाथ मंदिरात जत्रोत्सवानिमित्त भाविकांची मांदियाळी",
-      "link": "https://www.youtube.com/watch?v=VPG5jymz6k0",
-      "image": "https://i.ytimg.com/vi/VPG5jymz6k0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
