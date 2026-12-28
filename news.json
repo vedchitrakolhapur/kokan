@@ -1,9 +1,21 @@
 {
-  "updated_at": "28 Dec 2026, 12:15 PM",
+  "updated_at": "28 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sawantwadi News : सावंतवाडीत कोकण सांस्कृतिक व खरेदी महोत्सव",
+          "link": "https://kokansadlive.com/kokan/konkan-cultural-and-shopping-festival-in-sawantwadi/37750",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37750_pic_20261228.1754.webp",
+          "date": "December 28, 2026"
+        },
+        {
+          "title": "रंगभरण, चित्रकला स्पर्धेला बालकलाकारांचा उत्स्फूर्त प्रतिसाद",
+          "link": "https://kokansadlive.com/kokan/rangbharan-painting-competition-receives-enthusiastic-response-from-young-artists/37748",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37748_pic_20261228.1746.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "सेवाभावी संस्थांचे आरोग्यविषयक कार्य समाजासाठी प्रेरणादायी : शंकर घारे",
           "link": "https://kokansadlive.com/kokan/overwhelming-response-to-the-eye-check-up-camp-organized-by-vetal-pratishthan/37747",
@@ -12,7 +24,7 @@
         },
         {
           "title": "Sindhudurg News : सिंधुदुर्ग जिल्हा पत्रकार संघाचे पत्रकार पुरस्कार जाहीर",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-district-journalist-association-journalist-awards-announced/37745",
+          "link": "https://kokansadlive.com/kokan/distribution-in-pombhurle-on-january-6th/37745",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37745_pic_20261228.1729.webp",
           "date": "December 28, 2026"
         },
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/mandalgad-chief-minister-relief-fund-office-inauguration-by-minister-yogesh-kadam/37711",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37711_pic_20261227.2032.webp",
           "date": "December 27, 2026"
-        },
-        {
-          "title": "अनिकेत पटवर्धन यांचा ‘प्राईड पर्सन ऑफ द डिस्ट्रिक्ट’ पुरस्काराने सन्मान",
-          "link": "https://kokansadlive.com/kokan/aniket-patwardhan-honored-with-pride-person-of-the-district-award/37710",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37710_pic_20261227.2023.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "विवाहयोग्य तरुणाईला भंडारी मंडळाकडून हक्काचं व्यासपीठ : प्रमोद कामत",
-          "link": "https://kokansadlive.com/kokan/marriageable-youth-get-platform-from-bhandari-mandal-pramod-kamat/37709",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37709_pic_20261227.2016.webp",
-          "date": "December 27, 2026"
         }
       ]
     },
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Konkan Railway Special Trains : नववर्षाच्या स्वागतासाठी कोकण रेल्वेचा मोठा निर्णय",
+          "link": "https://kokansadlive.com/maharashtra/konkan-railway-special-trains-mumbai-prayagraj-valsad-madgaon/37749",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37749_pic_20261228.1747.webp",
+          "date": "17:44"
+        },
+        {
           "title": "उत्कृष्ट दिवाळी अंकाच्या पुरस्काराची 'कोकणसाद'ने केली हॅट्ट्रिक",
           "link": "https://kokansadlive.com/maharashtra/kokansad-diwali-ank-wins-best-diwali-magazine-award-2026/37577",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37577_pic_20261224.1556.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/uday-samant-meets-sanju-parab-banda-attack-sindhudurg-sp/37217",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37217_pic_20261216.0055.webp",
           "date": "Dec 16"
-        },
-        {
-          "title": "Microsoft outage IndiGo : मायक्रोसॉफ्टच्या तांत्रिक बिघाडाचा इंडिगोला फटका",
-          "link": "https://kokansadlive.com/maharashtra/indigo-hit-by-microsoft-technical-glitch/37123",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37123_pic_20261214.1349.webp",
-          "date": "Dec 14"
         }
       ]
     },
