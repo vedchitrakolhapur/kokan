@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 05:00 AM",
+  "updated_at": "28 Dec 2026, 05:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Aronda News : आरोंदा देवस्थान समितीच्यावतीने संजू परब यांचा सत्कार",
+          "link": "https://kokansadlive.com/kokan/sanju-parab-felicitated-by-the-aronda-devasthan-committee/37716",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37716_pic_20261228.1032.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "चव्हाटेश्वर - गांगेश्वर - दिर्बादेवी मंदिराचा वार्षिक जत्रोत्सव ३० डिसेंबरला",
           "link": "https://kokansadlive.com/kokan/chavhateshwar-gangeshwar-dirbadevi-temple-annual-jatrotsav-december-30/37715",
@@ -176,12 +182,6 @@
           "title": "Traditional Aavasa in Konkan : कोकणच्या गावगाड्यातील गुरांचा ‘आवसा’ हरवतोय",
           "link": "https://kokansadlive.com/kokan/konkan-traditional-aavasa-cattle-shelter-disappearing-rural-culture/37677",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37677_pic_20261226.1633.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "उदय सामंत यांच्या वाढदिवसानिमित्त खर्च टाळून दुष्काळग्रस्तांना मदतीचा संदेश",
-          "link": "https://kokansadlive.com/kokan/chiplun-shivsena-anandacha-shidha-distribution-antyodaya-beneficiaries-uday-samant/37676",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37676_pic_20261226.1626.webp",
           "date": "December 26, 2026"
         }
       ]
