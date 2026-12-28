@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 11:00 AM",
+  "updated_at": "28 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "काश्मीरच्या हिमवृष्टीत कोकणातील २५ पर्यटक अडकले",
+          "link": "https://kokansadlive.com/kokan/konkan-tourists-stranded-srinagar-heavy-snowfall-kashmir/37740",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37740_pic_20261228.1640.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Dodamarg News :  योगेश महाले पुन्हा एकदा परतले स्वगृही",
           "link": "https://kokansadlive.com/kokan/yogesh-mahale-has-returned-home-once-again/37737",
@@ -176,12 +182,6 @@
           "title": "कालुस्ते - भिले खारभूमी योजनेच्या नूतनीकरणाचा शुभारंभ",
           "link": "https://kokansadlive.com/kokan/kaluste-bhile-wetland-scheme-renewal-launch/37702",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37702_pic_20261227.1915.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "मृत आजोबांच्या नावाने बनावट अखत्यारपत्र करून जमीन परस्पर विकल्याचा आरोप",
-          "link": "https://kokansadlive.com/kokan/allegation-of-fraudulently-selling-land-in-deceased-grandfathers-name-using-fake-power-of-attorney/37701",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37701_pic_20261227.1833.webp",
           "date": "December 27, 2026"
         }
       ]
