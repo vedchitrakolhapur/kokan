@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 07:45 AM",
+  "updated_at": "28 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ratanagiri News : रत्नागिरीत भाजी विक्रेत्यांसाठी ‘कॅनोपी टेंट’",
+          "link": "https://kokansadlive.com/kokan/canopy-tents-for-vegetable-vendors-in-ratnagiri/37727",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37727_pic_20261228.1321.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "आंतरजातीय विवाह करणाऱ्यांना ५० हजार",
           "link": "https://kokansadlive.com/kokan/inter-caste-marriage-recipients-get-50000/37726",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/connecting-students-skills-with-the-market/37694",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37694_pic_20261227.1312.webp",
           "date": "December 27, 2026"
-        },
-        {
-          "title": "दीक्षित फाउंडेशन पुरस्कृत तालुकास्तरीय पथनाट्य स्पर्धा संपन्न",
-          "link": "https://kokansadlive.com/kokan/taluka-level-street-play-competition-sponsored-by-the-dikshit-foundation-concludes/37690",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37690_pic_20261226.2008.webp",
-          "date": "December 26, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa BJP : गोव्यात भाजपची उमेदवार निवड प्रक्रिया सुरू",
+          "link": "https://kokansadlive.com/national-international/goa-bjp-candidate-selection-process-2027/37729",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37729_pic_20261228.1328.webp",
+          "date": "13:25"
+        },
+        {
           "title": "Goa Assembly Election 2027 : गोवा विधानसभा निवडणुकीसाठी काँग्रेस, गोवा फॉरवर्ड आणि आरजीपीची युती",
           "link": "https://kokansadlive.com/national-international/goa-election-2027-congress-goa-forward-rgp-alliance/37724",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37724_pic_20261228.1301.webp",
@@ -306,12 +312,6 @@
           "title": "हलर्ण-तळणं खुटवळ येथे गणेश विसर्जन प्लॅटफॉर्मच्या कामाचा शुभारंभ",
           "link": "https://kokansadlive.com/national-international/ganesh-visarjan-platform-foundation-stone-at-halarna-pernem/37618",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37618_pic_20261225.1351.webp",
-          "date": "Dec 25"
-        },
-        {
-          "title": "...अन्यथा कामगारांच्या हक्कांसाठी न्यायालयात जाणार",
-          "link": "https://kokansadlive.com/national-international/sankhali-municipality-55-contract-workers-permanent-jobs-rajesh-sawal/37617",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37617_pic_20261225.1342.webp",
           "date": "Dec 25"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Ratnagiri News : राज्यस्तरीय तायक्वांदो स्पर्धेत त्रिशा मयेकर, गौरी विलणकर यांना सुवर्णपदक",
+          "link": "https://kokansadlive.com/sports/ratnagiri-news-trisha-mayekar-gauri-vilankar-win-gold-medals-at-state-level-taekwondo-championship/37728",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37728_pic_20261228.1328.webp",
+          "date": "13:24"
+        },
+        {
           "title": "Sindhudurg News : खेळाडूंनी भारतीय क्रिकेट संघात स्थान मिळवण्याचे ध्येय ठेवा",
           "link": "https://kokansadlive.com/sports/players-should-aim-to-secure-a-spot-in-the-indian-cricket-team/37721",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37721_pic_20261228.1230.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/pradnya-vinayak-rane-wins-gold-medal-in-state-level-youth-karate-competition/37582",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37582_pic_20261224.1654.webp",
           "date": "Dec 24"
-        },
-        {
-          "title": "बांद्याच्या प्रेरणा भोसलेची राज्यस्तरीय कराटे स्पर्धेत सुवर्णभरारी",
-          "link": "https://kokansadlive.com/sports/prerana-bhosale-from-banda-clinches-gold-at-the-state-level-karate-championship/37532",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37532_pic_20261223.1713.webp",
-          "date": "Dec 23"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "सत्य नारायणाच्या पूजेतून समाज प्रबोधन",
+      "link": "https://www.youtube.com/watch?v=D6R_YYHVDIA",
+      "image": "https://i.ytimg.com/vi/D6R_YYHVDIA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "पश्चिम घाटात १०० वर्षांनंतर दोन दुर्मिळ चतुरांचा पुनर्शोध",
       "link": "https://www.youtube.com/watch?v=kvw9_ZuWZqQ",
@@ -725,12 +731,6 @@
       "title": "भास्कर जाधवांचं कोण ऐकणार नाहीत : नितेश राणे",
       "link": "https://www.youtube.com/watch?v=vr915NSxdRI",
       "image": "https://i.ytimg.com/vi/vr915NSxdRI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "समाजोपयोगी उपक्रमांद्वारे साजरा होणार दत्ता सामंतांचा वाढदिवस",
-      "link": "https://www.youtube.com/watch?v=rdzqSv2pn7I",
-      "image": "https://i.ytimg.com/vi/rdzqSv2pn7I/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
