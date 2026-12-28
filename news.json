@@ -1,9 +1,21 @@
 {
-  "updated_at": "28 Dec 2026, 07:30 AM",
+  "updated_at": "28 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "आंतरजातीय विवाह करणाऱ्यांना ५० हजार",
+          "link": "https://kokansadlive.com/kokan/inter-caste-marriage-recipients-get-50000/37726",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37726_pic_20261228.1314.webp",
+          "date": "December 28, 2026"
+        },
+        {
+          "title": "Chief Minister Relief Fund : मंडणगडात मुख्यमंत्री सहाय्यता निधी कक्ष",
+          "link": "https://kokansadlive.com/kokan/chief-minister-s-relief-fund-cell-in-mandangad/37725",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37725_pic_20261228.1306.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Gold Jewelry Trend Ratnagiri : सोन्याच्या हलक्या वजनाच्या दागिन्यांकडे कल",
           "link": "https://kokansadlive.com/kokan/trend-towards-lightweight-gold-jewelry/37723",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/taluka-level-street-play-competition-sponsored-by-the-dikshit-foundation-concludes/37690",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37690_pic_20261226.2008.webp",
           "date": "December 26, 2026"
-        },
-        {
-          "title": "एसटीला ओव्हरटेक करताना कारची डॉक्टरांच्या सायकलला धडक",
-          "link": "https://kokansadlive.com/kokan/malvan-cycling-doctor-seriously-injured-karnataka-car-accident-kolamb/37689",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37689_pic_20261226.2002.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "सिंधुदुर्गातील २१० शिक्षकांचा ‘बेस्ट टीचर अवॉर्ड’ने गौरव",
-          "link": "https://kokansadlive.com/kokan/210-teachers-in-sindhudurg-honored-with-best-teacher-award/37687",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37687_pic_20261226.1939.webp",
-          "date": "December 26, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Assembly Election 2027 : गोवा विधानसभा निवडणुकीसाठी काँग्रेस, गोवा फॉरवर्ड आणि आरजीपीची युती",
+          "link": "https://kokansadlive.com/national-international/goa-election-2027-congress-goa-forward-rgp-alliance/37724",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37724_pic_20261228.1301.webp",
+          "date": "12:50"
+        },
+        {
           "title": "Goa Congress Candidates List 2027 : गोवा विधानसभा निवडणुकीसाठी काँग्रेसची पहिली यादी जाहीर",
           "link": "https://kokansadlive.com/national-international/goa-assembly-elections-2027-congress-first-list-11-candidates/37692",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37692_pic_20261226.2101.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/sankhali-municipality-55-contract-workers-permanent-jobs-rajesh-sawal/37617",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37617_pic_20261225.1342.webp",
           "date": "Dec 25"
-        },
-        {
-          "title": "Women Empowerment in Goa : महिलांमध्ये खरी ‘नारीशक्ती’ भाजप सरकारने जागृत केली : मुख्यमंत्री डॉ. प्रमोद सावंत",
-          "link": "https://kokansadlive.com/national-international/goa-cm-pramod-sawant-women-empowerment-bjp-government-schemes/37544",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37544_pic_20261223.1922.webp",
-          "date": "Dec 23"
         }
       ]
     },
