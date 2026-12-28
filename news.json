@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 02:45 PM",
+  "updated_at": "28 Dec 2026, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नारायण राणेंच्या आर्थिक सहकार्यातून माणगावच्या विद्यालयाची इमारत सक्षम",
+          "link": "https://kokansadlive.com/kokan/narayan-rane-financial-support-shri-vasudevanand-saraswati-school-mangaon-sindhudurg/37764",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37764_pic_20261228.2019.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "'सेवादूत’ अभियानात प्रसन्ना देसाईंची संघटनात्मक छाप",
           "link": "https://kokansadlive.com/kokan/sevadut-abhiyan-prasanna-desai-organizational-imprint/37759",
@@ -176,12 +182,6 @@
           "title": "पत्रकार संतोष मुळीक यांचे हृदयविकाराच्या धक्क्याने निधन",
           "link": "https://kokansadlive.com/kokan/journalist-santosh-mulik-passes-away-following-a-heart-attack/37720",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37720_pic_20261228.1202.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "Ratnagiri News : जिंदालच्या राखेचा विळखा घट्ट",
-          "link": "https://kokansadlive.com/kokan/the-tightening-grip-of-jindal-s-fly-ash/37719",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37719_pic_20261228.1158.webp",
           "date": "December 28, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "भाजपच्या दिनदर्शिकेचे वेंगुर्ल्यात प्रकाशन",
+      "link": "https://www.youtube.com/watch?v=AFa3t5bcWfA",
+      "image": "https://i.ytimg.com/vi/AFa3t5bcWfA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "श्री देव रवळनाथ जत्रोत्सव उत्साहात | सुप्रिया वालवलकर यांनी घेतलं दर्शन",
+      "link": "https://www.youtube.com/watch?v=Cj_KJpPXHQ0",
+      "image": "https://i.ytimg.com/vi/Cj_KJpPXHQ0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "दादा साईल यांनी घेतलं देव रवळनाथाचं दर्शन",
       "link": "https://www.youtube.com/watch?v=0D0fr1BOyCQ",
       "image": "https://i.ytimg.com/vi/0D0fr1BOyCQ/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "हळदीच्या कार्यक्रमावरून परतताना काळाचा घाला",
       "link": "https://www.youtube.com/watch?v=0v6ozVQbaw4",
       "image": "https://i.ytimg.com/vi/0v6ozVQbaw4/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "चंकी पांडे मालवणच्या प्रेमात",
-      "link": "https://www.youtube.com/watch?v=Qc6J1KYT_zI",
-      "image": "https://i.ytimg.com/vi/Qc6J1KYT_zI/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पुस्तकी ज्ञानाला व्यवहाराची जोड",
-      "link": "https://www.youtube.com/watch?v=N_RuWdVDmjI",
-      "image": "https://i.ytimg.com/vi/N_RuWdVDmjI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
