@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 08:15 AM",
+  "updated_at": "28 Dec 2026, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Kolhapur News : जान्हवी पाटीलने सर केला आव्हानात्मक लिंगाणा दुर्गसुळका",
+          "link": "https://kokansadlive.com/kokan/janhvi-patil-successfully-scales-the-challenging-lingana-fort-pinnacle/37731",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37731_pic_20261228.1351.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Devgad News : तांबळडेग समुद्रकिनारी स्वच्छता मोहीम",
           "link": "https://kokansadlive.com/kokan/cleanliness-drive-at-tambaldega-beach/37730",
@@ -176,12 +182,6 @@
           "title": "जैतापूर इथं हरिनाम सप्ताहाचं आयोजन",
           "link": "https://kokansadlive.com/kokan/jaitapur-harinam-saptah-aayojan/37696",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37696_pic_20261227.1503.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "Sindhudurg News : प्रकाश गवस यांची पोलीस उपनिरीक्षकपदी पदोन्नती",
-          "link": "https://kokansadlive.com/kokan/prakash-gavas-promoted-to-the-rank-of-police-sub-inspector/37695",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37695_pic_20261227.1319.webp",
           "date": "December 27, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Andhra Pradesh Cricket Players Accident : भीषण अपघातात सहा युवा क्रिकेटपटूंचा मृत्यू, १० जण जखमी",
+          "link": "https://kokansadlive.com/sports/andhra-pradesh-accident-six-young-cricketers-killed-kurnool/37732",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37732_pic_20261228.1353.webp",
+          "date": "13:47"
+        },
+        {
           "title": "Ratnagiri News : राज्यस्तरीय तायक्वांदो स्पर्धेत त्रिशा मयेकर, गौरी विलणकर यांना सुवर्णपदक",
           "link": "https://kokansadlive.com/sports/ratnagiri-news-trisha-mayekar-gauri-vilankar-win-gold-medals-at-state-level-taekwondo-championship/37728",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37728_pic_20261228.1328.webp",
@@ -566,12 +572,6 @@
           "title": "चिपळूणच्या डी. बी. जे. महाविद्यालयाची माहेनूर रफिक खानची राष्ट्रीय बॉल बॅडमिंटन स्पर्धेसाठी निवड",
           "link": "https://kokansadlive.com/sports/mahenoor-rafik-khan-selected-mumbai-university-womens-ball-badminton-team-2026-27/37603",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37603_pic_20261224.2026.webp",
-          "date": "Dec 24"
-        },
-        {
-          "title": "राज्यस्तरीय युवा कराटे स्पर्धेत प्रज्ञा राणेला सुवर्णपदक",
-          "link": "https://kokansadlive.com/sports/pradnya-vinayak-rane-wins-gold-medal-in-state-level-youth-karate-competition/37582",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37582_pic_20261224.1654.webp",
           "date": "Dec 24"
         }
       ]
