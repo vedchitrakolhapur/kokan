@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 07:00 AM",
+  "updated_at": "28 Dec 2026, 07:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Chiplun Half Marathon : चिपळूण हाफ मॅरेथॉनमध्ये खेळाडूंचा स्वच्छतेचा आदर्श",
+          "link": "https://kokansadlive.com/kokan/athletes-set-an-example-of-cleanliness-at-the-chiplun-half-marathon/37722",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37722_pic_20261228.1243.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "पत्रकार संतोष मुळीक यांचे हृदयविकाराच्या धक्क्याने निधन",
           "link": "https://kokansadlive.com/kokan/journalist-santosh-mulik-passes-away-following-a-heart-attack/37720",
@@ -176,12 +182,6 @@
           "title": "नाताळच्या सुट्ट्या अन् संकष्टीचा योग; गणपतीपुळ्यात ५० हजारांहून अधिक पर्यटक-भाविकांची गर्दी",
           "link": "https://kokansadlive.com/kokan/ganpatipule-tourist-rush-50000-devotees-christmas-sankashti-chaturthi-2026/37683",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37683_pic_20261226.1809.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "एकाच खुर्चीवर ११ वर्षे! अखेर जिल्हा परिषद बांधकाम विभागातील अभियंत्याची बदली",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-zilla-parishad-engineer-transferred-after-11-years-contractor-complaints/37681",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37681_pic_20261226.1743.webp",
           "date": "December 26, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "Sindhudurg News : खेळाडूंनी भारतीय क्रिकेट संघात स्थान मिळवण्याचे ध्येय ठेवा",
+          "link": "https://kokansadlive.com/sports/players-should-aim-to-secure-a-spot-in-the-indian-cricket-team/37721",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37721_pic_20261228.1230.webp",
+          "date": "12:23"
+        },
+        {
           "title": "सिंधू यंग चॅम्पियन रन २०२६ उत्साहात",
           "link": "https://kokansadlive.com/sports/sindhu-young-champion-run-2026-with-enthusiasm/37714",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37714_pic_20261227.2103.webp",
@@ -566,12 +572,6 @@
           "title": "बांद्याच्या प्रेरणा भोसलेची राज्यस्तरीय कराटे स्पर्धेत सुवर्णभरारी",
           "link": "https://kokansadlive.com/sports/prerana-bhosale-from-banda-clinches-gold-at-the-state-level-karate-championship/37532",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37532_pic_20261223.1713.webp",
-          "date": "Dec 23"
-        },
-        {
-          "title": "जिल्हास्तरीय बुद्धिबळ स्पर्धेत स्टेपिंग स्टोनच्या दिपांशू दळवीचे उल्लेखनीय यश",
-          "link": "https://kokansadlive.com/sports/success-for-stepping-stone-dipanshu-dalvi-in-the-district-level-chess-tournament/37529",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37529_pic_20261223.1653.webp",
           "date": "Dec 23"
         }
       ]
