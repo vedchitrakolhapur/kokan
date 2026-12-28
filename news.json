@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 01:45 PM",
+  "updated_at": "28 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Raigad Famous Popti : थर्टी फर्स्टच्या पार्टीत पोपटीचा भन्नाट ट्रेंड! रायगडच्या गावठी वालाच्या पोपटीची पर्यटकांनाही भुरळ",
+          "link": "https://kokansadlive.com/maharashtra/raigad-famous-popti-konkan-traditional-food-new-year-party/37761",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37761_pic_20261228.1919.webp",
+          "date": "19:13"
+        },
+        {
           "title": "Konkan Railway Special Trains : नववर्षाच्या स्वागतासाठी कोकण रेल्वेचा मोठा निर्णय",
           "link": "https://kokansadlive.com/maharashtra/konkan-railway-special-trains-mumbai-prayagraj-valsad-madgaon/37749",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37749_pic_20261228.1747.webp",
@@ -371,12 +377,6 @@
           "title": "Yogesh Kadam on Sanju Parab Attack : एकदा शिवसैनिकांनी मनावरती घेतलं तर मग तो कोणाच्या बापाचं ऐकत नाही!",
           "link": "https://kokansadlive.com/maharashtra/yogesh-kadam-reaction-sanju-parab-attack-sindhudurg/37228",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37228_pic_20261216.1705.webp",
-          "date": "Dec 16"
-        },
-        {
-          "title": "Uday Samant Sanju Parab Attack : बंद दाराआड नेमकं होतंय काय? मंत्री उदय सामंत, पाच आमदार आणि पोलीस अधीक्षकांनी काय ठरवलं ?",
-          "link": "https://kokansadlive.com/maharashtra/uday-samant-meets-sanju-parab-banda-attack-sindhudurg-sp/37217",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37217_pic_20261216.0055.webp",
           "date": "Dec 16"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "विनायक राऊतांनी घेतलं श्री देव रवळनाथचं दर्शन...",
+      "link": "https://www.youtube.com/watch?v=jl6F28Gy8CE",
+      "image": "https://i.ytimg.com/vi/jl6F28Gy8CE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "माजी महापौर दत्ता दळवींनी घेतलं देव रवळनाथाचं दर्शन",
+      "link": "https://www.youtube.com/watch?v=2dNJSwXf2bQ",
+      "image": "https://i.ytimg.com/vi/2dNJSwXf2bQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "तीन अपत्यांच्या विधानावरून धुमशान",
+      "link": "https://www.youtube.com/watch?v=tt31_kd4h-c",
+      "image": "https://i.ytimg.com/vi/tt31_kd4h-c/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "रत्नागिरीतील 150 गावांत हलला नाही 'पाळणा' ? | मनसेच्या अविनाश जाधवांनी सांगितले खरं कारण",
       "link": "https://www.youtube.com/watch?v=OmniSsUcuqM",
       "image": "https://i.ytimg.com/vi/OmniSsUcuqM/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "गोव्यात क्रिकेट अकॅडमी ,स्कूल सुरू करण्याची गरज",
       "link": "https://www.youtube.com/watch?v=osOS5qeMLCc",
       "image": "https://i.ytimg.com/vi/osOS5qeMLCc/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "दाभोळे पोखरबाव पर्यटनस्थळी पथदिव्यांची मागणी",
-      "link": "https://www.youtube.com/watch?v=kFyGllzvusM",
-      "image": "https://i.ytimg.com/vi/kFyGllzvusM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 27. 12. 2026 | Kokansad Live",
-      "link": "https://www.youtube.com/watch?v=8NDXJorhR6o",
-      "image": "https://i.ytimg.com/vi/8NDXJorhR6o/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आपुलकी आणि विश्वास हीच खातू उद्योगसमूहाच्या यशाची गुरुकिल्ली : मंदार ओक",
-      "link": "https://www.youtube.com/watch?v=qYgbJjdaS1k",
-      "image": "https://i.ytimg.com/vi/qYgbJjdaS1k/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
