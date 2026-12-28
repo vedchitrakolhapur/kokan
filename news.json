@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 06:30 AM",
+  "updated_at": "28 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "पत्रकार संतोष मुळीक यांचे हृदयविकाराच्या धक्क्याने निधन",
+          "link": "https://kokansadlive.com/kokan/journalist-santosh-mulik-passes-away-following-a-heart-attack/37720",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37720_pic_20261228.1202.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Ratnagiri News : जिंदालच्या राखेचा विळखा घट्ट",
           "link": "https://kokansadlive.com/kokan/the-tightening-grip-of-jindal-s-fly-ash/37719",
@@ -176,12 +182,6 @@
           "title": "एकाच खुर्चीवर ११ वर्षे! अखेर जिल्हा परिषद बांधकाम विभागातील अभियंत्याची बदली",
           "link": "https://kokansadlive.com/kokan/ratnagiri-zilla-parishad-engineer-transferred-after-11-years-contractor-complaints/37681",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37681_pic_20261226.1743.webp",
-          "date": "December 26, 2026"
-        },
-        {
-          "title": "Seva Doot Campaign Sawantwadi : सावंतवाडी विधानसभेत भाजपचे सेवा दूत अभियान यशस्वी",
-          "link": "https://kokansadlive.com/kokan/pramod-jathar-bjp-seva-doot-campaign-sawantwadi-atal-bihari-vajpayee/37680",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37680_pic_20261226.1737.webp",
           "date": "December 26, 2026"
         }
       ]
