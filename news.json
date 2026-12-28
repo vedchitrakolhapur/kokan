@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 12:30 PM",
+  "updated_at": "28 Dec 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "चिपळूण ग्रामपंचायतीत संजय गांधी योजनेसंदर्भात विशेष बैठका घेण्याचे निर्देश",
+          "link": "https://kokansadlive.com/kokan/chiplun-grampanchayat-sanjay-gandhi-yojana-special-meetings-instructions/37751",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37751_pic_20261228.1803.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Sawantwadi News : सावंतवाडीत कोकण सांस्कृतिक व खरेदी महोत्सव",
           "link": "https://kokansadlive.com/kokan/konkan-cultural-and-shopping-festival-in-sawantwadi/37750",
@@ -176,12 +182,6 @@
           "title": "कार्यकर्त्यांच्या प्रतिसादाबद्दल उदय सामंत यांनी मानले आभार",
           "link": "https://kokansadlive.com/kokan/uday-samant-thanks-workers-for-response/37712",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37712_pic_20261227.2037.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "मंडणगड इथं मुख्यमंत्री सहाय्यता निधी कक्षाचे राज्यमंत्री योगेश कदम यांच्या हस्ते उद्घाटन",
-          "link": "https://kokansadlive.com/kokan/mandalgad-chief-minister-relief-fund-office-inauguration-by-minister-yogesh-kadam/37711",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37711_pic_20261227.2032.webp",
           "date": "December 27, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "अमित शहांचा पीए असल्याचे भासवून भाजपच्या ३ आमदारांकडे ६५ लाखांची खंडणी मागितली",
+          "link": "https://kokansadlive.com/crime/fake-amit-shah-pa-extortion-case-gujarat-cop-arrested/37752",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37752_pic_20261228.1811.webp",
+          "date": "18:08"
+        },
+        {
           "title": "चिंदर खरयेवाडीत बंद घर फोडले",
           "link": "https://kokansadlive.com/crime/achara-chindar-kharyewadi-house-burglary-theft-malvan-sindhudurg-2026/37691",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37691_pic_20261226.2021.webp",
@@ -436,12 +442,6 @@
           "title": "झाराप येथे मुंबई-गोवा महामार्गावर कारची दुचाकीला धडक",
           "link": "https://kokansadlive.com/crime/car-hits-two-wheeler-on-mumbai-goa-highway-in-zarap/37548",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37548_pic_20261223.1953.webp",
-          "date": "Dec 23"
-        },
-        {
-          "title": "Sanju Parab Attack : संजू परब मारहाण प्रकरणी ११ संशयितांचे जामिनासाठी अर्ज",
-          "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-11-accused-bail-applications-hearing-december-24/37541",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37541_pic_20261223.1846.webp",
           "date": "Dec 23"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोकणात मलपी बोटींचा धुमाकूळ",
+      "link": "https://www.youtube.com/watch?v=51NVRtrzn-o",
+      "image": "https://i.ytimg.com/vi/51NVRtrzn-o/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "'ते' नात कर्मचारी - मालकांचं नसत | खातू मसाला उद्योगाच्या यशाचं गमक",
       "link": "https://www.youtube.com/watch?v=AQpQHzjTisQ",
       "image": "https://i.ytimg.com/vi/AQpQHzjTisQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सावंतवाडी विधानसभेत भाजपचे सेवा दूत अभियान यशस्वी",
       "link": "https://www.youtube.com/watch?v=ErZdppC6p-U",
       "image": "https://i.ytimg.com/vi/ErZdppC6p-U/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खालच्या पातळीवर बोलणं अपेक्षित नाही : नितेश राणे",
-      "link": "https://www.youtube.com/watch?v=hKOxrKittmA",
-      "image": "https://i.ytimg.com/vi/hKOxrKittmA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
