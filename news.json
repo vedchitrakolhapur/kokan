@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 02:15 PM",
+  "updated_at": "28 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "kankavli Crime : चोरीप्रकरणी १९ वर्षीय आरोपीला ५ हजारांचा दंड",
+          "link": "https://kokansadlive.com/crime/kankavli-theft-case-19-year-old-accused-fined-5000-rupees/37763",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37763_pic_20261228.1953.webp",
+          "date": "19:46"
+        },
+        {
           "title": "अमित शहांचा पीए असल्याचे भासवून भाजपच्या ३ आमदारांकडे ६५ लाखांची खंडणी मागितली",
           "link": "https://kokansadlive.com/crime/fake-amit-shah-pa-extortion-case-gujarat-cop-arrested/37752",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37752_pic_20261228.1811.webp",
@@ -436,12 +442,6 @@
           "title": "कुडाळमध्ये प्लास्टिक बंदी मोहिमेदरम्यान नगरपंचायत कर्मचाऱ्यांना धक्काबुक्की",
           "link": "https://kokansadlive.com/crime/kudal-plastic-ban-drive-vegetable-vendor-case-filed/37549",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37549_pic_20261223.2000.webp",
-          "date": "Dec 23"
-        },
-        {
-          "title": "झाराप येथे मुंबई-गोवा महामार्गावर कारची दुचाकीला धडक",
-          "link": "https://kokansadlive.com/crime/car-hits-two-wheeler-on-mumbai-goa-highway-in-zarap/37548",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37548_pic_20261223.1953.webp",
           "date": "Dec 23"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "जिल्हाधिकाऱ्यांनी घेतलं देव रवळनाथाचं दर्शन",
+      "link": "https://www.youtube.com/watch?v=t4ZagrKHReo",
+      "image": "https://i.ytimg.com/vi/t4ZagrKHReo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "देवगड-जामसंडे शहराच्या १४० कोटींच्या नळपाणी योजनेला तांत्रिक मान्यता | पालकमंत्र्यांचे मानले आभार",
       "link": "https://www.youtube.com/watch?v=dr_cgHcnpEY",
       "image": "https://i.ytimg.com/vi/dr_cgHcnpEY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "ओरोस रवळनाथ मंदिरात जत्रोत्सवानिमित्त भाविकांची मांदियाळी",
       "link": "https://www.youtube.com/watch?v=VPG5jymz6k0",
       "image": "https://i.ytimg.com/vi/VPG5jymz6k0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "नॉलेज एज्युकेशनच्या 'लाईव्ह एक्झाम'ला उदंड प्रतिसाद",
-      "link": "https://www.youtube.com/watch?v=RwnxRDSIaMY",
-      "image": "https://i.ytimg.com/vi/RwnxRDSIaMY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
