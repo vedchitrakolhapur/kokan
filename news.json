@@ -1,9 +1,15 @@
 {
-  "updated_at": "28 Dec 2026, 12:00 PM",
+  "updated_at": "28 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सेवाभावी संस्थांचे आरोग्यविषयक कार्य समाजासाठी प्रेरणादायी : शंकर घारे",
+          "link": "https://kokansadlive.com/kokan/overwhelming-response-to-the-eye-check-up-camp-organized-by-vetal-pratishthan/37747",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37747_pic_20261228.1737.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Sindhudurg News : सिंधुदुर्ग जिल्हा पत्रकार संघाचे पत्रकार पुरस्कार जाहीर",
           "link": "https://kokansadlive.com/kokan/sindhudurg-district-journalist-association-journalist-awards-announced/37745",
@@ -176,12 +182,6 @@
           "title": "विवाहयोग्य तरुणाईला भंडारी मंडळाकडून हक्काचं व्यासपीठ : प्रमोद कामत",
           "link": "https://kokansadlive.com/kokan/marriageable-youth-get-platform-from-bhandari-mandal-pramod-kamat/37709",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37709_pic_20261227.2016.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "बाव इथं विहिरीत पडून चार वर्षीय बालकाचा मृत्यू",
-          "link": "https://kokansadlive.com/kokan/four-year-old-child-dies-after-falling-into-well-in-bav/37708",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37708_pic_20261227.2011.webp",
           "date": "December 27, 2026"
         }
       ]
@@ -450,6 +450,12 @@
       "name": "मनोरंजन",
       "items": [
         {
+          "title": "Most Popular Star Kids of 2026 : २०२६ मधील बॉलिवूडचे ७ सर्वाधिक लोकप्रिय स्टारकिड्स",
+          "link": "https://kokansadlive.com/entertainment/most-popular-bollywood-star-kids-2026-instagram-followers/37746",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37746_pic_20261228.1737.webp",
+          "date": "17:01"
+        },
+        {
           "title": "Salman Khan Dog Attack : सलमान खानवर कुत्र्याचा हल्ला! शरीरावरील जखमांमागचे कारण सांगत म्हणाला, ‘दोन प्रेमींच्या मध्ये पडू नये’",
           "link": "https://kokansadlive.com/entertainment/salman-khan-dog-attack-monster-movie-teaser-launch/37738",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37738_pic_20261228.1539.webp",
@@ -501,12 +507,6 @@
           "title": "Netflix वर मनोरंजनाचा धमाका! नोव्हेंबरच्या शेवटच्या आठवड्यात रिलीज होणार ८ चित्रपट आणि वेब सीरिज, पाहा संपूर्ण यादी",
           "link": "https://kokansadlive.com/entertainment/netflix-upcoming-movies-web-series-november-2026/36223",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36223_pic_20261124.1404.webp",
-          "date": "Nov 24"
-        },
-        {
-          "title": "Ramayan Movie Tickets 99 Rupees : 'या' दिवशी 'रामायण' चित्रपट पहा फक्त ९९ रुपयांत, निर्मात्यांची खास ऑफर",
-          "link": "https://kokansadlive.com/entertainment/ramayan-movie-tickets-99-rupees-guru-parv-offer/36220",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36220_pic_20261124.1257.webp",
           "date": "Nov 24"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "'ते' नात कर्मचारी - मालकांचं नसत | खातू मसाला उद्योगाच्या यशाचं गमक",
+      "link": "https://www.youtube.com/watch?v=AQpQHzjTisQ",
+      "image": "https://i.ytimg.com/vi/AQpQHzjTisQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "खातू मसाल्यांच्या दर्जात तडजोड नाही | तीन पिढ्यांचा विश्वास",
       "link": "https://www.youtube.com/watch?v=QEb0luzd_x0",
       "image": "https://i.ytimg.com/vi/QEb0luzd_x0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "खालच्या पातळीवर बोलणं अपेक्षित नाही : नितेश राणे",
       "link": "https://www.youtube.com/watch?v=hKOxrKittmA",
       "image": "https://i.ytimg.com/vi/hKOxrKittmA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "140 कोटीच्या स्वतंत्र नळ योजनेची मंजुरी",
-      "link": "https://www.youtube.com/watch?v=bnTFPGwLZls",
-      "image": "https://i.ytimg.com/vi/bnTFPGwLZls/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
