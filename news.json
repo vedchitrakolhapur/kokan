@@ -1,9 +1,21 @@
 {
-  "updated_at": "28 Dec 2026, 12:45 PM",
+  "updated_at": "28 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Ratanagiri News : शंभूराजांना 'गद्दार' संबोधणाऱ्या संजय राऊतने माफी मागावी",
+          "link": "https://kokansadlive.com/kokan/sanjay-raut-who-referred-to-chhatrapati-sambhaji-maharaj-as-a-traitor-should-apologize/37754",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37754_pic_20261228.1827.webp",
+          "date": "December 28, 2026"
+        },
+        {
+          "title": "‘ओम राम कृष्ण हरी’च्या जयघोषात बालदिंडी सोहळा",
+          "link": "https://kokansadlive.com/kokan/children-s-procession-bal-dindi-held-amidst-chants-of-om-ram-krishna-hari/37753",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37753_pic_20261228.1820.webp",
+          "date": "December 28, 2026"
+        },
         {
           "title": "चिपळूण ग्रामपंचायतीत संजय गांधी योजनेसंदर्भात विशेष बैठका घेण्याचे निर्देश",
           "link": "https://kokansadlive.com/kokan/chiplun-grampanchayat-sanjay-gandhi-yojana-special-meetings-instructions/37751",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/chavhateshwar-gangeshwar-dirbadevi-temple-annual-jatrotsav-december-30/37715",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37715_pic_20261227.2109.webp",
           "date": "December 27, 2026"
-        },
-        {
-          "title": "जनसुविधा योजनेतून शिरळ गैबी पीर दर्गा परिसराचा होणार कायापालट",
-          "link": "https://kokansadlive.com/kokan/shirala-gaibi-pir-dargah-area-to-undergo-transformation-through-public-facilities-scheme/37713",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37713_pic_20261227.2059.webp",
-          "date": "December 27, 2026"
-        },
-        {
-          "title": "कार्यकर्त्यांच्या प्रतिसादाबद्दल उदय सामंत यांनी मानले आभार",
-          "link": "https://kokansadlive.com/kokan/uday-samant-thanks-workers-for-response/37712",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37712_pic_20261227.2037.webp",
-          "date": "December 27, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Elvis Gomes Resigns from Congress : गोव्यात काँग्रेसला मोठा धक्का! एल्विस गोम्स यांचा पक्षाला रामराम",
+          "link": "https://kokansadlive.com/national-international/elvis-gomes-quits-congress-independent-candidate-cuncolim-goa-election-2027/37755",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37755_pic_20261228.1828.webp",
+          "date": "18:22"
+        },
+        {
           "title": "Goa BJP : गोव्यात भाजपची उमेदवार निवड प्रक्रिया सुरू",
           "link": "https://kokansadlive.com/national-international/goa-bjp-candidate-selection-process-2027/37729",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37729_pic_20261228.1328.webp",
@@ -306,12 +312,6 @@
           "title": "Jit Arolkar : हरमल पंचायत क्षेत्रातील अंतर्गत रस्त्यांचे हॉटमिक्स डांबरीकरण सुरू",
           "link": "https://kokansadlive.com/national-international/arambol-road-hotmixing-work-4-crore-jit-arolkar/37623",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37623_pic_20261225.1520.webp",
-          "date": "Dec 25"
-        },
-        {
-          "title": "हलर्ण-तळणं खुटवळ येथे गणेश विसर्जन प्लॅटफॉर्मच्या कामाचा शुभारंभ",
-          "link": "https://kokansadlive.com/national-international/ganesh-visarjan-platform-foundation-stone-at-halarna-pernem/37618",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37618_pic_20261225.1351.webp",
           "date": "Dec 25"
         }
       ]
