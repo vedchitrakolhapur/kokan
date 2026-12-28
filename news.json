@@ -1,5 +1,5 @@
 {
-  "updated_at": "28 Dec 2026, 11:15 AM",
+  "updated_at": "28 Dec 2026, 11:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "खातू मसाल्यांच्या दर्जात तडजोड नाही | तीन पिढ्यांचा विश्वास",
+      "link": "https://www.youtube.com/watch?v=QEb0luzd_x0",
+      "image": "https://i.ytimg.com/vi/QEb0luzd_x0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सत्य नारायणाच्या पूजेतून समाज प्रबोधन",
       "link": "https://www.youtube.com/watch?v=D6R_YYHVDIA",
       "image": "https://i.ytimg.com/vi/D6R_YYHVDIA/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "140 कोटीच्या स्वतंत्र नळ योजनेची मंजुरी",
       "link": "https://www.youtube.com/watch?v=bnTFPGwLZls",
       "image": "https://i.ytimg.com/vi/bnTFPGwLZls/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भास्कर जाधवांचं कोण ऐकणार नाहीत : नितेश राणे",
-      "link": "https://www.youtube.com/watch?v=vr915NSxdRI",
-      "image": "https://i.ytimg.com/vi/vr915NSxdRI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
