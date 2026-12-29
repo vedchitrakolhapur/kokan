@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 06:15 AM",
+  "updated_at": "29 Dec 2026, 06:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्ग जिल्हा पत्रकार संघाचे पुरस्कार जाहीर",
+      "link": "https://www.youtube.com/watch?v=oe3LRjBV6WE",
+      "image": "https://i.ytimg.com/vi/oe3LRjBV6WE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "नववर्षाच्या स्वागताला सावंतवाडीकरांना पर्वणी",
       "link": "https://www.youtube.com/watch?v=nIcsrYb4d48",
       "image": "https://i.ytimg.com/vi/nIcsrYb4d48/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "खातू मसाल्यांच्या दर्जात तडजोड नाही | तीन पिढ्यांचा विश्वास",
       "link": "https://www.youtube.com/watch?v=QEb0luzd_x0",
       "image": "https://i.ytimg.com/vi/QEb0luzd_x0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सत्य नारायणाच्या पूजेतून समाज प्रबोधन",
-      "link": "https://www.youtube.com/watch?v=D6R_YYHVDIA",
-      "image": "https://i.ytimg.com/vi/D6R_YYHVDIA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
