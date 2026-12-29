@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 02:30 PM",
+  "updated_at": "29 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "सिंधूकन्या अक्सा शिरगांवकरचा आणखीन एक सुवर्णवेध",
+          "link": "https://kokansadlive.com/sports/another-golden-victory-of-sindhukanya-aksa-shirgaonkar/37823",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37823_pic_20261229.2013.webp",
+          "date": "20:10"
+        },
+        {
           "title": "साहस नारकर क्लासिकल बुद्धिबळ स्पर्धेत विजेता",
           "link": "https://kokansadlive.com/sports/ratnagiri-classical-chess-tournament-sahas-narkar-wins-magic-square-chess-academy/37815",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37815_pic_20261229.1928.webp",
@@ -566,12 +572,6 @@
           "title": "Ratnagiri News : राज्यस्तरीय तायक्वांदो स्पर्धेत त्रिशा मयेकर, गौरी विलणकर यांना सुवर्णपदक",
           "link": "https://kokansadlive.com/sports/ratnagiri-news-trisha-mayekar-gauri-vilankar-win-gold-medals-at-state-level-taekwondo-championship/37728",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37728_pic_20261228.1328.webp",
-          "date": "Dec 28"
-        },
-        {
-          "title": "Sindhudurg News : खेळाडूंनी भारतीय क्रिकेट संघात स्थान मिळवण्याचे ध्येय ठेवा",
-          "link": "https://kokansadlive.com/sports/players-should-aim-to-secure-a-spot-in-the-indian-cricket-team/37721",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37721_pic_20261228.1230.webp",
           "date": "Dec 28"
         }
       ]
