@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 09:45 AM",
+  "updated_at": "29 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Moti Lake : ऐतिहासिक मोती तलावाच्या पाण्यानं बदलला रंग",
+          "link": "https://kokansadlive.com/kokan/water-in-the-historic-moti-talav-pearl-lake-has-changed-color/37784",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37784_pic_20261229.1527.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "Sindhudurg News : सिंधुदुर्गात प्रथमच आकाशातून थेट जमिनीवर झेप",
           "link": "https://kokansadlive.com/kokan/for-the-first-time-in-sindhudurg-a-direct-jump-from-the-sky-to-the-ground/37781",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/varsha-mohite-promoted-to-the-rank-of-police-sub-inspector/37735",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37735_pic_20261228.1415.webp",
           "date": "December 28, 2026"
-        },
-        {
-          "title": "Sawantwadi News :  सावंतवाडीत रंगणार नववर्षाची नांदी",
-          "link": "https://kokansadlive.com/kokan/new-year-celebrations-to-unfold-in-sawantwadi/37734",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37734_pic_20261228.1410.webp",
-          "date": "December 28, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Alina Saldanha Rejoins BJP : अलिना सालढाणा यांची पुन्हा भाजपमध्ये घरवापसी",
+          "link": "https://kokansadlive.com/national-international/alina-saldanha-rejoins-bjp-goa-damoo-naik/37783",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37783_pic_20261229.1526.webp",
+          "date": "15:22"
+        },
+        {
           "title": "Mandrem BJP : पार्सेकर-सोपटे समर्थक प्रथमच एकत्र",
           "link": "https://kokansadlive.com/national-international/mandrem-bjp-unity-laxmikant-parsekar-dayanand-sopte/37775",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37775_pic_20261229.1321.webp",
@@ -306,12 +312,6 @@
           "title": "BJP MGP Alliance Goa 2027 : भाजप-मगो युतीचा निर्णय जानेवारी २०२७ मध्येच",
           "link": "https://kokansadlive.com/national-international/bjp-mgp-alliance-goa-decision-january-2027-damu-naik/37684",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37684_pic_20261226.1902.webp",
-          "date": "Dec 26"
-        },
-        {
-          "title": "CM Pramod Sawant : त्र्यंबकेश्वर येथील स्वामी समर्थ मठाला मुख्यमंत्री डॉ. प्रमोद सावंत यांची भेट",
-          "link": "https://kokansadlive.com/national-international/pramod-sawant-visits-swami-samarth-math-trimbakeshwar/37672",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37672_pic_20261226.1558.webp",
           "date": "Dec 26"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Manipur Militant Attack : मणिपूरमध्ये अतिरेक्यांचा भीषण हल्ला",
+          "link": "https://kokansadlive.com/crime/manipur-militant-attack-seven-naga-killed-kamjong-district/37782",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37782_pic_20261229.1516.webp",
+          "date": "15:04"
+        },
+        {
           "title": "Kankavli House Burglary : कणकवलीतील घरफोडी प्रकरणात श्वान आणि फॉरेन्सिक पथक दाखल",
           "link": "https://kokansadlive.com/crime/kankavli-burglary-five-flats-parabw-adi-gold-cash-stolen/37774",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37774_pic_20261229.1303.webp",
@@ -436,12 +442,6 @@
           "title": "चिपळुणात चोरट्यांनी फोडली ७ घरे",
           "link": "https://kokansadlive.com/crime/thieves-break-into-7-houses-in-chiplun/37606",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37606_pic_20261224.2054.webp",
-          "date": "Dec 24"
-        },
-        {
-          "title": "Sanju Parab Assault Case : संजू परब मारहाण प्रकरणातील ११ संशयितांच्या जामीन अर्जांवरील सुनावणी ३१ डिसेंबरला",
-          "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-11-accused-bail-hearing-december-31/37587",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37587_pic_20261224.1801.webp",
           "date": "Dec 24"
         }
       ]
