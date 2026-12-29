@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 10:30 AM",
+  "updated_at": "29 Dec 2026, 10:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "माणगाव हायस्कूलला लाखोंच्या अद्ययावत स्वच्छतागृहाच भेट",
+          "link": "https://kokansadlive.com/kokan/mangaon-high-school-receives-lakhs-worth-of-modern-toilets/37788",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37788_pic_20261229.1606.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "सिंधू यंग चॅम्पियन्स मॅरेथॉनमध्ये कुसबे शाळेची दमदार कामगिरी",
           "link": "https://kokansadlive.com/kokan/impressive-performance-by-kusbe-school-at-the-sindhu-young-champions-marathon/37785",
@@ -176,12 +182,6 @@
           "title": "Dodamarg News :  योगेश महाले पुन्हा एकदा परतले स्वगृही",
           "link": "https://kokansadlive.com/kokan/yogesh-mahale-has-returned-home-once-again/37737",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37737_pic_20261228.1535.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "आनासाहेब देसाई यांचे निधन",
-          "link": "https://kokansadlive.com/kokan/passing-of-annasaheb-desai/37736",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37736_pic_20261228.1522.webp",
           "date": "December 28, 2026"
         }
       ]
