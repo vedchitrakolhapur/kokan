@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 11:30 AM",
+  "updated_at": "29 Dec 2026, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Dodamarg News : सासोली कालव्याचे अडवलेले काम शेतकऱ्यांनी पुन्हा केले सुरू",
+          "link": "https://kokansadlive.com/kokan/farmers-have-resumed-the-stalled-work-on-the-sasoli-canal/37794",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37794_pic_20261229.1713.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "मडुरा येथे ९९.६५ लाखांचा सिमेंट नाला बंधारा मंजूर",
           "link": "https://kokansadlive.com/kokan/cement-check-dam-worth-99-65-lakh-sanctioned-for-madura/37791",
@@ -176,12 +182,6 @@
           "title": "रत्नागिरीतील महिला पत्रकारांना सहयोग सन्मान पुरस्कारांचे वितरण",
           "link": "https://kokansadlive.com/kokan/distribution-of-sahayog-sanman-awards-to-women-journalists-in-ratnagiri/37742",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37742_pic_20261228.1710.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "Ratanagiri News : रिद्धी रेसिडेन्सी, रिद्धी व्हेंचरच्या कारभारावर प्रश्नचिन्ह",
-          "link": "https://kokansadlive.com/kokan/questions-raised-regarding-the-operations-of-riddhi-residency-and-riddhi-venture/37741",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37741_pic_20261228.1701.webp",
           "date": "December 28, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "आंतरराष्ट्रीय क्रिकेटमध्ये ५९ बळी घेत अर्शदीप ठरला भारतासाठी सर्वाधिक यशस्वी गोलंदाज",
+          "link": "https://kokansadlive.com/sports/arshdeep-singh-59-international-wickets-2026-india/37793",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37793_pic_20261229.1710.webp",
+          "date": "17:04"
+        },
+        {
           "title": "Yograj Singh All-Time India T20 XI : ऑल टाइम टी-२० संघातून कोहली-रोहित OUT; १५ वर्षीय वैभव सूर्यवंशीला थेट चौथ्या क्रमांकावर संधी",
           "link": "https://kokansadlive.com/sports/yograj-singh-all-time-india-t20-xi-vaibhav-suryavanshi/37779",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37779_pic_20261229.1356.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/a-clarion-call-of-marathi-determination-in-the-desert/37693",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37693_pic_20261227.1305.webp",
           "date": "Dec 27"
-        },
-        {
-          "title": "मुक्ताई ॲकेडमीच्या साक्षी रामदूरकरची राज्य स्तरावर विक्रमी पाचव्यांदा निवड",
-          "link": "https://kokansadlive.com/sports/sakshi-ramdurkar-muktai-academy-selected-state-level-for-a-record-fifth-time/37686",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37686_pic_20261226.1923.webp",
-          "date": "Dec 26"
         }
       ]
     },
@@ -643,6 +643,12 @@
     }
   ],
   "youtube": [
+    {
+      "title": "प्रशासकीय राजवटीत बोगस काम",
+      "link": "https://www.youtube.com/watch?v=dvsTCVVObAM",
+      "image": "https://i.ytimg.com/vi/dvsTCVVObAM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
     {
       "title": "सिंधुदुर्ग जिल्हा पत्रकार संघाचे पुरस्कार जाहीर",
       "link": "https://www.youtube.com/watch?v=oe3LRjBV6WE",
@@ -725,12 +731,6 @@
       "title": "'ते' नात कर्मचारी - मालकांचं नसत | खातू मसाला उद्योगाच्या यशाचं गमक",
       "link": "https://www.youtube.com/watch?v=AQpQHzjTisQ",
       "image": "https://i.ytimg.com/vi/AQpQHzjTisQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "खातू मसाल्यांच्या दर्जात तडजोड नाही | तीन पिढ्यांचा विश्वास",
-      "link": "https://www.youtube.com/watch?v=QEb0luzd_x0",
-      "image": "https://i.ytimg.com/vi/QEb0luzd_x0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
