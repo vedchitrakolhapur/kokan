@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 06:00 AM",
+  "updated_at": "29 Dec 2026, 06:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "नववर्षाच्या स्वागताला सावंतवाडीकरांना पर्वणी",
+      "link": "https://www.youtube.com/watch?v=nIcsrYb4d48",
+      "image": "https://i.ytimg.com/vi/nIcsrYb4d48/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कणकवलीत एका रात्रीत  5 फ्लॅट फोडले",
+      "link": "https://www.youtube.com/watch?v=Cn90VJkpCOE",
+      "image": "https://i.ytimg.com/vi/Cn90VJkpCOE/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "भाजपच्या दिनदर्शिकेचे वेंगुर्ल्यात प्रकाशन",
       "link": "https://www.youtube.com/watch?v=AFa3t5bcWfA",
       "image": "https://i.ytimg.com/vi/AFa3t5bcWfA/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "सत्य नारायणाच्या पूजेतून समाज प्रबोधन",
       "link": "https://www.youtube.com/watch?v=D6R_YYHVDIA",
       "image": "https://i.ytimg.com/vi/D6R_YYHVDIA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पश्चिम घाटात १०० वर्षांनंतर दोन दुर्मिळ चतुरांचा पुनर्शोध",
-      "link": "https://www.youtube.com/watch?v=kvw9_ZuWZqQ",
-      "image": "https://i.ytimg.com/vi/kvw9_ZuWZqQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "हळदीच्या कार्यक्रमावरून परतताना काळाचा घाला",
-      "link": "https://www.youtube.com/watch?v=0v6ozVQbaw4",
-      "image": "https://i.ytimg.com/vi/0v6ozVQbaw4/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
