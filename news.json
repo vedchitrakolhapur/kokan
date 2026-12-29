@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 12:00 PM",
+  "updated_at": "29 Dec 2026, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "ग्राहकांनी केवळ तक्रारदार न राहता सजग राहा",
+          "link": "https://kokansadlive.com/kokan/consumers-should-remain-vigilant-rather-than-just-being-complainants/37796",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37796_pic_20261229.1736.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "मिहीर मठकर यांना ‘युथ आयकॉन अवॉर्ड’ जाहीर",
           "link": "https://kokansadlive.com/kokan/mihir-mathkar-announced-as-recipient-of-youth-icon-award/37795",
@@ -176,12 +182,6 @@
           "title": "Vengurla News : भाजपच्या २०२७ च्या दिनदर्शिकेचे वेंगुर्ल्यात प्रकाशन",
           "link": "https://kokansadlive.com/kokan/bjp-s-2027-calendar-unveiled-in-vengurla/37744",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37744_pic_20261228.1724.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "‘शून्य से शिखर तक’ पुस्तकाला २१ वा राष्ट्रीय पुरस्कार",
-          "link": "https://kokansadlive.com/kokan/21st-national-award-for-the-book-shunya-se-shikhar-tak/37743",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37743_pic_20261228.1717.webp",
           "date": "December 28, 2026"
         }
       ]
