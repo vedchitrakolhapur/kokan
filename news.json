@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 03:30 PM",
+  "updated_at": "29 Dec 2026, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "१४९ गावांमध्ये ‘शून्य प्रसूती’चे नेमके वास्तव उघड",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-zero-births-149-villages-health-department-survey/37833",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37833_pic_20261229.2100.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "यशाचा गौरव, गुणवंतांचा सन्मान!",
           "link": "https://kokansadlive.com/kokan/yashacha-gaurav-gunavantancha-sanman/37832",
@@ -176,12 +182,6 @@
           "title": "ग्राहकांनी केवळ तक्रारदार न राहता सजग राहा",
           "link": "https://kokansadlive.com/kokan/consumers-should-remain-vigilant-rather-than-just-being-complainants/37796",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37796_pic_20261229.1736.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "मिहीर मठकर यांना ‘युथ आयकॉन अवॉर्ड’ जाहीर",
-          "link": "https://kokansadlive.com/kokan/mihir-mathkar-announced-as-recipient-of-youth-icon-award/37795",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37795_pic_20261229.1718.webp",
           "date": "December 29, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "माणगाव हायस्कूलला माजी विद्यार्थ्यांची अनमोल भेट..!",
+      "link": "https://www.youtube.com/watch?v=TaAgGS8GE1Q",
+      "image": "https://i.ytimg.com/vi/TaAgGS8GE1Q/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "भरधाव कारची ट्रकला मागून धडक",
       "link": "https://www.youtube.com/watch?v=_4UaWGj3guc",
       "image": "https://i.ytimg.com/vi/_4UaWGj3guc/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "जिल्हाधिकाऱ्यांनी घेतलं देव रवळनाथाचं दर्शन",
       "link": "https://www.youtube.com/watch?v=t4ZagrKHReo",
       "image": "https://i.ytimg.com/vi/t4ZagrKHReo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "देवगड-जामसंडे शहराच्या १४० कोटींच्या नळपाणी योजनेला तांत्रिक मान्यता | पालकमंत्र्यांचे मानले आभार",
-      "link": "https://www.youtube.com/watch?v=dr_cgHcnpEY",
-      "image": "https://i.ytimg.com/vi/dr_cgHcnpEY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
