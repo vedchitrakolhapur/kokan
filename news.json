@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 12:30 PM",
+  "updated_at": "29 Dec 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्गात पाच वर्षांत सहा हजार ‘अटल शेततळी’ उभारणार",
+          "link": "https://kokansadlive.com/kokan/6-000-atal-farm-ponds-to-be-constructed-in-sindhudurg-over-five-years/37799",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37799_pic_20261229.1811.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "स्वच्छ सर्वेक्षण २०२५-२६ मध्ये सिंधुदुर्ग जिल्ह्याची उल्लेखनीय कामगिरी",
           "link": "https://kokansadlive.com/kokan/swachh-survekshan-2025-26-sawantwadi-first-vengurla-second-konkan/37798",
@@ -176,12 +182,6 @@
           "title": "रंगभरण, चित्रकला स्पर्धेला बालकलाकारांचा उत्स्फूर्त प्रतिसाद",
           "link": "https://kokansadlive.com/kokan/rangbharan-painting-competition-receives-enthusiastic-response-from-young-artists/37748",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37748_pic_20261228.1746.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "सेवाभावी संस्थांचे आरोग्यविषयक कार्य समाजासाठी प्रेरणादायी : शंकर घारे",
-          "link": "https://kokansadlive.com/kokan/overwhelming-response-to-the-eye-check-up-camp-organized-by-vetal-pratishthan/37747",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37747_pic_20261228.1737.webp",
           "date": "December 28, 2026"
         }
       ]
@@ -450,6 +450,12 @@
       "name": "मनोरंजन",
       "items": [
         {
+          "title": "Movies Releasing January 1 2027 : नववर्षाच्या पहिल्याच दिवशी बॉक्स ऑफिसवर चित्रपटांची मेजवानी",
+          "link": "https://kokansadlive.com/entertainment/9-movies-releasing-january-1-2027-mysaa-asareeri/37800",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37800_pic_20261229.1812.webp",
+          "date": "18:10"
+        },
+        {
           "title": "Vrushakarma OTT Release : 'तुंबाड'ची आठवण करून देणारा रहस्यमय थ्रिलर 'वृषकर्मा' OTT वर रिलीज",
           "link": "https://kokansadlive.com/entertainment/vrushakarma-ott-release-naga-chaitanya-tumbbad-like-thriller/37790",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37790_pic_20261229.1619.webp",
@@ -502,12 +508,6 @@
           "link": "https://kokansadlive.com/entertainment/ramayana-box-office-collection-day-25-ranbir-kapoor-yash/36501",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36501_pic_20261130.1335.webp",
           "date": "Nov 30"
-        },
-        {
-          "title": "December 2026 Movie Releases : सलमान, शाहरुख आणि श्रद्धा कपूरचे डिसेंबरमध्ये 'हे' चित्रपट होणार प्रदर्शित; पाहा ११ चित्रपटांची यादी",
-          "link": "https://kokansadlive.com/entertainment/december-2026-movie-releases-salman-shah-rukh-shraddha-kapoor/36374",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36374_pic_20261127.1458.webp",
-          "date": "Nov 27"
         }
       ]
     },
