@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 12:45 PM",
+  "updated_at": "29 Dec 2026, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "आंबेगावात  'जलतारा' व 'शोषखड्डा' कामाचा शुभारंभ",
+          "link": "https://kokansadlive.com/kokan/jaltara-and-soak-pit-projects-launched-in-ambegaon/37802",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37802_pic_20261229.1823.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "सिंधुदुर्गात पाच वर्षांत सहा हजार ‘अटल शेततळी’ उभारणार",
           "link": "https://kokansadlive.com/kokan/6-000-atal-farm-ponds-to-be-constructed-in-sindhudurg-over-five-years/37799",
@@ -176,12 +182,6 @@
           "title": "Sawantwadi News : सावंतवाडीत कोकण सांस्कृतिक व खरेदी महोत्सव",
           "link": "https://kokansadlive.com/kokan/konkan-cultural-and-shopping-festival-in-sawantwadi/37750",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37750_pic_20261228.1754.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "रंगभरण, चित्रकला स्पर्धेला बालकलाकारांचा उत्स्फूर्त प्रतिसाद",
-          "link": "https://kokansadlive.com/kokan/rangbharan-painting-competition-receives-enthusiastic-response-from-young-artists/37748",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37748_pic_20261228.1746.webp",
           "date": "December 28, 2026"
         }
       ]
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "गर्भाशयाच्या मुखाच्या कॅन्सरमध्ये हादरवणारी वाढ",
+          "link": "https://kokansadlive.com/health/cervical-cancer-shocking-increase/37801",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37801_pic_20261229.1816.webp",
+          "date": "18:15"
+        },
+        {
           "title": "Sindhudurg Health News : सुरक्षित भविष्यासाठी HPV लसीकरण करा",
           "link": "https://kokansadlive.com/health/get-the-hpv-vaccine-for-a-secure-future/37786",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37786_pic_20261229.1555.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/gharda-chemicals-rural-healthcare-project-15-villages-khed-ratnagiri/36647",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36647_pic_20261203.1325.webp",
           "date": "Dec 3"
-        },
-        {
-          "title": "Sindhudurg HIV news :  सिंधुदुर्गात एचआयव्हीला प्रतिबंधाचा ‘ब्रेक’ | उपचारांना १०० टक्के ‘वेग'",
-          "link": "https://kokansadlive.com/health/a-break-on-hiv-in-sindhudurg/36555",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36555_pic_20261201.1120.webp",
-          "date": "Dec 1"
         }
       ]
     }
