@@ -1,9 +1,21 @@
 {
-  "updated_at": "29 Dec 2026, 03:15 PM",
+  "updated_at": "29 Dec 2026, 03:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "यशाचा गौरव, गुणवंतांचा सन्मान!",
+          "link": "https://kokansadlive.com/kokan/yashacha-gaurav-gunavantancha-sanman/37832",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37832_pic_20261229.2050.webp",
+          "date": "December 29, 2026"
+        },
+        {
+          "title": "सुशील भायजे यांची जिल्हा नियोजन समितीवर वर्णी",
+          "link": "https://kokansadlive.com/kokan/sushil-bhayje-appointed-to-district-planning-committee/37831",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37831_pic_20261229.2047.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "सिंधुदुर्ग जिल्ह्यात एकाच दिवशी जलतारा व शोषखड्ड्यांची १ हजार ६५६ कामे सुरू",
           "link": "https://kokansadlive.com/kokan/sindhudurg-district-1656-jaltara-and-soak-pit-projects-were-launched-on-a-single-day/37830",
@@ -170,18 +182,6 @@
           "title": "मिहीर मठकर यांना ‘युथ आयकॉन अवॉर्ड’ जाहीर",
           "link": "https://kokansadlive.com/kokan/mihir-mathkar-announced-as-recipient-of-youth-icon-award/37795",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37795_pic_20261229.1718.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "Dodamarg News : सासोली कालव्याचे अडवलेले काम शेतकऱ्यांनी पुन्हा केले सुरू",
-          "link": "https://kokansadlive.com/kokan/farmers-have-resumed-the-stalled-work-on-the-sasoli-canal/37794",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37794_pic_20261229.1713.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "मडुरा येथे ९९.६५ लाखांचा सिमेंट नाला बंधारा मंजूर",
-          "link": "https://kokansadlive.com/kokan/cement-check-dam-worth-99-65-lakh-sanctioned-for-madura/37791",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37791_pic_20261229.1621.webp",
           "date": "December 29, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "भरधाव कारची ट्रकला मागून धडक",
+      "link": "https://www.youtube.com/watch?v=_4UaWGj3guc",
+      "image": "https://i.ytimg.com/vi/_4UaWGj3guc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "का खवळले ॲड. अनिल निरवडेकर ? | अधिकारी, कर्मचाऱ्यांना खडेबोल",
       "link": "https://www.youtube.com/watch?v=Zd08H3d9qpk",
       "image": "https://i.ytimg.com/vi/Zd08H3d9qpk/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "देवगड-जामसंडे शहराच्या १४० कोटींच्या नळपाणी योजनेला तांत्रिक मान्यता | पालकमंत्र्यांचे मानले आभार",
       "link": "https://www.youtube.com/watch?v=dr_cgHcnpEY",
       "image": "https://i.ytimg.com/vi/dr_cgHcnpEY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विनायक राऊतांनी घेतलं श्री देव रवळनाथचं दर्शन...",
-      "link": "https://www.youtube.com/watch?v=jl6F28Gy8CE",
-      "image": "https://i.ytimg.com/vi/jl6F28Gy8CE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
