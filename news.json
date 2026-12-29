@@ -1,9 +1,21 @@
 {
-  "updated_at": "29 Dec 2026, 01:45 PM",
+  "updated_at": "29 Dec 2026, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "८ जानेवारी रोजी पद्मश्री सुरेश वाडकर यांच्या स्वरांची मैफल रंगणार",
+          "link": "https://kokansadlive.com/kokan/padmashri-suresh-wadkar-s-musical-concert-on-january-8/37814",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37814_pic_20261229.1923.webp",
+          "date": "December 29, 2026"
+        },
+        {
+          "title": "Mumbai Goa Highway Accident : खेडच्या नातूनगर पुलावर कार-बसचा भीषण अपघात",
+          "link": "https://kokansadlive.com/kokan/khed-natunagar-bridge-mumbai-goa-highway-car-bus-accident-three-killed/37813",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37813_pic_20261229.1919.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "प्रांत उत्तर प्रदेशचा, पण मन कोकणच्या नमनात! यश यादवची अनोखी कलायात्रा",
           "link": "https://kokansadlive.com/kokan/uttar-pradesh-province-but-heart-in-kokan-naman-yash-yadhavs-unique-art-journey/37812",
@@ -170,18 +182,6 @@
           "title": "गुणांपेक्षा कौशल्य महत्त्वाचे; विद्यार्थ्यांनी स्वतःतील क्षमता ओळखावी",
           "link": "https://kokansadlive.com/kokan/rural-students-determination-success-sanjay-dhavlikar-mangaon-school-annual-function/37765",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37765_pic_20261228.2034.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "नारायण राणेंच्या आर्थिक सहकार्यातून माणगावच्या विद्यालयाची इमारत सक्षम",
-          "link": "https://kokansadlive.com/kokan/narayan-rane-financial-support-shri-vasudevanand-saraswati-school-mangaon-sindhudurg/37764",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37764_pic_20261228.2019.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "'सेवादूत’ अभियानात प्रसन्ना देसाईंची संघटनात्मक छाप",
-          "link": "https://kokansadlive.com/kokan/sevadut-abhiyan-prasanna-desai-organizational-imprint/37759",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37759_pic_20261228.1904.webp",
           "date": "December 28, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "साहस नारकर क्लासिकल बुद्धिबळ स्पर्धेत विजेता",
+          "link": "https://kokansadlive.com/sports/ratnagiri-classical-chess-tournament-sahas-narkar-wins-magic-square-chess-academy/37815",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37815_pic_20261229.1928.webp",
+          "date": "19:24"
+        },
+        {
           "title": "मदर क्वीन्स इंग्लिश स्कूलमध्ये क्रीडा महोत्सवाचा शुभारंभ",
           "link": "https://kokansadlive.com/sports/mother-queens-english-school-sports-festival-inaugurated/37806",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37806_pic_20261229.1847.webp",
@@ -567,12 +573,6 @@
           "link": "https://kokansadlive.com/sports/players-should-aim-to-secure-a-spot-in-the-indian-cricket-team/37721",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37721_pic_20261228.1230.webp",
           "date": "Dec 28"
-        },
-        {
-          "title": "सिंधू यंग चॅम्पियन रन २०२६ उत्साहात",
-          "link": "https://kokansadlive.com/sports/sindhu-young-champion-run-2026-with-enthusiasm/37714",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37714_pic_20261227.2103.webp",
-          "date": "Dec 27"
         }
       ]
     },
