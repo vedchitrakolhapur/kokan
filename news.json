@@ -1,9 +1,33 @@
 {
-  "updated_at": "29 Dec 2026, 02:15 PM",
+  "updated_at": "29 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "छत्रपती कला क्रीडा मंडळाची नूतन कार्यकारणी जाहीर",
+          "link": "https://kokansadlive.com/kokan/new-executive-committee-of-chhatrapati-arts-and-sports-club-announced/37822",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37822_pic_20261229.1958.webp",
+          "date": "December 29, 2026"
+        },
+        {
+          "title": "डॉ. सोनाली कवितके लावणकर यांना ‘मिसेस इंडिया लेगसी रॉयल क्वीन’ चा बहुमान",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-dr-sonali-kavitke-lavankar-mrs-india-legacy-royal-queen-2026-winner/37821",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37821_pic_20261229.1954.webp",
+          "date": "December 29, 2026"
+        },
+        {
+          "title": "पुष्पक एक्सप्रेसमध्ये रशियन पर्यटकाचा मृत्यू",
+          "link": "https://kokansadlive.com/kokan/russian-tourist-dies-on-pushpak-express/37820",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37820_pic_20261229.1950.webp",
+          "date": "December 29, 2026"
+        },
+        {
+          "title": "चितारआळीत धुळीचे साम्राज्य, उपनगराध्यक्षांचा रूद्रावतार",
+          "link": "https://kokansadlive.com/kokan/chitaralichya-dhuliche-samrajya-upnagaradhyakshancha-rudravatar/37819",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37819_pic_20261229.1946.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "शिक्षण, सातत्यपूर्ण प्रयत्न हेच यशाचे गमक : डॉ. चंद्रशेखर निमकर",
           "link": "https://kokansadlive.com/kokan/education-continuous-effort-is-the-secret-to-success-dr-chandrashekhar-nimkar/37818",
@@ -158,30 +182,6 @@
           "title": "Swantwadi News : पूर्णवेळ मुख्याधिकारी द्या, अन्यथा तीव्र आंदोलन",
           "link": "https://kokansadlive.com/kokan/appoint-a-full-time-chief-officer-or-else-face-intense-agitation/37778",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37778_pic_20261229.1344.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "दोडामार्ग बसस्थानकावर पूर्णवेळ वाहतूक नियंत्रक नेमावा",
-          "link": "https://kokansadlive.com/kokan/a-full-time-traffic-controller-should-be-appointed-at-the-dodamarg-bus-stand/37777",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37777_pic_20261229.1340.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "बांबू लागवडीतून शेतकऱ्यांना आर्थिक समृद्धीची संधी",
-          "link": "https://kokansadlive.com/kokan/bamboo-farming-offers-economic-prosperity-opportunity-to-farmers/37776",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37776_pic_20261229.1335.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "मनीषा दळवी यांना ‘समाजसेविका पुरस्कार’",
-          "link": "https://kokansadlive.com/kokan/manisha-dalvi-receives-social-worker-award/37771",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37771_pic_20261229.1048.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "माणगाव हायस्कूलमध्ये आज रंगणार विद्यार्थी कलाविष्काराचा सोहळा",
-          "link": "https://kokansadlive.com/kokan/mangaon-high-school-hosts-student-art-showcase-today/37770",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37770_pic_20261229.1043.webp",
           "date": "December 29, 2026"
         }
       ]
@@ -644,6 +644,24 @@
   ],
   "youtube": [
     {
+      "title": "31 वर्षीय महिला डॉक्टरने आयुष्य संपवलं",
+      "link": "https://www.youtube.com/watch?v=4wxf6peQQUM",
+      "image": "https://i.ytimg.com/vi/4wxf6peQQUM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सासोलीतील कालव्याचे काम बंद केल्याने शेतकरी धाऊसकर आक्रमक",
+      "link": "https://www.youtube.com/watch?v=AwoUADM3kr8",
+      "image": "https://i.ytimg.com/vi/AwoUADM3kr8/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "मोती तलावाच्या पाण्यानं बदलला रंग | नागरिकांत तीव्र नाराजी | प्रशासनाचा 'त्यांना' कडक इशारा",
+      "link": "https://www.youtube.com/watch?v=s22IIpANTq0",
+      "image": "https://i.ytimg.com/vi/s22IIpANTq0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "प्रशासकीय राजवटीत बोगस काम",
       "link": "https://www.youtube.com/watch?v=dvsTCVVObAM",
       "image": "https://i.ytimg.com/vi/dvsTCVVObAM/hqdefault.jpg",
@@ -713,24 +731,6 @@
       "title": "तीन अपत्यांच्या विधानावरून धुमशान",
       "link": "https://www.youtube.com/watch?v=tt31_kd4h-c",
       "image": "https://i.ytimg.com/vi/tt31_kd4h-c/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "रत्नागिरीतील 150 गावांत हलला नाही 'पाळणा' ? | मनसेच्या अविनाश जाधवांनी सांगितले खरं कारण",
-      "link": "https://www.youtube.com/watch?v=OmniSsUcuqM",
-      "image": "https://i.ytimg.com/vi/OmniSsUcuqM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कोकणात मलपी बोटींचा धुमाकूळ",
-      "link": "https://www.youtube.com/watch?v=51NVRtrzn-o",
-      "image": "https://i.ytimg.com/vi/51NVRtrzn-o/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "'ते' नात कर्मचारी - मालकांचं नसत | खातू मसाला उद्योगाच्या यशाचं गमक",
-      "link": "https://www.youtube.com/watch?v=AQpQHzjTisQ",
-      "image": "https://i.ytimg.com/vi/AQpQHzjTisQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
