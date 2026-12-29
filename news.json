@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 10:15 AM",
+  "updated_at": "29 Dec 2026, 10:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधू यंग चॅम्पियन्स मॅरेथॉनमध्ये कुसबे शाळेची दमदार कामगिरी",
+          "link": "https://kokansadlive.com/kokan/impressive-performance-by-kusbe-school-at-the-sindhu-young-champions-marathon/37785",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37785_pic_20261229.1548.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "Moti Lake : ऐतिहासिक मोती तलावाच्या पाण्यानं बदलला रंग",
           "link": "https://kokansadlive.com/kokan/water-in-the-historic-moti-talav-pearl-lake-has-changed-color/37784",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/passing-of-annasaheb-desai/37736",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37736_pic_20261228.1522.webp",
           "date": "December 28, 2026"
-        },
-        {
-          "title": "वर्षा मोहिते यांना पोलीस उपनिरीक्षकपदी बढती",
-          "link": "https://kokansadlive.com/kokan/varsha-mohite-promoted-to-the-rank-of-police-sub-inspector/37735",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37735_pic_20261228.1415.webp",
-          "date": "December 28, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Goa Congress : पणजी काँग्रेसमध्ये उमेदवारीवरून नाराजी",
+          "link": "https://kokansadlive.com/national-international/panjim-congress-jack-sukhija-candidature-pratima-borkar/37787",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37787_pic_20261229.1557.webp",
+          "date": "15:44"
+        },
+        {
           "title": "Alina Saldanha Rejoins BJP : अलिना सालढाणा यांची पुन्हा भाजपमध्ये घरवापसी",
           "link": "https://kokansadlive.com/national-international/alina-saldanha-rejoins-bjp-goa-damoo-naik/37783",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37783_pic_20261229.1526.webp",
@@ -306,12 +312,6 @@
           "title": "Bank Holidays 2027 : २०२७ मध्ये बँकांना १०० हून अधिक दिवस सुट्ट्या! जानेवारी ते डिसेंबरपर्यंत पाहा सुट्ट्यांची संपूर्ण यादी",
           "link": "https://kokansadlive.com/national-international/bank-holidays-2027-india-full-bank-holiday-list-january-to-december/37688",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37688_pic_20261226.1953.webp",
-          "date": "Dec 26"
-        },
-        {
-          "title": "BJP MGP Alliance Goa 2027 : भाजप-मगो युतीचा निर्णय जानेवारी २०२७ मध्येच",
-          "link": "https://kokansadlive.com/national-international/bjp-mgp-alliance-goa-decision-january-2027-damu-naik/37684",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37684_pic_20261226.1902.webp",
           "date": "Dec 26"
         }
       ]
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "Sindhudurg Health News : सुरक्षित भविष्यासाठी HPV लसीकरण करा",
+          "link": "https://kokansadlive.com/health/get-the-hpv-vaccine-for-a-secure-future/37786",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37786_pic_20261229.1555.webp",
+          "date": "15:51"
+        },
+        {
           "title": "संदीप मेस्त्री यांच्या वाढदिवसानिमित्त रक्तदान शिबिराचे आयोजन",
           "link": "https://kokansadlive.com/health/blood-donation-camp-organized-on-the-occasion-of-sandeep-mestri-s-birthday/37682",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37682_pic_20261226.1748.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/a-break-on-hiv-in-sindhudurg/36555",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36555_pic_20261201.1120.webp",
           "date": "Dec 1"
-        },
-        {
-          "title": "धारगळ येथे मोफत आरोग्य तपासणी शिबिराला नागरिकांचा प्रतिसाद",
-          "link": "https://kokansadlive.com/health/dhargal-free-health-checkup-camp-receives-citizen-response/36467",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36467_pic_20261129.1159.webp",
-          "date": "Nov 29"
         }
       ]
     }
