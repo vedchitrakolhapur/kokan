@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 05:00 AM",
+  "updated_at": "29 Dec 2026, 05:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "माणगाव हायस्कूलमध्ये आज रंगणार विद्यार्थी कलाविष्काराचा सोहळा",
+          "link": "https://kokansadlive.com/kokan/mangaon-high-school-hosts-student-art-showcase-today/37770",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37770_pic_20261229.1043.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "आरे वारेत पर्यटकांची बनाना राईड उलटून दुर्घटना",
           "link": "https://kokansadlive.com/kokan/aare-ware-beach-banana-ride-boat-accident-ratnagiri-woman-injured/37767",
@@ -176,12 +182,6 @@
           "title": "Chief Minister Relief Fund : मंडणगडात मुख्यमंत्री सहाय्यता निधी कक्ष",
           "link": "https://kokansadlive.com/kokan/chief-minister-s-relief-fund-cell-in-mandangad/37725",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37725_pic_20261228.1306.webp",
-          "date": "December 28, 2026"
-        },
-        {
-          "title": "Gold Jewelry Trend Ratnagiri : सोन्याच्या हलक्या वजनाच्या दागिन्यांकडे कल",
-          "link": "https://kokansadlive.com/kokan/trend-towards-lightweight-gold-jewelry/37723",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37723_pic_20261228.1254.webp",
           "date": "December 28, 2026"
         }
       ]
@@ -385,6 +385,18 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Vaibhvwadi News : नापणे येथील तरुणाचा कुसूरात सापडला मृतदेह",
+          "link": "https://kokansadlive.com/crime/body-of-a-youth-from-napne-found-in-kusur/37769",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37769_pic_20261229.1038.webp",
+          "date": "10:36"
+        },
+        {
+          "title": "Kankavli News : कणकवलीत चोरट्यांचा धुमाकूळ",
+          "link": "https://kokansadlive.com/crime/kankavli-news-thieves-rampant-in-kankavli/37768",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37768_pic_20261229.1033.webp",
+          "date": "10:25"
+        },
+        {
           "title": "kankavli Crime : चोरीप्रकरणी १९ वर्षीय आरोपीला ५ हजारांचा दंड",
           "link": "https://kokansadlive.com/crime/kankavli-theft-case-19-year-old-accused-fined-5000-rupees/37763",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37763_pic_20261228.1953.webp",
@@ -431,18 +443,6 @@
           "link": "https://kokansadlive.com/crime/police-mislead-by-giving-false-information-on-dial-112/37556",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37556_pic_20261224.1222.webp",
           "date": "Dec 24"
-        },
-        {
-          "title": "गोवा बनावटीची दारू बाळगल्याप्रकरणी एकावर गुन्हा दाखल",
-          "link": "https://kokansadlive.com/crime/goa-made-liquor-possession-case-filed-against-one/37552",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37552_pic_20261223.2016.webp",
-          "date": "Dec 23"
-        },
-        {
-          "title": "कुडाळमध्ये प्लास्टिक बंदी मोहिमेदरम्यान नगरपंचायत कर्मचाऱ्यांना धक्काबुक्की",
-          "link": "https://kokansadlive.com/crime/kudal-plastic-ban-drive-vegetable-vendor-case-filed/37549",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37549_pic_20261223.2000.webp",
-          "date": "Dec 23"
         }
       ]
     },
