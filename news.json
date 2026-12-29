@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 04:00 PM",
+  "updated_at": "29 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "ओरोस जत्रोत्सवामागील खरी परंपरा काय ?",
+      "link": "https://www.youtube.com/watch?v=SpH0n9VLYmI",
+      "image": "https://i.ytimg.com/vi/SpH0n9VLYmI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "माणगाव हायस्कूलला माजी विद्यार्थ्यांची अनमोल भेट..!",
       "link": "https://www.youtube.com/watch?v=TaAgGS8GE1Q",
       "image": "https://i.ytimg.com/vi/TaAgGS8GE1Q/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "दादा साईल यांनी घेतलं देव रवळनाथाचं दर्शन",
       "link": "https://www.youtube.com/watch?v=0D0fr1BOyCQ",
       "image": "https://i.ytimg.com/vi/0D0fr1BOyCQ/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जिल्हाधिकाऱ्यांनी घेतलं देव रवळनाथाचं दर्शन",
-      "link": "https://www.youtube.com/watch?v=t4ZagrKHReo",
-      "image": "https://i.ytimg.com/vi/t4ZagrKHReo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
