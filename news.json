@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 07:45 AM",
+  "updated_at": "29 Dec 2026, 08:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Mandrem BJP : पार्सेकर-सोपटे समर्थक प्रथमच एकत्र",
+          "link": "https://kokansadlive.com/national-international/mandrem-bjp-unity-laxmikant-parsekar-dayanand-sopte/37775",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37775_pic_20261229.1321.webp",
+          "date": "13:18"
+        },
+        {
           "title": "Utpal Parrikar : पणजीतून उत्पल पर्रीकर निवडणूक लढवणार की नाही?",
           "link": "https://kokansadlive.com/national-international/utpal-parrikar-political-decision-panaji-goa-election-2027/37762",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37762_pic_20261228.1944.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/pramod-sawant-visits-swami-samarth-math-trimbakeshwar/37672",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37672_pic_20261226.1558.webp",
           "date": "Dec 26"
-        },
-        {
-          "title": "पंतप्रधान मोदी पुढच्यावर्षी गोव्यात",
-          "link": "https://kokansadlive.com/national-international/pm-narendra-modi-goa-visit-january-12-damu-naik-announcement/37654",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37654_pic_20261225.2009.webp",
-          "date": "Dec 25"
         }
       ]
     },
