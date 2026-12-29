@@ -1,9 +1,15 @@
 {
-  "updated_at": "29 Dec 2026, 01:00 PM",
+  "updated_at": "29 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "देवगड-जामसंडेत २ जानेवारीपासून प्लास्टिक बंदीची कडक अंमलबजावणी",
+          "link": "https://kokansadlive.com/kokan/devgad-jamsandet-2-januarypasun-plastic-ban/37805",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37805_pic_20261229.1844.webp",
+          "date": "December 29, 2026"
+        },
         {
           "title": "आंबेगावात  'जलतारा' व 'शोषखड्डा' कामाचा शुभारंभ",
           "link": "https://kokansadlive.com/kokan/jaltara-and-soak-pit-projects-launched-in-ambegaon/37802",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/chiplun-grampanchayat-sanjay-gandhi-yojana-special-meetings-instructions/37751",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37751_pic_20261228.1803.webp",
           "date": "December 28, 2026"
-        },
-        {
-          "title": "Sawantwadi News : सावंतवाडीत कोकण सांस्कृतिक व खरेदी महोत्सव",
-          "link": "https://kokansadlive.com/kokan/konkan-cultural-and-shopping-festival-in-sawantwadi/37750",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37750_pic_20261228.1754.webp",
-          "date": "December 28, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "LPG Cylinder Price Hike 2027 : नवीन वर्षात LPG सिलिंडर महागणार? जाणून घ्या सविस्तर गणित",
+          "link": "https://kokansadlive.com/national-international/lpg-cylinder-price-hike-2027-domestic-gas-rs-339/37804",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37804_pic_20261229.1834.webp",
+          "date": "18:31"
+        },
+        {
           "title": "Driving licence rules India : १६ वर्षांवरील मुलांनाही मिळणार ड्रायव्हिंग लायसन्स?",
           "link": "https://kokansadlive.com/national-international/motor-vehicles-amendment-bill-2026-driving-licence-16-year-olds/37792",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37792_pic_20261229.1652.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/goa-election-2027-congress-goa-forward-rgp-alliance/37724",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37724_pic_20261228.1301.webp",
           "date": "Dec 28"
-        },
-        {
-          "title": "Goa Congress Candidates List 2027 : गोवा विधानसभा निवडणुकीसाठी काँग्रेसची पहिली यादी जाहीर",
-          "link": "https://kokansadlive.com/national-international/goa-assembly-elections-2027-congress-first-list-11-candidates/37692",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37692_pic_20261226.2101.webp",
-          "date": "Dec 26"
         }
       ]
     },
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "सिंधुदुर्ग सैनिक स्कूलमध्ये राज्यस्तरीय शालेय कॅरम स्पर्धेचा प्रारंभ",
+          "link": "https://kokansadlive.com/sports/sindhudurg-sainik-school-hosts-state-level-school-carrom-competition/37803",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37803_pic_20261229.1832.webp",
+          "date": "18:31"
+        },
+        {
           "title": "आंतरराष्ट्रीय क्रिकेटमध्ये ५९ बळी घेत अर्शदीप ठरला भारतासाठी सर्वाधिक यशस्वी गोलंदाज",
           "link": "https://kokansadlive.com/sports/arshdeep-singh-59-international-wickets-2026-india/37793",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37793_pic_20261229.1710.webp",
@@ -566,12 +572,6 @@
           "title": "सिंधुदुर्गच्या प्रसन्ना परबची पॉवरलिफ्टिंगमध्ये सुवर्णभरारी",
           "link": "https://kokansadlive.com/sports/prasanna-parab-of-sindhudurg-soars-to-gold-in-powerlifting/37707",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37707_pic_20261227.1938.webp",
-          "date": "Dec 27"
-        },
-        {
-          "title": "Border 100 Ultra Marathon 2026 : वाळवंटात मराठी जिद्दीचा एल्गार",
-          "link": "https://kokansadlive.com/sports/a-clarion-call-of-marathi-determination-in-the-desert/37693",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37693_pic_20261227.1305.webp",
           "date": "Dec 27"
         }
       ]
