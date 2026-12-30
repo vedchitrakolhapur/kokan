@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Dec 2026, 01:00 PM",
+  "updated_at": "30 Dec 2026, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "अपना सहयोग’तर्फे मिरजोळीच्या विद्यार्थ्यांना वह्यांचे वाटप",
+          "link": "https://kokansadlive.com/kokan/apna-sahyog-distributes-notebooks-to-mirjoli-students/37874",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37874_pic_20261230.1842.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "निवृत्तीनंतरही ज्ञानदानाची ज्योत तेवत ठेवा : ॲड. अविनाश माणगावकर",
           "link": "https://kokansadlive.com/kokan/devgad-shailaja-satam-retirement-31-years-teaching-service-felicitation/37872",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/kokansad-live-video-highlights-moti-talav-pollution-issue-across-state/37843",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37843_pic_20261230.1211.webp",
           "date": "December 30, 2026"
-        },
-        {
-          "title": "वाय-फाय केबलचा प्रश्न गंभीर",
-          "link": "https://kokansadlive.com/kokan/the-issue-of-the-wi-fi-cable-is-a-serious-one/37842",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37842_pic_20261230.1206.webp",
-          "date": "December 30, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "मोदींच्या कार्यक्रमानंतर गोवा विधानसभा निवडणुकीसाठी भाजपची उमेदवारी यादी जाहीर होणार",
+          "link": "https://kokansadlive.com/national-international/goa-assembly-elections-bjp-candidate-list-after-january-13-damu-naik/37873",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37873_pic_20261230.1833.webp",
+          "date": "18:28"
+        },
+        {
           "title": "LPG Cylinder Price Hike 2027 : नवीन वर्षात LPG सिलिंडर महागणार? जाणून घ्या सविस्तर गणित",
           "link": "https://kokansadlive.com/national-international/lpg-cylinder-price-hike-2027-domestic-gas-rs-339/37804",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37804_pic_20261229.1834.webp",
@@ -306,12 +312,6 @@
           "title": "Goa BJP : गोव्यात भाजपची उमेदवार निवड प्रक्रिया सुरू",
           "link": "https://kokansadlive.com/national-international/goa-bjp-candidate-selection-process-2027/37729",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37729_pic_20261228.1328.webp",
-          "date": "Dec 28"
-        },
-        {
-          "title": "Goa Assembly Election 2027 : गोवा विधानसभा निवडणुकीसाठी काँग्रेस, गोवा फॉरवर्ड आणि आरजीपीची युती",
-          "link": "https://kokansadlive.com/national-international/goa-election-2027-congress-goa-forward-rgp-alliance/37724",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37724_pic_20261228.1301.webp",
           "date": "Dec 28"
         }
       ]
