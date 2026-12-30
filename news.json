@@ -1,9 +1,27 @@
 {
-  "updated_at": "30 Dec 2026, 06:30 AM",
+  "updated_at": "30 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "'कोकणसाद'च्या व्हिडिओमुळे मोती तलाव प्रदूषणाचा प्रश्न राज्यभर",
+          "link": "https://kokansadlive.com/kokan/kokansad-video-raises-moti-talav-pollution-issue-statewide/37843",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37843_pic_20261230.1211.webp",
+          "date": "December 30, 2026"
+        },
+        {
+          "title": "वाय-फाय केबलचा प्रश्न गंभीर",
+          "link": "https://kokansadlive.com/kokan/the-issue-of-the-wi-fi-cable-is-a-serious-one/37842",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37842_pic_20261230.1206.webp",
+          "date": "December 30, 2026"
+        },
+        {
+          "title": "मला तोंड उघडायला लावू नका",
+          "link": "https://kokansadlive.com/kokan/take-action-against-the-construction-officer-sanju-parab/37841",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37841_pic_20261230.1201.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "गाळ्यांच्या विषयावर सभागृहात कलगीतुरा",
           "link": "https://kokansadlive.com/kokan/heated-exchange-in-the-house-over-the-issue-of-commercial-units-gala/37840",
@@ -164,24 +182,6 @@
           "title": "शुभम धुरी यांना ‘महाराष्ट्र बेस्ट अँकर अवॉर्ड’ जाहीर",
           "link": "https://kokansadlive.com/kokan/maharashtra-best-anchor-award-announced-to-shubham-dhuri/37808",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37808_pic_20261229.1853.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "दुष्काळावर मात करण्यासाठी परुळेबाजारमध्ये जलतारा व शोषखड्डे मोहिमेचा शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/jaltara-and-soak-pit-campaign-launched-in-parulebazar-overcome-drought/37807",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37807_pic_20261229.1850.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "देवगड-जामसंडेत २ जानेवारीपासून प्लास्टिक बंदीची कडक अंमलबजावणी",
-          "link": "https://kokansadlive.com/kokan/devgad-jamsandet-2-januarypasun-plastic-ban/37805",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37805_pic_20261229.1844.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "आंबेगावात  'जलतारा' व 'शोषखड्डा' कामाचा शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/jaltara-and-soak-pit-projects-launched-in-ambegaon/37802",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37802_pic_20261229.1823.webp",
           "date": "December 29, 2026"
         }
       ]
