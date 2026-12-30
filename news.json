@@ -1,9 +1,27 @@
 {
-  "updated_at": "30 Dec 2026, 09:30 AM",
+  "updated_at": "30 Dec 2026, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Dodamarg Journalist Awards 2026-27 : दोडामार्ग तालुका पत्रकार समितीचे पुरस्कार जाहीर",
+          "link": "https://kokansadlive.com/kokan/dodamarg-journalists-committee-awards-2026-27-bhikaji-gawas-hrishikesh-dharne/37855",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37855_pic_20261230.1520.webp",
+          "date": "December 30, 2026"
+        },
+        {
+          "title": "Nirukhe Irrigation Project : सुमारे ४५ वर्षे रखडलेल्या ‘न्हवणाचे खोरे’ धरणाला मिळाली नवसंजीवनी",
+          "link": "https://kokansadlive.com/kokan/nirukhe-irrigation-project-navhanche-khore-dam-gets-new-lease-of-life-after-45-years/37854",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37854_pic_20261230.1512.webp",
+          "date": "December 30, 2026"
+        },
+        {
+          "title": "डिगस ग्रामपंचायतमध्ये जलतारा व शोषखड्डा उपक्रमाचा शुभारंभ",
+          "link": "https://kokansadlive.com/kokan/launch-of-jaltara-and-soak-pit-initiative-in-digas-gram-panchayat/37853",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37853_pic_20261230.1508.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "काँग्रेसचा स्थापना दिन जिल्हयात साजरा",
           "link": "https://kokansadlive.com/kokan/congress-establishment-day-celebrated-in-district/37852",
@@ -164,24 +182,6 @@
           "title": "डॉ. सोनाली कवितके लावणकर यांना ‘मिसेस इंडिया लेगसी रॉयल क्वीन’ चा बहुमान",
           "link": "https://kokansadlive.com/kokan/ratnagiri-dr-sonali-kavitke-lavankar-mrs-india-legacy-royal-queen-2026-winner/37821",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37821_pic_20261229.1954.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "पुष्पक एक्सप्रेसमध्ये रशियन पर्यटकाचा मृत्यू",
-          "link": "https://kokansadlive.com/kokan/russian-tourist-dies-on-pushpak-express/37820",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37820_pic_20261229.1950.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "चितारआळीत धुळीचे साम्राज्य, उपनगराध्यक्षांचा रूद्रावतार",
-          "link": "https://kokansadlive.com/kokan/chitaralichya-dhuliche-samrajya-upnagaradhyakshancha-rudravatar/37819",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37819_pic_20261229.1946.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "शिक्षण, सातत्यपूर्ण प्रयत्न हेच यशाचे गमक : डॉ. चंद्रशेखर निमकर",
-          "link": "https://kokansadlive.com/kokan/education-continuous-effort-is-the-secret-to-success-dr-chandrashekhar-nimkar/37818",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37818_pic_20261229.1943.webp",
           "date": "December 29, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोकणसाद LIVE ची मोहीम...",
+      "link": "https://www.youtube.com/watch?v=Y1q02Ovdm5w",
+      "image": "https://i.ytimg.com/vi/Y1q02Ovdm5w/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "युवा उद्योजक विवेक पारकर यांचे दुर्दैवी निधन",
       "link": "https://www.youtube.com/watch?v=ICjujVxzYUQ",
       "image": "https://i.ytimg.com/vi/ICjujVxzYUQ/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कणकवलीत एका रात्रीत  5 फ्लॅट फोडले",
       "link": "https://www.youtube.com/watch?v=Cn90VJkpCOE",
       "image": "https://i.ytimg.com/vi/Cn90VJkpCOE/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "भाजपच्या दिनदर्शिकेचे वेंगुर्ल्यात प्रकाशन",
-      "link": "https://www.youtube.com/watch?v=AFa3t5bcWfA",
-      "image": "https://i.ytimg.com/vi/AFa3t5bcWfA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
