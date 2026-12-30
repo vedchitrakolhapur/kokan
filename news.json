@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Dec 2026, 11:00 AM",
+  "updated_at": "30 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "दोडामार्ग तालुक्यात वनविभागाने पंधरा दिवसांत १४० माकडांना पकडले",
+          "link": "https://kokansadlive.com/kokan/dodamarg-forest-department-captures-140-monkeys-langurs-15-days/37862",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37862_pic_20261230.1635.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "जयंत बरेगार यांचा १ जानेवारीपासून आंदोलनाचा इशारा",
           "link": "https://kokansadlive.com/kokan/jayant-baregar-kudal-police-station-cleanliness-complaint-protest-sindhudurg/37861",
@@ -176,12 +182,6 @@
           "title": "अज्ञात वाहनाच्या धडकेने पादचारी तरुणाचा मृत्यू",
           "link": "https://kokansadlive.com/kokan/pedestrian-youth-killed-after-being-hit-by-an-unidentified-vehicle/37828",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37828_pic_20261229.2036.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "कुडाळमध्ये लायन्स फेस्टिव्हलचा दिमाखात शुभारंभ",
-          "link": "https://kokansadlive.com/kokan/lions-festival-gets-off-to-a-grand-start-in-kudal/37827",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37827_pic_20261229.2034.webp",
           "date": "December 29, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कुडाळ -मालवण मार्गावर मोठी दुर्घटना टळली",
+      "link": "https://www.youtube.com/watch?v=h_hP6kg_xGQ",
+      "image": "https://i.ytimg.com/vi/h_hP6kg_xGQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कोकणसाद LIVE ची मोहीम...",
       "link": "https://www.youtube.com/watch?v=Y1q02Ovdm5w",
       "image": "https://i.ytimg.com/vi/Y1q02Ovdm5w/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "नववर्षाच्या स्वागताला सावंतवाडीकरांना पर्वणी",
       "link": "https://www.youtube.com/watch?v=nIcsrYb4d48",
       "image": "https://i.ytimg.com/vi/nIcsrYb4d48/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कणकवलीत एका रात्रीत  5 फ्लॅट फोडले",
-      "link": "https://www.youtube.com/watch?v=Cn90VJkpCOE",
-      "image": "https://i.ytimg.com/vi/Cn90VJkpCOE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
