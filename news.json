@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 04:00 PM",
+  "updated_at": "30 Dec 2026, 04:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "आंबोलीच्या जंगलात जैवविविधतेचा अद्वितीय खजिना",
+      "link": "https://www.youtube.com/watch?v=_v-hmHkhmdg",
+      "image": "https://i.ytimg.com/vi/_v-hmHkhmdg/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "जनतेला न्याय देण्यासाठी धडपडणार चॅनेल",
+      "link": "https://www.youtube.com/watch?v=hb9Fg7ZuBp0",
+      "image": "https://i.ytimg.com/vi/hb9Fg7ZuBp0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कोकणसादच्या दिनदर्शिका २०२७ चे शानदार प्रकाशन #sawantwadi #",
       "link": "https://www.youtube.com/watch?v=t-e8K3XDiNs",
       "image": "https://i.ytimg.com/vi/t-e8K3XDiNs/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "मोती तलावाच्या पाण्यानं बदलला रंग | नागरिकांत तीव्र नाराजी | प्रशासनाचा 'त्यांना' कडक इशारा",
       "link": "https://www.youtube.com/watch?v=s22IIpANTq0",
       "image": "https://i.ytimg.com/vi/s22IIpANTq0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "प्रशासकीय राजवटीत बोगस काम",
-      "link": "https://www.youtube.com/watch?v=dvsTCVVObAM",
-      "image": "https://i.ytimg.com/vi/dvsTCVVObAM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्ग जिल्हा पत्रकार संघाचे पुरस्कार जाहीर",
-      "link": "https://www.youtube.com/watch?v=oe3LRjBV6WE",
-      "image": "https://i.ytimg.com/vi/oe3LRjBV6WE/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
