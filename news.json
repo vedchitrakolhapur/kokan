@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Dec 2026, 07:30 AM",
+  "updated_at": "30 Dec 2026, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Malvan Accident : मालवणच्या युवा उद्योजकाचा अपघातात मृत्यू",
+          "link": "https://kokansadlive.com/kokan/malvan-businessman-vivek-parkar-dies-car-dumper-accident-anandvhal/37848",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37848_pic_20261230.1312.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "सकाळी चोरी, रात्री पोलिसांची नाकाबंदी",
           "link": "https://kokansadlive.com/kokan/kankavli-police-nakabandi-vehicle-checking-theft-prevention/37847",
@@ -29,8 +35,8 @@
           "date": "December 30, 2026"
         },
         {
-          "title": "'कोकणसाद'च्या व्हिडिओमुळे मोती तलाव प्रदूषणाचा प्रश्न राज्यभर",
-          "link": "https://kokansadlive.com/kokan/kokansad-video-raises-moti-talav-pollution-issue-statewide/37843",
+          "title": "कोकणसाद LIVE च्या व्हिडिओमुळे मोती तलाव प्रदूषणाचा प्रश्न राज्यभर",
+          "link": "https://kokansadlive.com/kokan/kokansad-live-video-highlights-moti-talav-pollution-issue-across-state/37843",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37843_pic_20261230.1211.webp",
           "date": "December 30, 2026"
         },
@@ -176,12 +182,6 @@
           "title": "प्रांत उत्तर प्रदेशचा, पण मन कोकणच्या नमनात! यश यादवची अनोखी कलायात्रा",
           "link": "https://kokansadlive.com/kokan/uttar-pradesh-province-but-heart-in-kokan-naman-yash-yadhavs-unique-art-journey/37812",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37812_pic_20261229.1915.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "'किंग' चित्रपटातील कथित आक्षेपार्ह दृश्यांवरून वाद",
-          "link": "https://kokansadlive.com/kokan/king-movie-controversial-scenes-dispute/37811",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37811_pic_20261229.1907.webp",
           "date": "December 29, 2026"
         }
       ]
