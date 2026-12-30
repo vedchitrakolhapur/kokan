@@ -1,9 +1,21 @@
 {
-  "updated_at": "30 Dec 2026, 02:15 PM",
+  "updated_at": "30 Dec 2026, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मुंबई-गोवा महामार्गावर दुचाकी अपघात महीलेचा मृत्यू",
+          "link": "https://kokansadlive.com/kokan/kharepatan-shajewali-phata-bike-accident-woman-dies-kankavli-sindhudurg/37879",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37879_pic_20261230.1957.webp",
+          "date": "December 30, 2026"
+        },
+        {
+          "title": "'कॅलेंडर प्लस डायरी' ही संकल्पनाच आगळीवेगळी",
+          "link": "https://kokansadlive.com/kokan/kokansad-calendar-2027-launch-manish-dalvi-sawantwadi/37878",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37878_pic_20261230.1952.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "Ladghar Saras Exhibition 2026 : कोकणच्या बचतगटांची उत्पादने परदेशात पोहोचावीत : पालकमंत्री डॉ. उदय सामंत",
           "link": "https://kokansadlive.com/kokan/ladghar-saras-exhibition-52-lakh-sales-uday-samant-konkan-women/37877",
@@ -170,18 +182,6 @@
           "title": "सकाळी चोरी, रात्री पोलिसांची नाकाबंदी",
           "link": "https://kokansadlive.com/kokan/kankavli-police-nakabandi-vehicle-checking-theft-prevention/37847",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37847_pic_20261230.1256.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "वैभववाडी बसस्थानकाच्या नवीन इमारतीसाठी १ कोटी ५ लाख ९५ हजारांचा निधी मंजूर",
-          "link": "https://kokansadlive.com/kokan/vaibhavwadi-bus-stand-new-building-fund-sindhudurg/37846",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37846_pic_20261230.1238.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "उपनगराध्यक्षांच्या दणक्यानंतर चितारआळी, उभाबाजारात स्वच्छता",
-          "link": "https://kokansadlive.com/kokan/after-deputy-mayor-crackdown-chitarali-ubaj-market-cleanliness/37845",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37845_pic_20261230.1227.webp",
           "date": "December 30, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "रेल्वे प्रवासात महिलेच्या पर्समधील १७ हजाराचा मुद्देमाल लंपास",
+          "link": "https://kokansadlive.com/crime/kokankanya-express-theft-goa-woman-doctor-purse-nandgaon-road-railway-station/37880",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37880_pic_20261230.2000.webp",
+          "date": "19:59"
+        },
+        {
           "title": "Vaibhavwadi Female Theft Gang : वैभववाडीत महिला चोरट्यांचा सुळसुळाट",
           "link": "https://kokansadlive.com/crime/vaibhavwadi-female-thieves-gang-weekly-market-purse-mobile-theft/37860",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37860_pic_20261230.1608.webp",
@@ -436,12 +442,6 @@
           "title": "चिंदर खरयेवाडीत बंद घर फोडले",
           "link": "https://kokansadlive.com/crime/achara-chindar-kharyewadi-house-burglary-theft-malvan-sindhudurg-2026/37691",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37691_pic_20261226.2021.webp",
-          "date": "Dec 26"
-        },
-        {
-          "title": "Sawantwadi Crime News : मालिशच्या बहाण्याने वृद्धाची सोन्याची चैन चोरणाऱ्यांना २४ तासांत अटक",
-          "link": "https://kokansadlive.com/crime/sawantwadi-police-recover-stolen-gold-chain-arrest-two-accused-within-24-hours/37685",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37685_pic_20261226.1915.webp",
           "date": "Dec 26"
         }
       ]
