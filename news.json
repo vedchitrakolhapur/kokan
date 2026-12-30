@@ -1,9 +1,21 @@
 {
-  "updated_at": "30 Dec 2026, 08:30 AM",
+  "updated_at": "30 Dec 2026, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "काँग्रेसचा स्थापना दिन जिल्हयात साजरा",
+          "link": "https://kokansadlive.com/kokan/congress-establishment-day-celebrated-in-district/37852",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37852_pic_20261230.1412.webp",
+          "date": "December 30, 2026"
+        },
+        {
+          "title": "Sawantwadi Municipal Council Meeting : संजू परब हल्ला प्रकरण नगरपरिषद सभागृहात",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-meeting-bjp-shiv-sena-clash-sanju-parab/37851",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37851_pic_20261230.1404.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "निडलवाडीत पाणीटंचाईवर मात करण्यासाठी वनविभाग, ग्रामपंचायतीचा पुढाकार",
           "link": "https://kokansadlive.com/kokan/nidalwadi-ker-two-earthen-check-dams-water-conservation-dodamarg/37850",
@@ -170,18 +182,6 @@
           "title": "शिक्षण, सातत्यपूर्ण प्रयत्न हेच यशाचे गमक : डॉ. चंद्रशेखर निमकर",
           "link": "https://kokansadlive.com/kokan/education-continuous-effort-is-the-secret-to-success-dr-chandrashekhar-nimkar/37818",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37818_pic_20261229.1943.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "बेकायदा कचऱ्याला ‘एआय’चा लगाम",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-solid-waste-management-2026-district-collector-manuj-jindal-strict-action/37816",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37816_pic_20261229.1934.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "८ जानेवारी रोजी पद्मश्री सुरेश वाडकर यांच्या स्वरांची मैफल रंगणार",
-          "link": "https://kokansadlive.com/kokan/padmashri-suresh-wadkar-s-musical-concert-on-january-8/37814",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37814_pic_20261229.1923.webp",
           "date": "December 29, 2026"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "युवा उद्योजक विवेक पारकर यांचे दुर्दैवी निधन",
+      "link": "https://www.youtube.com/watch?v=ICjujVxzYUQ",
+      "image": "https://i.ytimg.com/vi/ICjujVxzYUQ/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सिंधुदुर्गात 6 हजार ‘अटल शेततळी’ उभारणार",
+      "link": "https://www.youtube.com/watch?v=fVapHmIklTs",
+      "image": "https://i.ytimg.com/vi/fVapHmIklTs/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "ओरोस जत्रोत्सवामागील खरी परंपरा काय ?",
       "link": "https://www.youtube.com/watch?v=SpH0n9VLYmI",
       "image": "https://i.ytimg.com/vi/SpH0n9VLYmI/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "भाजपच्या दिनदर्शिकेचे वेंगुर्ल्यात प्रकाशन",
       "link": "https://www.youtube.com/watch?v=AFa3t5bcWfA",
       "image": "https://i.ytimg.com/vi/AFa3t5bcWfA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "श्री देव रवळनाथ जत्रोत्सव उत्साहात | सुप्रिया वालवलकर यांनी घेतलं दर्शन",
-      "link": "https://www.youtube.com/watch?v=Cj_KJpPXHQ0",
-      "image": "https://i.ytimg.com/vi/Cj_KJpPXHQ0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "दादा साईल यांनी घेतलं देव रवळनाथाचं दर्शन",
-      "link": "https://www.youtube.com/watch?v=0D0fr1BOyCQ",
-      "image": "https://i.ytimg.com/vi/0D0fr1BOyCQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
