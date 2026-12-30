@@ -1,9 +1,15 @@
 {
-  "updated_at": "30 Dec 2026, 10:30 AM",
+  "updated_at": "30 Dec 2026, 10:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "‘आंधळं दळतंय आणि कुत्रं पीठ खातंय'",
+          "link": "https://kokansadlive.com/kokan/vetye-gram-panchayat-first-rank-sawantwadi-award-ceremony-controversy/37859",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37859_pic_20261230.1605.webp",
+          "date": "December 30, 2026"
+        },
         {
           "title": "Sawantwadi Water Supply Corruption : पाणीपुरवठा विभाग भ्रष्टाचार प्रकरण",
           "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-water-supply-corruption-inquiry/37858",
@@ -176,12 +182,6 @@
           "title": "उन्हाळ्यातही आटत नाही दाणोलीतील ‘नागझरी’चा झरा! साटम महाराजांच्या समाधी मंदिराजवळील निसर्गरम्य तीर्थस्थळाची खास गोष्ट",
           "link": "https://kokansadlive.com/kokan/nagzari-teerth-danoli-sadguru-satam-maharaj-sawantwadi/37826",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37826_pic_20261229.2030.webp",
-          "date": "December 29, 2026"
-        },
-        {
-          "title": "देवगडच्या समुद्रकिनारी नववर्षाचा जल्लोष! ‘जल्लोष महोत्सव २०२६’साठी रंगमंच सज्ज",
-          "link": "https://kokansadlive.com/kokan/devgad-jallosh-mahotsav-2026-new-year-celebration-konkan-beach/37825",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37825_pic_20261229.2019.webp",
           "date": "December 29, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Vaibhavwadi Female Theft Gang : वैभववाडीत महिला चोरट्यांचा सुळसुळाट",
+          "link": "https://kokansadlive.com/crime/vaibhavwadi-female-thieves-gang-weekly-market-purse-mobile-theft/37860",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37860_pic_20261230.1608.webp",
+          "date": "16:07"
+        },
+        {
           "title": "Manipur Militant Attack : मणिपूरमध्ये अतिरेक्यांचा भीषण हल्ला",
           "link": "https://kokansadlive.com/crime/manipur-militant-attack-seven-naga-killed-kamjong-district/37782",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37782_pic_20261229.1516.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/sawantwadi-police-recover-stolen-gold-chain-arrest-two-accused-within-24-hours/37685",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37685_pic_20261226.1915.webp",
           "date": "Dec 26"
-        },
-        {
-          "title": "चिपळुणात चोरट्यांनी फोडली ७ घरे",
-          "link": "https://kokansadlive.com/crime/thieves-break-into-7-houses-in-chiplun/37606",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37606_pic_20261224.2054.webp",
-          "date": "Dec 24"
         }
       ]
     },
