@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Dec 2026, 02:30 PM",
+  "updated_at": "30 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "गुटखा विक्रीवर अन्न व औषध प्रशासनाची धडक",
+          "link": "https://kokansadlive.com/crime/osargaon-gutkha-stock-seized-pan-shop-sealed/37881",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37881_pic_20261230.2005.webp",
+          "date": "20:01"
+        },
+        {
           "title": "रेल्वे प्रवासात महिलेच्या पर्समधील १७ हजाराचा मुद्देमाल लंपास",
           "link": "https://kokansadlive.com/crime/kokankanya-express-theft-goa-woman-doctor-purse-nandgaon-road-railway-station/37880",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37880_pic_20261230.2000.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/fake-amit-shah-pa-extortion-case-gujarat-cop-arrested/37752",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37752_pic_20261228.1811.webp",
           "date": "Dec 28"
-        },
-        {
-          "title": "चिंदर खरयेवाडीत बंद घर फोडले",
-          "link": "https://kokansadlive.com/crime/achara-chindar-kharyewadi-house-burglary-theft-malvan-sindhudurg-2026/37691",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37691_pic_20261226.2021.webp",
-          "date": "Dec 26"
         }
       ]
     },
