@@ -1,9 +1,15 @@
 {
-  "updated_at": "31 Dec 2026, 11:00 AM",
+  "updated_at": "31 Dec 2026, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "काळाच्या ओघात हरवत चालली ग्रामीण संस्कृतीची ओळख",
+          "link": "https://kokansadlive.com/kokan/the-identity-of-rural-culture-is-fading-away-with-the-passage-of-time/37894",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37894_pic_20261231.1642.webp",
+          "date": "December 31, 2026"
+        },
         {
           "title": "कुडाळात ‘ॲक्लॅप सायंटिया-२०२७’ राज्यस्तरीय परिषद",
           "link": "https://kokansadlive.com/kokan/aclap-scientia-2027-state-level-conference-in-kudal/37893",
@@ -176,12 +182,6 @@
           "title": "‘आंधळं दळतंय आणि कुत्रं पीठ खातंय'",
           "link": "https://kokansadlive.com/kokan/vetye-gram-panchayat-first-rank-sawantwadi-award-ceremony-controversy/37859",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37859_pic_20261230.1605.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "Sawantwadi Water Supply Corruption : पाणीपुरवठा विभाग भ्रष्टाचार प्रकरण",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-water-supply-corruption-inquiry/37858",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37858_pic_20261230.1557.webp",
           "date": "December 30, 2026"
         }
       ]
