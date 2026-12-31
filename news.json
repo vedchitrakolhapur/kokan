@@ -1,9 +1,21 @@
 {
-  "updated_at": "31 Dec 2026, 06:30 AM",
+  "updated_at": "31 Dec 2026, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Vengurla News : डिजिटल जनगणना टप्पा २ साठी प्रशिक्षण शिबिर",
+          "link": "https://kokansadlive.com/kokan/training-session-for-phase-2-of-the-digital-census/37888",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37888_pic_20261231.1211.webp",
+          "date": "December 31, 2026"
+        },
+        {
+          "title": "Sindhudurg News : दादा साईल यांच्या मध्यस्थीने आंदोलन स्थगित",
+          "link": "https://kokansadlive.com/kokan/agitation-called-off-through-the-mediation-of-dada-sail/37887",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37887_pic_20261231.1204.webp",
+          "date": "December 31, 2026"
+        },
         {
           "title": "Kankavli Accident News : चार तरुणांचा प्रवास नियतीने अर्ध्यावरच संपवला",
           "link": "https://kokansadlive.com/kokan/destiny-brought-the-journey-of-four-young-people-to-an-end-midway/37886",
@@ -170,18 +182,6 @@
           "title": "डिगस ग्रामपंचायतमध्ये जलतारा व शोषखड्डा उपक्रमाचा शुभारंभ",
           "link": "https://kokansadlive.com/kokan/launch-of-jaltara-and-soak-pit-initiative-in-digas-gram-panchayat/37853",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37853_pic_20261230.1508.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "काँग्रेसचा स्थापना दिन जिल्हयात साजरा",
-          "link": "https://kokansadlive.com/kokan/congress-establishment-day-celebrated-in-district/37852",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37852_pic_20261230.1412.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "Sawantwadi Municipal Council Meeting : संजू परब हल्ला प्रकरण नगरपरिषद सभागृहात",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-municipal-council-meeting-bjp-shiv-sena-clash-sanju-parab/37851",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37851_pic_20261230.1404.webp",
           "date": "December 30, 2026"
         }
       ]
