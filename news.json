@@ -1,9 +1,15 @@
 {
-  "updated_at": "31 Dec 2026, 03:00 PM",
+  "updated_at": "31 Dec 2026, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "वायबीआयटीच्या ‘युवारंभ’मध्ये विद्यार्थ्यांच्या कलागुणांना मिळाला रंगमंच",
+          "link": "https://kokansadlive.com/kokan/ybit-yuvarambh-students-talent-stage/37911",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37911_pic_20261231.2032.webp",
+          "date": "December 31, 2026"
+        },
         {
           "title": "झाराप ग्रामपंचायतचा देशात डंका",
           "link": "https://kokansadlive.com/kokan/zarap-gram-panchayat-makes-its-mark-nationwide/37910",
@@ -176,12 +182,6 @@
           "title": "मुंबई-गोवा महामार्गावर दुचाकी अपघात महीलेचा मृत्यू",
           "link": "https://kokansadlive.com/kokan/kharepatan-shajewali-phata-bike-accident-woman-dies-kankavli-sindhudurg/37879",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37879_pic_20261230.1957.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "'कॅलेंडर प्लस डायरी' ही संकल्पनाच आगळीवेगळी",
-          "link": "https://kokansadlive.com/kokan/kokansad-calendar-2027-launch-manish-dalvi-sawantwadi/37878",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37878_pic_20261230.1952.webp",
           "date": "December 30, 2026"
         }
       ]
