@@ -1,5 +1,5 @@
 {
-  "updated_at": "31 Dec 2026, 12:15 PM",
+  "updated_at": "31 Dec 2026, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "10 वी - 12 वी नंतर कोकणच्या हुशारीला गळती का लागते ? | परीक्षांचा बाजार कोण मांडतोय ?",
+      "link": "https://www.youtube.com/watch?v=vscxCeW51wo",
+      "image": "https://i.ytimg.com/vi/vscxCeW51wo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "फुल मंडईच्या दर्शनी भागात रस्ता खचून छिद्र",
       "link": "https://www.youtube.com/watch?v=gMM-cuQbXK0",
       "image": "https://i.ytimg.com/vi/gMM-cuQbXK0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "का खवळले ॲड. अनिल निरवडेकर ? | अधिकारी, कर्मचाऱ्यांना खडेबोल",
       "link": "https://www.youtube.com/watch?v=Zd08H3d9qpk",
       "image": "https://i.ytimg.com/vi/Zd08H3d9qpk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "स्वच्छ सर्वेक्षण २०२५-२६ मध्ये सिंधुदुर्ग जिल्ह्याची उल्लेखनीय कामगिरी",
-      "link": "https://www.youtube.com/watch?v=zjRloHcKFzg",
-      "image": "https://i.ytimg.com/vi/zjRloHcKFzg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
