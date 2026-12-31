@@ -1,9 +1,15 @@
 {
-  "updated_at": "31 Dec 2026, 02:30 PM",
+  "updated_at": "31 Dec 2026, 02:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "झाराप ग्रामपंचायतचा देशात डंका",
+          "link": "https://kokansadlive.com/kokan/zarap-gram-panchayat-makes-its-mark-nationwide/37910",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37910_pic_20261231.2006.webp",
+          "date": "December 31, 2026"
+        },
         {
           "title": "आठवडा बाजारातील चोरीप्रकरणाला नवे वळण",
           "link": "https://kokansadlive.com/kokan/new-turn-in-the-theft-case-at-the-weekly-market/37909",
@@ -176,12 +182,6 @@
           "title": "'कॅलेंडर प्लस डायरी' ही संकल्पनाच आगळीवेगळी",
           "link": "https://kokansadlive.com/kokan/kokansad-calendar-2027-launch-manish-dalvi-sawantwadi/37878",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37878_pic_20261230.1952.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "Ladghar Saras Exhibition 2026 : कोकणच्या बचतगटांची उत्पादने परदेशात पोहोचावीत : पालकमंत्री डॉ. उदय सामंत",
-          "link": "https://kokansadlive.com/kokan/ladghar-saras-exhibition-52-lakh-sales-uday-samant-konkan-women/37877",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37877_pic_20261230.1928.webp",
           "date": "December 30, 2026"
         }
       ]
