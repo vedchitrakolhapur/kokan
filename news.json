@@ -1,9 +1,15 @@
 {
-  "updated_at": "31 Dec 2026, 12:30 PM",
+  "updated_at": "31 Dec 2026, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "दुचाकी- कार अपघातात तरुण जखमी",
+          "link": "https://kokansadlive.com/kokan/youth-injured-in-two-wheeler-car-accident/37905",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37905_pic_20261231.1811.webp",
+          "date": "December 31, 2026"
+        },
         {
           "title": "सेट परीक्षेत प्रसन्न सोनुर्लेकर ,प्रभाकर जाधव यांचे यश",
           "link": "https://kokansadlive.com/kokan/prasanna-sonurlekar-and-prabhakar-jadhav-succeed-in-the-set-examination/37904",
@@ -176,12 +182,6 @@
           "title": "बोगस कृषी औषधांनी आंबा बागायतदारांचे कंबरडे मोडले",
           "link": "https://kokansadlive.com/kokan/devgad-mango-growers-complaint-against-fake-agricultural-pesticides/37871",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37871_pic_20261230.1803.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "Kumbharli Ghat Heavy Vehicle Ban : कुंभार्ली घाटातून अवजड वाहतूक तीन महिने बंद",
-          "link": "https://kokansadlive.com/kokan/kumbharli-ghat-heavy-vehicle-ban-amba-ghat-alternative-route/37870",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37870_pic_20261230.1759.webp",
           "date": "December 30, 2026"
         }
       ]
