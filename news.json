@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 11:30 AM",
+  "updated_at": "01 Jan 2027, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Devgad Fort : देवगड किल्ला गणपती मंदिरासमोर उभारणार भव्य प्रवेशद्वार",
+          "link": "https://kokansadlive.com/kokan/a-grand-entrance-gate-will-be-erected-in-front-of-the-ganpati-temple-at-devgad-fort/37931",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37931_pic_20270101.1711.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "नमो उद्यान टाकणार गोवळकोटच्या वैभवात भर",
           "link": "https://kokansadlive.com/kokan/namo-udyan-to-add-to-the-splendor-of-gowalkot/37927",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/the-significance-of-receiving-the-agrocas-lifetime-achievement-award/37896",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37896_pic_20261231.1652.webp",
           "date": "December 31, 2026"
-        },
-        {
-          "title": "उदय लिंगायत यांना राज्यस्तरीय आदर्श कलाध्यापक पुरस्कार",
-          "link": "https://kokansadlive.com/kokan/uday-lingayat-receives-state-level-ideal-art-teacher-award/37895",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37895_pic_20261231.1646.webp",
-          "date": "December 31, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Babu Ajgaonkar : कोरगावमध्ये बाबू आजगावकरांना राजकीय बळ",
+          "link": "https://kokansadlive.com/national-international/babu-ajgaonkar-gets-support-milind-shetye-shyam-shetye-korgao/37930",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37930_pic_20270101.1705.webp",
+          "date": "16:58"
+        },
+        {
           "title": "आरोबा पुलावर हॉटमिक्स रस्ता व सुशोभीकरणाच्या कामाचा शुभारंभ",
           "link": "https://kokansadlive.com/national-international/arabo-bridge-hotmix-road-walking-track-beautification-work-begins/37925",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37925_pic_20270101.1605.webp",
@@ -306,12 +312,6 @@
           "title": "Utpal Parrikar : पणजीतून उत्पल पर्रीकर निवडणूक लढवणार की नाही?",
           "link": "https://kokansadlive.com/national-international/utpal-parrikar-political-decision-panaji-goa-election-2027/37762",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37762_pic_20261228.1944.webp",
-          "date": "Dec 28, 2026"
-        },
-        {
-          "title": "Goa Congress : गोव्यात काँग्रेसच्या दुसऱ्या यादीत कोणाला मिळणार संधी?",
-          "link": "https://kokansadlive.com/national-international/goa-congress-second-candidate-list-2027-seat-sharing-decision/37760",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37760_pic_20261228.1906.webp",
           "date": "Dec 28, 2026"
         }
       ]
