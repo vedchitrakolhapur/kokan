@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 11:00 AM",
+  "updated_at": "01 Jan 2027, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नमो उद्यान टाकणार गोवळकोटच्या वैभवात भर",
+          "link": "https://kokansadlive.com/kokan/namo-udyan-to-add-to-the-splendor-of-gowalkot/37927",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37927_pic_20270101.1631.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "कोकण सांस्कृतिक व खरेदी महोत्सवास प्रारंभ",
           "link": "https://kokansadlive.com/kokan/konkan-cultural-shopping-festival-sawantwadi-manish-dalvi/37926",
@@ -176,12 +182,6 @@
           "title": "उदय लिंगायत यांना राज्यस्तरीय आदर्श कलाध्यापक पुरस्कार",
           "link": "https://kokansadlive.com/kokan/uday-lingayat-receives-state-level-ideal-art-teacher-award/37895",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37895_pic_20261231.1646.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "काळाच्या ओघात हरवत चालली ग्रामीण संस्कृतीची ओळख",
-          "link": "https://kokansadlive.com/kokan/the-identity-of-rural-culture-is-fading-away-with-the-passage-of-time/37894",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37894_pic_20261231.1642.webp",
           "date": "December 31, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "२१ संशयितांच्या जामिनावर शनिवारी फैसला",
+          "link": "https://kokansadlive.com/crime/insuli-assault-case-21-accused-bail-hearing-sanju-parab/37928",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37928_pic_20270101.1637.webp",
+          "date": "16:33"
+        },
+        {
           "title": "कंटेनर आणि विद्यार्थ्यांच्या बसची समोरासमोर धडक",
           "link": "https://kokansadlive.com/crime/head-on-collision-between-a-container-truck-and-a-student-bus/37914",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37914_pic_20270101.1130.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/kankavli-news-thieves-rampant-in-kankavli/37768",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37768_pic_20261229.1033.webp",
           "date": "Dec 29, 2026"
-        },
-        {
-          "title": "kankavli Crime : चोरीप्रकरणी १९ वर्षीय आरोपीला ५ हजारांचा दंड",
-          "link": "https://kokansadlive.com/crime/kankavli-theft-case-19-year-old-accused-fined-5000-rupees/37763",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37763_pic_20261228.1953.webp",
-          "date": "Dec 28, 2026"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "....अखेर 'त्या' मृतदेहाची ओळख पटली",
+      "link": "https://www.youtube.com/watch?v=hwOyp8g43pA",
+      "image": "https://i.ytimg.com/vi/hwOyp8g43pA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "महामार्गाच्या कामातील अतिक्रमण विरोधात माजी सरपंचाचे उपोषण",
       "link": "https://www.youtube.com/watch?v=FM7HYtaIUz8",
       "image": "https://i.ytimg.com/vi/FM7HYtaIUz8/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "आंबोलीच्या जंगलात जैवविविधतेचा अद्वितीय खजिना",
       "link": "https://www.youtube.com/watch?v=_v-hmHkhmdg",
       "image": "https://i.ytimg.com/vi/_v-hmHkhmdg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जनतेला न्याय देण्यासाठी धडपडणार चॅनेल",
-      "link": "https://www.youtube.com/watch?v=hb9Fg7ZuBp0",
-      "image": "https://i.ytimg.com/vi/hb9Fg7ZuBp0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
