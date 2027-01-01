@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 01:00 PM",
+  "updated_at": "01 Jan 2027, 01:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "'नटरंग दशावतार' नाट्यमंडळ रसिकांच्या भेटीला",
+          "link": "https://kokansadlive.com/kokan/natrang-dashavtar-natyamandal-rasikanchya-bhetila/37942",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37942_pic_20270101.1839.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "प्रश्न विचारण्याची जिज्ञासा जिवंत ठेवा",
           "link": "https://kokansadlive.com/kokan/keep-curiosity-to-ask-questions-alive/37941",
@@ -176,12 +182,6 @@
           "title": "सेट परीक्षेत प्रसन्न सोनुर्लेकर ,प्रभाकर जाधव यांचे यश",
           "link": "https://kokansadlive.com/kokan/prasanna-sonurlekar-and-prabhakar-jadhav-succeed-in-the-set-examination/37904",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37904_pic_20261231.1732.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "सफाई मित्रांच्या कष्टाचं फळ",
-          "link": "https://kokansadlive.com/kokan/the-reward-for-the-hard-work-of-sanitation-workers/37903",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37903_pic_20261231.1725.webp",
           "date": "December 31, 2026"
         }
       ]
