@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 03:00 PM",
+  "updated_at": "01 Jan 2027, 03:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "जनगणना कामासाठी शिक्षकांच्या नियुक्त्यांमुळे विद्यार्थ्यांचे शैक्षणिक नुकसान",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-teachers-census-training-student-education-loss-zp-education-committee/37956",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37956_pic_20270101.2037.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "राजापूरमध्ये मोहरकर मल्टिकेअर हॉस्पिटल आणि समर्थ मेडिकलचे उद्घाटन",
           "link": "https://kokansadlive.com/kokan/rajapur-moorkar-multicare-hospital-and-samarth-medical-inauguration/37954",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/an-unidentified-person-fell-into-moti-lake/37913",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37913_pic_20270101.1108.webp",
           "date": "January 01, 2027"
-        },
-        {
-          "title": "बांद्यातील पै हॉटेल–पाटो पूल–निमजगा रस्त्यासाठी १० लाखांचा निधी",
-          "link": "https://kokansadlive.com/kokan/bandya-pa-hotel-pato-pool-nimjaga-road-10-lakh-fund/37912",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37912_pic_20261231.2137.webp",
-          "date": "December 31, 2026"
         }
       ]
     },
