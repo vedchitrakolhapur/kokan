@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 05:30 AM",
+  "updated_at": "01 Jan 2027, 05:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मोती तलावात अज्ञात व्यक्ती पडली",
+          "link": "https://kokansadlive.com/kokan/an-unidentified-person-fell-into-moti-lake/37913",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37913_pic_20270101.1108.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "बांद्यातील पै हॉटेल–पाटो पूल–निमजगा रस्त्यासाठी १० लाखांचा निधी",
           "link": "https://kokansadlive.com/kokan/bandya-pa-hotel-pato-pool-nimjaga-road-10-lakh-fund/37912",
@@ -176,12 +182,6 @@
           "title": "सिंधुदुर्गातील स्थानिक उत्पादनांना जागतिक बाजारपेठ मिळणार : जिल्हाधिकारी तृप्ती धोडमिसे",
           "link": "https://kokansadlive.com/kokan/sindhudurg-export-development-dry-port-local-products/37884",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37884_pic_20261230.2107.webp",
-          "date": "December 30, 2026"
-        },
-        {
-          "title": "२४६ विद्यार्थ्यांच्या शाळेत उद्यापासून शिक्षकच नाहीत",
-          "link": "https://kokansadlive.com/kokan/oros-budruk-school-no-teachers-246-students-parents-protest/37883",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37883_pic_20261230.2102.webp",
           "date": "December 30, 2026"
         }
       ]
