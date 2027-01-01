@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 02:45 PM",
+  "updated_at": "01 Jan 2027, 03:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "राजापूरमध्ये मोहरकर मल्टिकेअर हॉस्पिटल आणि समर्थ मेडिकलचे उद्घाटन",
+          "link": "https://kokansadlive.com/kokan/rajapur-moorkar-multicare-hospital-and-samarth-medical-inauguration/37954",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37954_pic_20270101.2021.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "मालवणी केंद्र आणि ‘घुंगुरकाठी’चा पुरस्कार ही माझ्या कवितेला मिळालेली सर्वोच्च दाद",
           "link": "https://kokansadlive.com/kokan/na-shi-parab-honoured-sindhuratna-bhushan-award-malvani-literature/37951",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/bandya-pa-hotel-pato-pool-nimjaga-road-10-lakh-fund/37912",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37912_pic_20261231.2137.webp",
           "date": "December 31, 2026"
-        },
-        {
-          "title": "वायबीआयटीच्या ‘युवारंभ’मध्ये विद्यार्थ्यांच्या कलागुणांना मिळाला रंगमंच",
-          "link": "https://kokansadlive.com/kokan/ybit-yuvarambh-students-talent-stage/37911",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37911_pic_20261231.2032.webp",
-          "date": "December 31, 2026"
         }
       ]
     },
@@ -255,6 +255,18 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "New Vehicle Transfer Rules 2027 : जुनी कार-बाईक विक्रीचे नियम बदलले! १ जानेवारीपासून नवे नियम लागू, जाणून घ्या नवे नियम",
+          "link": "https://kokansadlive.com/national-international/new-vehicle-transfer-rules-2027-old-car-bike-selling-india/37955",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37955_pic_20270101.2030.webp",
+          "date": "20:25"
+        },
+        {
+          "title": "ShivSena Mission Goa 2027 : गोव्याच्या निवडणूक रणांगणात शिंदेसेनेची एन्ट्री! उदय सामंत, गजानन कीर्तिकर, सचिन अहिर मैदानात",
+          "link": "https://kokansadlive.com/national-international/shivsena-mission-goa-2027-eknath-shinde-uday-samant-election/37953",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37953_pic_20270101.2016.webp",
+          "date": "19:50"
+        },
+        {
           "title": "Mission Sudarshan Chakra : भारताच्या संरक्षणाला मिळणार अभेद्य कवच! ‘मिशन सुदर्शन चक्र’ला संरक्षण मंत्रालयाची मंजुरी",
           "link": "https://kokansadlive.com/national-international/mission-sudarshan-chakra-india-missile-defence-system/37940",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37940_pic_20270101.1816.webp",
@@ -300,18 +312,6 @@
           "title": "Goa Congress : पणजी काँग्रेसमध्ये उमेदवारीवरून नाराजी",
           "link": "https://kokansadlive.com/national-international/panjim-congress-jack-sukhija-candidature-pratima-borkar/37787",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37787_pic_20261229.1557.webp",
-          "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Alina Saldanha Rejoins BJP : अलिना सालढाणा यांची पुन्हा भाजपमध्ये घरवापसी",
-          "link": "https://kokansadlive.com/national-international/alina-saldanha-rejoins-bjp-goa-damoo-naik/37783",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37783_pic_20261229.1526.webp",
-          "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Mandrem BJP : पार्सेकर-सोपटे समर्थक प्रथमच एकत्र",
-          "link": "https://kokansadlive.com/national-international/mandrem-bjp-unity-laxmikant-parsekar-dayanand-sopte/37775",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37775_pic_20261229.1321.webp",
           "date": "Dec 29, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "DJ वर बंदी...पर्यटकांची नाराजी",
+      "link": "https://www.youtube.com/watch?v=DzRrx88_VNI",
+      "image": "https://i.ytimg.com/vi/DzRrx88_VNI/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पेडण्यात बाबू आजगावकरांना पाठिंबा वाढला",
       "link": "https://www.youtube.com/watch?v=OxKbeMCjaes",
       "image": "https://i.ytimg.com/vi/OxKbeMCjaes/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "10 वी - 12 वी नंतर कोकणच्या हुशारीला गळती का लागते ? | परीक्षांचा बाजार कोण मांडतोय ?",
       "link": "https://www.youtube.com/watch?v=vscxCeW51wo",
       "image": "https://i.ytimg.com/vi/vscxCeW51wo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "फुल मंडईच्या दर्शनी भागात रस्ता खचून छिद्र",
-      "link": "https://www.youtube.com/watch?v=gMM-cuQbXK0",
-      "image": "https://i.ytimg.com/vi/gMM-cuQbXK0/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
