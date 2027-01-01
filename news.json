@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 12:45 PM",
+  "updated_at": "01 Jan 2027, 01:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "प्रश्न विचारण्याची जिज्ञासा जिवंत ठेवा",
+          "link": "https://kokansadlive.com/kokan/keep-curiosity-to-ask-questions-alive/37941",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37941_pic_20270101.1816.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "झाराप ग्रामपंचायतीचा ऐतिहासिक झेंडा",
           "link": "https://kokansadlive.com/kokan/zharap-grampanchayat-historical-flag/37939",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/the-reward-for-the-hard-work-of-sanitation-workers/37903",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37903_pic_20261231.1725.webp",
           "date": "December 31, 2026"
-        },
-        {
-          "title": "रिगल नागरी सहकारी पतसंस्थेचे ३ जानेवारीला उद्घाटन",
-          "link": "https://kokansadlive.com/kokan/regal-nagari-sahakari-patsanstheche-3-januaryla-udghatan/37902",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37902_pic_20261231.1721.webp",
-          "date": "December 31, 2026"
         }
       ]
     },
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "Mission Sudarshan Chakra : भारताच्या संरक्षणाला मिळणार अभेद्य कवच! ‘मिशन सुदर्शन चक्र’ला संरक्षण मंत्रालयाची मंजुरी",
+          "link": "https://kokansadlive.com/national-international/mission-sudarshan-chakra-india-missile-defence-system/37940",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37940_pic_20270101.1816.webp",
+          "date": "18:11"
+        },
+        {
           "title": "Babu Ajgaonkar : कोरगावमध्ये बाबू आजगावकरांना राजकीय बळ",
           "link": "https://kokansadlive.com/national-international/babu-ajgaonkar-gets-support-milind-shetye-shyam-shetye-korgao/37930",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37930_pic_20270101.1705.webp",
@@ -307,12 +313,6 @@
           "link": "https://kokansadlive.com/national-international/mandrem-bjp-unity-laxmikant-parsekar-dayanand-sopte/37775",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37775_pic_20261229.1321.webp",
           "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Utpal Parrikar : पणजीतून उत्पल पर्रीकर निवडणूक लढवणार की नाही?",
-          "link": "https://kokansadlive.com/national-international/utpal-parrikar-political-decision-panaji-goa-election-2027/37762",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37762_pic_20261228.1944.webp",
-          "date": "Dec 28, 2026"
         }
       ]
     },
