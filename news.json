@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 09:00 AM",
+  "updated_at": "01 Jan 2027, 09:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "...अखेर 'त्या' मृतदेहाची ओळख पटली",
+          "link": "https://kokansadlive.com/kokan/sawantwadi-moti-lake-drowning-pravin-otavanekar-body-recovered/37919",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37919_pic_20270101.1433.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "कोकण दीप प्रकाशनच्या 'आदिनारायण दिनदर्शिके'चे विशाल परब यांच्या हस्ते प्रकाशन",
           "link": "https://kokansadlive.com/kokan/vishal-parab-publishes-adinarayan-dindarshika-of-konkan-deep-prakashan/37918",
@@ -176,12 +182,6 @@
           "title": "Vengurla News : डिजिटल जनगणना टप्पा २ साठी प्रशिक्षण शिबिर",
           "link": "https://kokansadlive.com/kokan/training-session-for-phase-2-of-the-digital-census/37888",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37888_pic_20261231.1211.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "Sindhudurg News : दादा साईल यांच्या मध्यस्थीने आंदोलन स्थगित",
-          "link": "https://kokansadlive.com/kokan/agitation-called-off-through-the-mediation-of-dada-sail/37887",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37887_pic_20261231.1204.webp",
           "date": "December 31, 2026"
         }
       ]
