@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 10:00 AM",
+  "updated_at": "01 Jan 2027, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Marathi Film Awards 2025: ‘गोंधळ’ चित्रपटाची बाजी; दिलीप प्रभावळकर, बाळ धुरी आणि सविता मालपेकर यांचा विशेष सन्मान",
+          "link": "https://kokansadlive.com/kokan/matru-bhasha-sanman-marathi-film-awards-2025-winners/37921",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37921_pic_20270101.1543.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "दुष्काळाची परिस्थिती दूर होऊन जनतेला दिलासा मिळावा",
           "link": "https://kokansadlive.com/kokan/the-drought-situation-should-be-resolved-and-the-people-should-get-relief/37920",
@@ -176,12 +182,6 @@
           "title": "भारतीय मजदूर संघाच्या बांधकाम कामगार लढ्याला यश",
           "link": "https://kokansadlive.com/kokan/indian-labour-union-construction-worker-struggle-success/37890",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37890_pic_20261231.1227.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "Sawantwadi News : संत गाडगेबाबा फुल मंडईच्या समोरील रस्ता खचला",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-news-sant-gadgebaba-flower-market-road-collapsed/37889",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37889_pic_20261231.1221.webp",
           "date": "December 31, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "मच्छीमार्केट परिसरात पर्स आणि कागदपत्रे सापडली | वैभववाडी आठवडा बाजारातील चोरी प्रकरण",
+      "link": "https://www.youtube.com/watch?v=hAgmgIoOGUo",
+      "image": "https://i.ytimg.com/vi/hAgmgIoOGUo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "मतदार हे उमेदवाराच्या कामावर मतदान करतात :  जीत आरोलकर",
       "link": "https://www.youtube.com/watch?v=oep9w98GdQY",
       "image": "https://i.ytimg.com/vi/oep9w98GdQY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "कोकणसादच्या दिनदर्शिका २०२७ चे शानदार प्रकाशन #sawantwadi #",
       "link": "https://www.youtube.com/watch?v=t-e8K3XDiNs",
       "image": "https://i.ytimg.com/vi/t-e8K3XDiNs/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "कुडाळ -मालवण मार्गावर मोठी दुर्घटना टळली",
-      "link": "https://www.youtube.com/watch?v=h_hP6kg_xGQ",
-      "image": "https://i.ytimg.com/vi/h_hP6kg_xGQ/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
