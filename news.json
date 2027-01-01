@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 02:15 PM",
+  "updated_at": "01 Jan 2027, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "सिंधुदुर्गच्या विकासाला सागरी उद्योगांची नवी दिशा! देवगडमध्ये उभारणार कोकणातील पहिले मोठे शिपबिल्डिंग हब",
+          "link": "https://kokansadlive.com/maharashtra/karma-shipyard-project-devgad-sindhudurg-blue-economy/37952",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37952_pic_20270101.1948.webp",
+          "date": "19:31"
+        },
+        {
           "title": "Success Story : चाळीतल्या संघर्षातून राष्ट्रीयकृत बँकेच्या सर्वोच्च जबाबदारीपर्यंत",
           "link": "https://kokansadlive.com/maharashtra/yatin-shelate-appointed-company-secretary-central-bank-of-india/37933",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37933_pic_20270101.1735.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/nitesh-rane-hindu-aikya-melava-nagpur-secularism-hindu-rashtra-statement/37338",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37338_pic_20261218.2047.webp",
           "date": "Dec 18, 2026"
-        },
-        {
-          "title": "MSRTC NCMC Smart Card : ‘एनसीएमसी’ स्मार्ट कार्डची मुदत ३१ मार्च २०२७ पर्यंत वाढवली",
-          "link": "https://kokansadlive.com/maharashtra/msrtc-ncmc-smart-card-deadline-extended-march-2027/37276",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37276_pic_20261217.1954.webp",
-          "date": "Dec 17, 2026"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पेडण्यात बाबू आजगावकरांना पाठिंबा वाढला",
+      "link": "https://www.youtube.com/watch?v=OxKbeMCjaes",
+      "image": "https://i.ytimg.com/vi/OxKbeMCjaes/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "न्यू इंग्लिश स्कूल ओरोसचं वार्षिक स्नेहसंमेलन",
       "link": "https://www.youtube.com/watch?v=3prAYqjccGo",
       "image": "https://i.ytimg.com/vi/3prAYqjccGo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "फुल मंडईच्या दर्शनी भागात रस्ता खचून छिद्र",
       "link": "https://www.youtube.com/watch?v=gMM-cuQbXK0",
       "image": "https://i.ytimg.com/vi/gMM-cuQbXK0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "थर्टी फर्स्टला देवगड हाऊसफुल",
-      "link": "https://www.youtube.com/watch?v=IIz0TAENVEM",
-      "image": "https://i.ytimg.com/vi/IIz0TAENVEM/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
