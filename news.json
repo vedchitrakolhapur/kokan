@@ -1,9 +1,21 @@
 {
-  "updated_at": "01 Jan 2027, 12:00 PM",
+  "updated_at": "01 Jan 2027, 12:15 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "गुहागर तालुका सरपंच समिती स्थापन",
+          "link": "https://kokansadlive.com/kokan/guhagar-taluka-sarpanch-committee-established/37935",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37935_pic_20270101.1741.webp",
+          "date": "January 01, 2027"
+        },
+        {
+          "title": "दहा लाख खर्चून खड्डे टिकले का ?",
+          "link": "https://kokansadlive.com/kokan/ten-lakh-spent-potholes-remain-why/37934",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37934_pic_20270101.1735.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "Chiplun News: वाघाचा हल्ल्यात पिंजऱ्यात बांधलेल्या कुत्र्याचा मृत्यू",
           "link": "https://kokansadlive.com/kokan/dog-tied-inside-a-cage-killed-in-tiger-attack/37932",
@@ -171,18 +183,6 @@
           "link": "https://kokansadlive.com/kokan/new-year-first-day-chiplun-nature-lovers-gathering/37899",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37899_pic_20261231.1707.webp",
           "date": "December 31, 2026"
-        },
-        {
-          "title": "सह्याद्री स्कूल ऑफ आर्ट सावर्डेच्या विद्यार्थ्यांचे राज्यस्तरीय यश",
-          "link": "https://kokansadlive.com/kokan/state-level-success-for-students-of-sahyadri-school-of-art-savarde/37898",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37898_pic_20261231.1704.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "गोविळची जमीन परप्रांतीयांना विकू नये",
-          "link": "https://kokansadlive.com/kokan/land-in-govil-should-not-be-sold-to-people-from-outside-the-state/37897",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37897_pic_20261231.1659.webp",
-          "date": "December 31, 2026"
         }
       ]
     },
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "Success Story : चाळीतल्या संघर्षातून राष्ट्रीयकृत बँकेच्या सर्वोच्च जबाबदारीपर्यंत",
+          "link": "https://kokansadlive.com/maharashtra/yatin-shelate-appointed-company-secretary-central-bank-of-india/37933",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37933_pic_20270101.1735.webp",
+          "date": "17:26"
+        },
+        {
           "title": "सायरनवर चालतं संपूर्ण गाव! जेकेकुरवाडीचा शिस्त, समानता आणि विकासाचा अनोखा आदर्श",
           "link": "https://kokansadlive.com/maharashtra/jakekurwadi-village-dharashiv-siren-discipline-model-village/37882",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37882_pic_20261230.2048.webp",
@@ -372,12 +378,6 @@
           "link": "https://kokansadlive.com/maharashtra/msrtc-ncmc-smart-card-deadline-extended-march-2027/37276",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37276_pic_20261217.1954.webp",
           "date": "Dec 17, 2026"
-        },
-        {
-          "title": "Balaji Telefilms Firing Incident : सरकारवर चिखलफेक करणाऱ्या विरोधकांना मंत्री नितेश राणेंनी सुनावले",
-          "link": "https://kokansadlive.com/maharashtra/balaji-telefilms-firing-nitesh-rane-nana-patole-assembly/37240",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37240_pic_20261216.1949.webp",
-          "date": "Dec 16, 2026"
         }
       ]
     },
