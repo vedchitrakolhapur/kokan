@@ -1,9 +1,21 @@
 {
-  "updated_at": "01 Jan 2027, 01:15 PM",
+  "updated_at": "01 Jan 2027, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "समाजासाठी झटणाऱ्या रणरागिणींचा सन्मान",
+          "link": "https://kokansadlive.com/kokan/honoring-the-valiant-women-striving-for-the-betterment-of-society/37945",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37945_pic_20270101.1856.webp",
+          "date": "January 01, 2027"
+        },
+        {
+          "title": "अर्जुन रावराणे विद्यालयाचा वार्षिक स्नेहसंमेलन सोहळा ६ जानेवारीला",
+          "link": "https://kokansadlive.com/kokan/arjun-raorane-vidyalaya-s-annual-social-gathering-to-be-held-on-january-6/37944",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37944_pic_20270101.1848.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "'नटरंग दशावतार' नाट्यमंडळ रसिकांच्या भेटीला",
           "link": "https://kokansadlive.com/kokan/natrang-dashavtar-natyamandal-rasikanchya-bhetila/37942",
@@ -170,18 +182,6 @@
           "title": "अतुल काळसेकर यांचा जिल्हा बँकेच्या संचालकपदासह उपाध्यक्षपदाचा राजीनामा",
           "link": "https://kokansadlive.com/kokan/atul-kalsekar-resigns-as-a-director-of-the-district-bank/37906",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37906_pic_20261231.1816.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "दुचाकी- कार अपघातात तरुण जखमी",
-          "link": "https://kokansadlive.com/kokan/youth-injured-in-two-wheeler-car-accident/37905",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37905_pic_20261231.1811.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "सेट परीक्षेत प्रसन्न सोनुर्लेकर ,प्रभाकर जाधव यांचे यश",
-          "link": "https://kokansadlive.com/kokan/prasanna-sonurlekar-and-prabhakar-jadhav-succeed-in-the-set-examination/37904",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37904_pic_20261231.1732.webp",
           "date": "December 31, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Assault Case : २१ संशयितांच्या जामीन अर्जांवर आज न्यायालयात काय घडलं? वाचा सविस्तर",
+          "link": "https://kokansadlive.com/crime/insuli-assault-case-21-accused-bail-hearing-sanju-parab-court/37943",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37943_pic_20270101.1848.webp",
+          "date": "18:31"
+        },
+        {
           "title": "२१ संशयितांच्या जामिनावर शनिवारी फैसला",
           "link": "https://kokansadlive.com/crime/insuli-assault-case-21-accused-bail-hearing-sanju-parab/37928",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37928_pic_20270101.1637.webp",
@@ -436,12 +442,6 @@
           "title": "Vaibhvwadi News : नापणे येथील तरुणाचा कुसूरात सापडला मृतदेह",
           "link": "https://kokansadlive.com/crime/body-of-a-youth-from-napne-found-in-kusur/37769",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37769_pic_20261229.1038.webp",
-          "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Kankavli News : कणकवलीत चोरट्यांचा धुमाकूळ",
-          "link": "https://kokansadlive.com/crime/kankavli-news-thieves-rampant-in-kankavli/37768",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37768_pic_20261229.1033.webp",
           "date": "Dec 29, 2026"
         }
       ]
