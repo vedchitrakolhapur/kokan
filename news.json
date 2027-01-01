@@ -1,9 +1,21 @@
 {
-  "updated_at": "01 Jan 2027, 12:15 PM",
+  "updated_at": "01 Jan 2027, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मुग्धा पाध्ये यांना राज्यस्तरीय आदर्श कलाध्यापक पुरस्कार",
+          "link": "https://kokansadlive.com/kokan/mugdha-padhye-receives-the-state-level-ideal-art-teacher-award/37937",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37937_pic_20270101.1755.webp",
+          "date": "January 01, 2027"
+        },
+        {
+          "title": "Ratnagiri Tourist : नववर्षाच्या स्वागतासाठी रत्नागिरी जिल्हा बहरला",
+          "link": "https://kokansadlive.com/kokan/ratnagiri-district-gears-up-to-welcome-the-new-year/37936",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37936_pic_20270101.1747.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "गुहागर तालुका सरपंच समिती स्थापन",
           "link": "https://kokansadlive.com/kokan/guhagar-taluka-sarpanch-committee-established/37935",
@@ -170,18 +182,6 @@
           "title": "आदर्श शिंदे यांच्या लाईव्ह संगीत सोहळ्याची मेजवानी",
           "link": "https://kokansadlive.com/kokan/a-musical-treat-a-live-concert-by-adarsh-shinde/37901",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37901_pic_20261231.1717.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "चिपळूण ब्राह्मण संघात ९ जानेवारीला आनंदमेळा",
-          "link": "https://kokansadlive.com/kokan/anandmela-fun-fair-gathering-at-chiplun-brahmin-sangh-on-january-9th/37900",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37900_pic_20261231.1711.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "नववर्षाच्या पहिल्या दिवशी चिपळुणात निसर्गप्रेमींचा स्नेहमेळावा",
-          "link": "https://kokansadlive.com/kokan/new-year-first-day-chiplun-nature-lovers-gathering/37899",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37899_pic_20261231.1707.webp",
           "date": "December 31, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "LA 2028 Olympics: भारताची क्रिकेटसाठी थेट पात्रता; पाकिस्तानला पात्रता फेरीचा मार्ग, ऑलिम्पिकमध्ये सहा संघांची स्पर्धा",
+          "link": "https://kokansadlive.com/sports/india-directly-qualifies-la-2028-olympics-cricket-pakistan-qualifiers/37938",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37938_pic_20270101.1755.webp",
+          "date": "17:50"
+        },
+        {
           "title": "सिंधूकन्या अक्सा शिरगांवकरचा आणखीन एक सुवर्णवेध",
           "link": "https://kokansadlive.com/sports/another-golden-victory-of-sindhukanya-aksa-shirgaonkar/37823",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37823_pic_20261229.2013.webp",
@@ -566,12 +572,6 @@
           "title": "Andhra Pradesh Cricket Players Accident : भीषण अपघातात सहा युवा क्रिकेटपटूंचा मृत्यू, १० जण जखमी",
           "link": "https://kokansadlive.com/sports/andhra-pradesh-accident-six-young-cricketers-killed-kurnool/37732",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37732_pic_20261228.1353.webp",
-          "date": "Dec 28, 2026"
-        },
-        {
-          "title": "Ratnagiri News : राज्यस्तरीय तायक्वांदो स्पर्धेत त्रिशा मयेकर, गौरी विलणकर यांना सुवर्णपदक",
-          "link": "https://kokansadlive.com/sports/ratnagiri-news-trisha-mayekar-gauri-vilankar-win-gold-medals-at-state-level-taekwondo-championship/37728",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37728_pic_20261228.1328.webp",
           "date": "Dec 28, 2026"
         }
       ]
