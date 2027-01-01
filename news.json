@@ -1,9 +1,15 @@
 {
-  "updated_at": "01 Jan 2027, 09:45 AM",
+  "updated_at": "01 Jan 2027, 10:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "दुष्काळाची परिस्थिती दूर होऊन जनतेला दिलासा मिळावा",
+          "link": "https://kokansadlive.com/kokan/the-drought-situation-should-be-resolved-and-the-people-should-get-relief/37920",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37920_pic_20270101.1528.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "...अखेर 'त्या' मृतदेहाची ओळख पटली",
           "link": "https://kokansadlive.com/kokan/sawantwadi-moti-lake-drowning-pravin-otavanekar-body-recovered/37919",
@@ -176,12 +182,6 @@
           "title": "Sawantwadi News : संत गाडगेबाबा फुल मंडईच्या समोरील रस्ता खचला",
           "link": "https://kokansadlive.com/kokan/sawantwadi-news-sant-gadgebaba-flower-market-road-collapsed/37889",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37889_pic_20261231.1221.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "Vengurla News : डिजिटल जनगणना टप्पा २ साठी प्रशिक्षण शिबिर",
-          "link": "https://kokansadlive.com/kokan/training-session-for-phase-2-of-the-digital-census/37888",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37888_pic_20261231.1211.webp",
           "date": "December 31, 2026"
         }
       ]
