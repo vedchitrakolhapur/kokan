@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 06:00 AM",
+  "updated_at": "01 Jan 2027, 06:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "कंटेनर आणि विद्यार्थ्यांच्या बसची समोरासमोर धडक",
+          "link": "https://kokansadlive.com/crime/head-on-collision-between-a-container-truck-and-a-student-bus/37914",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37914_pic_20270101.1130.webp",
+          "date": "11:28"
+        },
+        {
           "title": "गुटखा विक्रीवर अन्न व औषध प्रशासनाची धडक",
           "link": "https://kokansadlive.com/crime/osargaon-gutkha-stock-seized-pan-shop-sealed/37881",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37881_pic_20261230.2005.webp",
@@ -436,12 +442,6 @@
           "title": "kankavli Crime : चोरीप्रकरणी १९ वर्षीय आरोपीला ५ हजारांचा दंड",
           "link": "https://kokansadlive.com/crime/kankavli-theft-case-19-year-old-accused-fined-5000-rupees/37763",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37763_pic_20261228.1953.webp",
-          "date": "Dec 28, 2026"
-        },
-        {
-          "title": "अमित शहांचा पीए असल्याचे भासवून भाजपच्या ३ आमदारांकडे ६५ लाखांची खंडणी मागितली",
-          "link": "https://kokansadlive.com/crime/fake-amit-shah-pa-extortion-case-gujarat-cop-arrested/37752",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37752_pic_20261228.1811.webp",
           "date": "Dec 28, 2026"
         }
       ]
