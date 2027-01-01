@@ -1,9 +1,27 @@
 {
-  "updated_at": "01 Jan 2027, 01:45 PM",
+  "updated_at": "01 Jan 2027, 02:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मालवणी केंद्र आणि ‘घुंगुरकाठी’चा पुरस्कार ही माझ्या कवितेला मिळालेली सर्वोच्च दाद",
+          "link": "https://kokansadlive.com/kokan/na-shi-parab-honoured-sindhuratna-bhushan-award-malvani-literature/37951",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37951_pic_20270101.1927.webp",
+          "date": "January 01, 2027"
+        },
+        {
+          "title": "३३ वर्षांच्या सागरी सेवेनंतर उपनिरीक्षक गंगाराम जुवाटकर सेवानिवृत्त",
+          "link": "https://kokansadlive.com/kokan/sub-inspector-gangaram-juwatkar-retires-after-33-years-of-service/37950",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37950_pic_20270101.1921.webp",
+          "date": "January 01, 2027"
+        },
+        {
+          "title": "अरुणा प्रकल्पाच्या कामांत ९० टक्के भ्रष्टाचाराचा आरोप",
+          "link": "https://kokansadlive.com/kokan/aruna-irrigation-project-corruption-allegations-akhavane-bhom-basic-facilities/37949",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37949_pic_20270101.1919.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "राष्ट्रसेविका समितीचा कर्णावती येथे ‘शक्तिसंघोष’",
           "link": "https://kokansadlive.com/kokan/rashtrasevika-samiti-karnavati-shaktighosh/37947",
@@ -164,24 +182,6 @@
           "title": "वायबीआयटीच्या ‘युवारंभ’मध्ये विद्यार्थ्यांच्या कलागुणांना मिळाला रंगमंच",
           "link": "https://kokansadlive.com/kokan/ybit-yuvarambh-students-talent-stage/37911",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37911_pic_20261231.2032.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "झाराप ग्रामपंचायतचा देशात डंका",
-          "link": "https://kokansadlive.com/kokan/zarap-gram-panchayat-makes-its-mark-nationwide/37910",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37910_pic_20261231.2006.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "आठवडा बाजारातील चोरीप्रकरणाला नवे वळण",
-          "link": "https://kokansadlive.com/kokan/new-turn-in-the-theft-case-at-the-weekly-market/37909",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37909_pic_20261231.1959.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "विनोद राऊळसह २१ जणांच्या जामीन अर्जांवर सुनावणी उद्या",
-          "link": "https://kokansadlive.com/kokan/hearing-on-bail-applications-of-21-individuals-including-vinod-raul-to-be-held-tomorrow/37908",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37908_pic_20261231.1835.webp",
           "date": "December 31, 2026"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "माडखोल बामणादेवी येथे शिवीगाळीच्या वादातून ३८ वर्षीय तरुणाचा खून",
+          "link": "https://kokansadlive.com/crime/sawantwadi-madkhol-bamnadevi-murder-case-38-year-old-man-killed/37948",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37948_pic_20270101.1916.webp",
+          "date": "19:13"
+        },
+        {
           "title": "Sanju Parab Assault Case : २१ संशयितांच्या जामीन अर्जांवर आज न्यायालयात काय घडलं? वाचा सविस्तर",
           "link": "https://kokansadlive.com/crime/insuli-assault-case-21-accused-bail-hearing-sanju-parab-court/37943",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37943_pic_20270101.1848.webp",
@@ -436,12 +442,6 @@
           "title": "Kankavli News : कणकवलीत चोरट्यांनी 5 फ्लॅट फोडले",
           "link": "https://kokansadlive.com/crime/kankavli-news-thieves-break-into-5-flats-in-kankavli/37772",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37772_pic_20261229.1208.webp",
-          "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Vaibhvwadi News : नापणे येथील तरुणाचा कुसूरात सापडला मृतदेह",
-          "link": "https://kokansadlive.com/crime/body-of-a-youth-from-napne-found-in-kusur/37769",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37769_pic_20261229.1038.webp",
           "date": "Dec 29, 2026"
         }
       ]
