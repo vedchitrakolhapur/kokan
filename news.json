@@ -1,9 +1,21 @@
 {
-  "updated_at": "01 Jan 2027, 01:30 PM",
+  "updated_at": "01 Jan 2027, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "राष्ट्रसेविका समितीचा कर्णावती येथे ‘शक्तिसंघोष’",
+          "link": "https://kokansadlive.com/kokan/rashtrasevika-samiti-karnavati-shaktighosh/37947",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37947_pic_20270101.1905.webp",
+          "date": "January 01, 2027"
+        },
+        {
+          "title": "पोंभुर्ले येथे आद्य पत्रकार बाळशास्त्री जांभेकर स्मारक परिसरात स्वच्छता",
+          "link": "https://kokansadlive.com/kokan/pombhurle-ady-patrakar-balshastri-jambhekar-smarak-parisar-swachhta/37946",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37946_pic_20270101.1900.webp",
+          "date": "January 01, 2027"
+        },
         {
           "title": "समाजासाठी झटणाऱ्या रणरागिणींचा सन्मान",
           "link": "https://kokansadlive.com/kokan/honoring-the-valiant-women-striving-for-the-betterment-of-society/37945",
@@ -170,18 +182,6 @@
           "title": "विनोद राऊळसह २१ जणांच्या जामीन अर्जांवर सुनावणी उद्या",
           "link": "https://kokansadlive.com/kokan/hearing-on-bail-applications-of-21-individuals-including-vinod-raul-to-be-held-tomorrow/37908",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37908_pic_20261231.1835.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "स्पेक्टो मार्ट ऑप्टिकल्सचा उद्या आठवा वर्धापन दिन",
-          "link": "https://kokansadlive.com/kokan/specto-mart-opticals-eighth-anniversary-is-tomorrow/37907",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37907_pic_20261231.1827.webp",
-          "date": "December 31, 2026"
-        },
-        {
-          "title": "अतुल काळसेकर यांचा जिल्हा बँकेच्या संचालकपदासह उपाध्यक्षपदाचा राजीनामा",
-          "link": "https://kokansadlive.com/kokan/atul-kalsekar-resigns-as-a-director-of-the-district-bank/37906",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37906_pic_20261231.1816.webp",
           "date": "December 31, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "न्यू इंग्लिश स्कूल ओरोसचं वार्षिक स्नेहसंमेलन",
+      "link": "https://www.youtube.com/watch?v=3prAYqjccGo",
+      "image": "https://i.ytimg.com/vi/3prAYqjccGo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "विशाल परब यांच्याकडून नववर्षाच्या शुभेच्छा...!",
       "link": "https://www.youtube.com/watch?v=w4EO3WnzVCY",
       "image": "https://i.ytimg.com/vi/w4EO3WnzVCY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "थर्टी फर्स्टला देवगड हाऊसफुल",
       "link": "https://www.youtube.com/watch?v=IIz0TAENVEM",
       "image": "https://i.ytimg.com/vi/IIz0TAENVEM/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "वर्षअखेरीस चौघांवर काळाचा घाला #kankavli # Accident",
-      "link": "https://www.youtube.com/watch?v=WxEdhAayzBg",
-      "image": "https://i.ytimg.com/vi/WxEdhAayzBg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
