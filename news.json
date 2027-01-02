@@ -1,9 +1,21 @@
 {
-  "updated_at": "02 Jan 2027, 01:30 PM",
+  "updated_at": "02 Jan 2027, 01:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "जागतिक नाट्यविश्वविक्रमाची मायभूमीत दखल",
+          "link": "https://kokansadlive.com/kokan/world-theatre-world-record-recognized-in-homeland/37993",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37993_pic_20270102.1914.webp",
+          "date": "January 02, 2027"
+        },
+        {
+          "title": "कणकवली बसस्थानक इमारतीचा सिमेंटचा भाग कोसळला",
+          "link": "https://kokansadlive.com/kokan/kankavli-bus-stand-old-building-concrete-slab-collapse-safety-concern/37992",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37992_pic_20270102.1903.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "सागरेश्वर समुद्रकिनारी सागरी सुरक्षेसाठी पोर्ट केबिनचे उद्घाटन",
           "link": "https://kokansadlive.com/kokan/sagar-eshwar-beach-port-cabin-inaugurated-for-maritime-security/37990",
@@ -170,18 +182,6 @@
           "title": "जनगणना कामासाठी शिक्षकांच्या नियुक्त्यांमुळे विद्यार्थ्यांचे शैक्षणिक नुकसान",
           "link": "https://kokansadlive.com/kokan/sindhudurg-teachers-census-training-student-education-loss-zp-education-committee/37956",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37956_pic_20270101.2037.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "राजापूरमध्ये मोहरकर मल्टिकेअर हॉस्पिटल आणि समर्थ मेडिकलचे उद्घाटन",
-          "link": "https://kokansadlive.com/kokan/rajapur-moorkar-multicare-hospital-and-samarth-medical-inauguration/37954",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37954_pic_20270101.2021.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "मालवणी केंद्र आणि ‘घुंगुरकाठी’चा पुरस्कार ही माझ्या कवितेला मिळालेली सर्वोच्च दाद",
-          "link": "https://kokansadlive.com/kokan/na-shi-parab-honoured-sindhuratna-bhushan-award-malvani-literature/37951",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37951_pic_20270101.1927.webp",
           "date": "January 01, 2027"
         }
       ]
