@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 07:30 AM",
+  "updated_at": "02 Jan 2027, 07:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -580,6 +580,12 @@
       "name": "आरोग्य",
       "items": [
         {
+          "title": "जिल्हाधिकारी तृप्ती धोडमिसे यांची कणकवली उपजिल्हा रुग्णालयाला भेट",
+          "link": "https://kokansadlive.com/health/sindhudurg-collector-trupti-dhodmise-visit-kankavli-sub-district-hospital/37961",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37961_pic_20270102.1311.webp",
+          "date": "13:02"
+        },
+        {
           "title": "१५ किलोच्या 'जायंट हर्निया'वर रत्नागिरीत यशस्वी शस्त्रक्रिया",
           "link": "https://kokansadlive.com/health/ratnagiri-gmc-successful-15-kg-giant-hernia-surgery/37817",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37817_pic_20261229.1938.webp",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/otavane-free-ent-checkup-health-camp-sawantwadi-december-7-2026/36775",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36775_pic_20261205.1837.webp",
           "date": "Dec 5, 2026"
-        },
-        {
-          "title": "सचिन देसाईंच्या वाढदिवसानिमित्त परुळे येथे शुक्रवारी भव्य रक्तदान शिबिर",
-          "link": "https://kokansadlive.com/health/blood-donation-camp-held-parule-on-friday-sachin-desai-birthday/36689",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36689_pic_20261203.2014.webp",
-          "date": "Dec 3, 2026"
         }
       ]
     }
