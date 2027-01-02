@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 06:30 AM",
+  "updated_at": "02 Jan 2027, 06:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "मुख्यमंत्री सहाय्यता निधीसाठी ५१ हजारांचा धनादेश",
+          "link": "https://kokansadlive.com/kokan/chief-minister-relief-fund-51000-cheque-by-saksham-stree-foundation/37958",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37958_pic_20270102.1208.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "महापुरुष मित्रमंडळाच्या सत्यनारायण महापूजेला ४० वर्षांची परंपरा | रक्तदान शिबिरात २५ जणांचे रक्तदान",
           "link": "https://kokansadlive.com/kokan/mahatpurush-mitramandal-satyanaarayan-puja-40-years-tradition-blood-donation-camp-25-donate-blood/37957",
@@ -176,12 +182,6 @@
           "title": "माणगाव दत्त मंदिरात ‘कीर्तन स्पर्धा २०२६’ची यशस्वी सांगता",
           "link": "https://kokansadlive.com/kokan/mangaon-datta-mandir-kirtan-spardha-2026-successful-conclusion/37916",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37916_pic_20270101.1301.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "न्यायालयीन लढाईत जिल्हा परिषदेची बाजू मांडायला वकीलच नाही",
-          "link": "https://kokansadlive.com/kokan/sindhudurg-zp-finance-committee-health-department-legal-case/37915",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37915_pic_20270101.1255.webp",
           "date": "January 01, 2027"
         }
       ]
