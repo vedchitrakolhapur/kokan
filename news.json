@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 11:00 AM",
+  "updated_at": "02 Jan 2027, 11:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "'आत्मा' समितीत खरे गरजवंत शेतकरी आहेत का?",
+          "link": "https://kokansadlive.com/kokan/rajapur-atma-committee-farmer-selection-verification-agriculture-department-controversy/37982",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37982_pic_20270102.1631.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "श्रेया योगेश कदम यांची शिवसेना महिला सेना उत्तर रत्नागिरी जिल्हा संपर्कप्रमुखपदी नियुक्ती",
           "link": "https://kokansadlive.com/kokan/shreya-yogesh-kadam-appointed-shivsena-mahila-sena-north-ratnagiri-district-contact-chief/37981",
@@ -177,12 +183,6 @@
           "link": "https://kokansadlive.com/kokan/arjun-raorane-vidyalaya-s-annual-social-gathering-to-be-held-on-january-6/37944",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37944_pic_20270101.1848.webp",
           "date": "January 01, 2027"
-        },
-        {
-          "title": "'नटरंग दशावतार' नाट्यमंडळ रसिकांच्या भेटीला",
-          "link": "https://kokansadlive.com/kokan/natrang-dashavtar-natyamandal-rasikanchya-bhetila/37942",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37942_pic_20270101.1839.webp",
-          "date": "January 01, 2027"
         }
       ]
     },
@@ -320,6 +320,12 @@
       "name": "महाराष्ट्र",
       "items": [
         {
+          "title": "महायुतीत मिठाचा खडा टाकू नका",
+          "link": "https://kokansadlive.com/maharashtra/yogesh-kadam-criticizes-ganesh-naik-sanjay-raut-eknath-shinde-sambhajiraje-controversy/37983",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37983_pic_20270102.1641.webp",
+          "date": "16:35"
+        },
+        {
           "title": "सिंधुदुर्गच्या विकासाला सागरी उद्योगांची नवी दिशा! देवगडमध्ये उभारणार कोकणातील पहिले मोठे शिपबिल्डिंग हब",
           "link": "https://kokansadlive.com/maharashtra/karma-shipyard-project-devgad-sindhudurg-blue-economy/37952",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37952_pic_20270101.1948.webp",
@@ -371,12 +377,6 @@
           "title": "Fish Pav in Maharashtra : वडापावच्या धर्तीवर आता राज्यभर मिळणार ‘फिशपाव’",
           "link": "https://kokansadlive.com/maharashtra/fish-pav-maharashtra-nitesh-rane-fisheries-department/37342",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37342_pic_20261218.2104.webp",
-          "date": "Dec 18, 2026"
-        },
-        {
-          "title": "'सेक्युलरिझम' ही काँग्रेसने निर्माण केलेली घाण : मंत्री नितेश राणे",
-          "link": "https://kokansadlive.com/maharashtra/nitesh-rane-hindu-aikya-melava-nagpur-secularism-hindu-rashtra-statement/37338",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37338_pic_20261218.2047.webp",
           "date": "Dec 18, 2026"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "झाराप ग्रामपंचायतीचा देशात डंका | ‘स्वच्छ व हरित पंचायत’ श्रेणीत तृतीय क्रमांक",
+      "link": "https://www.youtube.com/watch?v=Upbyb-f2V7U",
+      "image": "https://i.ytimg.com/vi/Upbyb-f2V7U/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "'नांदीरंग'ला उदंड प्रतिसाद, नववर्षाच्या स्वागताला आयोजन",
       "link": "https://www.youtube.com/watch?v=E6YGNxT0YVY",
       "image": "https://i.ytimg.com/vi/E6YGNxT0YVY/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "अतुल काळसेकर यांचा राजीनामा",
       "link": "https://www.youtube.com/watch?v=-H36RH7zvb8",
       "image": "https://i.ytimg.com/vi/-H36RH7zvb8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "जमीन परप्रांतीयांना विकणार नाही",
-      "link": "https://www.youtube.com/watch?v=VwgIaUVVw-M",
-      "image": "https://i.ytimg.com/vi/VwgIaUVVw-M/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
