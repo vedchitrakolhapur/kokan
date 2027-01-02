@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 10:30 AM",
+  "updated_at": "02 Jan 2027, 10:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "वाशिष्ठी कृषी महोत्सवाचे ५ जानेवारीला दिमाखात उद्घाटन",
+          "link": "https://kokansadlive.com/kokan/vashishti-agricultural-festival-be-inaugurated-in-grand-style-on-january-5th/37980",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37980_pic_20270102.1615.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "खेडमधील सवेणी सोंडकरवाडी ते ऐनवरे परिसरात भीषण वणवा",
           "link": "https://kokansadlive.com/kokan/khed-madhil-saveni-sondkarwadi-to-ainavare-parisar-bheeshan-vanva/37979",
@@ -176,12 +182,6 @@
           "title": "प्रश्न विचारण्याची जिज्ञासा जिवंत ठेवा",
           "link": "https://kokansadlive.com/kokan/keep-curiosity-to-ask-questions-alive/37941",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37941_pic_20270101.1816.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "झाराप ग्रामपंचायतीचा ऐतिहासिक झेंडा",
-          "link": "https://kokansadlive.com/kokan/zharap-grampanchayat-historical-flag/37939",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37939_pic_20270101.1810.webp",
           "date": "January 01, 2027"
         }
       ]
