@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 08:15 AM",
+  "updated_at": "02 Jan 2027, 08:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Jackfruit Seed Medicinal Patch : फणसाच्या बियांपासून बुरशीजन्य संसर्गावरील औषधी पॅच विकसित",
+          "link": "https://kokansadlive.com/kokan/jackfruit-seed-medicinal-patch-indian-patent-sawantwadi/37964",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37964_pic_20270102.1349.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "उत्तर रत्नागिरीच्या महिला सेना प्रभारी जिल्हा समन्वयक पदी धनश्री शिंदे",
           "link": "https://kokansadlive.com/kokan/dhanashri-shinde-appointed-district-coordinator-for-north-ratnagiri-women-sena/37963",
@@ -176,12 +182,6 @@
           "title": "Marathi Film Awards 2025: ‘गोंधळ’ चित्रपटाची बाजी; दिलीप प्रभावळकर, बाळ धुरी आणि सविता मालपेकर यांचा विशेष सन्मान",
           "link": "https://kokansadlive.com/kokan/matru-bhasha-sanman-marathi-film-awards-2025-winners/37921",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37921_pic_20270101.1543.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "दुष्काळाची परिस्थिती दूर होऊन जनतेला दिलासा मिळावा",
-          "link": "https://kokansadlive.com/kokan/the-drought-situation-should-be-resolved-and-the-people-should-get-relief/37920",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37920_pic_20270101.1528.webp",
           "date": "January 01, 2027"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "चिपळूण सती येथून विवाहितेचे अपहरण?",
+          "link": "https://kokansadlive.com/crime/chiplun-married-woman-missing-kidnapping-case-sati-ratnagiri/37966",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37966_pic_20270102.1354.webp",
+          "date": "13:53"
+        },
+        {
           "title": "माडखोल बामणादेवी येथे शिवीगाळीच्या वादातून ३८ वर्षीय तरुणाचा खून",
           "link": "https://kokansadlive.com/crime/sawantwadi-madkhol-bamnadevi-murder-case-38-year-old-man-killed/37948",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37948_pic_20270101.1916.webp",
@@ -436,12 +442,6 @@
           "title": "Kankavli House Burglary : कणकवलीतील घरफोडी प्रकरणात श्वान आणि फॉरेन्सिक पथक दाखल",
           "link": "https://kokansadlive.com/crime/kankavli-burglary-five-flats-parabw-adi-gold-cash-stolen/37774",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37774_pic_20261229.1303.webp",
-          "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Kankavli News : कणकवलीत चोरट्यांनी 5 फ्लॅट फोडले",
-          "link": "https://kokansadlive.com/crime/kankavli-news-thieves-break-into-5-flats-in-kankavli/37772",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37772_pic_20261229.1208.webp",
           "date": "Dec 29, 2026"
         }
       ]
@@ -515,6 +515,12 @@
       "name": "क्रीडा",
       "items": [
         {
+          "title": "सावंतवाडी केंद्रस्तरीय क्रीडा स्पर्धेत आरपीडी प्रशालेची नेत्रदीपक कामगिरी",
+          "link": "https://kokansadlive.com/sports/sawantwadi-central-level-sports-competition-rpd-school-spectacular-performance/37965",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37965_pic_20270102.1352.webp",
+          "date": "13:50"
+        },
+        {
           "title": "LA 2028 Olympics: भारताची क्रिकेटसाठी थेट पात्रता; पाकिस्तानला पात्रता फेरीचा मार्ग, ऑलिम्पिकमध्ये सहा संघांची स्पर्धा",
           "link": "https://kokansadlive.com/sports/india-directly-qualifies-la-2028-olympics-cricket-pakistan-qualifiers/37938",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37938_pic_20270101.1755.webp",
@@ -567,18 +573,18 @@
           "link": "https://kokansadlive.com/sports/jamsande-school-sports-competition-2026-khel-uddaan-devgad-ajitrao-gogte/37766",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37766_pic_20261228.2041.webp",
           "date": "Dec 28, 2026"
-        },
-        {
-          "title": "Andhra Pradesh Cricket Players Accident : भीषण अपघातात सहा युवा क्रिकेटपटूंचा मृत्यू, १० जण जखमी",
-          "link": "https://kokansadlive.com/sports/andhra-pradesh-accident-six-young-cricketers-killed-kurnool/37732",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37732_pic_20261228.1353.webp",
-          "date": "Dec 28, 2026"
         }
       ]
     },
     {
       "name": "आरोग्य",
       "items": [
+        {
+          "title": "प्रशांत यादव यांच्या वाढदिवसानिमित्त ५ जानेवारीला रत्नागिरीत मोफत नेत्र तपासणी शिबिराचे आयोजन",
+          "link": "https://kokansadlive.com/health/free-eye-checkup-camp-ratnagiri-prashant-yadav-birthday-2027/37967",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37967_pic_20270102.1358.webp",
+          "date": "13:56"
+        },
         {
           "title": "जिल्हाधिकारी तृप्ती धोडमिसे यांची कणकवली उपजिल्हा रुग्णालयाला भेट",
           "link": "https://kokansadlive.com/health/sindhudurg-collector-trupti-dhodmise-visit-kankavli-sub-district-hospital/37961",
@@ -632,12 +638,6 @@
           "link": "https://kokansadlive.com/health/sawantwadi-hospital-appoints-7-contract-doctors-maternity-services/36876",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36876_pic_20261208.1649.webp",
           "date": "Dec 8, 2026"
-        },
-        {
-          "title": "FREE Medical Camp : ओटवणे येथे ७ डिसेंबरला मोफत कान-नाक-घसा तपासणी शिबिर",
-          "link": "https://kokansadlive.com/health/otavane-free-ent-checkup-health-camp-sawantwadi-december-7-2026/36775",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/36775_pic_20261205.1837.webp",
-          "date": "Dec 5, 2026"
         }
       ]
     }
