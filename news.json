@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 03:30 PM",
+  "updated_at": "02 Jan 2027, 03:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "एकाच दिवशी नॉनस्टॉप 8 यशस्वी प्रयोग | वर्ल्ड रेकॉर्डस् बुक ऑफ इंडियात नोंद",
+      "link": "https://www.youtube.com/watch?v=euj7a7-9oGo",
+      "image": "https://i.ytimg.com/vi/euj7a7-9oGo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "मालवणी बातमे | Malavani Bulletin | Kokansad LIVE | 03. 01. 2027 | Kokansad Live",
+      "link": "https://www.youtube.com/watch?v=ciKCUbcaOdc",
+      "image": "https://i.ytimg.com/vi/ciKCUbcaOdc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "माजी उपमुख्यमंत्री बाबू आजगावकर यांच्या कॉर्नर सभेला उस्फुर्त प्रतिसाद",
       "link": "https://www.youtube.com/watch?v=JbxrDpcLpR0",
       "image": "https://i.ytimg.com/vi/JbxrDpcLpR0/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "'नांदीरंग'ला उदंड प्रतिसाद, नववर्षाच्या स्वागताला आयोजन",
       "link": "https://www.youtube.com/watch?v=E6YGNxT0YVY",
       "image": "https://i.ytimg.com/vi/E6YGNxT0YVY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्गच्या विद्यार्थ्यांमधून उद्याचे ए.पी.जे. अब्दुल कलाम घडावेत : प्रमोद कामत",
-      "link": "https://www.youtube.com/watch?v=YLxeC9oA-d0",
-      "image": "https://i.ytimg.com/vi/YLxeC9oA-d0/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पेडणेत आमदार प्रवीण आर्लेकर यांची जाहीर सभा | १५ विकासकामांची उद्घाटनं",
-      "link": "https://www.youtube.com/watch?v=RgFugkccuNo",
-      "image": "https://i.ytimg.com/vi/RgFugkccuNo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
