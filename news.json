@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 08:30 AM",
+  "updated_at": "02 Jan 2027, 08:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "Sindhudurg District Bank Award : सिंधुदुर्ग जिल्हा बँकेला सातव्यांदा उत्कृष्ट बँकेचा पुरस्कार",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-district-bank-vaikunthbhai-mehta-award-2027-business-growth/37968",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37968_pic_20270102.1403.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "Jackfruit Seed Medicinal Patch : फणसाच्या बियांपासून बुरशीजन्य संसर्गावरील औषधी पॅच विकसित",
           "link": "https://kokansadlive.com/kokan/jackfruit-seed-medicinal-patch-indian-patent-sawantwadi/37964",
@@ -176,12 +182,6 @@
           "title": "‘शून्य विलंब, शून्य जीवितहानी!’चा निर्धार; सिंधुदुर्गात रस्ता सुरक्षा अभियान २०२७ सुरू",
           "link": "https://kokansadlive.com/kokan/sindhudurg-road-safety-campaign-2027-zero-delay-zero-fatalities/37922",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37922_pic_20270101.1547.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "Marathi Film Awards 2025: ‘गोंधळ’ चित्रपटाची बाजी; दिलीप प्रभावळकर, बाळ धुरी आणि सविता मालपेकर यांचा विशेष सन्मान",
-          "link": "https://kokansadlive.com/kokan/matru-bhasha-sanman-marathi-film-awards-2025-winners/37921",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37921_pic_20270101.1543.webp",
           "date": "January 01, 2027"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "सिंधुदुर्गच्या विद्यार्थ्यांमधून उद्याचे ए.पी.जे. अब्दुल कलाम घडावेत : प्रमोद कामत",
+      "link": "https://www.youtube.com/watch?v=YLxeC9oA-d0",
+      "image": "https://i.ytimg.com/vi/YLxeC9oA-d0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "पेडणेत आमदार प्रवीण आर्लेकर यांची जाहीर सभा | १५ विकासकामांची उद्घाटनं",
       "link": "https://www.youtube.com/watch?v=RgFugkccuNo",
       "image": "https://i.ytimg.com/vi/RgFugkccuNo/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "मोती तलावातील पाण्यामागच का आहे कारण ?",
       "link": "https://www.youtube.com/watch?v=2cyJ8_BRPTo",
       "image": "https://i.ytimg.com/vi/2cyJ8_BRPTo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "पंडित विश्वजित मेस्त्री यांना ‘सारेगमप’मध्ये  उपविजेतेपद",
-      "link": "https://www.youtube.com/watch?v=tv3s1QtbCtY",
-      "image": "https://i.ytimg.com/vi/tv3s1QtbCtY/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
