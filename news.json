@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 12:30 PM",
+  "updated_at": "02 Jan 2027, 12:45 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "संजू परब मारहाण प्रकरणातील २१ संशयित आरोपींचा सशर्त जामीन मंजूर",
+          "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-21-accused-conditional-bail-granted-sindhudurg/37988",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37988_pic_20270102.1800.webp",
+          "date": "17:58"
+        },
+        {
           "title": "चिपळूण सती येथून विवाहितेचे अपहरण?",
           "link": "https://kokansadlive.com/crime/chiplun-married-woman-missing-kidnapping-case-sati-ratnagiri/37966",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37966_pic_20270102.1354.webp",
@@ -436,12 +442,6 @@
           "title": "Manipur Militant Attack : मणिपूरमध्ये अतिरेक्यांचा भीषण हल्ला",
           "link": "https://kokansadlive.com/crime/manipur-militant-attack-seven-naga-killed-kamjong-district/37782",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37782_pic_20261229.1516.webp",
-          "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Kankavli House Burglary : कणकवलीतील घरफोडी प्रकरणात श्वान आणि फॉरेन्सिक पथक दाखल",
-          "link": "https://kokansadlive.com/crime/kankavli-burglary-five-flats-parabw-adi-gold-cash-stolen/37774",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37774_pic_20261229.1303.webp",
           "date": "Dec 29, 2026"
         }
       ]
@@ -644,7 +644,19 @@
   ],
   "youtube": [
     {
-      "title": "दहा वर्षांच्या कालमर्यादेमुळे सहा संचालकांचे राजीनामे",
+      "title": "सभापती रमले विद्यार्थ्यांच्या वनभोजनात | विद्यार्थ्यांशी मनमुराद गप्पा",
+      "link": "https://www.youtube.com/watch?v=O8rBst6mnO4",
+      "image": "https://i.ytimg.com/vi/O8rBst6mnO4/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कणकवली पर्यटन महोत्‍सव होणार धुमधडाक्‍यात",
+      "link": "https://www.youtube.com/watch?v=YfUJ88hystA",
+      "image": "https://i.ytimg.com/vi/YfUJ88hystA/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "सहा संचालकांच्या राजीनाम्यांचं मनीष दळवींनी सांगितलं खरं कारण",
       "link": "https://www.youtube.com/watch?v=FSQtybuboiM",
       "image": "https://i.ytimg.com/vi/FSQtybuboiM/hqdefault.jpg",
       "date": "YouTube Video"
@@ -719,18 +731,6 @@
       "title": "न्यू इंग्लिश स्कूल ओरोसचं वार्षिक स्नेहसंमेलन",
       "link": "https://www.youtube.com/watch?v=3prAYqjccGo",
       "image": "https://i.ytimg.com/vi/3prAYqjccGo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "विशाल परब यांच्याकडून नववर्षाच्या शुभेच्छा...!",
-      "link": "https://www.youtube.com/watch?v=w4EO3WnzVCY",
-      "image": "https://i.ytimg.com/vi/w4EO3WnzVCY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "....अखेर 'त्या' मृतदेहाची ओळख पटली",
-      "link": "https://www.youtube.com/watch?v=hwOyp8g43pA",
-      "image": "https://i.ytimg.com/vi/hwOyp8g43pA/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
