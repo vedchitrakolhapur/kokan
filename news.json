@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 02:15 PM",
+  "updated_at": "02 Jan 2027, 02:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "जामसंडे येथील ४८ व्या जिल्हास्तरीय विज्ञान प्रदर्शनाचा निकाल जाहीर",
+          "link": "https://kokansadlive.com/kokan/results-announced-48th-district-level-science-exhibition-at-jamsande/37998",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37998_pic_20270102.1958.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "सुखद–वांते येथील ‘राम सेतू’ पुलाचे दिव्या राणेंच्या हस्ते उद्घाटन",
           "link": "https://kokansadlive.com/kokan/ram-setu-bridge-inaugurated-by-divya-rane-in-sukhad-vante/37995",
@@ -176,12 +182,6 @@
           "title": "चवळी पिकावरील संशोधनासाठी प्रिती नाईकला पीएच.डी",
           "link": "https://kokansadlive.com/kokan/priti-naik-awarded-ph-d-for-research-on-cowpea-crop/37959",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37959_pic_20270102.1223.webp",
-          "date": "January 02, 2027"
-        },
-        {
-          "title": "मुख्यमंत्री सहाय्यता निधीसाठी ५१ हजारांचा धनादेश",
-          "link": "https://kokansadlive.com/kokan/chief-minister-relief-fund-51000-cheque-by-saksham-stree-foundation/37958",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37958_pic_20270102.1208.webp",
           "date": "January 02, 2027"
         }
       ]
@@ -385,6 +385,12 @@
       "name": "क्राईम",
       "items": [
         {
+          "title": "Sanju Parab Assault Case : संजू परब मारहाण प्रकरणात २१ संशयितांना प्रत्येकी ५० हजारांचा सशर्त जामीन",
+          "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-21-accused-conditional-bail-sindhudurg-court/37997",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37997_pic_20270102.1952.webp",
+          "date": "19:35"
+        },
+        {
           "title": "Sanju Parab Assault Case : संजू परब मारहाण प्रकरणातील २१ संशयित आरोपींचा सशर्त जामीन मंजूर",
           "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-21-accused-conditional-bail-granted-sindhudurg/37988",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37988_pic_20270102.1800.webp",
@@ -437,12 +443,6 @@
           "link": "https://kokansadlive.com/crime/vaibhavwadi-female-thieves-gang-weekly-market-purse-mobile-theft/37860",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37860_pic_20261230.1608.webp",
           "date": "Dec 30, 2026"
-        },
-        {
-          "title": "Manipur Militant Attack : मणिपूरमध्ये अतिरेक्यांचा भीषण हल्ला",
-          "link": "https://kokansadlive.com/crime/manipur-militant-attack-seven-naga-killed-kamjong-district/37782",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37782_pic_20261229.1516.webp",
-          "date": "Dec 29, 2026"
         }
       ]
     },
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "माजी उपमुख्यमंत्री बाबू आजगावकर यांच्या कॉर्नर सभेला उस्फुर्त प्रतिसाद",
+      "link": "https://www.youtube.com/watch?v=JbxrDpcLpR0",
+      "image": "https://i.ytimg.com/vi/JbxrDpcLpR0/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "फक्त 30 मिनिटं तुमचं आयुष्य बदलू शकतं | Doctor LIVE",
       "link": "https://www.youtube.com/watch?v=bc7ei-OP0_s",
       "image": "https://i.ytimg.com/vi/bc7ei-OP0_s/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पेडणेत आमदार प्रवीण आर्लेकर यांची जाहीर सभा | १५ विकासकामांची उद्घाटनं",
       "link": "https://www.youtube.com/watch?v=RgFugkccuNo",
       "image": "https://i.ytimg.com/vi/RgFugkccuNo/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "DJ वर बंदी...पर्यटकांची नाराजी",
-      "link": "https://www.youtube.com/watch?v=DzRrx88_VNI",
-      "image": "https://i.ytimg.com/vi/DzRrx88_VNI/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
