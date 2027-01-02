@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 01:15 PM",
+  "updated_at": "02 Jan 2027, 01:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -255,6 +255,12 @@
       "name": "देश-विदेश",
       "items": [
         {
+          "title": "ग्रामीण भागातील नागरिकांना तातडीची वैद्यकीय सेवा देणे हे सरकारचे ध्येय : आरोग्यमंत्री विश्वजीत राणे",
+          "link": "https://kokansadlive.com/national-international/sanvordem-sub-health-centre-emergency-healthcare-centre-inaugurated-goa-vishwajit-rane/37991",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37991_pic_20270102.1854.webp",
+          "date": "18:49"
+        },
+        {
           "title": "Pernem News : पेडण्यात १५ विकासकामांचे उद्घाटन",
           "link": "https://kokansadlive.com/national-international/pernem-15-development-projects-inauguration-pravin-arlekar-goa/37960",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37960_pic_20270102.1259.webp",
@@ -306,12 +312,6 @@
           "title": "LPG Cylinder Price Hike 2027 : नवीन वर्षात LPG सिलिंडर महागणार? जाणून घ्या सविस्तर गणित",
           "link": "https://kokansadlive.com/national-international/lpg-cylinder-price-hike-2027-domestic-gas-rs-339/37804",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37804_pic_20261229.1834.webp",
-          "date": "Dec 29, 2026"
-        },
-        {
-          "title": "Driving licence rules India : १६ वर्षांवरील मुलांनाही मिळणार ड्रायव्हिंग लायसन्स?",
-          "link": "https://kokansadlive.com/national-international/motor-vehicles-amendment-bill-2026-driving-licence-16-year-olds/37792",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37792_pic_20261229.1652.webp",
           "date": "Dec 29, 2026"
         }
       ]
@@ -385,7 +385,7 @@
       "name": "क्राईम",
       "items": [
         {
-          "title": "संजू परब मारहाण प्रकरणातील २१ संशयित आरोपींचा सशर्त जामीन मंजूर",
+          "title": "Sanju Parab Assault Case : संजू परब मारहाण प्रकरणातील २१ संशयित आरोपींचा सशर्त जामीन मंजूर",
           "link": "https://kokansadlive.com/crime/sanju-parab-assault-case-21-accused-conditional-bail-granted-sindhudurg/37988",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/37988_pic_20270102.1800.webp",
           "date": "17:58"
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "कोर्टात नेमकं काय घडलं..? | संजू परब हल्ला प्रकरण",
+      "link": "https://www.youtube.com/watch?v=IuGN70QLQnc",
+      "image": "https://i.ytimg.com/vi/IuGN70QLQnc/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सभापती रमले विद्यार्थ्यांच्या वनभोजनात | विद्यार्थ्यांशी मनमुराद गप्पा",
       "link": "https://www.youtube.com/watch?v=O8rBst6mnO4",
       "image": "https://i.ytimg.com/vi/O8rBst6mnO4/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पेडण्यात बाबू आजगावकरांना पाठिंबा वाढला",
       "link": "https://www.youtube.com/watch?v=OxKbeMCjaes",
       "image": "https://i.ytimg.com/vi/OxKbeMCjaes/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "न्यू इंग्लिश स्कूल ओरोसचं वार्षिक स्नेहसंमेलन",
-      "link": "https://www.youtube.com/watch?v=3prAYqjccGo",
-      "image": "https://i.ytimg.com/vi/3prAYqjccGo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
