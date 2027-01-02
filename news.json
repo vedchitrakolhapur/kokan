@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 08:00 AM",
+  "updated_at": "02 Jan 2027, 08:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "उत्तर रत्नागिरीच्या महिला सेना प्रभारी जिल्हा समन्वयक पदी धनश्री शिंदे",
+          "link": "https://kokansadlive.com/kokan/dhanashri-shinde-appointed-district-coordinator-for-north-ratnagiri-women-sena/37963",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37963_pic_20270102.1344.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "विनेश मोहिते यांना मानाचा 'कोकणरत्न पुरस्कार' जाहीर",
           "link": "https://kokansadlive.com/kokan/vinesh-mohite-kokanratna-award-announced/37962",
@@ -176,12 +182,6 @@
           "title": "दुष्काळाची परिस्थिती दूर होऊन जनतेला दिलासा मिळावा",
           "link": "https://kokansadlive.com/kokan/the-drought-situation-should-be-resolved-and-the-people-should-get-relief/37920",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37920_pic_20270101.1528.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "...अखेर 'त्या' मृतदेहाची ओळख पटली",
-          "link": "https://kokansadlive.com/kokan/sawantwadi-moti-lake-drowning-pravin-otavanekar-body-recovered/37919",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37919_pic_20270101.1433.webp",
           "date": "January 01, 2027"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "पेडणेत आमदार प्रवीण आर्लेकर यांची जाहीर सभा | १५ विकासकामांची उद्घाटनं",
+      "link": "https://www.youtube.com/watch?v=RgFugkccuNo",
+      "image": "https://i.ytimg.com/vi/RgFugkccuNo/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "DJ वर बंदी...पर्यटकांची नाराजी",
       "link": "https://www.youtube.com/watch?v=DzRrx88_VNI",
       "image": "https://i.ytimg.com/vi/DzRrx88_VNI/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "पंडित विश्वजित मेस्त्री यांना ‘सारेगमप’मध्ये  उपविजेतेपद",
       "link": "https://www.youtube.com/watch?v=tv3s1QtbCtY",
       "image": "https://i.ytimg.com/vi/tv3s1QtbCtY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "10 वी - 12 वी नंतर कोकणच्या हुशारीला गळती का लागते ? | परीक्षांचा बाजार कोण मांडतोय ?",
-      "link": "https://www.youtube.com/watch?v=vscxCeW51wo",
-      "image": "https://i.ytimg.com/vi/vscxCeW51wo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
