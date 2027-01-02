@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 06:00 AM",
+  "updated_at": "02 Jan 2027, 06:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "महापुरुष मित्रमंडळाच्या सत्यनारायण महापूजेला ४० वर्षांची परंपरा | रक्तदान शिबिरात २५ जणांचे रक्तदान",
+          "link": "https://kokansadlive.com/kokan/mahatpurush-mitramandal-satyanaarayan-puja-40-years-tradition-blood-donation-camp-25-donate-blood/37957",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37957_pic_20270102.1132.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "जनगणना कामासाठी शिक्षकांच्या नियुक्त्यांमुळे विद्यार्थ्यांचे शैक्षणिक नुकसान",
           "link": "https://kokansadlive.com/kokan/sindhudurg-teachers-census-training-student-education-loss-zp-education-committee/37956",
@@ -176,12 +182,6 @@
           "title": "न्यायालयीन लढाईत जिल्हा परिषदेची बाजू मांडायला वकीलच नाही",
           "link": "https://kokansadlive.com/kokan/sindhudurg-zp-finance-committee-health-department-legal-case/37915",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37915_pic_20270101.1255.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "मोती तलावात अज्ञात व्यक्ती पडली",
-          "link": "https://kokansadlive.com/kokan/an-unidentified-person-fell-into-moti-lake/37913",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37913_pic_20270101.1108.webp",
           "date": "January 01, 2027"
         }
       ]
