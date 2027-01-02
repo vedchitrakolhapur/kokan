@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 11:45 AM",
+  "updated_at": "02 Jan 2027, 12:00 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "उंबर्डे प्राथमिक आरोग्य केंद्राला कायमस्वरूपी वैद्यकीय अधिकारी",
+          "link": "https://kokansadlive.com/kokan/umbarde-primary-health-center-gets-permanent-medical-officer/37985",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37985_pic_20270102.1716.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "नववर्षाच्या मुहूर्तावर ‘समतोल’ ई-पुस्तक वाचकांच्या भेटीला",
           "link": "https://kokansadlive.com/kokan/samatol-e-book-released-for-readers-on-the-occasion-of-the-new-year/37984",
@@ -176,12 +182,6 @@
           "title": "पोंभुर्ले येथे आद्य पत्रकार बाळशास्त्री जांभेकर स्मारक परिसरात स्वच्छता",
           "link": "https://kokansadlive.com/kokan/pombhurle-ady-patrakar-balshastri-jambhekar-smarak-parisar-swachhta/37946",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37946_pic_20270101.1900.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "समाजासाठी झटणाऱ्या रणरागिणींचा सन्मान",
-          "link": "https://kokansadlive.com/kokan/honoring-the-valiant-women-striving-for-the-betterment-of-society/37945",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37945_pic_20270101.1856.webp",
           "date": "January 01, 2027"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "‘स्पेक्टो मार्ट ऑप्टिकल्स’चा आठवा वर्धापन दिन उत्साहात",
+      "link": "https://www.youtube.com/watch?v=Jo2PUOtt3nk",
+      "image": "https://i.ytimg.com/vi/Jo2PUOtt3nk/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "कोकण सांस्कृतिक व खरेदी महोत्सवाच आयोजन",
+      "link": "https://www.youtube.com/watch?v=S_9ZzdlHLKM",
+      "image": "https://i.ytimg.com/vi/S_9ZzdlHLKM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "विश्वासाची साथ... विकासाचा ध्यास... नववर्षाचा सेवा हाच आमचा संकल्प | Kokansad LIVE",
       "link": "https://www.youtube.com/watch?v=HMedMbvw41A",
       "image": "https://i.ytimg.com/vi/HMedMbvw41A/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "मतदार हे उमेदवाराच्या कामावर मतदान करतात :  जीत आरोलकर",
       "link": "https://www.youtube.com/watch?v=oep9w98GdQY",
       "image": "https://i.ytimg.com/vi/oep9w98GdQY/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "आरोबा पुलावर वॉकिंग ट्रॅक व सुशोभीकरणाच्या कामाला सुरुवात",
-      "link": "https://www.youtube.com/watch?v=q9sR8jYUozk",
-      "image": "https://i.ytimg.com/vi/q9sR8jYUozk/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "सिंधुदुर्ग फ्लॅशबॅक 2026 | संघर्ष अन् स्वप्नपूर्ती | Flashback",
-      "link": "https://www.youtube.com/watch?v=b72BFqF7bhg",
-      "image": "https://i.ytimg.com/vi/b72BFqF7bhg/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
