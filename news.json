@@ -1,9 +1,27 @@
 {
-  "updated_at": "02 Jan 2027, 10:15 AM",
+  "updated_at": "02 Jan 2027, 10:30 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "खेडमधील सवेणी सोंडकरवाडी ते ऐनवरे परिसरात भीषण वणवा",
+          "link": "https://kokansadlive.com/kokan/khed-madhil-saveni-sondkarwadi-to-ainavare-parisar-bheeshan-vanva/37979",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37979_pic_20270102.1558.webp",
+          "date": "January 02, 2027"
+        },
+        {
+          "title": "वृक्षलागवडीच्या आढावा बैठकीलाही महामार्ग विभागाची टाळाटाळ?",
+          "link": "https://kokansadlive.com/kokan/chiplun-national-highway-tree-plantation-neglect-90-percent-trees-dried/37978",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37978_pic_20270102.1554.webp",
+          "date": "January 02, 2027"
+        },
+        {
+          "title": "चिपळूण शहरातील भटक्या कुत्र्यांचा बंदोबस्त करा",
+          "link": "https://kokansadlive.com/kokan/take-measures-to-control-the-stray-dog-population-in-chiplun-city/37977",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37977_pic_20270102.1546.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "कसई-दोडामार्ग नगरपंचायतीतर्फे ‘सखोल स्वच्छता अभियान’ सुरू",
           "link": "https://kokansadlive.com/kokan/kasai-dodamarg-nagarpanchayat-launches-deep-cleaning-campaign/37976",
@@ -164,24 +182,6 @@
           "title": "झाराप ग्रामपंचायतीचा ऐतिहासिक झेंडा",
           "link": "https://kokansadlive.com/kokan/zharap-grampanchayat-historical-flag/37939",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37939_pic_20270101.1810.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "मुग्धा पाध्ये यांना राज्यस्तरीय आदर्श कलाध्यापक पुरस्कार",
-          "link": "https://kokansadlive.com/kokan/mugdha-padhye-receives-the-state-level-ideal-art-teacher-award/37937",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37937_pic_20270101.1755.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "Ratnagiri Tourist : नववर्षाच्या स्वागतासाठी रत्नागिरी जिल्हा बहरला",
-          "link": "https://kokansadlive.com/kokan/ratnagiri-district-gears-up-to-welcome-the-new-year/37936",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37936_pic_20270101.1747.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "गुहागर तालुका सरपंच समिती स्थापन",
-          "link": "https://kokansadlive.com/kokan/guhagar-taluka-sarpanch-committee-established/37935",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37935_pic_20270101.1741.webp",
           "date": "January 01, 2027"
         }
       ]
