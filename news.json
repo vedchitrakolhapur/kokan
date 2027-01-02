@@ -1,9 +1,21 @@
 {
-  "updated_at": "02 Jan 2027, 12:15 PM",
+  "updated_at": "02 Jan 2027, 12:30 PM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "सिंधुदुर्ग जिल्हा परिषद प्रशासनाच्या दिरंगाईचा सेवानिवृत्त शिक्षकांना फटका",
+          "link": "https://kokansadlive.com/kokan/sindhudurg-district-council-administration-delay-hits-retired-teachers/37987",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37987_pic_20270102.1756.webp",
+          "date": "January 02, 2027"
+        },
+        {
+          "title": "शेतीच्या नुकसानीची मदत प्रत्यक्ष शेती करणाऱ्या शेतकऱ्यांना द्या",
+          "link": "https://kokansadlive.com/kokan/sheti-chuksanichi-madat-pratyaksh-sheti-karanaarya-shetkaryanna-dya/37986",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37986_pic_20270102.1747.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "उंबर्डे प्राथमिक आरोग्य केंद्राला कायमस्वरूपी वैद्यकीय अधिकारी",
           "link": "https://kokansadlive.com/kokan/umbarde-primary-health-center-gets-permanent-medical-officer/37985",
@@ -170,18 +182,6 @@
           "title": "अरुणा प्रकल्पाच्या कामांत ९० टक्के भ्रष्टाचाराचा आरोप",
           "link": "https://kokansadlive.com/kokan/aruna-irrigation-project-corruption-allegations-akhavane-bhom-basic-facilities/37949",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37949_pic_20270101.1919.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "राष्ट्रसेविका समितीचा कर्णावती येथे ‘शक्तिसंघोष’",
-          "link": "https://kokansadlive.com/kokan/rashtrasevika-samiti-karnavati-shaktighosh/37947",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37947_pic_20270101.1905.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "पोंभुर्ले येथे आद्य पत्रकार बाळशास्त्री जांभेकर स्मारक परिसरात स्वच्छता",
-          "link": "https://kokansadlive.com/kokan/pombhurle-ady-patrakar-balshastri-jambhekar-smarak-parisar-swachhta/37946",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37946_pic_20270101.1900.webp",
           "date": "January 01, 2027"
         }
       ]
@@ -644,6 +644,18 @@
   ],
   "youtube": [
     {
+      "title": "दहा वर्षांच्या कालमर्यादेमुळे सहा संचालकांचे राजीनामे",
+      "link": "https://www.youtube.com/watch?v=FSQtybuboiM",
+      "image": "https://i.ytimg.com/vi/FSQtybuboiM/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
+      "title": "जिल्हा बँकेला सातव्यांदा उत्कृष्ट बँकेचा पुरस्कार",
+      "link": "https://www.youtube.com/watch?v=27hng-Le02w",
+      "image": "https://i.ytimg.com/vi/27hng-Le02w/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "कणकवलीत ‘परी फॅमिली सलोन’च्या लकी ड्रॉचा धमाका |मंदार परब ठरले आयफोन १८ प्रो मॅक्सचे भाग्यवान विजेते",
       "link": "https://www.youtube.com/watch?v=OVU9sS-5Qy4",
       "image": "https://i.ytimg.com/vi/OVU9sS-5Qy4/hqdefault.jpg",
@@ -719,18 +731,6 @@
       "title": "....अखेर 'त्या' मृतदेहाची ओळख पटली",
       "link": "https://www.youtube.com/watch?v=hwOyp8g43pA",
       "image": "https://i.ytimg.com/vi/hwOyp8g43pA/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "महामार्गाच्या कामातील अतिक्रमण विरोधात माजी सरपंचाचे उपोषण",
-      "link": "https://www.youtube.com/watch?v=FM7HYtaIUz8",
-      "image": "https://i.ytimg.com/vi/FM7HYtaIUz8/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मच्छीमार्केट परिसरात पर्स आणि कागदपत्रे सापडली | वैभववाडी आठवडा बाजारातील चोरी प्रकरण",
-      "link": "https://www.youtube.com/watch?v=hAgmgIoOGUo",
-      "image": "https://i.ytimg.com/vi/hAgmgIoOGUo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
