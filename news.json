@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 08:45 AM",
+  "updated_at": "02 Jan 2027, 09:00 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "'नांदीरंग'ला उदंड प्रतिसाद, नववर्षाच्या स्वागताला आयोजन",
+      "link": "https://www.youtube.com/watch?v=E6YGNxT0YVY",
+      "image": "https://i.ytimg.com/vi/E6YGNxT0YVY/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "सिंधुदुर्गच्या विद्यार्थ्यांमधून उद्याचे ए.पी.जे. अब्दुल कलाम घडावेत : प्रमोद कामत",
       "link": "https://www.youtube.com/watch?v=YLxeC9oA-d0",
       "image": "https://i.ytimg.com/vi/YLxeC9oA-d0/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "जमीन परप्रांतीयांना विकणार नाही",
       "link": "https://www.youtube.com/watch?v=VwgIaUVVw-M",
       "image": "https://i.ytimg.com/vi/VwgIaUVVw-M/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "मोती तलावातील पाण्यामागच का आहे कारण ?",
-      "link": "https://www.youtube.com/watch?v=2cyJ8_BRPTo",
-      "image": "https://i.ytimg.com/vi/2cyJ8_BRPTo/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
