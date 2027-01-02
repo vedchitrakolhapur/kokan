@@ -1,9 +1,15 @@
 {
-  "updated_at": "02 Jan 2027, 11:30 AM",
+  "updated_at": "02 Jan 2027, 11:45 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "नववर्षाच्या मुहूर्तावर ‘समतोल’ ई-पुस्तक वाचकांच्या भेटीला",
+          "link": "https://kokansadlive.com/kokan/samatol-e-book-released-for-readers-on-the-occasion-of-the-new-year/37984",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37984_pic_20270102.1708.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "'आत्मा' समितीत खरे गरजवंत शेतकरी आहेत का?",
           "link": "https://kokansadlive.com/kokan/rajapur-atma-committee-farmer-selection-verification-agriculture-department-controversy/37982",
@@ -176,12 +182,6 @@
           "title": "समाजासाठी झटणाऱ्या रणरागिणींचा सन्मान",
           "link": "https://kokansadlive.com/kokan/honoring-the-valiant-women-striving-for-the-betterment-of-society/37945",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37945_pic_20270101.1856.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "अर्जुन रावराणे विद्यालयाचा वार्षिक स्नेहसंमेलन सोहळा ६ जानेवारीला",
-          "link": "https://kokansadlive.com/kokan/arjun-raorane-vidyalaya-s-annual-social-gathering-to-be-held-on-january-6/37944",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37944_pic_20270101.1848.webp",
           "date": "January 01, 2027"
         }
       ]
@@ -644,6 +644,12 @@
   ],
   "youtube": [
     {
+      "title": "विश्वासाची साथ... विकासाचा ध्यास... नववर्षाचा सेवा हाच आमचा संकल्प | Kokansad LIVE",
+      "link": "https://www.youtube.com/watch?v=HMedMbvw41A",
+      "image": "https://i.ytimg.com/vi/HMedMbvw41A/hqdefault.jpg",
+      "date": "YouTube Video"
+    },
+    {
       "title": "झाराप ग्रामपंचायतीचा देशात डंका | ‘स्वच्छ व हरित पंचायत’ श्रेणीत तृतीय क्रमांक",
       "link": "https://www.youtube.com/watch?v=Upbyb-f2V7U",
       "image": "https://i.ytimg.com/vi/Upbyb-f2V7U/hqdefault.jpg",
@@ -725,12 +731,6 @@
       "title": "सिंधुदुर्ग फ्लॅशबॅक 2026 | संघर्ष अन् स्वप्नपूर्ती | Flashback",
       "link": "https://www.youtube.com/watch?v=b72BFqF7bhg",
       "image": "https://i.ytimg.com/vi/b72BFqF7bhg/hqdefault.jpg",
-      "date": "YouTube Video"
-    },
-    {
-      "title": "अतुल काळसेकर यांचा राजीनामा",
-      "link": "https://www.youtube.com/watch?v=-H36RH7zvb8",
-      "image": "https://i.ytimg.com/vi/-H36RH7zvb8/hqdefault.jpg",
       "date": "YouTube Video"
     }
   ]
