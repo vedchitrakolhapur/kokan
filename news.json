@@ -1,9 +1,21 @@
 {
-  "updated_at": "02 Jan 2027, 10:00 AM",
+  "updated_at": "02 Jan 2027, 10:15 AM",
   "categories": [
     {
       "name": "ठळक बातम्या",
       "items": [
+        {
+          "title": "कसई-दोडामार्ग नगरपंचायतीतर्फे ‘सखोल स्वच्छता अभियान’ सुरू",
+          "link": "https://kokansadlive.com/kokan/kasai-dodamarg-nagarpanchayat-launches-deep-cleaning-campaign/37976",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37976_pic_20270102.1540.webp",
+          "date": "January 02, 2027"
+        },
+        {
+          "title": "कणकवलीत ‘परी फॅमिली सलोन’च्या आयफोन 18 प्रो मॅक्सच्या लकी ड्रॉचे विजेते मंदार परब",
+          "link": "https://kokansadlive.com/kokan/kankavli-pari-family-salon-lucky-draw-iphone-18-pro-max-winner-mandar-parab/37975",
+          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37975_pic_20270102.1534.webp",
+          "date": "January 02, 2027"
+        },
         {
           "title": "सावंतवाडीत दिवसभराचे नांदी मालवणी बोली संमेलन",
           "link": "https://kokansadlive.com/kokan/naandi-malvani-language-literature-conference-sawantwadi-sindhudurg-2027/37974",
@@ -170,18 +182,6 @@
           "title": "गुहागर तालुका सरपंच समिती स्थापन",
           "link": "https://kokansadlive.com/kokan/guhagar-taluka-sarpanch-committee-established/37935",
           "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37935_pic_20270101.1741.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "दहा लाख खर्चून खड्डे टिकले का ?",
-          "link": "https://kokansadlive.com/kokan/ten-lakh-spent-potholes-remain-why/37934",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37934_pic_20270101.1735.webp",
-          "date": "January 01, 2027"
-        },
-        {
-          "title": "Chiplun News: वाघाचा हल्ल्यात पिंजऱ्यात बांधलेल्या कुत्र्याचा मृत्यू",
-          "link": "https://kokansadlive.com/kokan/dog-tied-inside-a-cage-killed-in-tiger-attack/37932",
-          "image": "https://prudent.blr1.digitaloceanspaces.com/kokansad/uploads/article/sml_37932_pic_20270101.1716.webp",
           "date": "January 01, 2027"
         }
       ]
